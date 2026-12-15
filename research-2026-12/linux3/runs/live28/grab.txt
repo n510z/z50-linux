@@ -1,0 +1,27 @@
+0000ffff
+0
+0
+total 0
+lr-x------    1 1000     1000            64 Dec  4 08:11 0 -> /dev/null
+lrwx------    1 1000     1000            64 Dec  4 08:11 1 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 2 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 3 -> socket:[2123]
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 01
+button change 01 -> 00
+button change 00 -> 04
+button change 04 -> 00
+button change 00 -> 02
+button change 02 -> 00
+stage=retro.lcd elapsed_ms=5023 scans=101 changed=101 direct=101 max_gap_ms=132
+387.48 149.70
+84 25 0:5 /input/event0 /run/z50-x/root/dev/z50pad rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+Groups:	 
+Seccomp:	0
+Seccomp_filters:	0

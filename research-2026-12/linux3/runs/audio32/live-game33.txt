@@ -1,0 +1,22 @@
+user /bin/sh /opt/z50/play.sh SNES /media/Card/ROMS/SNES/Super_Mario_World_Europe_Rev_1.sfc fast </dev/null >>/run/user/1000/retro.log 2>&1 & 
+sh sleep 3; pidof pcm33 snes25; head -12 /run/diag33.log 617 625
+user tail -6 /run/user/1000/retro.log SNES ms=5025 frames=218 displayed=104 target=50 direct=104 busy=0 late=57
+SNES ms=5006 frames=222 displayed=105 target=50 direct=105 busy=0 late=57
+SNES ms=5003 frames=216 displayed=103 target=50 direct=103 busy=0 late=59
+SNES ms=5004 frames=226 displayed=110 target=50 direct=110 busy=0 late=46
+stage=v4.pcm.speaker31 uptime=301.227
+stage=v4.snes.start uptime=301.227
+sh pidof pcm33 snes25; head -13 /run/diag33.log; cat /proc/617/stat | cut -d" " -f1-3,14,15,19 617 625
+617 (pcm33) S 97 430 -8
+user tail -5 /run/user/1000/retro.log SNES PCM queued=0 dropped=3271
+SNES ms=5002 frames=167 displayed=86 target=50 direct=86 busy=0 late=47
+SNES PCM queued=0 dropped=0
+SNES ms=5046 frames=184 displayed=84 target=50 direct=84 busy=0 late=93
+SNES PCM queued=0 dropped=0
+sh pidof pcm33 snes25; head -13 /run/diag33.log; cat /proc/617/stat | cut -d" " -f1-3,14,15,19 617 625
+617 (pcm33) S 208 1161 -8
+user tail -4 /run/user/1000/retro.log; od -An -tu1 /home/desktop/.z50-volume SNES ms=5036 frames=176 displayed=82 target=50 direct=82 busy=0 late=76
+SNES PCM queued=0 dropped=0
+SNES ms=5021 frames=159 displayed=79 target=50 direct=79 busy=0 late=74
+SNES PCM queued=0 dropped=0
+ 100

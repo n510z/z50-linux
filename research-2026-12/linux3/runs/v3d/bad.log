@@ -1,0 +1,28 @@
+289+1 records in
+289+1 records out
+109+1 records in
+109+1 records out
+1970/01/01 00:00:12 stage=init.enter
+1970/01/01 00:00:12 stage=filesystems.ready
+1970/01/01 00:00:13 stage=init.version v3d
+1970/01/01 00:00:13 stage=modules.begin
+1970/01/01 00:00:13 open /modules/order: no such file or directory
+1970/01/01 00:00:13 stage=modules.done
+1970/01/01 00:00:13 stage=mem MemAvailable=958704 Committed_AS=474000
+1970/01/01 00:00:13 stage=desktop.base-open elapsed=5.878496ms assembled=false
+1970/01/01 00:00:13 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:13 journal: serial only (z50.logdev unset)
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 492 / 1428 MiB used
+2026/12/04 08:06:33 stage=desktop.home-skip error=ext filesystem flagged errors; offline e2fsck required
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:34 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:34 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:34 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:35 stage=desktop.home-temporary
+2026/12/04 08:06:35 stage=desktop.mount-ready elapsed=3.146107696s
+2026/12/04 08:07:04 stage=desktop.x11-ready elapsed=31.297891392s
+x:217 y:159 screen:0 window:1293
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+X11-CHECK-END
+[   49.743758] reboot: Power down

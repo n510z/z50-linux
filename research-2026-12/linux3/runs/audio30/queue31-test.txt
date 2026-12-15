@@ -1,0 +1,1 @@
+PASS ARM SNES + MOV buffering, short writes, blocked PCM, overflow, wrap, EOF, I/O errors, 48000/32040 to mono 16 kHz

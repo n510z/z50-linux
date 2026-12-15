@@ -1,0 +1,45 @@
+checked /run/z50-log/ZIMAGE c4503ec338fcb0ba8580dc190bfc548dcce99717bd796b605c85595c2721c17e
+checked /run/z50-log/linux-backup-linux3-v3d/ZIMAGE c4503ec338fcb0ba8580dc190bfc548dcce99717bd796b605c85595c2721c17e
+checked /run/z50-log/INITRD.GZ 8cdb6953e424934a5574fdd4510afc02ff3c59ff8cd315990212736ec71cac5b
+checked /run/z50-log/linux-backup-linux3-v3d/INITRD.GZ 8cdb6953e424934a5574fdd4510afc02ff3c59ff8cd315990212736ec71cac5b
+checked /run/z50-log/SAPP.BIN e8bf40747eae827efaf4689fb409a68fab06dc8d0c88af2f95364f1e4c3dd0c5
+checked /run/z50-log/linux-backup-linux3-v3d/SAPP.BIN e8bf40747eae827efaf4689fb409a68fab06dc8d0c88af2f95364f1e4c3dd0c5
+checked /run/z50-log/LNXSTG.BIN dab7def41a544a33d665f36e6d3b48ab01c9c987cf967315db54306c69b7867a
+checked /run/z50-log/linux-backup-linux3-v3d/LNXSTG.BIN dab7def41a544a33d665f36e6d3b48ab01c9c987cf967315db54306c69b7867a
+checked /run/z50-log/Z50.DTB 9c7d2ce711b75d2c035314fd19983d5878ffac16e89a585488ad02bb7a7e914a
+checked /run/z50-log/linux-backup-linux3-v3d/Z50.DTB 9c7d2ce711b75d2c035314fd19983d5878ffac16e89a585488ad02bb7a7e914a
+checked /run/z50-log/ZIMAGE.new 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+checked /run/z50-log/INITRD.GZ.new 7a3395f5c730325c135ecdd36de1cc868120591368b8fd83aa6984f1c6c88d45
+checked /run/z50-log/SAPP.BIN.new 3f39a8f1e057bfadf2c97a6dbe77ea9759ab06ac104caf8c67e0acba1f566e45
+checked /run/z50-log/LNXSTG.BIN.new ab300eab268662bac290caed5676c323e15d1df89ff188fd8840374676d0e45c
+checked /run/z50-log/Z50.DTB.new 3cf7e9f925bfea1151ca3a1c2a2eff4ed10193973195044d68c2ac5173e4b14f
+/run/z50-log/INITRD.GZ.new 1344000 11175824 286 KiB/s
+/run/z50-log/INITRD.GZ.new 2688000 11175824 305 KiB/s
+/run/z50-log/INITRD.GZ.new 4032000 11175824 326 KiB/s
+/run/z50-log/INITRD.GZ.new 5376000 11175824 338 KiB/s
+/run/z50-log/INITRD.GZ.new 6720000 11175824 341 KiB/s
+/run/z50-log/INITRD.GZ.new 8064000 11175824 341 KiB/s
+/run/z50-log/INITRD.GZ.new 9408000 11175824 337 KiB/s
+/run/z50-log/INITRD.GZ.new 10752000 11175824 324 KiB/s
+saved /run/z50-log/INITRD.GZ.new 11175824 bytes sha256 795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191
+saved /run/z50-log/SAPP.BIN.new 436 bytes sha256 215ba2e77dd08b727667accfef9e48f305244c2f9d59ad1df30e20c4707bc570
+saved /run/z50-log/LNXSTG.BIN.new 9568 bytes sha256 7c4f8cc1d49690bb53ee29fd143da2baab67afdd25ec065ab29a6ba6d92f4b88
+saved /run/z50-log/Z50.DTB.new 3797 bytes sha256 c7f0f54ed19060ea9da88e611bdf71253cebce2941fd85d92f5f218e9f86c1f6
+checked /run/z50-log/ZIMAGE.new 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+checked /run/z50-log/INITRD.GZ.new 795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191
+checked /run/z50-log/SAPP.BIN.new 215ba2e77dd08b727667accfef9e48f305244c2f9d59ad1df30e20c4707bc570
+checked /run/z50-log/LNXSTG.BIN.new 7c4f8cc1d49690bb53ee29fd143da2baab67afdd25ec065ab29a6ba6d92f4b88
+checked /run/z50-log/Z50.DTB.new c7f0f54ed19060ea9da88e611bdf71253cebce2941fd85d92f5f218e9f86c1f6
+saved /run/z50-log/SAPP.BIN.new 436 bytes sha256 59983c9ef34acf4015bbb606486b1c8080a2ebd5b3063278bc8dd3a204503057
+saved /run/z50-log/LNXSTG.BIN.new 9568 bytes sha256 fc71e605a904b49b4d2cfc848a1a65e135e90b27e5ee11ba70002cad8c0e06d6
+saved /run/z50-log/Z50.DTB.new 3817 bytes sha256 c939923384ed80f2dda566318f4b0f9a1507516b8e75bfd1ae9f76d354b6954b
+checked /run/z50-log/linux-backup-linux3-v4-hs/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+checked /run/z50-log/ZIMAGE.new 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+checked /run/z50-log/linux-backup-linux3-v4-hs/INITRD.GZ 795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191
+checked /run/z50-log/INITRD.GZ.new 795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191
+checked /run/z50-log/linux-backup-linux3-v4-hs/SAPP.BIN 215ba2e77dd08b727667accfef9e48f305244c2f9d59ad1df30e20c4707bc570
+checked /run/z50-log/SAPP.BIN.new 59983c9ef34acf4015bbb606486b1c8080a2ebd5b3063278bc8dd3a204503057
+checked /run/z50-log/linux-backup-linux3-v4-hs/LNXSTG.BIN 7c4f8cc1d49690bb53ee29fd143da2baab67afdd25ec065ab29a6ba6d92f4b88
+checked /run/z50-log/LNXSTG.BIN.new fc71e605a904b49b4d2cfc848a1a65e135e90b27e5ee11ba70002cad8c0e06d6
+checked /run/z50-log/linux-backup-linux3-v4-hs/Z50.DTB c7f0f54ed19060ea9da88e611bdf71253cebce2941fd85d92f5f218e9f86c1f6
+checked /run/z50-log/Z50.DTB.new c939923384ed80f2dda566318f4b0f9a1507516b8e75bfd1ae9f76d354b6954b

@@ -1,0 +1,21 @@
+verified /run/z50-log/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified /run/z50-log/INITRD.GZ 83243610c3155f16a5d2e92042de5a52e4db7bcc6884f1b890c388fab013edd6
+verified /run/z50-log/SAPP.BIN be78afa914bb77699bddf1c3ee5ad45b7f9412a3dc69c3522614c6b2fa6eb0c3
+verified /run/z50-log/LNXSTG.BIN d07e374459f42634950af021e3cb6ce0fbb54f125ac01dd7865aedbbd69040f7
+verified /run/z50-log/Z50.DTB b4d1948e0f52b43d7a2813a585a96658efef0555427590e867345242eb70c8f5
+verified /run/z50-log/linux-backup-linux3-v4s/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified /run/z50-log/linux-backup-linux3-v4s/INITRD.GZ 83243610c3155f16a5d2e92042de5a52e4db7bcc6884f1b890c388fab013edd6
+verified /run/z50-log/linux-backup-linux3-v4s/SAPP.BIN be78afa914bb77699bddf1c3ee5ad45b7f9412a3dc69c3522614c6b2fa6eb0c3
+verified /run/z50-log/linux-backup-linux3-v4s/LNXSTG.BIN d07e374459f42634950af021e3cb6ce0fbb54f125ac01dd7865aedbbd69040f7
+verified /run/z50-log/linux-backup-linux3-v4s/Z50.DTB b4d1948e0f52b43d7a2813a585a96658efef0555427590e867345242eb70c8f5
+verified /run/z50-log/INITRD.GZ.new 133d3c1d5881358b378ed087105948b6cc6dfa091726a44f7ecf706f8efec7e0
+verified /run/z50-log/SAPP.BIN.new 25c5811004fddafb4496df215a8a8f62f2c69cd48612f1ee21443e7914815864
+verified /run/z50-log/LNXSTG.BIN.new 292360f08776e59c186ad30f5a365828fd3f81ac3ac597d2f7c3588b156faf9c
+verified /run/z50-log/Z50.DTB.new 27e03e03a099f386875056d10eed564311d6ddb952197ea1a8db077f4393db9b
+activated SAPP.BIN, INITRD.GZ, Z50.DTB, LNXSTG.BIN; power-cycle the camera
+verified /run/z50-log/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified /run/z50-log/INITRD.GZ 133d3c1d5881358b378ed087105948b6cc6dfa091726a44f7ecf706f8efec7e0
+verified /run/z50-log/SAPP.BIN 25c5811004fddafb4496df215a8a8f62f2c69cd48612f1ee21443e7914815864
+verified /run/z50-log/LNXSTG.BIN 292360f08776e59c186ad30f5a365828fd3f81ac3ac597d2f7c3588b156faf9c
+verified /run/z50-log/Z50.DTB 27e03e03a099f386875056d10eed564311d6ddb952197ea1a8db077f4393db9b
+V4T-VERIFIED

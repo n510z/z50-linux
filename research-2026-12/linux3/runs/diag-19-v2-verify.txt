@@ -1,0 +1,109 @@
+﻿
+=== VERSION + UPTIME ===
+Linux version 6.1.176 (z50@linux3) (arm-none-eabi-gcc (Alpine Linux) 16.2.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP PREEMPT 2026-12-10T00:00:00Z
+257.78 233.40
+4.51 3.27 1.45 3/85 310
+
+z50> z50> 
+
+=== BOOT STAGES ===
+[    4.602971] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    4.618393] z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+[    5.720732] z50: sd: CLKSEL 0x0428100c <- 0x110000 (now 0x10000)
+[    5.720809] z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 200000000 Hz
+[   11.192742] Run /init as init process
+[   20.046011] z50-init: stage=display.first-frame desktop-splash
+[   22.873709] z50-init: stage=desktop.mount-ready elapsed=6.041015432s
+[   70.759980] z50-init: stage=desktop.x11-ready elapsed=53.909450699s
+
+z50> z50> 
+
+=== SD CLKSEL ===
+0428100c: 00010000
+z50> z50> 
+
+=== PERF SD #1 ===
+direct SD read: 16777216 bytes in 836.875291ms, 19577 KiB/s
+z50> z50> 
+
+=== PERF SD #2 ===
+direct SD read: 16777216 bytes in 779.164541ms, 21027 KiB/s
+z50> z50> 
+
+=== CPU IDLE PROFILE (3s) ===
+HZ=100 dt=3.48s total_cpu=74.5% (of 200% max)
+   30.5%  pid=   90  exe
+   19.3%  pid=    1  init
+   11.8%  pid=  319  python3
+    3.5%  pid=   91  exe
+    2.3%  pid=  266  jwm
+    1.7%  pid=  281  irq/32-dwc3
+    1.7%  pid=   12  rcu_preempt
+    1.4%  pid=  267  python3
+    1.2%  pid=  204  Xvfb
+    0.3%  pid=   87  exe
+    0.3%  pid=   68  z50klog
+    0.3%  pid=   39  z50usb
+    0.3%  pid=  280  z50usbpoll
+
+z50> z50> 
+
+=== PROCS ===
+1 /init 
+197 /usr/bin/dbus-run-session -- /bin/sh /opt/z50/session.sh 
+202 dbus-daemon --nofork --print-address 4 --session 
+203 /bin/sh /opt/z50/session.sh 
+204 Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -nolisten tcp -s 0 -noreset 
+266 jwm -f /opt/z50/jwmrc 
+267 python3 /opt/z50/input.py 
+268 xfsettingsd --disable-wm-check 
+288 /usr/lib/arm-linux-gnueabi/xfce4/xfconf/xfconfd 
+87 /proc/self/exe usb-recovery 
+90 /proc/self/exe exmcu-rx 
+91 /proc/self/exe panel-touch 
+
+z50> z50> 
+
+=== 4K DECODE ONLY (HC06TEST, 8 frames) ===
+sh: /run/z50-log/z50play4k: Permission denied
+
+[exit status 126]
+z50> z50> 
+
+=== 4K DECODE + GEVG -> LCD (HC06TEST, 8 frames) ===
+sh: /run/z50-log/z50play4k: Permission denied
+
+[exit status 126]
+z50> z50> 
+
+=== 4K DECODE + GEVG -> LCD (HC06TEST, 120 frames) ===
+sh: /run/z50-log/z50play4k: Permission denied
+
+[exit status 126]
+z50> z50> 
+
+=== INTERRUPTS ===
+           CPU0       CPU1       
+ 26:     161652     169108 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8359          0 GIC-0 230 Level     mmc0
+ 32:       2260          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       3261       3053  Rescheduling interrupts
+IPI3:      31424      33325  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== DMESG TAIL ===
+[    4.601462] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    4.601644] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    4.602971] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    4.604691] z50-gevg 20180000.graphics: assigned reserved memory node gevg-dma-pool
+[    4.618393] z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+
+z50> z50> 

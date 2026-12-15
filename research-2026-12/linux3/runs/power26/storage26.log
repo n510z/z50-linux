@@ -1,0 +1,46 @@
++ B=/bin/busybox
++ /bin/busybox mount -t devtmpfs devtmpfs /dev
++ /bin/busybox mount -t proc proc /proc
++ /bin/busybox mount -t sysfs sysfs /sys
++ /bin/busybox mkdir -p /card /home26 /bt26
++ /bin/busybox mount -t exfat -o loop,rw,nosuid,nodev,noexec /sd26.img /card
++ /bin/busybox cp /store.img /card/HOME95.IMG
++ /bin/busybox cp /store.img /card/BTSTORE.IMG
++ /bin/busybox mount -t ext4 -o loop,rw,noatime,sync,nosuid,nodev,noexec /card/HOME95.IMG /home26
++ /bin/busybox mount -t ext4 -o loop,rw,sync,nosuid,nodev,noexec /card/BTSTORE.IMG /bt26
++ echo marker
++ echo marker
++ exec
++ echo start
++ /bin/busybox sync
++ /bin/busybox cat /proc/mounts
+rootfs / rootfs rw,size=577136k,nr_inodes=144284 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=577136k,nr_inodes=144284,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+/dev/loop0 /card exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop1 /home26 ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+/dev/loop2 /bt26 ext4 rw,sync,nosuid,nodev,noexec,relatime 0 0
++ /bin/busybox umount /bt26
++ /bin/busybox umount /home26
++ /bin/busybox awk '$2=="/card"{print $1}' /proc/mounts
++ dev=/dev/loop0
++ /bin/busybox mount -t exfat -o remount,ro,nodev,nosuid,noexec /dev/loop0 /card
+mount: mounting /dev/loop0 on /card failed: Device or resource busy
++ echo close
++ exec
++ /bin/busybox sync
++ /bin/busybox sleep .4
++ /bin/busybox mount -t exfat -o remount,ro,nodev,nosuid,noexec /dev/loop0 /card
++ /bin/busybox grep ' /card exfat ro,' /proc/mounts
+/dev/loop0 /card exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
++ /bin/busybox mount -t ext4 -o loop,ro /card/HOME95.IMG /home26
++ /bin/busybox grep marker /home26/.settings
+marker
++ /bin/busybox mount -t ext4 -o loop,ro /card/BTSTORE.IMG /bt26
++ /bin/busybox grep marker /bt26/.pair
+marker
++ echo STORAGE-26-PASS
+STORAGE-26-PASS
++ /bin/busybox poweroff -f
+[    8.890623] reboot: Power down

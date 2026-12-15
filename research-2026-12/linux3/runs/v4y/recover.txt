@@ -1,0 +1,7 @@
+saved /run/z50-x/root/tmp/touch-y.py 580 bytes sha256 68ccef0f3a4990dfc6a94df3d32d62d8c4b3fe5f2287baa5a78fcbce4f7ec2dd
+saved /run/touch-y.sh 306 bytes sha256 1c52f4220e1013bb72393e4f9c7bfbd6c3080cccbdffa4c9a9175ef70923cb24
+
+panel 0x38 firmware register=91
+  440 0        /bin/busybox sh /run/touch-y.sh
+  442 0        /init panel-touch
+  443 1000     /usr/bin/python3 -I -S -u /tmp/touch-y.py

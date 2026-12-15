@@ -1,0 +1,8 @@
+user xwininfo -root -tree|grep -E 'Quick|Browser|Video|Player|Files'; ls -l /dev/z50-*; ps -eo pid,comm|grep -E 'movie|media|quick'
+crw-rw-rw- 1 root root 10, 126 Jan  1  1970 /dev/z50-gevg
+crw-rw-rw- 1 root root 10, 127 Jan  1  1970 /dev/z50-h264
+
+[exit status 1]
+sh ls -l /dev/mem; cat /proc/iomem|grep -E 'dfc|dfe|b100'; cat /proc/uptime
+crw-------    1 0        0           1,   1 Jan  1  1970 /dev/mem
+363.60 455.69

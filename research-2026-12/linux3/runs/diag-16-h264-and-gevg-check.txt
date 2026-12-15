@@ -1,0 +1,54 @@
+﻿
+=== H264 DMA PROBE ===
+pool=0xa9000000 size=0x14000000 tested_page=0xa9000000 irq=28 irqs=52 cpu_readback=ok work_banks=2x12MiB layout_4k=untested
+
+z50> z50> 
+
+=== GEVG DMA PROBE ===
+arena=0xcd000000 bytes=8388608 target=0xcd010040 scratch=0xcd400000 cpu_readback=ok submitted=0
+
+z50> z50> 
+
+=== H264 TEST_CORE sequence-after-lcd ===
+write /sys/devices/platform/24070000.video-codec/test_core: connection timed out
+z50> z50> 
+
+=== DMESG AFTER H264 ===
+<5>[  588.310066] z50: usb: t+510s: DSTS 0x83b370 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  588.310323] z50: alive 570s
+<12>[  598.128388] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  598.550148] z50: usb: t+520s: DSTS 0x83b358 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  598.550369] z50: alive 580s
+<12>[  608.151196] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  608.793986] z50: usb: t+530s: DSTS 0x83b428 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  608.794145] z50: alive 590s
+<12>[  618.172613] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  619.029937] z50: usb: t+540s: DSTS 0x83b308 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  619.029976] z50: alive 600s
+<6>[  626.970064] z50-h264 24070000.video-codec: codec layout: alternate=0 input=0xa9000000 pictures=0xb1000000 tail=0xb9000000
+<6>[  628.137593] z50-h264 24070000.video-codec: codec table setup: dma=0xb86ec000 elapsed_us=1000082 result=-110
+<3>[  628.137956] z50-h264 24070000.video-codec: first-frame patch failed: -110 status=0x10
+<12>[  628.183660] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+z50> z50> 
+
+=== GEVG TEST_DRAW ===
+write /sys/devices/platform/20180000.graphics/test_draw: invalid argument
+z50> z50> 
+
+=== DMESG AFTER GEVG ===
+<5>[  588.310066] z50: usb: t+510s: DSTS 0x83b370 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  588.310323] z50: alive 570s
+<12>[  598.128388] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  598.550148] z50: usb: t+520s: DSTS 0x83b358 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  598.550369] z50: alive 580s
+<12>[  608.151196] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  608.793986] z50: usb: t+530s: DSTS 0x83b428 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  608.794145] z50: alive 590s
+<12>[  618.172613] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  619.029937] z50: usb: t+540s: DSTS 0x83b308 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 14639 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  619.029976] z50: alive 600s
+<6>[  626.970064] z50-h264 24070000.video-codec: codec layout: alternate=0 input=0xa9000000 pictures=0xb1000000 tail=0xb9000000
+<6>[  628.137593] z50-h264 24070000.video-codec: codec table setup: dma=0xb86ec000 elapsed_us=1000082 result=-110
+<3>[  628.137956] z50-h264 24070000.video-codec: first-frame patch failed: -110 status=0x10
+<12>[  628.183660] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+z50> z50> 

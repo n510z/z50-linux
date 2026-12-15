@@ -1,0 +1,21 @@
+3154 1000     media /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+ 6790 0        /bin/busybox sh -c ps|grep -E '[m]ovie|[m]edia|[m]v-'; cat /run/lcd.log|tail -12; dmesg |grep -E 'codec close|timeout|movie.stop'|tail -6
+ 6791 0        {ps} /bin/busybox sh -c ps|grep -E '[m]ovie|[m]edia|[m]v-'; cat /run/lcd.log|tail -12; dmesg |grep -E 'codec close|timeout|movie.stop'|tail -6
+# r49: camera-proven r48b sequence, reserved framebuffer addresses.
+# replay-10-noise-start.txt
+# tg-a-island3.txt
+# tg-b-write.txt
+20145214: 00010000
+20146200: 00030001
+20146210: 02000301
+20146440: dfc00000
+201464c0: dfd80000
+20144210: dfe00000
+20144220: dfe80000
+lcd-init PASS: repeating frame flag, YYUV scanout in reserved DDR
+[ 1785.669903] z50-init: stage=movie.stop complete
+[ 1796.851780] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=91 result=0
+[ 2051.577032] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=816 result=0
+[ 2055.958385] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 2059.318465] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 2108.543489] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=64 result=0

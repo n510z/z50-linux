@@ -1,0 +1,4 @@
+
+pid 587's current affinity mask: 3
+pid 587's new affinity mask: 3
+stage=retro.lcd elapsed_ms=5012 scans=110 changed=110 direct=110 max_gap_ms=116

@@ -1,0 +1,25 @@
+sh stat -f -c %T /run; test ! -e /run/song31c && echo free
+tmpfs
+free
+sh uname -r
+6.1.176
+sh ps | grep -E "(/movie |/media |/retro |/snes|/music3|/tone3|/lock3|/id3)" | grep -v grep || true
+
+sh sha256sum /run/song31.raw
+fc0a6151973442c5a0a0d60b483031c8f36be13a15bbfefe34c93c2d5a4bcb48  /run/song31.raw
+peek 0x04281010 1
+04281010: 32000000
+peek 0x04281028 1
+04281028: 310041d0
+peek 0x04281038 1
+04281038: 00860b00
+sh sha256sum /run/song31c
+5093af18f3562793eed1171b5da380f01f2cce43cbb764353be33d13fd53c9c0  /run/song31c
+sh ps | grep -E "(/movie |/media |/retro |/snes|/music3|/tone3|/lock3|/id3)" | grep -v grep || true
+
+sh test ! -e /run/song31c.log && echo ok
+ok
+sh chmod 700 /run/song31c && echo ok
+ok
+sh ( /run/song31c; echo rc=$? ) </dev/null >/run/song31c.log 2>&1 & echo $!
+1436

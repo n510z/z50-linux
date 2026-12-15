@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4w\checkhw.py", line 4, in <module>
+    b.send(p/(tag+'.264'),'/run/'+tag+'.264')
+  File "Z:\proshivka\linux3\tools\v4_usb.py", line 33, in send
+    self.check(f'upload data {n} {chunk}',f'ok {n+1}')
+  File "Z:\proshivka\linux3\tools\v4_usb.py", line 23, in check
+    out=self.cmd(line,timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\linux3\tools\v4_usb.py", line 18, in cmd
+    data+=self.s.read(self.s.in_waiting or 1)
+                      ^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\site-packages\serial\serialwin32.py", line 259, in in_waiting
+    raise SerialException("ClearCommError failed ({!r})".format(ctypes.WinError()))
+serial.serialutil.SerialException: ClearCommError failed (PermissionError(13, 'Устройство не опознает команду.', None, 22))

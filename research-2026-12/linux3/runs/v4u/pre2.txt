@@ -1,0 +1,11 @@
+user xdotool search --onlyvisible --name "^Z50 Video$" getwindowgeometry; cat /run/user/1000/v4u-film.log
+Window 8388609
+  Position: 0,0 (screen: 0)
+  Geometry: 720x480
+stage=v4.media-ready uptime=937.613
+stage=v4.first-pos uptime=939.744
+sh pidof movie; cat /proc/interrupts|grep h264; cat /run/touch.log |tail -3
+28:       5226          0 GIC-0 110 Level     z50-h264
+panel press x=331 y=479
+panel press x=660 y=8
+panel press x=703 y=60

@@ -1,0 +1,14 @@
+user xwininfo -root -tree|grep -E 'Browser|Google|Z50 Keys|Z50 Web|Wi-Fi'; ps -eo pid,stat,comm |grep -E 'python|WebKit|bwrap'; tail -10 /run/user/1000/google.log
+0xc00191 "browser.py": ("browser.py" "Browser.py")  574x356+52+70  +52+70
+        0xe00002 "Browser": ("browser.py" "Browser.py")  716x384+2+40  +2+40
+        0x600001 "Z50 Web": ()  650x366+2+40  +44+58
+        0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+  495 Sl   python3
+  727 Rsl  python3
+sh date -u; cat /proc/meminfo|head -3; dmesg|grep -Ei 'webkit|bwrap|trap|oom'|tail -5
+Sun Dec 13 08:32:56 UTC 2026
+MemTotal:        1708644 kB
+MemFree:         1370140 kB
+MemAvailable:    1553916 kB
+user curl -q -sS --max-time 12 https://www.google.com/ |grep -o '<title>Google</title>' |head -1
+<title>Google</title>

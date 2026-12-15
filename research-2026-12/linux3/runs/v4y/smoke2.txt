@@ -1,0 +1,119 @@
+start click-y
+y:159 screen:0 window:66
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         63
+stage=v4.settings-ready uptime=67.467
+stage=v4.files-ready uptime=70.044
+visible=0
+dbus-daemon[179]: [session uid=1000 pid=179] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=211 comm="xfsettingsd --disable-wm-check")
+        145
+  210 1000     /opt/z50/input
+  320 0        /bin/busybox grep /opt/z50/input
+dbus-daemon[179]: [session uid=1000 pid=179] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:211): libupower-glib-[1;33mWARNING[0m **: [34m08:07:30.331[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:211): xfsettingsd-[1;33mWARNING[0m **: [34m08:07:30.886[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+2026/12/04 08:07:32 stage=mem MemAvailable=898216 Committed_AS=586596
+x:588 y:365 screen:0 window:4194382
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+stage=v4.settings-ready uptime=79.030
+Quick Settings
+panel settings 6291457 46 98
+x:584 y:138 screen:0 window:6291457
+-rw-------    1 1000     1000             1 Dec  4 08:07 /run/z50-x/root/run/user/1000/pointer-speed
+precise=0
+SPEED-PASS
+CLOSE-PASS
+x:359 y:365 screen:0 window:4194392
+stage=v4.files-ready uptime=98.934
+Quick Files
+panel files 6291457 46 98
+CLOSE-PASS
+stage=v4.reader-ready uptime=109.717
+READER-PASS
+stage=v4.keys-ready uptime=114.038
+6291457
+KEYS-PASS
+MATRIX flat16
+AVC 1920x1080 frames=600 period=16.683333ms
+TOTAL 10009 0
+segment 0:4 bytes=326710
+203fef4934c30d5dd63ff351c54cd24077a4e11dc4a31578f3e4a4ea75347fc5  /run/color.raw
+2327056
+X11-CHECK-END
+[  133.181261] reboot: Power down
+
+PASS click-y
+start tests-y
+AndPicksMinimum
+--- PASS: TestEarliestTimeIgnoresZeroAndPicksMinimum (0.00s)
+=== RUN   TestFrameWaitEndsOneIntervalAfterRead
+--- PASS: TestFrameWaitEndsOneIntervalAfterRead (0.00s)
+=== RUN   TestTouchPauseAdaptsAfterContactChange
+--- PASS: TestTouchPauseAdaptsAfterContactChange (0.00s)
+=== RUN   TestV4TimingAndSpeed
+--- PASS: TestV4TimingAndSpeed (0.02s)
+=== RUN   TestHomeErrorFlag
+--- PASS: TestHomeErrorFlag (0.01s)
+=== RUN   TestCameraDragFlushAndDisconnect
+--- PASS: TestCameraDragFlushAndDisconnect (0.04s)
+=== RUN   TestSplashOnCameraBuffer
+1970/01/01 00:00:29 stage=display.shield initial=true
+1970/01/01 00:00:29 stage=display.splash-present
+--- PASS: TestSplashOnCameraBuffer (1.26s)
+=== RUN   TestHoldAt60Hz
+    recovery_linux_test.go:127: hold: 60 ticks, 54 continuous steps, 479 px + initial 6
+--- PASS: TestHoldAt60Hz (0.83s)
+=== RUN   TestPBKDF2KnownAnswer
+--- PASS: TestPBKDF2KnownAnswer (0.00s)
+=== RUN   TestUHSSamples
+--- PASS: TestUHSSamples (0.16s)
+=== RUN   TestVideoPlaneAperture
+--- PASS: TestVideoPlaneAperture (0.21s)
+=== RUN   TestWiFiHTTPCheck
+--- PASS: TestWiFiHTTPCheck (0.40s)
+=== RUN   TestWiFiPackage
+1970/01/01 00:00:36 stage=wifi.tools elapsed=943.943696ms
+    wifi_tools_linux_test.go:49: iw version 5.19
+        
+    wifi_tools_linux_test.go:49: wpa_cli v2.10
+        Copyright (c) 2004-2022, Jouni Malinen <j@w1.fi> and contributors
+        
+    wifi_tools_linux_test.go:49: wpa_supplicant v2.10
+        Copyright (c) 2003-2022, Jouni Malinen <j@w1.fi> and contributors
+        
+    wifi_tools_linux_test.go:51: WIFI-PACKAGE-PASS
+--- PASS: TestWiFiPackage (7.33s)
+=== RUN   TestDesktopBlockVerification
+--- PASS: TestDesktopBlockVerification (0.92s)
+=== RUN   TestIWSSIDRoundTrip
+--- PASS: TestIWSSIDRoundTrip (0.01s)
+=== RUN   TestXDesktopNativeRowsAndPointer
+--- PASS: TestXDesktopNativeRowsAndPointer (0.80s)
+PASS
+ARM-PASS
+[   45.781737] reboot: Power down
+
+PASS tests-y
+start nosd-y
+1970/01/01 00:00:01 stage=init.enter
+1970/01/01 00:00:02 stage=filesystems.ready
+1970/01/01 00:00:02 stage=init.version v4y
+1970/01/01 00:00:02 stage=modules.begin
+1970/01/01 00:00:02 open /modules/order: no such file or directory
+1970/01/01 00:00:03 stage=modules.done
+1970/01/01 00:00:03 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:04 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 46 / 1428 MiB used
+1970/01/01 00:00:04 open /dev/fb0: no such file or directory
+1970/01/01 00:00:05 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:06 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:06 stage=selftest.pass cpus=2 high_pages=0
+1970/01/01 00:00:12 stage=sd.device-timeout dev=/dev/mmcblk0p1 error=stat /dev/mmcblk0p1: no such file or directory
+1970/01/01 00:00:13 stage=desktop.failed error=desktop layer absent: /run/z50-log/DESK3D.SFS
+1970/01/01 00:00:14 stage=mem MemAvailable=1414420 Committed_AS=18320
+NO-SD-END
+[   26.785254] reboot: Power down
+
+PASS nosd-y

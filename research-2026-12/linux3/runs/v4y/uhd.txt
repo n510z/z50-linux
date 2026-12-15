@@ -1,0 +1,39 @@
+AVC 3840x2160 frames=501 period=33.366666ms
+TOTAL 16716 0
+segment 0:13 bytes=10086991
+POS 0
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24159us
+POS 200
+POS 400
+  drain 13: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=0us
+outputs=13 total=1.285754019s shown=0 playing=0s
+ 28:       9310          0 GIC-0 110 Level     z50-h264
+frame-ready
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4y\uhd.py", line 64, in <module>
+    compare(name,src,0,13)
+  File "Z:\proshivka\linux3\runs\v4y\uhd.py", line 34, in compare
+    ref=np.array([pixels(f) for i,f in zip(range(end),c.decode(video=0)) if i>=begin]).astype(np.int16)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/input.py", line 260, in decode
+    yield from packet.decode()
+^^^
+  File "av/packet.py", line 320, in av.packet.Packet.decode
+    return self._stream.decode(self)
+^^^^^^^
+  File "av/video/stream.py", line 56, in av.video.stream.VideoStream.decode
+    @cython.ccall
+^^^^^^^^^^^
+  File "av/video/stream.py", line 66, in av.video.stream.VideoStream.decode
+    return self.codec_context.decode(packet)
+^^^^^^^
+  File "av/codec/context.py", line 742, in av.codec.context.CodecContext.decode
+    return self._decode(packet)
+^^^^^^^
+  File "av/codec/context.py", line 756, in av.codec.context.CodecContext._decode
+    err_check(res, "avcodec_send_packet()")
+^^^^^^^
+  File "av/error.py", line 354, in av.error.err_check
+    raise cls(code, message, filename, log)
+^^^^^^^
+av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'

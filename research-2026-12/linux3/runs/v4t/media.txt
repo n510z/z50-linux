@@ -1,0 +1,63 @@
+sh busybox --list | grep -E "nice|taskset|setpriv|chrt|timeout"; cat /proc/loadavg; cat /proc/uptime; ls /run/z50-log/z50play*; cat /proc/interrupts | grep -i h264
+ionice
+renice
+setpriv
+taskset
+timeout
+4.75 4.25 2.25 1/111 540
+448.32 446.12
+/run/z50-log/z50play4k
+/run/z50-log/z50play4k-new
+/run/z50-log/z50play4k-prev
+/run/z50-log/z50play4k-v2-before-show
+ 28:          0          0 GIC-0 110 Level     z50-h264
+user ls -l /media/Card/DCIM/*/*.[mM][oO][vV] /media/Card/DCIM/*/*.[mM][pP]4 2>/dev/null | head -12; ls -l /usr/bin/renice /usr/bin/nice; head -c 80 /media/Card/VLC-TEST.MP4 | od -tx1; ls /usr/lib/arm-linux-gnueabi/vlc/plugins/video_output
+-rwxr-xr-x 1 root root   32611114 Jan  9  2019 /media/Card/DCIM/100NZ_50/DSC_0001.MOV
+-rwxr-xr-x 1 root root  270419255 Jan  9  2019 /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+-rwxr-xr-x 1 root root 1182133348 Jan 15  2019 /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+-rwxr-xr-x 1 root root   81652882 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0004.MOV
+-rwxr-xr-x 1 root root   74857359 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0006.MOV
+-rwxr-xr-x 1 root root   74843238 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0007.MOV
+-rwxr-xr-x 1 root root   90608085 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0008.MOV
+-rwxr-xr-x 1 root root   75169810 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0009.MOV
+-rwxr-xr-x 1 root root   75830463 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0010.MOV
+-rwxr-xr-x 1 root root  933497597 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0011.MOV
+-rwxr-xr-x 1 root root  104193469 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0012.MOV
+-rwxr-xr-x 1 root root  104296328 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0013.MOV
+-rwxr-xr-x 1 root root 67576 Sep 20  2022 /usr/bin/nice
+-rwxr-xr-x 1 root root  9812 Nov 21  2024 /usr/bin/renice
+0000000 00 00 00 20 66 74 79 70 69 73 6f 6d 00 00 02 00
+0000020 69 73 6f 6d 69 73 6f 32 61 76 63 31 6d 70 34 31
+0000040 00 00 03 e7 6d 6f 6f 76 00 00 00 6c 6d 76 68 64
+0000060 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 e8
+0000100 00 00 17 70 00 01 00 00 01 00 00 00 00 00 00 00
+0000120
+libaa_plugin.so
+libcaca_plugin.so
+libegl_wl_plugin.so
+libegl_x11_plugin.so
+libfb_plugin.so
+libflaschen_plugin.so
+libgl_plugin.so
+libglconv_vaapi_drm_plugin.so
+libglconv_vaapi_wl_plugin.so
+libglconv_vaapi_x11_plugin.so
+libglconv_vdpau_plugin.so
+libgles2_plugin.so
+libglx_plugin.so
+libvdummy_plugin.so
+libvmem_plugin.so
+libwl_shell_plugin.so
+libwl_shm_plugin.so
+libxcb_window_plugin.so
+libxcb_x11_plugin.so
+libxcb_xv_plugin.so
+libxdg_shell_plugin.so
+libyuv_plugin.so
+user timeout 8 vlc -I dummy --no-qt-privacy-ask --no-video --no-audio --play-and-exit -vv /media/Card/VLC-TEST.MP4 2>&1 | grep -Ei "error|codec|failed|plugin|video format" | tail -14
+[00edfb58] main libvlc debug: configured with ./configure  '--build=arm-linux-gnueabi' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/arm-linux-gnueabi' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--disable-debug' '--config-cache' '--disable-update-check' '--enable-fast-install' '--docdir=/usr/share/doc/vlc' '--with-binary-version=3.0.23-0+deb12u1' '--enable-a52' '--enable-aa' '--enable-aribsub' '--enable-avahi' '--enable-bluray' '--enable-caca' '--enable-chromaprint' '--enable-chromecast' '--enable-dav1d' '--enable-dbus' '--enable-dca' '--enable-dvbpsi' '--enable-dvdnav' '--enable-faad' '--enable-flac' '--enable-fluidsynth' '--enable-freetype' '--enable-fribidi' '--enable-gles2' '--enable-gnutls' '--enable-harfbuzz' '--enable-jack' '--enable-kate' '--enable-libass' '--enable-libmpeg2' '--enable-libxml2' '--enable-lirc' '--enable-mad' '--enable-matroska' '--enable-mod' '--enable-mpc' '--enable-mpg123' '--enable-mtp' '--enable-ncurses' '--enable-notify' '--enable-ogg' '--enable-opus' '--enable-pulse' '--enable-qt' '--enable-realrtsp' '--enable-samplerate' '--enable-sdl-image' '--enable-sftp' '--enable-shine' '--enable-shout' '--enable-skins2' '--enable-soxr' '--enable-spatialaudio' '--enable-speex' '--enable-srt' '--enable-svg' '--enable-svgdec' '--enable-taglib' '--enable-theora' '--enable-twolame' '--enable-upnp' '--enable-vdpau' '--enable-vnc' '--enable-vorbis' '--enable-x264' '--enable-x265' '--enable-zvbi' '--with-kde-solid=/usr/share/solid/actions/' '--disable-aom' '--disable-crystalhd' '--disable-d3d11va' '--disable-decklink' '--disable-directx' '--disable-dsm' '--disable-dxva2' '--disable-fdkaac' '--disable-fluidlite' '--disable-freerdp' '--disable-goom' '--disable-gst-decode' '--disable-libtar' '--disable-live555' '--disable-macosx' '--disable-macosx-avfoundation' '--disable-macosx-qtkit' '--disable-mfx' '--disable-microdns' '--disable-opencv' '--disable-projectm' '--disable-schroedinger' '--disable-sndio' '--disable-sparkle' '--disable-telx' '--disable-vpx' '--disable-vsxu' '--disable-wasapi' '--enable-alsa' '--enable-dc1394' '--enable-dv1394' '--enable-libplacebo' '--enable-linsys' '--enable-nfs' '--enable-udev' '--enable-v4l2' '--enable-wayland' '--enable-libva' '--enable-vcd' '--enable-smbclient' '--disable-oss' '--disable-mmx' '--disable-sse' '--disable-neon' '--disable-altivec' '--disable-omxil' 'build_alias=arm-linux-gnueabi' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/vlc-3.0.23=. -fstack-protector-strong -Wformat -Werror=format-security ' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2' 'CXXFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/vlc-3.0.23=. -fstack-protector-strong -Wformat -Werror=format-security ' 'OBJCFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/vlc-3.0.23=. -fstack-protector-strong -Wformat -Werror=format-security'
+[00edfb58] main libvlc debug: loading plugins cache file /usr/lib/arm-linux-gnueabi/vlc/plugins/plugins.dat
+[00edfb58] main libvlc debug: recursively browsing `/usr/lib/arm-linux-gnueabi/vlc/plugins'
+[00f44708] main input source debug: attachment of directory-extractor failed for file:///home/desktop/.local/share/vlc/ml.xspf
+[00f590f0] vlcpulse audio output error: PulseAudio server connection failure: Connection refused
+[b2a00a78] main input source debug: attachment of directory-extractor failed for file:///media/Card/VLC-TEST.MP4

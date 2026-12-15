@@ -1,0 +1,8 @@
+user ls -U /media/Card/DCIM/100NZ_50|head -4; w=$(xdotool search --onlyvisible --name '^Quick Files$'|head -1); test -n "$w" && xdotool mousemove --window $w 122 100 click 1; sleep .5; readlink /proc/$(pidof quick)/cwd
+DSC_0001.MOV
+NC_FLLST.DAT
+DSC_0002.MOV
+DSC_0003.MOV
+/media/Card/DCIM/100NZ_50
+sh chroot /run/z50-x/root /usr/bin/python3 -I -S -c 'import mmap; f=mmap.mmap(3,2097152,flags=1,prot=1,offset=0xdfe00000);print(len(f))' 3</dev/mem
+2097152

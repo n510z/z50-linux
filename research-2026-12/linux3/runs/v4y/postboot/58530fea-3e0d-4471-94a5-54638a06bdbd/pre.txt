@@ -1,0 +1,7 @@
+58530fea-3e0d-4471-94a5-54638a06bdbd
+68.66 26.55
+[    2.108295] z50-init: stage=init.version v4y
+[    3.513419] z50-init: stage=loader.timers entry_ms=5548 io_phase_ms=32009 remap_ms=24255 total_ms=61813
+[    8.554426] z50-init: stage=display.first-frame desktop-splash
+[   43.171708] z50-init: stage=display.x11-frame
+ 28:          0          0 GIC-0 110 Level     z50-h264

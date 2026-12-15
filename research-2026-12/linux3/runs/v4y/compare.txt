@@ -1,0 +1,44 @@
+/run/motion12.mp4 1344000 14708775 233 KiB/s
+/run/motion12.mp4 2688000 14708775 274 KiB/s
+/run/motion12.mp4 4032000 14708775 280 KiB/s
+/run/motion12.mp4 5376000 14708775 291 KiB/s
+/run/motion12.mp4 6720000 14708775 287 KiB/s
+/run/motion12.mp4 8064000 14708775 284 KiB/s
+/run/motion12.mp4 9408000 14708775 282 KiB/s
+/run/motion12.mp4 10752000 14708775 286 KiB/s
+/run/motion12.mp4 12096000 14708775 289 KiB/s
+/run/motion12.mp4 13440000 14708775 293 KiB/s
+saved /run/motion12.mp4 14708775 bytes sha256 5afd19b4e494e977c5f3f64a7e00152f61c8e5924e30b0e5a2254cb399e9267b
+AVC 1920x1080 frames=432 period=41.666666ms
+TOTAL 17999 11999
+segment 288:336 bytes=1949840
+POS 11999
+  frame 1: bank=0 1920x1088 y=0xb1000000 c=0xb11fe000 dec=6336us
+POS 12249
+POS 12499
+POS 12749
+POS 12999
+POS 13249
+  frame 31: bank=4 1920x1088 y=0xb3f76000 c=0xb4174000 dec=6172us
+POS 13499
+POS 13749
+POS 13958
+  drain 48: bank=8 1920x1088 y=0xb9000000 c=0xb91fe000 dec=0us
+outputs=48 total=930.941478ms shown=0 playing=0s
+ 28:       4181          0 GIC-0 110 Level     z50-h264
+panel 0x38 firmware register=91
+tap 1
+frame-ready
+bank 0 best 327 MAE YUV [0. 0. 0.] err>16 0.0
+bank 1 best 328 MAE YUV [0. 0. 0.] err>16 0.0
+bank 2 best 329 MAE YUV [0. 0. 0.] err>16 0.0
+bank 3 best 330 MAE YUV [0. 0. 0.] err>16 0.0
+bank 4 best 331 MAE YUV [0. 0. 0.] err>16 0.0
+bank 5 best 332 MAE YUV [0. 0. 0.] err>16 0.0
+bank 6 best 333 MAE YUV [0. 0. 0.] err>16 0.0
+bank 7 best 334 MAE YUV [0. 0. 0.] err>16 0.0
+bank 8 best 335 MAE YUV [0. 0. 0.] err>16 0.0
+bank 9 best 323 MAE YUV [0. 0. 0.] err>16 0.0
+bank 10 best 324 MAE YUV [0. 0. 0.] err>16 0.0
+bank 11 best 325 MAE YUV [0. 0. 0.] err>16 0.0
+bank 12 best 326 MAE YUV [0. 0. 0.] err>16 0.0

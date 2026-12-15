@@ -1,0 +1,184 @@
+sh uname -a; uptime; ls /mnt; ls /run | grep -Ei "mov|player|4k|video|log|retro"; grep -E "init.version|boot|lcd" /run/boot.log | tail -10
+Linux (none) 6.1.176 #1 SMP PREEMPT 2026-12-10T00:00:00Z armv7l GNU/Linux
+ 08:09:06 up 2 min,  0 users,  load average: 4.96, 2.64, 1.04
+ls: /mnt: No such file or directory
+exmcu.log
+lcd.log
+touch.log
+z50-log
+grep: /run/boot.log: No such file or directory
+user grep -iE "retro|traybutton" ~/.jwmrc; ls /opt/z50 | grep -Ei "retro|play|mov"; ps -e -o comm | tail -35
+grep: /home/desktop/.jwmrc: No such file or directory
+movie
+play.sh
+retro
+sdhci
+irq/31-mmc0
+exe
+mmc_complete
+kworker/0:2H-mmc_complete
+exe
+exe
+ext4-rsv-conver
+busybox
+dbus-run-sessio
+dbus-daemon
+sh
+Xvfb
+jwm
+sh
+xfsettingsd
+input
+python3
+kworker/1:2H
+xfconfd
+z50usbpoll
+irq/32-dwc3
+sdhci
+irq/33-mmc1
+brcmf_wq/mmc1:0
+brcmf_wdog/mmc1:0001:1
+kworker/u5:1
+wpa_supplicant
+kworker/0:2-events
+kworker/0:3
+busybox
+busybox
+sh
+ps
+tail
+sh find /mnt -iname "*.mov" | head -20; dmesg | grep -Ei "framebuffer|lcd|fb0|display" | tail -12
+find: /mnt: No such file or directory
+[    0.923455] z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+[    0.989228] z50: lcd: cancelled (lcd_mode 0)
+[    2.094890] z50-init: stage=lcd.begin attempt=1
+[    2.203207] z50-init: camera display initialization pending; see /run/lcd.log
+[    6.974113] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[    7.074316] z50-init: stage=display.open width=720 height=480
+[    7.123746] z50-init: stage=display.shield initial=true
+[    7.135011] z50-init: stage=display.splash-present
+[    7.248649] z50-init: stage=display.mode-begin mode=yyuv
+[    8.419163] z50-init: stage=display.first-frame desktop-splash
+[   45.596377] z50-init: stage=display.first-frame
+[   45.944484] z50-init: stage=display.x11-frame
+user cat /opt/z50/jwmrc | grep -E "Tray|Retro|Apps|Desktop|Include"; ls -l /media/Card/ROMS/*; ls -l /media/Card/DCIM/*/*.MOV; cat /opt/z50/movie | head -c 500 | strings
+<Program label="Retro · NES / Sega / SNES">/opt/z50/retro</Program>
+  <Desktops width="1" height="1"><Background type="image">/opt/z50/wallpaper.jpg</Background></Desktops>
+  <Tray x="12" y="334" width="215" height="68" layer="below">
+    <TrayButton icon="/usr/share/icons/Adwaita/48x48/legacy/web-browser.png" label="   Browser   ">exec:/opt/z50/reader</TrayButton>
+  </Tray>
+  <Tray x="252" y="334" width="215" height="68" layer="below">
+    <TrayButton icon="/usr/share/icons/Adwaita/48x48/places/folder.png" label="     Files     ">exec:/opt/z50/quick files</TrayButton>
+  </Tray>
+  <Tray x="493" y="334" width="215" height="68" layer="below">
+    <TrayButton icon="/usr/share/icons/Adwaita/48x48/legacy/preferences-system.png" label="   Settings   ">exec:/opt/z50/quick settings</TrayButton>
+  </Tray>
+  <Tray x="0" y="-1" width="720" height="54">
+    <TrayButton label="  Apps  ">root:0</TrayButton>
+    <TrayButton label="  Home  ">showdesktop</TrayButton>
+    <TrayButton popup="Клавиатура" icon="/usr/share/icons/Adwaita/48x48/devices/input-keyboard-symbolic.symbolic.png">exec:/opt/z50/keys --toggle</TrayButton>
+  </Tray>
+  <TrayStyle><Font>DejaVu Sans-13</Font><Foreground>#132d3a</Foreground><Background>#deecef</Background></TrayStyle>
+  <TrayButtonStyle><Font>DejaVu Sans-15:bold</Font></TrayButtonStyle>
+/media/Card/ROMS/NES:
+total 0
+
+/media/Card/ROMS/SEGA:
+total 0
+
+/media/Card/ROMS/SNES:
+total 0
+-rwxr-xr-x 1 root root   32611114 Jan  9  2019 /media/Card/DCIM/100NZ_50/DSC_0001.MOV
+-rwxr-xr-x 1 root root  270419255 Jan  9  2019 /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+-rwxr-xr-x 1 root root 1182133348 Jan 15  2019 /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+-rwxr-xr-x 1 root root   81652882 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0004.MOV
+-rwxr-xr-x 1 root root   74857359 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0006.MOV
+-rwxr-xr-x 1 root root   74843238 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0007.MOV
+-rwxr-xr-x 1 root root   90608085 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0008.MOV
+-rwxr-xr-x 1 root root   75169810 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0009.MOV
+-rwxr-xr-x 1 root root   75830463 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0010.MOV
+-rwxr-xr-x 1 root root  933497597 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0011.MOV
+-rwxr-xr-x 1 root root  104193469 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0012.MOV
+-rwxr-xr-x 1 root root  104296328 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0013.MOV
+-rwxr-xr-x 1 root root  104578047 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0014.MOV
+-rwxr-xr-x 1 root root  107260670 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0015.MOV
+-rwxr-xr-x 1 root root  935769833 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0016.MOV
+-rwxr-xr-x 1 root root  103107914 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0018.MOV
+-rwxr-xr-x 1 root root  935699382 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0019.MOV
+-rwxr-xr-x 1 root root  107863107 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0021.MOV
+-rwxr-xr-x 1 root root  931519108 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0022.MOV
+-rwxr-xr-x 1 root root  104588962 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0024.MOV
+-rwxr-xr-x 1 root root  112771186 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0025.MOV
+-rwxr-xr-x 1 root root  938002511 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0026.MOV
+-rwxr-xr-x 1 root root  961170752 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0028.MOV
+-rwxr-xr-x 1 root root  134734690 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0029.MOV
+-rwxr-xr-x 1 root root  135570457 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0030.MOV
+-rwxr-xr-x 1 root root  135094738 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0031.MOV
+-rwxr-xr-x 1 root root  141991982 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0032.MOV
+-rwxr-xr-x 1 root root  205563090 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0033.MOV
+-rwxr-xr-x 1 root root  103883494 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0034.MOV
+/bin/sh: 1: strings: not found
+
+[exit status 127]
+sh cat /proc/cmdline; head -c 520 /run/lcd.log; dmesg | grep "stage=" | head -45; ls /run/z50-log
+rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+lcd-init attempt 1
+# r49: camera-proven r48b sequence, reserved framebuffer addresses.
+# replay-10-noise-start.txt
+# tg-a-island3.txt
+# tg-b-write.txt
+20145214: 00110000
+20146200: 00030001
+20146210: 02000301
+20146440: dfc00000
+201464c0: dfd80000
+20144210: dfe00000
+20144220: dfe80000
+lcd-init PASS: repeating frame flag, YYUV scanout in reserved DDR
+[    0.000000] stage=kernel.enter
+[    0.000000] stage=z50.led-3
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] stage=z50.led-4
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] stage=z50.led-5
+[    0.000127] stage=kernel.time-init-returned
+[    0.000152] stage=z50.led-6
+[    1.478389] stage=kernel.exec-init
+[    1.478413] stage=z50.led-7
+[    2.086703] z50-init: stage=init.led-done
+[    2.088149] z50-init: stage=init.version v4z
+[    2.094485] z50-init: stage=modules.begin
+[    2.094890] z50-init: stage=lcd.begin attempt=1
+[    2.096220] z50-init: stage=modules.done
+[    2.098613] z50-init: stage=bluetooth.core socket=ready controllers=0
+[    3.229844] z50-init: stage=sd.journal-attached
+[    3.283421] z50-init: stage=loader.file name=ZIMAGE read_ms=16664 crc_ms=3314
+[    3.293465] z50-init: stage=loader.file name=Z50.DTB read_ms=199 crc_ms=2
+[    3.354531] z50-init: stage=loader.file name=INITRD.GZ read_ms=8817 crc_ms=1736
+[    3.363104] z50-init: stage=loader.timers entry_ms=5702 io_phase_ms=34816 remap_ms=18647 total_ms=59166
+[    3.373575] z50-init: stage=loader.files span_ms=30738 counter_low=1944892045
+[    3.428823] z50-init: stage=mem MemAvailable=1625928 Committed_AS=51964
+[    3.449909] z50-init: stage=desktop.base-open elapsed=58.709333ms assembled=false
+[    3.603836] z50-init: stage=sd.kernel-log-synced
+[    3.909249] z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+[    4.066150] z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+[    4.100399] z50-init: stage=selftest.pass cpus=2 high_pages=0
+[    4.832007] z50-init: stage=apps.tools elapsed=1.264147603s
+[    4.847435] z50-init: stage=desktop.mount-begin
+[    6.974113] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[    7.074316] z50-init: stage=display.open width=720 height=480
+[    7.123746] z50-init: stage=display.shield initial=true
+[    7.135011] z50-init: stage=display.splash-present
+[    7.248649] z50-init: stage=display.mode-begin mode=yyuv
+[    8.419163] z50-init: stage=display.first-frame desktop-splash
+[    8.434366] z50-init: stage=input.exmcu-start
+[   13.854468] stage=desktop.browser-ready
+[   13.854468] stage=desktop.home-persistent
+[   13.863892] z50-init: stage=desktop.mount-ready elapsed=10.474269822s
+[   20.455939] z50-init: stage=desktop.x-input-open elapsed=17.060577816s
+[   45.481546] z50-init: stage=desktop.x11-ready elapsed=42.088726354s
+[   45.596377] z50-init: stage=display.first-frame
+[   45.944484] z50-init: stage=display.x11-frame
+[   54.784927] z50-init: stage=wifi.tools elapsed=5.285146141s
+
+[timeout 10s]

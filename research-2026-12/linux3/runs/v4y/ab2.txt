@@ -1,0 +1,12 @@
+base ['segment 0:30 bytes=20790109', 'shown=27 dropped=3', 'segment 30:135 bytes=56257602', 'shown=100 dropped=5', 'segment 135:240 bytes=55721392', 'shown=0 dropped=0', 'DISPLAY flips=127 max_gap_ms=1513 stalls150=1'] s
+shown=100 dropped=5
+segment 135:240 bytes=55721392
+shown=0 dropped=0
+DISPLAY flips=127 max_gap_ms=1513 stalls150=1
+TIMEOUT
+Z50_H264_IOC_START: connection timed out
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4y\ab.py", line 26, in <module>
+    assert 'DISPLAY' in s and 'outputs=' in s
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

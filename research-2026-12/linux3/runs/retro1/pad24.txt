@@ -1,0 +1,56 @@
+sh cat /proc/bus/input/devices | grep -E "Bus=|Name=|Handlers=" | head -40; ls /sys/class/bluetooth; ls -l /run/z50-x/root/dev/z50pad; pidof bluetoothd; pidof mednafen; pidof retro; grep "bluetooth" /proc/mounts | cut -c1-98
+-rw-r--r--    1 0        0                0 Dec  4 08:06 /run/z50-x/root/dev/z50pad
+1161
+1007
+user xdotool getwindowfocus getwindowname; ls /opt/z50/ | grep input; ls -l /dev/z50pad; xprop -id 0xa00006 _NET_WM_PID | head -1
+Super Mario World Europe Rev 1
+input
+input.py
+-rw-r--r-- 1 root root 0 Dec  4 08:06 /dev/z50pad
+_NET_WM_PID(CARDINAL) = 1161
+user if test "$(pidof mednafen)" = 1161 && xdotool getwindowfocus getwindowname | grep -q Mario; then xdotool key Escape; fi; sleep 2; pidof mednafen; tail -c 240 /run/user/1000/retro.log
+ctangle: X=6, Y=0, W=708, H=478
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=6, Y=0, W=708, H=478
+sh ls /run | grep mcu; tail -c 290 /run/exmcu.log; ls -l /run/mcu-trace.txt; dmesg | grep -E "input.*(exmcu|key)" | tail -4
+exmcu.log
+exmcu.ready
+exmcu.stats
+mcu-trace.txt
+ange 02 -> 00
+button change 00 -> 08
+button change 08 -> 00
+button change 00 -> 04
+button change 04 -> 00
+button change 00 -> 08
+button change 08 -> 00
+button change 00 -> 08
+button change 08 -> 00
+button change 00 -> 04
+button change 04 -> 00
+button change 00 -> 08
+button change 08 -> 00
+-rw-r--r--    1 0        0            60368 Dec  4 08:24 /run/mcu-trace.txt
+[    8.434366] z50-init: stage=input.exmcu-start
+sh (i=0; while [ $i -lt 100 ]; do grep " 02..7900" /run/mcu-trace.txt; i=$((i+1)); sleep 2; done) >/run/pad24.txt 2>/dev/null </dev/null & echo $!
+1771
+sh ls /sys/class/bluetooth; pidof bluetoothd; grep -c " 02" /run/mcu-trace.txt; tail -c 140 /run/z50-bluetoothd.log; tail -c 290 /run/z50-x/root/run/user/1000/bt24.log
+hci0
+1757
+0
+hd[1757]: src/rfkill.c:rfkill_init() Failed to open RFKILL control device
+bluetoothd[1757]: Bluetooth management interface 1.22 initialized
+
+(bluetooth.py:1589): dbind-WARNING **: 08:26:15.110: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+sh sort -u /run/pad24.txt | wc -l; cat /run/exmcu.stats | tail -c 210; grep -c z50-private /proc/mounts; ls -d /run/z50-x/root/var/lib/z50-private/bluetooth/*/*/info 2>/dev/null | wc -l
+6
+loops=119349 rx=7479 invalid=394 timeouts=0 reprobes=648 slow2ms=13
+1
+1
+user python3 -B -c "from gi.repository import Gio; o=Gio.bus_get_sync(Gio.BusType.SYSTEM,None).call_sync('org.bluez','/','org.freedesktop.DBus.ObjectManager','GetManagedObjects',None,None,0,3000,None).unpack()[0]; print(sum(bool(x.get('org.bluez.Device1',{}).get('Paired')) for x in o.values()))"
+1

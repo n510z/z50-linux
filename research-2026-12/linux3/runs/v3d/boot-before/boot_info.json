@@ -1,0 +1,10 @@
+{
+  "Image_bytes": 8421860,
+  "Image_sha256": "c4503ec338fcb0ba8580dc190bfc548dcce99717bd796b605c85595c2721c17e",
+  "DTB_bytes": 3797,
+  "DTB_sha256": "fdf28e44810a89ef97ab3f68b8fa05b83d3daf3399eddecdc9afd3e4cbf628db",
+  "INITRD_bytes": 11549726,
+  "LNXSTG_BASE_bytes": 8328,
+  "LNXSTG_BASE_sha256": "733e250761b46aba87513b76d3a29c6ea38af31d63fb47694f7eedf94786ad3b",
+  "SAPP_BASE_bytes": 436
+}

@@ -1,0 +1,26 @@
+SIO6 setup simulated, FIFO depth 16 [['0x2c0a063c', '0x0'], ['0x2c0a060c', '0x27'], ['0x2c0a0610', '0xf00'], ['0x2c0a0608', '0x9'], ['0x2c0a0638', '0x0'], ['0x2c0a0618', '0x0'], ['0x2c0a061c', '0x0'], ['0x2c0a0634', '0x1fe0'], ['0x2c0a063c', '0x0'], ['0x2c0a064c', '0x808']]
+0 0 48 write:0019:01c0 delay:000a delay:0001 write:0019:01c2 write:001a:0190 read:0031 write:0031:00c0 read:0031 write:0031:00c0 read:0031 write:0031:00c4 read:0031 write:0031:00c4 delay:0002
+1 0 13 read:0031 write:0031:0010 read:0031 write:0031:0017 read:0031 write:0031:0017 delay:0002 delay:0020
+2 0 2 read:006e write:006e:0001
+3 0 2 read:006e write:006e:0000
+4 0 28 write:001a:0190 write:0028:0000 write:0029:0100 read:0031 write:0031:0017 write:000a:0000 write:000b:0100 write:006e:0000
+5 0 2 write:0028:0100
+6 0 2 write:0029:0100
+7 0 10 read:0031 write:0031:0000 read:0031 write:0031:0004 write:006e:0002 read:006e write:006e:00f2 write:0028:006f read:0029 write:0029:0100
+8 0 6 write:0019:00c2 delay:0001
+9 0 1 write:0019:04ce
+10 0 19 write:0019:00c2
+11 0 18 read:0031 write:0031:0017 write:001a:0190
+12 0 1 
+13 0 1 
+14 0 65 delay:0005 read:0016
+15 0 76 delay:0001 delay:0001 delay:000a write:0019:04ce
+16 0 1 
+17 0 5 write:0028:0100 write:0029:0100
+18 0 14 read:0031 write:0031:0017 write:001a:0190 write:000a:0000 write:000b:0100 write:0028:0000 write:0029:0100 delay:000a
+19 0 4 write:0028:0100 read:001a write:001a:0010
+20 0 4 write:0029:0100 read:001a write:001a:0008
+21 0 18 write:000a:006e write:000b:006e read:000b write:000b:016e write:0028:0079 write:0029:0079 read:0029 write:0029:0179 read:0031 write:0031:0000 read:0031 write:0031:0004
+22 0 45 read:0007
+model levels 30 matching samples by level 13
+complete 57 gain indices ['14', '15', '17', '25', '19', '16', '12', '10', '8', '5', '3', '1', '0']

@@ -1,0 +1,8 @@
+SIMULATED map status=1 IF0 0 IF reads
+SIMULATED clock status=9 IF0 0 IF reads
+SIMULATED selector status=9 IF0 0 IF reads
+SIMULATED gate status=9 IF0 0 IF reads
+SIMULATED interrupt1 status=9 IF0 0 IF reads
+SIMULATED interrupt2 status=9 IF0 0 IF reads
+SIMULATED late status=9 IF0 0 IF reads
+SIMULATED ok status=0 IF0 7 IF reads

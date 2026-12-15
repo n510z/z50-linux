@@ -1,0 +1,41 @@
+309.31 126.98
+stage=retro.lcd elapsed_ms=5039 scans=109 changed=109 direct=109 max_gap_ms=108
+ls: /dev/snd: No such file or directory
+bt-power.on
+bt-power.state
+exmcu.log
+exmcu.ready
+exmcu.stats
+mcu-trace.txt
+retro27.stats
+N: Name="8BitDo Pro 2"
+H: Handlers=js0 event0 
+B: EV=1b
+  155 0        /proc/self/exe exmcu-rx
+  242 1000     Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -extension GLX -
+  266 1000     /opt/z50/input
+  489 0        /usr/bin/dbus-daemon --config-file=/etc/bluetooth/bus.conf --fork --nopidfile
+  499 0        /opt/z50/bluetoothd --nodetach --noplugin=sap
+  577 1000     /bin/sh -c /opt/z50/retro
+  578 1000     /opt/z50/retro
+  587 1000     /run/user/1000/cache/retro/snes25 /media/Card/ROMS/SNES/Super_Mario_World_Europe_Rev_1.sfc
+  777 0        /bin/busybox sh -c cat /proc/uptime /run/retro27.stats; ls /dev/snd; ls /run | grep -E 'in
+  783 0        {ps} /bin/busybox sh -c cat /proc/uptime /run/retro27.stats; ls /dev/snd; ls /run | grep -
+  784 0        grep -E retro|snes25|mednafen|bluetooth|Xvfb|input|exmcu
+  785 0        {cut} /bin/busybox sh -c cat /proc/uptime /run/retro27.stats; ls /dev/snd; ls /run | grep
+ls: cannot access '/dev/input': No such file or directory
+/run/z50-control:
+total 0
+srw-rw---- 1 root desktop 0 Dec  4 08:07 movie
+srw-rw---- 1 root desktop 0 Dec  4 08:07 snes27
+srw-rw---- 1 root desktop 0 Dec  4 08:06 socket
+srw-rw---- 1 root desktop 0 Dec  4 08:07 video
+SNES ms=5022 frames=242 displayed=113 target=50 direct=113 busy=0 late=89
+SNES ms=5004 frames=189 displayed=85 target=50 direct=85 busy=0 late=62
+SNES ms=5029 frames=215 displayed=101 target=50 direct=101 busy=0 late=82
+SNES ms=5001 frames=218 displayed=102 target=50 direct=102 busy=0 late=96
+SNES ms=5003 frames=237 displayed=114 target=50 direct=114 busy=0 late=67
+SNES ms=5005 frames=234 displayed=111 target=50 direct=111 busy=0 late=62
+0000000   4  53  52  39  23  36  38  25  36   0
+0000012
+Z50 SNES

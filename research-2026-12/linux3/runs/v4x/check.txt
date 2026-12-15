@@ -1,0 +1,11 @@
+-rwxr-xr-x    1 0        0          8309856 Dec  4 08:24 /run/z50-log/SINTEL1080.MP4
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/DCIM exfat ro,nosuid,nodev,noexec,relatime,fmask=0022
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/H264TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/VLC-TEST.MP4 exfat ro,nosuid,nodev,noexec,relatime,fm
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/Z50TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/rollback-WI exfat ro,nosuid,nodev,noexec,relatime,fma
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/usbtrace4-run1-20261123 exfat ro,nosuid,nodev,noexec,
+drwxr-xr-x    3 0        0           131072 Jan 22  2019 /run/z50-x/root/media/Card/DCIM
+ls: /run/z50-x/root/media/Card/SINTEL1080.MP4: No such file or directory
+
+[exit status 1]

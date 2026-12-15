@@ -1,0 +1,42 @@
+289+1 records in
+289+1 records out
+109+1 records in
+109+1 records out
+1970/01/01 00:00:54 stage=init.enter
+1970/01/01 00:00:55 stage=filesystems.ready
+1970/01/01 00:00:55 stage=init.version v4
+1970/01/01 00:00:55 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:55 stage=modules.begin
+1970/01/01 00:00:56 open /modules/order: no such file or directory
+1970/01/01 00:00:56 stage=desktop.base-open elapsed=271.3668ms assembled=false
+1970/01/01 00:00:56 stage=mem MemAvailable=959008 Committed_AS=473832
+1970/01/01 00:00:56 stage=modules.done
+2026/12/04 08:06:33 stage=bluetooth.core socket=ready controllers=0
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 491 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:36 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:36 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:36 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:41 stage=desktop.home-persistent
+2026/12/04 08:06:41 stage=desktop.mount-ready elapsed=8.8505276s
+stage=v4.session uptime=76.67
+stage=v4.xvfb uptime=114.16
+stage=v4.input uptime=116.223
+2026/12/04 08:07:33 stage=mem MemAvailable=931392 Committed_AS=498916
+2026/12/04 08:08:21 stage=desktop.x11-ready elapsed=1m49.431466304s
+stage=v4.wm-input-ready uptime=166.43
+x:217 y:159 screen:0 window:1293
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         83
+stage=v4.settings-ready uptime=177.067
+2026/12/04 08:08:34 stage=mem MemAvailable=921608 Committed_AS=521332
+stage=v4.files-ready uptime=182.287
+visible=0
+        159
+  302 1000     /opt/z50/input
+  452 0        /bin/busybox grep /opt/z50/input
+NO-WINDOW-settings
+dbus-daemon[171]: [session uid=1000 pid=171] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=303 comm="xfsettingsd --disable-wm-check")
+[  192.871673] reboot: Power down

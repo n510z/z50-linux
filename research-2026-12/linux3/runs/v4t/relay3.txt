@@ -1,0 +1,9 @@
+sh cat /proc/1074/stat; if ! readlink /proc/1074/exe; then rm -f /run/z50-x/root/run/z50-control/movie; setsid /run/filmrelay.t >/run/filmrelay2.log 2>&1 </dev/null & fi
+cat: can't open '/proc/1074/stat': No such file or directory
+sh cat /run/filmrelay2.log; ps | grep filmrelay | cut -c1-62; cat /proc/loadavg
+1194 0        /run/filmrelay.t
+ 1195 0        /bin/busybox sh -c cat /run/filmrelay2.log; ps 
+ 1201 0        {ps} /bin/busybox sh -c cat /run/filmrelay2.log
+ 1202 0        grep filmrelay
+ 1203 0        {cut} /bin/busybox sh -c cat /run/filmrelay2.lo
+3.87 3.74 3.43 3/113 1203

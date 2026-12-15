@@ -1,0 +1,14 @@
+sh tail -7 /run/querycheck.log; cat /proc/uptime; date -u
+File "/opt/z50/querycheck.py", line 20
+    b.view.evaluate_javascript("JSON.stringify({google:location.hostname==='www.google.com',headings:document.querySelectorAll("h3").length,links:document.links.length,style:document.styleSheets.length,search:!!document.querySelector('[name=q]'),js:2+3})",-1,None,None,None,result,None)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+1644.20 1992.89
+Sun Dec 13 08:45:00 UTC 2026
+user ps -eo pid,stat,etime,pcpu,comm|grep -E 'WebKit|bwrap|python|netsurf'; xwininfo -root -tree |grep -E 'Browser|Netsurf'|head -7
+1064 S<s        03:08  0.0 bwrap
+ 1065 S<s        03:08  0.0 bwrap
+ 1066 S<l        03:08 25.4 netsurf-gtk
+     0x600018 "netsurf-gtk": ("netsurf-gtk" "Netsurf-gtk")  2x2+0+0  +0+0
+     0x600001 "netsurf-gtk": ("netsurf-gtk" "Netsurf-gtk")  10x10+10+10  +10+10
+        0x600002 "Google Search - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42

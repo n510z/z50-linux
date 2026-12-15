@@ -1,0 +1,11 @@
+{
+  "boot_id_before_restart": "820a9536-f21a-46ca-b144-bcb6569c9f69",
+  "card_readback_sha256": {
+    "LNXSTG.BIN": "d40ef6b8085fe5e84c0647f7d7a68b4117f4180310885fefe884da19a691c77a",
+    "SAPP.BIN": "b096a3c4411b6b1a15e5d6eff184f87b8c812e2e755c9084d4df5ccd4957569f",
+    "Z50.DTB": "e8905fa0475d7e83aa6616b4895d1d791a163d830eb1decdd4ff9287eed5f433",
+    "ZIMAGE": "14a7c52022bf52b73d12fd833616228059e52afb545ac1ec47f66673984f488b",
+    "INITRD.GZ": "bbc0b8add7725fa2fcbd21a7521ab2db3d62f2d4e908328effabfea76ef59d04",
+    "SNAKE.NKA": "66535273fcec3e209683aa8225ea4e999e9e25a5f2a0278a07fe8f3fa4be2f27"
+  }
+}

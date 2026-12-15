@@ -1,0 +1,19 @@
+Linux (none) 6.1.176 #1 SMP PREEMPT 2026-12-10T00:00:00Z armv7l GNU/Linux
+186.93 61.89
+stage=retro.lcd elapsed_ms=5011 scans=123 changed=91 direct=123 max_gap_ms=58 wait_us=23323 draw_us=23749 lch29=0
+ls: /dev/snd: No such file or directory
+ls: /dev/i2c*: No such file or directory
+ls: /sys/class/sound: No such file or directory
+ls: /proc/asound: No such file or directory
+/sys/bus/i2c/devices:
+total 0
+
+/sys/class/i2c-adapter:
+total 0
+431
+ls: cannot access '/dev/snd': No such file or directory
+lrwxrwxrwx 1 root root     18 Jan  4  2023 /usr/lib/arm-linux-gnueabi/libasound.so.2 -> libasound.so.2.0.0
+-rw-r--r-- 1 root root 919232 Jan  4  2023 /usr/lib/arm-linux-gnueabi/libasound.so.2.0.0
+cat: /proc/asound/cards: No such file or directory
+
+[exit status 1]

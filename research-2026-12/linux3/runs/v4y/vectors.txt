@@ -1,0 +1,2 @@
+SINTEL-A1080.MP4 max 376.0 frames>12 352 vectors>12 100868 max 12-14s 262.25
+SINTEL1080.MP4 max 12.0 frames>12 0 vectors>12 0 max 12-14s 12.0

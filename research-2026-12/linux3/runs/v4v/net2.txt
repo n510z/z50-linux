@@ -1,0 +1,10 @@
+1584.02 1900.41
+    at eval (?inline script?:12) preventsyield
+(68.950161) [WARN jserrors] content/handlers/javascript/duktape/dukky.c:861 dukky_dump_error: Uncaught error in JS: ReferenceError: identifier 'Image' undefined
+    at [anon] (content/handlers/javascript/duktape/duktape.c:81730) internal
+    at [anon] (?inline script?:12)
+    at [anon] (?inline script?:1) preventsyield
+Sun Dec 13 08:43:59 UTC 2026
+0x600018 "netsurf-gtk": ("netsurf-gtk" "Netsurf-gtk")  2x2+0+0  +0+0
+     0x600001 "netsurf-gtk": ("netsurf-gtk" "Netsurf-gtk")  10x10+10+10  +10+10
+        0x600002 "Google Search - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42

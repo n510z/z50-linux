@@ -1,0 +1,52 @@
+start click-w
+84
+x:217 y:159 screen:0 window:66
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         60
+stage=v4.settings-ready uptime=56.754
+stage=v4.files-ready uptime=58.236
+dbus-daemon[183]: [session uid=1000 pid=183] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=217 comm="xfsettingsd --disable-wm-check")visible=0
+
+dbus-daemon[183]: [session uid=1000 pid=183] Successfully activated service 'org.xfce.Xfconf'
+        110
+  216 1000     /opt/z50/input
+  320 0        /bin/busybox grep /opt/z50/input
+
+(xfsettingsd:217): libupower-glib-[1;33mWARNING[0m **: [34m08:07:22.715[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:217): xfsettingsd-[1;33mWARNING[0m **: [34m08:07:23.468[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+x:588 y:365 screen:0 window:4194382
+stage=v4.settings-ready uptime=66.279
+Quick Settings
+panel settings 6291457 46 98
+x:584 y:138 screen:0 window:6291457
+2026/12/04 08:07:33 stage=mem MemAvailable=892936 Committed_AS=591252
+-rw-------    1 1000     1000             1 Dec  4 08:07 /run/z50-x/root/run/user/1000/pointer-speed
+precise=0
+SPEED-PASS
+CLOSE-PASS
+x:359 y:365 screen:0 window:4194392
+stage=v4.files-ready uptime=85.581
+Quick Files
+panel files 6291457 46 98
+CLOSE-PASS
+stage=v4.reader-ready uptime=97.510
+READER-PASS
+stage=v4.keys-ready uptime=101.850
+6291457
+KEYS-PASS
+MATRIX flat16
+AVC 1920x1080 frames=600 period=16.683333ms
+TOTAL 10009 0
+segment 0:4 bytes=326710
+203fef4934c30d5dd63ff351c54cd24077a4e11dc4a31578f3e4a4ea75347fc5  /run/color.raw
+X11-CHECK-END
+[  122.514494] reboot: Power down
+
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4w\smoke.py", line 112, in <module>
+    if (here/'hd-start.bin').exists():assert 'MATRIX flat16' in log and 'COLOR-PASS' in log and 'PROBE-FAIL' not in log
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

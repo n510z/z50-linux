@@ -1,0 +1,1224 @@
+{
+  "label": "final-card-1",
+  "mode": "card",
+  "duration_s": 133.31,
+  "ok": true,
+  "boot": {
+    "markers": {
+      "base-open": {
+        "wall_s": 4.41,
+        "elapsed_s": 1.016
+      },
+      "mount-ready": {
+        "wall_s": 6.41,
+        "elapsed_s": 2.237
+      },
+      "image-verified": {
+        "wall_s": 9.42,
+        "elapsed_s": 6.13
+      },
+      "x11-ready": {
+        "wall_s": 22.47,
+        "elapsed_s": 19.207
+      }
+    },
+    "qemu_wall_to_bench_s": 22.47
+  },
+  "bench": {
+    "boot": {
+      "bench_start_s": 20.09,
+      "xvfb_display_s": 13.064,
+      "wm_ready_s": 19.204,
+      "input_ready_s": 20.594,
+      "damage_ready_s": 20.594,
+      "method": "guest uptime at script start plus runtime file mtimes; x11-ready itself is reported by the host from the serial log"
+    },
+    "orphan_probe": {
+      "pid": 221,
+      "killed": true
+    },
+    "prewarm": {
+      "bench_start": {
+        "pid": 172,
+        "cpu_s": 0.36
+      },
+      "before_drag": {
+        "pid": 172,
+        "cpu_s": 0.58
+      },
+      "before_steady_drag": {
+        "pid": 172,
+        "cpu_s": 0.6
+      },
+      "before_click": {
+        "pid": 172,
+        "cpu_s": 0.61
+      },
+      "before_browser": {
+        "pid": 172,
+        "cpu_s": 0.65
+      },
+      "after_browser": {
+        "pid": 172,
+        "cpu_s": 0.68
+      },
+      "before_idle": {
+        "pid": 172,
+        "cpu_s": 0.69
+      },
+      "idle": null
+    },
+    "prewarm_running_at_ready": true,
+    "python_processes_at_start": [
+      [
+        170,
+        "python3 /opt/z50/input.py"
+      ],
+      [
+        172,
+        "python3 -I /opt/z50/prewarm.py"
+      ],
+      [
+        174,
+        "python3 /opt/z50/smoke.py"
+      ]
+    ],
+    "prewarm_script": true,
+    "prewarm_hot_set": {
+      "patterns": [
+        [
+          "/var/cache/fontconfig/*",
+          10,
+          0.1,
+          []
+        ],
+        [
+          "/usr/share/fonts/**/*.ttf",
+          6,
+          2.7,
+          []
+        ],
+        [
+          "/usr/share/icons/*/icon-theme.cache",
+          2,
+          0.1,
+          [
+            [
+              "icon-theme.cache",
+              0.1,
+              12307,
+              false,
+              ""
+            ],
+            [
+              "icon-theme.cache",
+              0.0,
+              2000,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/share/icons/Adwaita/48x48/**/*.png",
+          994,
+          1.2,
+          []
+        ],
+        [
+          "/usr/lib/*/gdk-pixbuf-2.0/2.10.0/loaders/*.so",
+          11,
+          0.2,
+          []
+        ],
+        [
+          "/usr/lib/*/gtk-3.0/3.0.0/immodules/*.so",
+          13,
+          0.2,
+          []
+        ],
+        [
+          "/usr/lib/*/gio/modules/*.so",
+          4,
+          0.2,
+          [
+            [
+              "libdconfsettings.so",
+              0.1,
+              1397,
+              false,
+              ""
+            ],
+            [
+              "libgiognomeproxy.so",
+              0.0,
+              1398,
+              false,
+              ""
+            ],
+            [
+              "libgiognutls.so",
+              0.1,
+              1399,
+              false,
+              ""
+            ],
+            [
+              "libgiolibproxy.so",
+              0.0,
+              1400,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libgdk*.so*",
+          4,
+          2.0,
+          [
+            [
+              "libgdk-3.so.0",
+              0.9,
+              1955,
+              true,
+              "libgdk-3.so.0.2406.32"
+            ],
+            [
+              "libgdk-3.so.0.2406.32",
+              0.9,
+              1955,
+              false,
+              ""
+            ],
+            [
+              "libgdk_pixbuf-2.0.so.0",
+              0.2,
+              1957,
+              true,
+              "libgdk_pixbuf-2.0.so.0.4200.10"
+            ],
+            [
+              "libgdk_pixbuf-2.0.so.0.4200.10",
+              0.2,
+              1957,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libgtk-3*.so*",
+          2,
+          14.6,
+          [
+            [
+              "libgtk-3.so.0",
+              7.3,
+              2021,
+              true,
+              "libgtk-3.so.0.2406.32"
+            ],
+            [
+              "libgtk-3.so.0.2406.32",
+              7.3,
+              2021,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libharfbuzz*.so*",
+          4,
+          2.1,
+          [
+            [
+              "libharfbuzz-icu.so.0",
+              0.0,
+              2025,
+              true,
+              "libharfbuzz-icu.so.0.60000.0"
+            ],
+            [
+              "libharfbuzz-icu.so.0.60000.0",
+              0.0,
+              2025,
+              false,
+              ""
+            ],
+            [
+              "libharfbuzz.so.0",
+              1.0,
+              2027,
+              true,
+              "libharfbuzz.so.0.60000.0"
+            ],
+            [
+              "libharfbuzz.so.0.60000.0",
+              1.0,
+              2027,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libpango*.so*",
+          8,
+          1.3,
+          []
+        ],
+        [
+          "/usr/lib/*/libcairo*.so*",
+          4,
+          2.1,
+          [
+            [
+              "libcairo-gobject.so.2",
+              0.1,
+              1835,
+              true,
+              "libcairo-gobject.so.2.11600.0"
+            ],
+            [
+              "libcairo-gobject.so.2.11600.0",
+              0.1,
+              1835,
+              false,
+              ""
+            ],
+            [
+              "libcairo.so.2",
+              1.0,
+              1837,
+              true,
+              "libcairo.so.2.11600.0"
+            ],
+            [
+              "libcairo.so.2.11600.0",
+              1.0,
+              1837,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libxfce4*.so*",
+          6,
+          0.4,
+          []
+        ],
+        [
+          "/usr/lib/*/xfce4/**/*.so",
+          1,
+          0.0,
+          [
+            [
+              "libthunar-tpa.so",
+              0.0,
+              1209,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/bin/xfce4-settings-manager",
+          1,
+          0.0,
+          [
+            [
+              "xfce4-settings-manager",
+              0.0,
+              60,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/bin/xfce4-display-settings",
+          1,
+          0.3,
+          [
+            [
+              "xfce4-display-settings",
+              0.3,
+              53,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/bin/xfce4-keyboard-settings",
+          1,
+          0.1,
+          [
+            [
+              "xfce4-keyboard-settings",
+              0.1,
+              55,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/bin/xfce4-mouse-settings",
+          1,
+          0.1,
+          [
+            [
+              "xfce4-mouse-settings",
+              0.1,
+              58,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/bin/xfsettingsd",
+          1,
+          0.3,
+          [
+            [
+              "xfsettingsd",
+              0.3,
+              62,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/bin/thunar",
+          1,
+          0.8,
+          [
+            [
+              "thunar",
+              0.8,
+              45,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/girepository-1.0/*.typelib",
+          34,
+          2.3,
+          []
+        ],
+        [
+          "/usr/lib/python3/dist-packages/gi/*.so",
+          1,
+          0.3,
+          [
+            [
+              "_gi.cpython-311-arm-linux-gnueabi.so",
+              0.3,
+              3321,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/python3/dist-packages/gi/overrides/*.py",
+          10,
+          0.2,
+          []
+        ],
+        [
+          "/usr/lib/python3*/*-dynload/*.so",
+          46,
+          2.2,
+          []
+        ],
+        [
+          "/usr/bin/python3*",
+          2,
+          10.9,
+          [
+            [
+              "python3",
+              5.5,
+              854,
+              true,
+              "python3.11"
+            ],
+            [
+              "python3.11",
+              5.5,
+              854,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libjavascriptcoregtk-4*.so*",
+          2,
+          31.0,
+          [
+            [
+              "libjavascriptcoregtk-4.1.so.0",
+              15.5,
+              2059,
+              true,
+              "libjavascriptcoregtk-4.1.so.0.9.11"
+            ],
+            [
+              "libjavascriptcoregtk-4.1.so.0.9.11",
+              15.5,
+              2059,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/libwebkit2gtk-4*.so*",
+          2,
+          159.4,
+          [
+            [
+              "libwebkit2gtk-4.1.so.0",
+              79.7,
+              2290,
+              true,
+              "libwebkit2gtk-4.1.so.0.19.9"
+            ],
+            [
+              "libwebkit2gtk-4.1.so.0.19.9",
+              79.7,
+              2290,
+              false,
+              ""
+            ]
+          ]
+        ],
+        [
+          "/usr/lib/*/webkit2gtk-4.*/WebKit*",
+          3,
+          0.0,
+          [
+            [
+              "WebKitGPUProcess",
+              0.0,
+              3129,
+              false,
+              ""
+            ],
+            [
+              "WebKitNetworkProcess",
+              0.0,
+              3130,
+              false,
+              ""
+            ],
+            [
+              "WebKitWebProcess",
+              0.0,
+              3131,
+              false,
+              ""
+            ]
+          ]
+        ]
+      ],
+      "total_mb": 235.1,
+      "empty_patterns": []
+    },
+    "settings_resident": true,
+    "settings_tap_s": 0.236,
+    "settings_cold_s": 1.852,
+    "settings_cold_found": true,
+    "settings_cold_damage_generations": 16,
+    "drag": {
+      "moves": 15,
+      "step": [
+        -2,
+        1
+      ],
+      "press_point": [
+        364,
+        20
+      ],
+      "frame_extents": [
+        2,
+        2,
+        40,
+        2
+      ],
+      "start": [
+        44,
+        40
+      ],
+      "while_held": [
+        14,
+        55
+      ],
+      "after_release": [
+        14,
+        55
+      ],
+      "window_followed": true,
+      "positions_seen_while_held": 15,
+      "move_to_move_ms_median": 11.5,
+      "move_to_move_ms_max": 26.5,
+      "sample_s": 0.02,
+      "duration_s": 2.689,
+      "bench_s": 16.2,
+      "prewarm_running": true,
+      "prewarm_at_start": {
+        "pid": 172,
+        "cpu_s": 0.58
+      },
+      "prewarm_at_end": {
+        "pid": 172,
+        "cpu_s": 0.59
+      },
+      "damage_generations": 209,
+      "damage_rects_while_held": 204,
+      "damage_rect_sizes": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          408
+        ],
+        [
+          2,
+          409
+        ],
+        [
+          2,
+          410
+        ],
+        [
+          2,
+          411
+        ]
+      ]
+    },
+    "drag_early": {
+      "moves": 15,
+      "step": [
+        2,
+        -1
+      ],
+      "press_point": [
+        334,
+        35
+      ],
+      "frame_extents": [
+        2,
+        2,
+        40,
+        2
+      ],
+      "start": [
+        14,
+        55
+      ],
+      "while_held": [
+        44,
+        40
+      ],
+      "after_release": [
+        44,
+        40
+      ],
+      "window_followed": true,
+      "positions_seen_while_held": 15,
+      "move_to_move_ms_median": 17.7,
+      "move_to_move_ms_max": 49.0,
+      "sample_s": 0.005,
+      "duration_s": 2.421,
+      "bench_s": 19.3,
+      "prewarm_running": true,
+      "prewarm_at_start": {
+        "pid": 172,
+        "cpu_s": 0.59
+      },
+      "prewarm_at_end": {
+        "pid": 172,
+        "cpu_s": 0.6
+      },
+      "damage_generations": 318,
+      "damage_rects_while_held": 255,
+      "damage_rect_sizes": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          66
+        ],
+        [
+          1,
+          384
+        ],
+        [
+          1,
+          420
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          24
+        ]
+      ]
+    },
+    "drag_steady": {
+      "moves": 15,
+      "step": [
+        -2,
+        1
+      ],
+      "press_point": [
+        364,
+        20
+      ],
+      "frame_extents": [
+        2,
+        2,
+        40,
+        2
+      ],
+      "start": [
+        44,
+        40
+      ],
+      "while_held": [
+        14,
+        55
+      ],
+      "after_release": [
+        14,
+        55
+      ],
+      "window_followed": true,
+      "positions_seen_while_held": 15,
+      "move_to_move_ms_median": 13.0,
+      "move_to_move_ms_max": 27.4,
+      "sample_s": 0.005,
+      "duration_s": 2.402,
+      "bench_s": 22.2,
+      "prewarm_running": true,
+      "prewarm_at_start": {
+        "pid": 172,
+        "cpu_s": 0.6
+      },
+      "prewarm_at_end": {
+        "pid": 172,
+        "cpu_s": 0.61
+      },
+      "damage_generations": 208,
+      "damage_rects_while_held": 204,
+      "damage_rect_sizes": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          408
+        ],
+        [
+          2,
+          409
+        ],
+        [
+          2,
+          410
+        ],
+        [
+          2,
+          411
+        ]
+      ]
+    },
+    "click_to_damage_ms": {
+      "target": "GTK toggle button: first repaint / toggled callback / last repaint",
+      "samples": [
+        {
+          "first_ms": 64.0,
+          "toggled_ms": 44.2,
+          "done_ms": 368.3
+        },
+        {
+          "first_ms": 34.7,
+          "toggled_ms": 48.4,
+          "done_ms": 383.0
+        },
+        {
+          "first_ms": 48.2,
+          "toggled_ms": 39.4,
+          "done_ms": 383.1
+        },
+        {
+          "first_ms": 34.5,
+          "toggled_ms": 48.6,
+          "done_ms": 382.9
+        },
+        {
+          "first_ms": 33.4,
+          "toggled_ms": 60.2,
+          "done_ms": 383.3
+        },
+        {
+          "first_ms": 32.1,
+          "toggled_ms": 72.0,
+          "done_ms": 355.6
+        },
+        {
+          "first_ms": 24.1,
+          "toggled_ms": 42.0,
+          "done_ms": 352.5
+        },
+        {
+          "first_ms": 31.9,
+          "toggled_ms": 46.2,
+          "done_ms": 367.2
+        },
+        {
+          "first_ms": 24.7,
+          "toggled_ms": 47.9,
+          "done_ms": 355.6
+        },
+        {
+          "first_ms": 22.0,
+          "toggled_ms": 46.5,
+          "done_ms": 370.4
+        }
+      ],
+      "hits": 10,
+      "median_toggled_ms": 47.9,
+      "median_first_ms": 33.4,
+      "median_done_ms": 370.4,
+      "prewarm_running": true
+    },
+    "settings_focus_s": 0.26,
+    "settings_focus_raised": true,
+    "settings_closed": true,
+    "browser_cold_s": 3.759,
+    "browser_cold_found": true,
+    "browser_cold_damage_generations": 31,
+    "browser_cold_bench_s": 43.3,
+    "browser_cold_prewarm_running": true,
+    "browser_closed": true,
+    "idle_activity": {
+      "seconds": 10,
+      "pointer_commands": false,
+      "input_age_s": 15.3,
+      "damage_records": 30,
+      "damage_sizes": [
+        [
+          54,
+          52
+        ]
+      ]
+    },
+    "prewarm_finish_s": 1.6,
+    "idle_cpu": {
+      "sample_s": 20.06,
+      "hz": 100,
+      "top": [
+        {
+          "percent": 3.59,
+          "pid": 1,
+          "comm": "init"
+        },
+        {
+          "percent": 0.95,
+          "pid": 169,
+          "comm": "jwm"
+        },
+        {
+          "percent": 0.65,
+          "pid": 170,
+          "comm": "python3"
+        },
+        {
+          "percent": 0.35,
+          "pid": 151,
+          "comm": "Xvfb"
+        },
+        {
+          "percent": 0.3,
+          "pid": 174,
+          "comm": "python3"
+        },
+        {
+          "percent": 0.05,
+          "pid": 12,
+          "comm": "rcu_sched"
+        },
+        {
+          "percent": 0.0,
+          "pid": 341,
+          "comm": "python3"
+        },
+        {
+          "percent": 0.0,
+          "pid": 287,
+          "comm": "xfce4-settings-"
+        },
+        {
+          "percent": 0.0,
+          "pid": 206,
+          "comm": "xfconfd"
+        },
+        {
+          "percent": 0.0,
+          "pid": 171,
+          "comm": "xfsettingsd"
+        },
+        {
+          "percent": 0.0,
+          "pid": 150,
+          "comm": "sh"
+        },
+        {
+          "percent": 0.0,
+          "pid": 149,
+          "comm": "dbus-daemon"
+        }
+      ],
+      "total_percent": 5.89,
+      "bench_s": 78.6,
+      "prewarm_running": false
+    },
+    "processes_at_idle": [
+      [
+        1,
+        "/init"
+      ],
+      [
+        2,
+        ""
+      ],
+      [
+        3,
+        ""
+      ],
+      [
+        4,
+        ""
+      ],
+      [
+        5,
+        ""
+      ],
+      [
+        6,
+        ""
+      ],
+      [
+        7,
+        ""
+      ],
+      [
+        8,
+        ""
+      ],
+      [
+        9,
+        ""
+      ],
+      [
+        10,
+        ""
+      ],
+      [
+        11,
+        ""
+      ],
+      [
+        12,
+        ""
+      ],
+      [
+        13,
+        ""
+      ],
+      [
+        14,
+        ""
+      ],
+      [
+        15,
+        ""
+      ],
+      [
+        16,
+        ""
+      ],
+      [
+        17,
+        ""
+      ],
+      [
+        18,
+        ""
+      ],
+      [
+        19,
+        ""
+      ],
+      [
+        20,
+        ""
+      ],
+      [
+        21,
+        ""
+      ],
+      [
+        22,
+        ""
+      ],
+      [
+        23,
+        ""
+      ],
+      [
+        24,
+        ""
+      ],
+      [
+        25,
+        ""
+      ],
+      [
+        26,
+        ""
+      ],
+      [
+        27,
+        ""
+      ],
+      [
+        28,
+        ""
+      ],
+      [
+        29,
+        ""
+      ],
+      [
+        30,
+        ""
+      ],
+      [
+        31,
+        ""
+      ],
+      [
+        32,
+        ""
+      ],
+      [
+        33,
+        ""
+      ],
+      [
+        34,
+        ""
+      ],
+      [
+        143,
+        "/usr/bin/dbus-run-session -- /bin/sh /opt/z50/session.sh"
+      ],
+      [
+        149,
+        "dbus-daemon --nofork --print-address 4 --session"
+      ],
+      [
+        150,
+        "/bin/sh /opt/z50/session.sh"
+      ],
+      [
+        151,
+        "Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -nolisten tcp -s 0 -noreset"
+      ],
+      [
+        169,
+        "jwm -f /opt/z50/jwmrc"
+      ],
+      [
+        170,
+        "python3 /opt/z50/input.py"
+      ],
+      [
+        171,
+        "xfsettingsd --disable-wm-check"
+      ],
+      [
+        174,
+        "python3 /opt/z50/smoke.py"
+      ],
+      [
+        206,
+        "/usr/lib/arm-linux-gnueabi/xfce4/xfconf/xfconfd"
+      ],
+      [
+        287,
+        ""
+      ],
+      [
+        341,
+        ""
+      ]
+    ],
+    "mem_available_kb": 1324452,
+    "player": {
+      "first_frame_s": 3.045,
+      "decoded_video": 76,
+      "displayed": 12,
+      "lost": 0,
+      "damage_per_s_playback": 33,
+      "click": {
+        "samples": [
+          {
+            "first_ms": 1.5,
+            "toggled_ms": 49.9,
+            "done_ms": 789.3
+          },
+          {
+            "first_ms": 20.2,
+            "toggled_ms": 37.4,
+            "done_ms": 800.4
+          },
+          {
+            "first_ms": 1.5,
+            "toggled_ms": 50.3,
+            "done_ms": 785.6
+          },
+          {
+            "first_ms": 16.3,
+            "toggled_ms": 40.9,
+            "done_ms": 800.9
+          },
+          {
+            "first_ms": 33.2,
+            "toggled_ms": 40.3,
+            "done_ms": 798.9
+          }
+        ],
+        "hits": 5,
+        "median_toggled_ms": 40.9,
+        "median_first_ms": 16.3,
+        "median_done_ms": 798.9,
+        "playback_s_at_start": 12.4
+      },
+      "wall_s": 15.881,
+      "process_cpu_s": 7.83,
+      "gst_decode": {
+        "output_buffers": 180,
+        "wall_s": 1.379,
+        "process_cpu_s": 1.866
+      }
+    },
+    "zombies": 0
+  },
+  "meta": {
+    "kernel": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b"
+    },
+    "initrd_source": {
+      "path": "C:\\tmp\\z50-linux2-work\\LC\\kit-r103-ui-5\\INITRD.GZ",
+      "bytes": 11101245,
+      "sha256": "61b37c2b49b2407e328e1be5ff5a07f8b3df14eaf586d3e81f6fc3d8876d1da5"
+    },
+    "squashfs": null,
+    "media_metadata_stripped": false,
+    "media_parts_injected": false,
+    "host_timeout_s": 480,
+    "qemu_args": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\z50-go-sdk\\qemu\\qemu-system-arm.exe",
+      "-M",
+      "virt,highmem=off",
+      "-cpu",
+      "cortex-a7,neon=off,vfp-d32=off,vfp=off",
+      "-m",
+      "1450",
+      "-smp",
+      "2",
+      "-kernel",
+      "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "-initrd",
+      "C:\\tmp\\z50-linux2-work\\LC\\runs\\final\\card-1\\initrd.gz",
+      "-append",
+      "console=ttyAMA0 rdinit=/web-probe panic=3 z50.logdev=/dev/vda1",
+      "-netdev",
+      "user,id=net",
+      "-device",
+      "virtio-net-device,netdev=net",
+      "-drive",
+      "if=none,id=disk,format=raw,snapshot=on,file=C:\\tmp\\z50-linux2-work\\L-P\\card-r103.raw",
+      "-device",
+      "virtio-blk-device,drive=disk",
+      "-display",
+      "none",
+      "-serial",
+      "stdio",
+      "-monitor",
+      "none",
+      "-no-reboot"
+    ]
+  },
+  "screenshots": [
+    "1-desktop-ready.png",
+    "2-settings-open.png",
+    "3-during-drag.png",
+    "4-after-drag.png"
+  ]
+}

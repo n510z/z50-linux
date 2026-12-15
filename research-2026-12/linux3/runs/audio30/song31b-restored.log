@@ -1,0 +1,27 @@
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2246.17 3083.50
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2252.33 3087.16
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2258.45 3090.46
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2264.59 3093.83
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2270.75 3097.08
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2276.87 3100.34
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2282.99 3103.73
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2289.09 3107.46
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2295.19 3116.12
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2301.29 3124.64
+song31b
+sh cat /proc/uptime; if test -e /proc/1175/comm; then cat /proc/1175/comm; else echo done; fi 2307.39 3133.27
+done
+peek 0x04281028 1 04281028: 310041d0
+peek 0x04281038 1 04281038: 00860b00
+{69738516: 577, 69738536: 8712, 69738772: 55, 69738792: 49003, 69739028: 54, 69739048: 320, 69739284: 16009, 69739304: 16512, 69739540: 1, 69739560: 16384, 738854408: 0, 738854412: 33, 738854416: 7936, 738854420: 44, 738854424: 0, 738854428: 0, 738854432: 0, 738854452: 8388608, 738854456: 0, 738854460: 0, 738854472: 16, 738854476: 8, 738854496: 0} []
+sh sha256sum /run/song31b 1c3a1279f72118a9fb847aa14e482ac2553a1a7e25866720d560511f98a86a1c  /run/song31b
+sh rm /run/song31b && echo removed removed

@@ -1,0 +1,5 @@
+Shell.Application Eject requested after second cache flush
+Volume present = True
+Partition present = False
+Drive ready = False
+E mounted = False

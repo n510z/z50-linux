@@ -1,0 +1,58 @@
+1970/01/01 00:00:13 stage=init.enter
+1970/01/01 00:00:13 stage=filesystems.ready
+1970/01/01 00:00:14 stage=init.version v4z
+1970/01/01 00:00:14 stage=modules.begin
+1970/01/01 00:00:14 open /modules/order: no such file or directory
+1970/01/01 00:00:14 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:14 stage=modules.done
+1970/01/01 00:00:14 stage=desktop.base-open elapsed=17.705104ms assembled=false
+1970/01/01 00:00:14 stage=mem MemAvailable=949772 Committed_AS=485540
+1970/01/01 00:00:14 stage=bluetooth.core socket=ready controllers=0
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 500 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:34 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:34 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:34 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:34 stage=apps.tools elapsed=1.668462496s
+2026/12/04 08:06:34 stage=desktop.mount-begin
+2026/12/04 08:06:42 /run/surf-copy.tgz: OK
+stage=desktop.browser-ready
+stage=desktop.home-persistent
+2026/12/04 08:06:42 stage=desktop.mount-ready elapsed=9.651086704s
+stage=v4.session uptime=27.77
+stage=v4.xvfb uptime=32.70
+2026/12/04 08:06:51 stage=desktop.x-input-open elapsed=18.610844608s
+stage=v4.input uptime=33.915
+2026/12/04 08:07:20 stage=desktop.x11-ready elapsed=47.9442776s
+stage=v4.wm-input-ready uptime=62.16
+2026/12/04 08:07:23 stage=speaker32.ready
+stage=v4.pcm.speaker31 uptime=66.213
+MOV32 0 chunks=432 cursor=16800 goal=16800
+stage=v4.pcm.speaker31 uptime=66.649
+MOV32 1 chunks=432 cursor=40800 goal=40800
+stage=v4.pcm.speaker31 uptime=67.519
+MOV32 2 chunks=432 cursor=64800 goal=64800
+MOV-FEED-PASS
+2026/12/04 08:07:23 stage=speaker32.ready
+2026/12/04 08:07:25 stage=speaker32 exit=<nil> stats="PCM32 n=5600 nz=5598 peak=6953 sign=222"
+2026/12/04 08:07:26 stage=speaker32 exit=<nil> stats="PCM32 n=5600 nz=5599 peak=5293 sign=92"
+2026/12/04 08:07:26 stage=speaker32 exit=<nil> stats="PCM32 n=5600 nz=5595 peak=4363 sign=170"
+2026/12/04 08:07:33 stage=mem MemAvailable=880164 Committed_AS=593060
+dbus-daemon[188]: [session uid=1000 pid=188] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=220 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[188]: [session uid=1000 pid=188] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:220): libupower-glib-[1;33mWARNING[0m **: [34m08:07:37.052[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+probe pcm.speaker31
+stage=v4.pcm.ready uptime=71.227
+stage=v4.snes.start uptime=71.227
+SNES ms=5036 frames=125 displayed=68 target=50 direct=0 busy=0 late=30
+FINAL-32
+2026/12/04 08:07:23 stage=speaker32.ready
+2026/12/04 08:07:25 stage=speaker32 exit=<nil> stats="PCM32 n=5600 nz=5598 peak=6953 sign=222"
+2026/12/04 08:07:26 stage=speaker32 exit=<nil> stats="PCM32 n=5600 nz=5599 peak=5293 sign=92"
+2026/12/04 08:07:26 stage=speaker32 exit=<nil> stats="PCM32 n=5600 nz=5595 peak=4363 sign=170"
+2026/12/04 08:07:35 stage=speaker32 exit=<nil> stats="PCM32 n=40381 nz=40227 peak=203 sign=2505"
+X11-CHECK-END
+
+(xfsettingsd:220): xfsettingsd-[1;33mWARNING[0m **: [34m08:07:37.718[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+[   79.333459] reboot: Power down

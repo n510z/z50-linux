@@ -1,0 +1,56 @@
+pid 587's current affinity mask: 3
+pid 587's new affinity mask: 3
+1075.69 426.45
+stage=retro.lcd elapsed_ms=5003 scans=119 changed=0 direct=119 max_gap_ms=131
+SNES ms=5006 frames=238 displayed=119 target=50 direct=119 busy=0 late=6
+1080.82 429.64
+stage=retro.lcd elapsed_ms=5001 scans=124 changed=0 direct=124 max_gap_ms=99
+SNES ms=5002 frames=250 displayed=125 target=50 direct=125 busy=0 late=8
+1085.98 432.79
+stage=retro.lcd elapsed_ms=5017 scans=124 changed=0 direct=124 max_gap_ms=66
+SNES ms=5031 frames=245 displayed=123 target=50 direct=123 busy=0 late=12
+1091.08 436.00
+stage=retro.lcd elapsed_ms=5008 scans=122 changed=0 direct=122 max_gap_ms=127
+SNES ms=5000 frames=251 displayed=124 target=50 direct=124 busy=0 late=12
+pid 587's current affinity mask: 3
+pid 587's new affinity mask: 2
+1096.30 438.72
+stage=retro.lcd elapsed_ms=5003 scans=125 changed=0 direct=125 max_gap_ms=73
+SNES ms=5005 frames=244 displayed=122 target=50 direct=122 busy=0 late=12
+1101.41 441.90
+stage=retro.lcd elapsed_ms=5008 scans=122 changed=0 direct=122 max_gap_ms=86
+SNES ms=5037 frames=251 displayed=126 target=50 direct=126 busy=0 late=10
+1106.53 445.05
+stage=retro.lcd elapsed_ms=5051 scans=125 changed=0 direct=125 max_gap_ms=67
+SNES ms=5006 frames=248 displayed=123 target=50 direct=123 busy=0 late=8
+1111.68 448.27
+stage=retro.lcd elapsed_ms=5059 scans=125 changed=0 direct=125 max_gap_ms=84
+SNES ms=5009 frames=251 displayed=125 target=50 direct=125 busy=0 late=8
+pid 587's current affinity mask: 2
+pid 587's new affinity mask: 1
+1116.93 451.36
+stage=retro.lcd elapsed_ms=5023 scans=126 changed=0 direct=126 max_gap_ms=62
+SNES ms=5001 frames=250 displayed=124 target=50 direct=124 busy=0 late=9
+1122.09 454.62
+stage=retro.lcd elapsed_ms=5011 scans=123 changed=0 direct=123 max_gap_ms=77
+SNES ms=5002 frames=248 displayed=124 target=50 direct=124 busy=0 late=0
+1127.24 457.60
+stage=retro.lcd elapsed_ms=5033 scans=125 changed=0 direct=125 max_gap_ms=58
+SNES ms=5004 frames=245 displayed=123 target=50 direct=123 busy=0 late=4
+1132.40 460.75
+stage=retro.lcd elapsed_ms=5023 scans=124 changed=0 direct=124 max_gap_ms=78
+SNES ms=5010 frames=250 displayed=125 target=50 direct=125 busy=0 late=6
+pid 587's current affinity mask: 1
+pid 587's new affinity mask: 3
+1137.62 463.78
+stage=retro.lcd elapsed_ms=5021 scans=126 changed=0 direct=126 max_gap_ms=62
+SNES ms=5005 frames=245 displayed=122 target=50 direct=122 busy=0 late=6
+1142.75 466.99
+stage=retro.lcd elapsed_ms=5013 scans=121 changed=0 direct=121 max_gap_ms=114
+SNES ms=5006 frames=248 displayed=124 target=50 direct=124 busy=0 late=3
+pid 587's current affinity mask: 3
+SNES ms=5005 frames=245 displayed=122 target=50 direct=122 busy=0 late=6
+SNES ms=5006 frames=248 displayed=124 target=50 direct=124 busy=0 late=3
+SNES ms=5004 frames=248 displayed=124 target=50 direct=124 busy=0 late=11
+stage=retro.lcd elapsed_ms=5016 scans=124 changed=0 direct=124 max_gap_ms=70
+1147.11 469.32

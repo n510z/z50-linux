@@ -1,0 +1,12 @@
+sh for f in /run/z50-wifi/network.conf /run/z50-log/*[Ww][Ii][Ff]* /run/z50-log/*[Ww][Pp][Aa]* /etc/wpa* /run/z50-log/network.conf; do test ! -f "$f" || echo "$f"; done; ls /run/z50-log |grep -iE 'net|conf|profile|img'; /bin/busybox --list|grep -E 'tar|sha|xz|unzip'; ls /lib
+linux-backup-before-ui-profile-20261208-004853
+
+[timeout 10s]
+user find /home/desktop -iname '*wifi*' -o -iname '*wpa*' -o -name network.conf; test -d /etc/NetworkManager/system-connections && ls /etc/NetworkManager/system-connections|wc -l
+find: ‘/home/desktop/lost+found’: Permission denied
+
+[exit status 1]
+wifi status
+/sys/class/mmc_host mmc0
+/sys/bus/sdio/devices 
+/sys/class/net lo sit0

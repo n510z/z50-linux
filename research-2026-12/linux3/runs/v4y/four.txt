@@ -1,0 +1,38 @@
+[  741.066031] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=46 result=0
+[  838.750174] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=4501 result=0
+[  838.791609] z50-init: stage=movie.stats shown=429 dropped=3
+[  838.805475] z50-init: stage=movie.stats outputs=432 total=19.186886461s shown=429 playing=18.64503167s
+[  838.847973] z50-init: stage=movie.stop complete
+[ 1190.626352] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=70 result=0
+[ 1190.645698] z50-init: stage=movie.stats shown=314 dropped=12
+[ 1190.667306] z50-init: stage=movie.stats outputs=326 total=14.765308298s shown=314 playing=14.175911445s
+[ 1190.686333] z50-init: stage=movie.stop complete
+[ 1205.736314] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=2701 result=0
+[ 1205.775414] z50-init: stage=movie.stats shown=327 dropped=9
+[ 1205.784458] z50-init: stage=movie.stats outputs=336 total=14.966489153s shown=327 playing=14.605196507s
+[ 1205.799712] z50-init: stage=movie.stop complete
+[ 1233.646290] z50-init: stage=movie.stats MATRIX flat16
+[ 1246.232324] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=68 result=0
+[ 1246.305019] z50-init: stage=movie.stats shown=318 dropped=282
+[ 1246.313779] z50-init: stage=movie.stats outputs=600 total=12.618991613s shown=318 playing=10.976524552s
+[ 1246.365466] z50-init: stage=movie.stop complete
+tap 1
+tap 2
+tap 3
+tap 4
+tap 5
+tap 6
+  442 0        /init panel-touch
+  836 1000     media /media/Card/DCIM/100NZ_50/DSC_0001.MOV
+  849 0        /bin/busybox sh -c dmesg | grep -Ei 'movie\.|z50-h264.*close|mmcblk0: error|exFAT-fs' | tail -18; tail -6 /run/touch-y.log; ps | grep -E '[p]anel-touch|[m]edia|[m]ovie'; ls -l /run/z50-log/DCIM/100NZ_50/*.MOV | head -10
+  854 0        {ps} /bin/busybox sh -c dmesg | grep -Ei 'movie\.|z50-h264.*close|mmcblk0: error|exFAT-fs' | tail -18; tail -6 /run/touch-y.log; ps | grep -E '[p]anel-touch|[m]edia|[m]ovie'; ls -l /run/z50-log/DCIM/100NZ_50/*.MOV | head -10
+-rwxr-xr-x    1 0        0         32611114 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV
+-rwxr-xr-x    1 0        0        270419255 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV
+-rwxr-xr-x    1 0        0        1182133348 Jan 15  2019 /run/z50-log/DCIM/100NZ_50/DSC_0003.MOV
+-rwxr-xr-x    1 0        0         81652882 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0004.MOV
+-rwxr-xr-x    1 0        0         74857359 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0006.MOV
+-rwxr-xr-x    1 0        0         74843238 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0007.MOV
+-rwxr-xr-x    1 0        0         90608085 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0008.MOV
+-rwxr-xr-x    1 0        0         75169810 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0009.MOV
+-rwxr-xr-x    1 0        0         75830463 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0010.MOV
+-rwxr-xr-x    1 0        0        933497597 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0011.MOV

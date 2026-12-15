@@ -1,0 +1,6 @@
+=== RUN   TestBankSamples
+--- PASS: TestBankSamples (0.00s)
+=== RUN   TestContinuousAnnexB
+--- PASS: TestContinuousAnnexB (0.02s)
+PASS
+rc=0

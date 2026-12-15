@@ -1,0 +1,20 @@
+243.27 134.06
+stage=retro.lcd elapsed_ms=5015 scans=117 changed=89 direct=117 max_gap_ms=84
+433
+  167 0        /proc/self/exe exmcu-rx
+  240 1000     Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -extension GLX -nolisten tcp -s 0 -noreset
+  357 0        [z50usbpoll]
+  433 1000     /run/user/1000/cache/retro/snes25 /media/Card/ROMS/SNES/Super_Mario_World_Europe_Rev_1.sfc
+cpu  20007 208 11154 13407 271 0 18 0 0 0
+cpu0 9607 206 5777 6695 141 0 10 0 0 0
+cpu1 10400 1 5377 6712 130 0 7 0 0 0
+SNES ms=5007 frames=248 displayed=123 target=50 direct=123 busy=0 late=10
+SNES ms=5022 frames=249 displayed=123 target=50 direct=123 busy=0 late=11
+SNES ms=5009 frames=251 displayed=125 target=50 direct=125 busy=0 late=6
+SNES ms=5017 frames=249 displayed=124 target=50 direct=124 busy=0 late=5
+SNES ms=5011 frames=250 displayed=125 target=50 direct=125 busy=0 late=2
+SNES ms=5014 frames=242 displayed=120 target=50 direct=120 busy=0 late=24
+SNES ms=5018 frames=241 displayed=119 target=50 direct=119 busy=0 late=40
+SNES ms=5008 frames=231 displayed=110 target=50 direct=110 busy=0 late=45
+SNES ms=5011 frames=247 displayed=118 target=50 direct=118 busy=0 late=32
+SNES ms=5012 frames=238 displayed=117 target=50 direct=117 busy=0 late=27

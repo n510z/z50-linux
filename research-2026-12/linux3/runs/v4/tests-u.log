@@ -1,0 +1,118 @@
+=== RUN   TestHciPacketsSplitsAndResynchronises
+--- PASS: TestHciPacketsSplitsAndResynchronises (0.01s)
+=== RUN   TestHciReplyMatchesTheCommandCompletion
+--- PASS: TestHciReplyMatchesTheCommandCompletion (0.00s)
+=== RUN   TestStockPatchParses
+--- PASS: TestStockPatchParses (0.04s)
+=== RUN   TestHexCodec
+--- PASS: TestHexCodec (0.00s)
+=== RUN   TestCameraDirectionSmoothHoldAndRelease
+--- PASS: TestCameraDirectionSmoothHoldAndRelease (0.00s)
+=== RUN   TestClassicEventRouting
+--- PASS: TestClassicEventRouting (0.00s)
+=== RUN   TestLegacyDamageFile
+--- PASS: TestLegacyDamageFile (0.00s)
+=== RUN   TestDamageRingEmpty
+--- PASS: TestDamageRingEmpty (0.00s)
+=== RUN   TestDamageRingOneRecord
+--- PASS: TestDamageRingOneRecord (0.00s)
+=== RUN   TestDamageRingWrapAround
+--- PASS: TestDamageRingWrapAround (0.00s)
+=== RUN   TestDamageRingRestartAndCorruption
+--- PASS: TestDamageRingRestartAndCorruption (0.00s)
+=== RUN   TestDamageRingClipAndEmpty
+--- PASS: TestDamageRingClipAndEmpty (0.00s)
+=== RUN   TestDamageBands
+--- PASS: TestDamageBands (0.00s)
+=== RUN   TestTouchSequence
+--- PASS: TestTouchSequence (0.04s)
+=== RUN   TestShield
+--- PASS: TestShield (0.59s)
+=== RUN   TestDragSnapshot
+--- PASS: TestDragSnapshot (0.15s)
+=== RUN   TestCameraButtonReports
+--- PASS: TestCameraButtonReports (0.00s)
+=== RUN   TestCameraVersionExchange
+--- PASS: TestCameraVersionExchange (0.00s)
+=== RUN   TestCameraReceiveAck
+--- PASS: TestCameraReceiveAck (0.00s)
+=== RUN   TestPowerLeverTransitions
+--- PASS: TestPowerLeverTransitions (0.00s)
+=== RUN   TestShutdownFinalRequest
+--- PASS: TestShutdownFinalRequest (0.00s)
+=== RUN   TestShutdownFinalNotice
+--- PASS: TestShutdownFinalNotice (0.00s)
+=== RUN   TestRadioPrepareStockPacket
+--- PASS: TestRadioPrepareStockPacket (0.00s)
+=== RUN   TestRadioRequests
+--- PASS: TestRadioRequests (0.00s)
+=== RUN   TestPro2Input
+--- PASS: TestPro2Input (0.00s)
+=== RUN   TestClassicPairTransaction
+--- PASS: TestClassicPairTransaction (0.01s)
+=== RUN   TestMgmtControlVersion
+--- PASS: TestMgmtControlVersion (0.01s)
+=== RUN   TestLCDYCbCrPairMatchesStdlib
+--- PASS: TestLCDYCbCrPairMatchesStdlib (0.45s)
+=== RUN   TestEncodeXRowsMatchesMenuEncoder
+--- PASS: TestEncodeXRowsMatchesMenuEncoder (0.02s)
+=== RUN   TestEncodeXRowsWordLayout
+--- PASS: TestEncodeXRowsWordLayout (0.00s)
+=== RUN   TestLCDColors
+--- PASS: TestLCDColors (0.00s)
+=== RUN   TestLCDPackingAndStride
+--- PASS: TestLCDPackingAndStride (0.06s)
+=== RUN   TestNativeCursorMatchesFullFrame
+--- PASS: TestNativeCursorMatchesFullFrame (0.64s)
+=== RUN   TestPointerSpeedAcrossIntervals
+--- PASS: TestPointerSpeedAcrossIntervals (0.00s)
+=== RUN   TestCursorRenderCost
+    menu_render_linux_test.go:90: ARM QEMU, RAM surface: cursor region 33.077µs/move, full redraw 73.308816ms/move
+--- PASS: TestCursorRenderCost (0.49s)
+=== RUN   TestPollPauseActiveExchangeKeepsFastRate
+--- PASS: TestPollPauseActiveExchangeKeepsFastRate (0.00s)
+=== RUN   TestPollPauseSilenceUsesIdleRate
+--- PASS: TestPollPauseSilenceUsesIdleRate (0.00s)
+=== RUN   TestPollPauseDistantTimerStillIdles
+--- PASS: TestPollPauseDistantTimerStillIdles (0.00s)
+=== RUN   TestPollPauseNearTimerNotOverslept
+--- PASS: TestPollPauseNearTimerNotOverslept (0.00s)
+=== RUN   TestPollPauseDueTimerPollsFast
+--- PASS: TestPollPauseDueTimerPollsFast (0.00s)
+=== RUN   TestPollPauseBoundaryAtIdleDelay
+--- PASS: TestPollPauseBoundaryAtIdleDelay (0.00s)
+=== RUN   TestEarliestTimeIgnoresZeroAndPicksMinimum
+--- PASS: TestEarliestTimeIgnoresZeroAndPicksMinimum (0.00s)
+=== RUN   TestFrameWaitEndsOneIntervalAfterRead
+--- PASS: TestFrameWaitEndsOneIntervalAfterRead (0.01s)
+=== RUN   TestTouchPauseAdaptsAfterContactChange
+--- PASS: TestTouchPauseAdaptsAfterContactChange (0.00s)
+=== RUN   TestV4TimingAndSpeed
+--- PASS: TestV4TimingAndSpeed (0.02s)
+=== RUN   TestHomeErrorFlag
+--- PASS: TestHomeErrorFlag (0.01s)
+=== RUN   TestCameraDragFlushAndDisconnect
+--- PASS: TestCameraDragFlushAndDisconnect (0.01s)
+=== RUN   TestSplashOnCameraBuffer
+1970/01/01 00:00:06 stage=display.splash-present
+--- PASS: TestSplashOnCameraBuffer (0.14s)
+=== RUN   TestHoldAt60Hz
+    recovery_linux_test.go:120: hold: 60 ticks, 54 continuous steps, 479 px + initial 6
+--- PASS: TestHoldAt60Hz (0.01s)
+=== RUN   TestPBKDF2KnownAnswer
+--- PASS: TestPBKDF2KnownAnswer (0.01s)
+=== RUN   TestUHSSamples
+--- PASS: TestUHSSamples (0.12s)
+=== RUN   TestVideoPlaneAperture
+--- PASS: TestVideoPlaneAperture (0.09s)
+=== RUN   TestWiFiHTTPCheck
+--- PASS: TestWiFiHTTPCheck (0.40s)
+=== RUN   TestDesktopBlockVerification
+--- PASS: TestDesktopBlockVerification (0.63s)
+=== RUN   TestIWSSIDRoundTrip
+--- PASS: TestIWSSIDRoundTrip (0.00s)
+=== RUN   TestXDesktopNativeRowsAndPointer
+--- PASS: TestXDesktopNativeRowsAndPointer (0.89s)
+PASS
+ARM-PASS
+[    8.505680] reboot: Power down

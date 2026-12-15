@@ -1,0 +1,145 @@
+0000 0100      movs r1, r0
+0002 8fe2      b #0x524
+0004 10ff2fe1  vrhadd.u16 d14, d0, d31
+0008 10eeb00f  mrc p15, #0, r0, c0, c0, #5
+000c 10f00f00  ands r0, r0, #0xf
+0010 04d0      beq #0x1c
+0012 42f2ac70  movw r0, #0x27ac
+0016 c0f20100  movt r0, #1
+001a 0047      bx r0
+001c dff858d1  ldr.w sp, [pc, #0x158]
+0020 0120      movs r0, #1
+0022 00f082f8  bl #0x12a
+0026 0020      movs r0, #0
+0028 40f28853  movw r3, #0x588
+002c c0f20003  movt r3, #0
+0030 9847      blx r3
+0032 1d20      movs r0, #0x1d
+0034 40f21471  movw r1, #0x714
+0038 40f20063  movw r3, #0x600
+003c c0f20003  movt r3, #0
+0040 9847      blx r3
+0042 40f2cc63  movw r3, #0x6cc
+0046 c0f20003  movt r3, #0
+004a 9847      blx r3
+004c a920      movs r0, #0xa9
+004e 41f2bc53  movw r3, #0x15bc
+0052 c0f20003  movt r3, #0
+0056 9847      blx r3
+0058 0121      movs r1, #1
+005a 41f2f453  movw r3, #0x15f4
+005e c0f20003  movt r3, #0
+0062 9847      blx r3
+0064 40f62c03  movw r3, #0x82c
+0068 c0f20003  movt r3, #0
+006c 9847      blx r3
+006e 49f6d833  movw r3, #0x9bd8
+0072 c0f20003  movt r3, #0
+0076 9847      blx r3
+0078 0028      cmp r0, #0
+007a 50d1      bne #0x11e
+007c 0220      movs r0, #2
+007e 00f054f8  bl #0x12a
+0082 4ff0fe41  mov.w r1, #0x7f000000
+0086 0968      ldr r1, [r1]
+0088 0020      movs r0, #0
+008a 0860      str r0, [r1]
+008c 49f60443  movw r3, #0x9c04
+0090 c0f20003  movt r3, #0
+0094 9847      blx r3
+0096 0028      cmp r0, #0
+0098 43d1      bne #0x122
+009a 0320      movs r0, #3
+009c 00f045f8  bl #0x12a
+00a0 0ff2f000  addw r0, pc, #0xf0
+00a4 0021      movs r1, #0
+00a6 2022      movs r2, #0x20
+00a8 4df2f523  movw r3, #0xd2f5
+00ac c0f20003  movt r3, #0
+00b0 9847      blx r3
+00b2 0028      cmp r0, #0
+00b4 37db      blt #0x126
+00b6 0446      mov r4, r0
+00b8 304d      ldr r5, [pc, #0xc0]
+00ba 42f26056  movw r6, #0x2560
+00be 82b0      sub sp, #8
+00c0 2046      mov r0, r4
+00c2 2946      mov r1, r5
+00c4 8022      movs r2, #0x80
+00c6 802e      cmp r6, #0x80
+00c8 38bf      it lo
+00ca 3246      movlo r2, r6
+00cc 9046      mov r8, r2
+00ce 6b46      mov r3, sp
+00d0 4df28f3c  movw ip, #0xd38f
+00d4 e047      blx ip
+00d6 0028      cmp r0, #0
+00d8 25d1      bne #0x126
+00da 0098      ldr r0, [sp]
+00dc 4045      cmp r0, r8
+00de 22d1      bne #0x126
+00e0 0544      add r5, r0
+00e2 361a      subs r6, r6, r0
+00e4 ecd1      bne #0xc0
+00e6 2046      mov r0, r4
+00e8 4df2e143  movw r3, #0xd4e1
+00ec c0f20003  movt r3, #0
+00f0 9847      blx r3
+00f2 0028      cmp r0, #0
+00f4 17d1      bne #0x126
+00f6 02b0      add sp, #8
+00f8 204c      ldr r4, [pc, #0x80]
+00fa 40f65815  movw r5, #0x958
+00fe 0026      movs r6, #0
+0100 54f8040b  ldr r0, [r4], #4
+0104 0644      add r6, r0
+0106 013d      subs r5, #1
+0108 fad1      bne #0x100
+010a 1d48      ldr r0, [pc, #0x74]
+010c b042      cmp r0, r6
+010e 0ad1      bne #0x126
+0110 0420      movs r0, #4
+0112 00f00af8  bl #0x12a
+0116 bff34f8f  dsb sy
+011a 1a48      ldr r0, [pc, #0x68]
+011c 0047      bx r0
+011e 0120      movs r0, #1
+0120 0be0      b #0x13a
+0122 0220      movs r0, #2
+0124 09e0      b #0x13a
+0126 0320      movs r0, #3
+0128 07e0      b #0x13a
+012a 00b5      push {lr}
+012c 1649      ldr r1, [pc, #0x58]
+012e 00f00ef8  bl #0x14e
+0132 164b      ldr r3, [pc, #0x58]
+0134 013b      subs r3, #1
+0136 fdd1      bne #0x134
+0138 00bd      pop {pc}
+013a 72b6      cpsid i
+013c 0446      mov r4, r0
+013e 2046      mov r0, r4
+0140 1149      ldr r1, [pc, #0x44]
+0142 00f004f8  bl #0x14e
+0146 124b      ldr r3, [pc, #0x48]
+0148 013b      subs r3, #1
+014a fdd1      bne #0x148
+014c f7e7      b #0x13e
+014e 42f22002  movw r2, #0x2020
+0152 c0f22842  movt r2, #0x428
+0156 4ff00073  mov.w r3, #0x2000000
+015a 1360      str r3, [r2]
+015c 0b46      mov r3, r1
+015e 013b      subs r3, #1
+0160 fdd1      bne #0x15e
+0162 40f20023  movw r3, #0x200
+0166 c0f20023  movt r3, #0x200
+016a 1360      str r3, [r2]
+016c 0b46      mov r3, r1
+016e 013b      subs r3, #1
+0170 fdd1      bne #0x16e
+0172 0138      subs r0, #1
+0174 efd1      bne #0x156
+0176 7047      bx lr
+0178 0030      adds r0, #0
+017a 107f      ldrb r0, [r2, #0x1c]

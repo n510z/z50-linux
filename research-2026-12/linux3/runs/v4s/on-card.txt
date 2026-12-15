@@ -1,0 +1,21 @@
+correctly rejected kernel chunk CRC 94
+direct 0x231 0xe05e8000 0x2ca6fe4d 0x805e8000 0xd7978eeb
+matched BOOTLOG.BIN code, alias, expected CRC and target. Last alias contains synthetic zeros.
+correctly rejected DTB relocation at 0x1a3e
+E:\ {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '83243610c3155f16a5d2e92042de5a52e4db7bcc6884f1b890c388fab013edd6', 'SAPP.BIN': 'be78afa914bb77699bddf1c3ee5ad45b7f9412a3dc69c3522614c6b2fa6eb0c3', 'LNXSTG.BIN': 'd07e374459f42634950af021e3cb6ce0fbb54f125ac01dd7865aedbbd69040f7', 'Z50.DTB': 'b4d1948e0f52b43d7a2813a585a96658efef0555427590e867345242eb70c8f5'}
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+E:\linux-backup-linux3-v4-hs {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191', 'SAPP.BIN': 'af14708be32e00e4c2ec7363876303af6c882a67876b93cf0e90c340e1a6b602', 'LNXSTG.BIN': '6944dafeab0c69ea4802e644ccb6742b6c9fc2b370ef9233afaddb6541895caf', 'Z50.DTB': 'c7f0f54ed19060ea9da88e611bdf71253cebce2941fd85d92f5f218e9f86c1f6'}
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+STAGE-PASS

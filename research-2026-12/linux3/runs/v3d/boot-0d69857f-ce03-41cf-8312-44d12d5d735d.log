@@ -1,0 +1,206 @@
+1970/01/01 00:00:07 stage=init.enter
+1970/01/01 00:00:07 stage=filesystems.ready
+z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+z50-init: stage=init.led-done
+z50-init: stage=modules.begin
+z50-init: open /modules/order: no such file or directory
+z50-init: stage=modules.done
+z50-init: stage=bluetooth.core socket=ready controllers=0
+z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 75 / 1668 MiB used
+z50-init: stage=mem MemAvailable=1631744 Committed_AS=66684
+z50-init: stage=display.open width=720 height=480
+z50-init: stage=sd.journal-attached
+z50-init: stage=desktop.base-open elapsed=1.04281527s assembled=false
+z50-init: stage=sd.kernel-log-synced
+z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.pass cpus=2 high_pages=0
+z50-init: stage=display.first-frame desktop-splash
+z50-init: stage=desktop.mount-ready elapsed=6.098654765s
+z50-init: stage=mem MemAvailable=1612148 Committed_AS=195328
+z50-init: stage=mem MemAvailable=1601128 Committed_AS=212460
+z50-init: stage=mem MemAvailable=1598080 Committed_AS=214912
+z50-init: stage=mem MemAvailable=1590120 Committed_AS=238952
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="not attached"
+z50-init: stage=mem MemAvailable=1577412 Committed_AS=252392
+z50-init: stage=desktop.image-verified layer=media elapsed=52.247955096s
+z50-init: stage=desktop.x11-ready elapsed=53.946112032s
+z50-init: stage=mem MemAvailable=1570320 Committed_AS=296852
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+z50-init: stage=mem MemAvailable=1569412 Committed_AS=296852
+z50-init: stage=mem MemAvailable=1569072 Committed_AS=300952
+z50-init: stage=desktop.image-verified layer=base elapsed=1m29.574314853s
+z50-init: stage=mem MemAvailable=1568388 Committed_AS=300952
+z50-init: stage=mem MemAvailable=1567884 Committed_AS=301020
+z50-init: stage=mem MemAvailable=1566960 Committed_AS=301516
+z50-init: stage=mem MemAvailable=1559816 Committed_AS=348708
+z50-init: stage=mem MemAvailable=1560068 Committed_AS=348064
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301932
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301932
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301932
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301932
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301932
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301932
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1564732 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1564632 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567656 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567408 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567492 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567520 Committed_AS=301996
+z50-init: stage=mem MemAvailable=1567520 Committed_AS=302000
+z50-init: stage=mem MemAvailable=1567520 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567520 Committed_AS=276788
+z50-init: stage=reap pid=287 status=0
+z50-init: stage=mem MemAvailable=1567268 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567268 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567272 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567272 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567160 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567160 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567160 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567160 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567160 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566908 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1566284 Committed_AS=278428
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567544 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567544 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567544 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567292 Committed_AS=276788
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1567040 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566788 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566788 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566788 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566788 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566788 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566792 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566540 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1566288 Committed_AS=276792
+z50-init: stage=mem MemAvailable=1564312 Committed_AS=289088
+z50-init: stage=mem MemAvailable=1560280 Committed_AS=289088
+z50-init: stage=mem MemAvailable=1555996 Committed_AS=289088
+z50-init: stage=mem MemAvailable=1551712 Committed_AS=293184
+z50-init: stage=mem MemAvailable=1548940 Committed_AS=293184
+z50-init: stage=mem MemAvailable=1547932 Committed_AS=293184
+z50-init: stage=mem MemAvailable=1546924 Committed_AS=293184
+z50-init: stage=mem MemAvailable=1545664 Committed_AS=293184
+z50-init: stage=mem MemAvailable=1544036 Committed_AS=293184
+z50-init: stage=mem MemAvailable=1538044 Committed_AS=305480
+z50-init: stage=mem MemAvailable=1538044 Committed_AS=305480
+z50-init: stage=mem MemAvailable=1537288 Committed_AS=307060
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305484
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305484
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305484
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305484
+z50-init: stage=mem MemAvailable=1536280 Committed_AS=307776
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305488
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305488
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305488
+z50-init: stage=mem MemAvailable=1537792 Committed_AS=305488
+z50-init: stage=mem MemAvailable=1550140 Committed_AS=305488
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="not attached"

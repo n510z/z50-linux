@@ -1,0 +1,26 @@
+sh tail -16 /run/querycheck.log; date -u; cat /proc/uptime
+95.89s ('page', True, 'Loading…')
+97.83s {"google":true,"headings":0,"links":2,"style":5,"search":false,"js":5}
+104.39s ('page', True, 'Loading…')
+105.33s {"google":true,"headings":1,"links":5,"style":11,"search":true,"js":5}
+112.89s ('page', True, 'Loading…')
+115.17s {"google":true,"headings":1,"links":13,"style":11,"search":true,"js":5}
+121.39s ('page', True, 'Loading…')
+124.13s {"google":true,"headings":3,"links":17,"style":13,"search":true,"js":5}
+129.89s ('page', True, 'Loading…')
+130.70s {"google":true,"headings":9,"links":53,"style":15,"search":true,"js":5}
+138.40s ('page', True, 'Loading…')
+139.47s {"google":true,"headings":9,"links":53,"style":19,"search":true,"js":5}
+146.90s ('page', True, 'Loading…')
+155.40s ('page', True, 'Loading…')
+159.88s {"google":true,"headings":9,"links":53,"style":25,"search":true,"js":5}
+159.88s {"google":true,"headings":9,"links":53,"style":25,"search":true,"js":5}
+Sun Dec 13 08:51:39 UTC 2026
+2043.62 2209.79
+user xwininfo -root -tree|grep -E 'Browser|NetSurf'; ps -eo pid,stat,etime,pcpu,comm|grep -E 'WebKit|python|netsurf'
+0xa00002 "Browser": ("querycheck.py" "Querycheck.py")  716x384+2+40  +2+40
+        0x600002 "Google Search - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42
+ 1066 S<l        09:48  8.2 netsurf-gtk
+ 1293 S<sl       06:19 14.0 python3
+ 1316 S<Ll       05:54 11.5 WebKitNetworkPr
+ 1320 R<Ll       05:53 89.1 WebKitWebProces

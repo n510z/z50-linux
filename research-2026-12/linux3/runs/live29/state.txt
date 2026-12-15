@@ -1,0 +1,7 @@
+1779.08 1226.71
+stage=retro.lcd elapsed_ms=5012 scans=124 changed=0 direct=124 max_gap_ms=92
+433
+SNES ms=5020 frames=251 displayed=126 target=50 direct=126 busy=0 late=0
+SNES ms=5055 frames=250 displayed=125 target=50 direct=125 busy=0 late=0
+SNES ms=5003 frames=251 displayed=125 target=50 direct=125 busy=0 late=0
+Cpus_allowed_list:	0-1

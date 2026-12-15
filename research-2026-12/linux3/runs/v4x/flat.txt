@@ -1,0 +1,17 @@
+saved /run/flat.264 640453 bytes sha256 7d3daa4efc85ba21a1b6f19eafc26ffe6f07937accf9f15eefaa28c2d3c3633a
+z50play4k: /run/flat.264 (640453 bytes) 1920x1088 show=false filt=1 fps=0.0 loops=1
+stream: 12 pictures, 1 copies per decoder session, 1 session(s)
+  frame 1: bank=1 1920x1088 y=0xb1bdd800 c=0xb1ddb800 dec=6784us
+  drain 12: bank=9 1920x1088 y=0xb9bdd800 c=0xb9ddb800 dec=0us
+DONE: steps=12 outputs=12 wall=614.84ms avg_dec=6.61ms (19.52 fps decoded)
+ 28:       3641          0 GIC-0 110 Level     z50-h264
+frame-ready
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4w\checkhw.py", line 6, in <module>
+    banks(b,tag)
+  File "Z:\proshivka\linux3\runs\v4w\measure.py", line 19, in banks
+    data+=base64.b64decode(b.cmd("sh dd if=/run/z50-x/root/tmp/frame-z50.z bs=15000 count=1 skip="+str(i//15000)+" 2>/dev/null|base64"))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\linux3\tools\v4_usb.py", line 21, in cmd
+    raise RuntimeError((line[:30],data[-200:]))
+RuntimeError: ('sh dd if=/run/z50-x/root/tmp/f', b'GU0IGQyIsOELh0RttTjtI\r\r\nr1QCRYPRSNRhzNSTmjOa8gyFTPgskofg8fLBmltLi5lcNg4VCo/eBFwNbBytkmmmci4uG5paOkY2\r\r\nHzxxas/pS5fOX7lyWeHRX3r7MhZ/+ik8+o+uXbv2gcqj/wQe/cBMHn1UqN8avyhOLsJJBbjIbqez\r\r\nmNgKmdAOs81i\r\r\n\r\r\n')

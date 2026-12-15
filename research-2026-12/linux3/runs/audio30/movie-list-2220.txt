@@ -1,0 +1,57 @@
+2766.06 3884.46
+bluetooth.py
+bluetoothd
+browser.py
+focus.py
+input
+input.py
+jwmrc
+keys
+launch.sh
+lcd_video.py
+media
+movie
+play.sh
+prewarm.py
+quick
+reader
+retro
+session.sh
+startup-pages.json
+surf
+vlc-lite
+wallpaper.jpg
+wifi_profile.py
+youtube.py
+yt-source.zip
+yt.sha256
+ls: /dev/snd: No such file or directory
+
+[exit status 1]
+bin
+boot
+dev
+etc
+home
+lib
+media
+mnt
+opt
+proc
+root
+run
+sbin
+srv
+sys
+tmp
+usr
+var
+Card
+ls: cannot access '/dev/snd': No such file or directory
+lost+found
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/opt/z50/yt-source.zip exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/DCIM exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/H264TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/RETRO exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/ROMS exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0

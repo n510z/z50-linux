@@ -1,0 +1,9 @@
+user cat /run/user/1000/reconnect.log; stat -c '%a %u' /home/desktop/.config/z50-wifi.json; curl -q -sS -o /dev/null -w '%{http_code} TLS=%{ssl_verify_result} %{time_total}' --max-time 10 https://www.google.com/
+stage=wifi.reconnect connected
+600 1000
+200 TLS=0 4.416305
+sh date -u; ip -4 addr show dev wlan0|grep inet|wc -l; df -h /run/z50-log
+Sun Dec 13 08:58:23 UTC 2026
+1
+Filesystem                Size      Used Available Use% Mounted on
+/dev/mmcblk0p1           59.4G      8.9G     50.6G  15% /run/z50-log

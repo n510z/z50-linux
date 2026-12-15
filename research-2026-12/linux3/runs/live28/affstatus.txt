@@ -1,0 +1,18 @@
+1095.38 438.33
+SNES ms=5002 frames=250 displayed=125 target=50 direct=125 busy=0 late=8
+1085.98 432.79
+stage=retro.lcd elapsed_ms=5017 scans=124 changed=0 direct=124 max_gap_ms=66
+SNES ms=5031 frames=245 displayed=123 target=50 direct=123 busy=0 late=12
+1091.08 436.00
+stage=retro.lcd elapsed_ms=5008 scans=122 changed=0 direct=122 max_gap_ms=127
+SNES ms=5000 frames=251 displayed=124 target=50 direct=124 busy=0 late=12
+pid 587's current affinity mask: 3
+pid 587's new affinity mask: 2
+SNES ms=5008 frames=247 displayed=123 target=50 direct=123 busy=0 late=3
+SNES ms=5002 frames=250 displayed=125 target=50 direct=125 busy=0 late=8
+SNES ms=5031 frames=245 displayed=123 target=50 direct=123 busy=0 late=12
+SNES ms=5000 frames=251 displayed=124 target=50 direct=124 busy=0 late=12
+pid 587's current affinity mask: 2
+lr-x------    1 1000     1000            64 Dec  4 08:19 /proc/578/fd/5 -> /dev/z50pad
+0000000   4  53  52  39  23  36  38  25  36   0
+0000012

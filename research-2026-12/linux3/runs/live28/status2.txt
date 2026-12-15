@@ -1,0 +1,13 @@
+stage=retro.lcd elapsed_ms=5038 scans=114 changed=114 direct=114 max_gap_ms=124
+1557.82 624.77
+SNES ms=5016 frames=236 displayed=112 target=50 direct=112 busy=0 late=61
+SNES ms=5012 frames=235 displayed=113 target=50 direct=113 busy=0 late=75
+SNES ms=5027 frames=245 displayed=123 target=50 direct=123 busy=0 late=49
+SNES ms=5012 frames=232 displayed=108 target=50 direct=108 busy=0 late=105
+0000000   4  53  52  39  23  36  38  25  36   0
+0000012
+lr-x------    1 1000     1000            64 Dec  4 08:19 /proc/578/fd/5 -> /dev/z50pad
+snes25
+cpu  149967 214 76936 62478 304 0 40 0 0 0
+cpu0 77023 167 37891 29937 129 0 15 0 0 0
+cpu1 72944 47 39044 32540 174 0 24 0 0 0

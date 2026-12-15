@@ -1,0 +1,12 @@
+68ce1f3843fffc21fffe10ffff087fff843fffc21fffe10ffffffffffffffff087fffffffffffffffc 640479
+z50play4k: /run/pps-x.264 (640479 bytes) 1920x1088 show=false filt=1 fps=0.0 loops=1
+stream: 12 pictures, 1 copies per decoder session, 1 session(s)
+decode: Z50_H264_IOC_START: connection timed out
+DONE: steps=0 outputs=0 wall=1542.52ms avg_dec=0.00ms (0.00 fps decoded)
+
+[exit status 1]
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4x\pps.py", line 25, in <module>
+    assert 'outputs=12' in t
+           ^^^^^^^^^^^^^^^^^
+AssertionError

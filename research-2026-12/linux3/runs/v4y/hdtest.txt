@@ -1,0 +1,42 @@
+[ 1785.366989] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=65 result=0
+[ 1785.669903] z50-init: stage=movie.stop complete
+[ 1796.851780] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=91 result=0
+[ 2051.577032] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=816 result=0
+[ 2055.958385] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 2059.318465] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+
+[exit status 1]
+/run/proxy-y.mp4 1344000 14019321 483 KiB/s
+/run/proxy-y.mp4 2688000 14019321 475 KiB/s
+/run/proxy-y.mp4 4032000 14019321 469 KiB/s
+/run/proxy-y.mp4 5376000 14019321 465 KiB/s
+/run/proxy-y.mp4 6720000 14019321 467 KiB/s
+/run/proxy-y.mp4 8064000 14019321 469 KiB/s
+/run/proxy-y.mp4 9408000 14019321 470 KiB/s
+/run/proxy-y.mp4 10752000 14019321 471 KiB/s
+/run/proxy-y.mp4 12096000 14019321 472 KiB/s
+/run/proxy-y.mp4 13440000 14019321 469 KiB/s
+saved /run/proxy-y.mp4 14019321 bytes sha256 dd278a0a9ac7e0f764cfe5eb758e719455bf52b9aa8ad85f5bea2be24c7659f2
+AVC 1920x1080 frames=300 period=33.366666ms
+TOTAL 10009 6005
+segment 180:193 bytes=681616
+POS 6005
+  frame 1: bank=0 1920x1088 y=0xb1000000 c=0xb11fe000 dec=6185us
+POS 6206
+POS 6406
+  drain 13: bank=12 1920x1088 y=0xbbf76000 c=0xbc174000 dec=0us
+outputs=13 total=677.568208ms shown=0 playing=0s
+frame-ready
+bank 0 best 180 MAE YUV [0. 0. 0.] err>16 0.0
+bank 1 best 181 MAE YUV [0. 0. 0.] err>16 0.0
+bank 2 best 182 MAE YUV [0. 0. 0.] err>16 0.0
+bank 3 best 183 MAE YUV [0. 0. 0.] err>16 0.0
+bank 4 best 184 MAE YUV [0. 0. 0.] err>16 0.0
+bank 5 best 185 MAE YUV [0. 0. 0.] err>16 0.0
+bank 6 best 186 MAE YUV [0. 0. 0.] err>16 0.0
+bank 7 best 187 MAE YUV [0. 0. 0.] err>16 0.0
+bank 8 best 188 MAE YUV [0. 0. 0.] err>16 0.0
+bank 9 best 189 MAE YUV [0. 0. 0.] err>16 0.0
+bank 10 best 190 MAE YUV [0. 0. 0.] err>16 0.0
+bank 11 best 191 MAE YUV [0. 0. 0.] err>16 0.0
+bank 12 best 192 MAE YUV [0. 0. 0.] err>16 0.0

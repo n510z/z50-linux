@@ -1,0 +1,75 @@
+﻿
+=== EXPOSE /dev/z50-* & /run/z50-log IN CHROOT ===
+-rwxr-xr-x    1 0        0             4116 Jan 12  2019 /run/z50-x/root/run/z50-log/H10TABLE.BIN
+
+z50> z50> 
+
+=== STAGE play4k.py INTO H264TEST ===
+-rwxr-xr-x    1 0        0             2028 Jan  1  1980 /run/z50-log/H264TEST/play4k.py
+
+z50> z50> 
+
+=== CHECK /dev/z50-* IN USER ===
+crw-rw-rw- 1 root root 10, 126 Jan  1 00:00 /dev/z50-gevg
+crw-rw-rw- 1 root root 10, 127 Jan  1 00:00 /dev/z50-h264
+-rwxr-xr-x 1 root root    2028 Jan  1  1980 /media/Card/H264TEST/play4k.py
+
+z50> z50> 
+
+=== 4K STREAM DECODE ONLY (HC06TEST.264, 8 frames) ===
+Traceback (most recent call last):
+  File "/media/Card/H264TEST/play4k.py", line 19, in <module>
+    fcntl.ioctl(fd, IOC_START, start, True)
+TimeoutError: [Errno 110] Connection timed out
+
+[exit status 1]
+z50> z50> 
+
+=== 4K STREAM DECODE + HARDWARE GEVG LCD BLIT (HC06TEST.264, 8 frames) ===
+Traceback (most recent call last):
+  File "/media/Card/H264TEST/play4k.py", line 19, in <module>
+    fcntl.ioctl(fd, IOC_START, start, True)
+TimeoutError: [Errno 110] Connection timed out
+
+[exit status 1]
+z50> z50> 
+
+=== INTERRUPTS AFTER ===
+           CPU0       CPU1       
+ 26:     594287     614170 GIC-0  27 Level     arch_timer
+ 28:         52          0 GIC-0 110 Level     z50-h264
+ 31:       9333          0 GIC-0 230 Level     mmc0
+ 32:      14229          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       6488       6815  Rescheduling interrupts
+IPI3:      77204      79285  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== DMESG TAIL ===
+<5>[  516.630055] z50: usb: t+440s: DSTS 0x83b450 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 11409 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  516.630431] z50: alive 500s
+<12>[  518.016168] z50-init: stage=mem MemAvailable=1508416 Committed_AS=485336
+<5>[  526.869997] z50: usb: t+450s: DSTS 0x83b428 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 11409 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  526.870283] z50: alive 510s
+<12>[  528.026437] z50-init: stage=mem MemAvailable=1508416 Committed_AS=485336
+<5>[  531.993883] z50: usb: t+455s: DSTS 0x82b510 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 12013 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  537.110038] z50: usb: t+460s: DSTS 0x83b410 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 12871 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  537.110300] z50: alive 520s
+<12>[  538.044583] z50-init: stage=mem MemAvailable=1508668 Committed_AS=485336
+<5>[  542.229964] z50: usb: t+465s: DSTS 0x82b3f8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 12873 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  547.350056] z50: usb: t+470s: DSTS 0x83b3f0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 12873 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  547.350279] z50: alive 530s
+<12>[  548.055497] z50-init: stage=mem MemAvailable=1508668 Committed_AS=485336
+<5>[  557.590004] z50: usb: t+480s: DSTS 0x83b3c8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 12873 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  557.590227] z50: alive 540s
+<12>[  558.070774] z50-init: stage=mem MemAvailable=1508668 Committed_AS=485336
+<5>[  567.834009] z50: usb: t+490s: DSTS 0x83b4a8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 13696 kicks 9 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  567.834269] z50: alive 550s
+<12>[  568.087051] z50-init: stage=mem MemAvailable=1507800 Committed_AS=487532
+z50> z50> 

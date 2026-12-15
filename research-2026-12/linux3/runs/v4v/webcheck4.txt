@@ -1,0 +1,19 @@
+sh tail -18 /run/webcheck.log; date -u; cat /proc/831/status|grep -E 'State|VmRSS'
+6.68s GTK
+9.56s window
+
+** (WebKitWebProcess:2): WARNING **: 08:35:54.178: Can't connect to a11y bus: Could not connect: No such file or directory
+Sun Dec 13 08:36:27 UTC 2026
+State:	S (sleeping)
+VmRSS:	  124892 kB
+user ps -eo pid,stat,etime,pcpu,comm|grep -E 'WebKit|bwrap|python'; xwininfo -root -tree|grep -E 'Z50 Keys|Browser'; curl -sS --max-time 8 --compressed https://www.google.com/ |wc -c
+495 Sl         06:50  4.9 python3
+  831 S<sl       01:24 39.9 python3
+  856 S<Ll       01:00 41.4 WebKitNetworkPr
+  858 S<         00:59  0.1 bwrap
+  859 S<         00:59  0.4 bwrap
+  860 R<Ll       00:58 64.2 WebKitWebProces
+     0xc00191 "browser.py": ("browser.py" "Browser.py")  574x356+52+70  +52+70
+        0xe00002 "Browser": ("check_web.py" "Check_web.py")  716x384+2+40  +2+40
+        0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+90449

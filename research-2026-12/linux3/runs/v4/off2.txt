@@ -1,0 +1,20 @@
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+2906.95 3913.37
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+    4587        0   334469    14294      854      556   137876    11858        0     6356    26341        0        0        0        0      165      188
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+BusyBox v1.35.0 (Debian 1:1.35.0-4+deb12u1+b1) multi-call binary.
+
+Usage: fsfreeze --[un]freeze MOUNTPOINT
+
+Flush and halt writes to MOUNTPOINT

@@ -1,0 +1,13 @@
+634752
+saved /run/movie.xz 634752 bytes sha256 152ddedd3babbc95d4c7aefeb3a0ebd28b8250f7a5b87e4b5f58517bfa1ff21e
+OK
+0001 AVC 1920x1080 frames=600 period=16.683333ms
+segment 0:4 bytes=326699
+0002 AVC 3840x2160 frames=501 period=33.366666ms
+segment 0:4 bytes=4089535
+0003 AVC 3840x2160 frames=2298 period=33.366666ms
+segment 0:4 bytes=5047026
+0006 AVC 3216x2160 frames=102 period=40ms
+segment 0:4 bytes=5011492
+0011 AVC 3216x2160 frames=1500 period=40ms
+segment 0:4 bytes=4941044

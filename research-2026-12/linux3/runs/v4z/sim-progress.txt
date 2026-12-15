@@ -1,0 +1,17 @@
+CODEC retired=8 frame=1051 consumed=536878245 uploaded=537919488
+CODEC retired=9 frame=1186 consumed=604659621 uploaded=606076928
+CODEC retired=10 frame=1320 consumed=671609672 uploaded=673185792
+CODEC retired=11 frame=1453 consumed=738327703 uploaded=739246080
+CODEC retired=12 frame=1587 consumed=805576899 uploaded=806354944
+CODEC retired=13 frame=1720 consumed=872465995 uploaded=873463808
+CODEC retired=14 frame=1854 consumed=939720258 uploaded=940572672
+CODEC retired=15 frame=1988 consumed=1007105796 uploaded=1007681536
+CODEC retired=16 frame=2118 consumed=1073919273 uploaded=1074790400
+CODEC retired=17 frame=2251 consumed=1141314913 uploaded=1141899264
+SIM 0..2298 bytes=1164658969 samples=18 preload=1.678356061s total=13.241795571s
+--- PASS: TestCameraFeed (13.29s)
+PASS
+DONE
+ 28:       1309          0 GIC-0 110 Level     z50-h264
+Filesystem                Size      Used Available Use% Mounted on
+overlay                  32.0M     18.0M     14.0M  56% /run/z50-x/root

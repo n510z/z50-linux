@@ -1,0 +1,8 @@
+S141 playback samples 43 input route 5 gains [21, 21]
+Z50 selection (0, 0) offset 0xc S141 inferred 0xc994f04c
+Z50 selection (8, 3) offset 0x32a6 S141 inferred 0xc99522e6
+Z50 selection (7, 3) offset 0x31de S141 inferred 0xc995221e
+control 4 -> [(8, 4)]
+synthetic stream0 8 x 2048 byte descriptors, two wraps + stop OK
+synthetic stream0 4 x 96096 byte descriptors, two wraps + stop OK
+PASS offline control flow only. No codec scripts, hardware or OS executed.

@@ -1,0 +1,10 @@
+Fri Dec  4 08:11:50 UTC 2026
+Traceback (most recent call last):
+  File "/opt/z50/yt-live-test.py", line 9, in <module>
+    window = Browser()
+             ^^^^^^^^^
+  File "/opt/z50/browser.py", line 35, in __init__
+    self.container = container
+    ^^^^^^^^^^^^^^
+RuntimeError: field is not writable
+TEST-FINISHED

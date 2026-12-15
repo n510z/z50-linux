@@ -1,0 +1,65 @@
+205+1 records in
+205+1 records out
+79+1 records in
+79+1 records out
+1970/01/01 00:00:18 stage=init.enter
+1970/01/01 00:00:18 stage=filesystems.ready
+1970/01/01 00:00:18 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:18 stage=modules.begin
+1970/01/01 00:00:18 stage=desktop.base-open elapsed=15.2464ms assembled=false
+1970/01/01 00:00:18 open /modules/order: no such file or directory
+1970/01/01 00:00:18 stage=mem MemAvailable=1077820 Committed_AS=353796
+1970/01/01 00:00:19 stage=modules.done
+1970/01/01 00:00:19 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:19 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 375 / 1428 MiB used
+1970/01/01 00:00:19 open /dev/fb0: no such file or directory
+1970/01/01 00:00:21 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:21 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:21 stage=selftest.pass cpus=2 high_pages=0
+1970/01/01 00:00:24 stage=desktop.mount-ready elapsed=5.3571896s
+panic: runtime error: invalid memory address or nil pointer dereference
+[signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0x17c544]
+
+goroutine 25 [running]:
+main.xControl()
+	z50gui/xdesktop_linux.go:764 +0x30
+main.startXDesktop.func1()
+	z50gui/xdesktop_linux.go:651 +0x14
+created by main.startXDesktop in goroutine 21
+	z50gui/xdesktop_linux.go:650 +0xfb0
+[   25.662966] Kernel panic - not syncing: Attempted to kill init! exitcode=0x00000200
+[   25.966133] CPU: 0 PID: 78 Comm: init Not tainted 6.1.176 #1
+[   26.153485] Hardware name: Generic DT based system
+[   26.218000]  unwind_backtrace from show_stack+0x10/0x14
+[   26.357621]  show_stack from dump_stack_lvl+0x40/0x4c
+[   26.514576]  dump_stack_lvl from panic+0x100/0x2fc
+[   26.720149]  panic from make_task_dead+0x0/0x16c
+[   26.878008] CPU1: stopping
+[   26.878083] CPU: 1 PID: 27 Comm: kworker/1:1 Not tainted 6.1.176 #1
+[   26.878122] Hardware name: Generic DT based system
+[   26.878234] Workqueue: events_power_efficient neigh_managed_work
+[   26.878333]  unwind_backtrace from show_stack+0x10/0x14
+[   26.878361]  show_stack from dump_stack_lvl+0x40/0x4c
+[   26.878378]  dump_stack_lvl from do_handle_IPI+0xf4/0x124
+[   26.878399]  do_handle_IPI from ipi_handler+0x18/0x20
+[   26.878414]  ipi_handler from handle_percpu_devid_irq+0xc4/0x198
+[   26.878429]  handle_percpu_devid_irq from handle_irq_desc+0x50/0x80
+[   26.878460]  handle_irq_desc from gic_handle_irq+0x70/0x84
+[   26.878480]  gic_handle_irq from generic_handle_arch_irq+0x38/0x4c
+[   26.878505]  generic_handle_arch_irq from call_with_stack+0x18/0x20
+[   26.878532]  call_with_stack from __irq_svc+0x6c/0x94
+[   26.878911] Exception stack(0xc0da1ed0 to 0xc0da1f18)
+[   26.879179] 1ec0:                                     c0034f40 00000001 2ed12000 00000082
+[   26.879232] 1ee0: c0cbd800 00000201 ef493ac0 ef495000 00000040 c0cbd800 ef495005 00000000
+[   26.879246] 1f00: 2a680001 c0da1f20 c0022be4 c0022ac4 20000113 ffffffff
+[   26.879301]  __irq_svc from do_softirq+0x0/0x68
+[   26.879362]  do_softirq from __local_bh_enable_ip+0xb8/0xbc
+[   26.879389]  __local_bh_enable_ip from process_one_work+0x1d0/0x3dc
+[   26.879418]  process_one_work from worker_thread+0x4c/0x510
+[   26.879438]  worker_thread from kthread+0xd8/0x108
+[   26.879460]  kthread from ret_from_fork+0x14/0x38
+[   26.879475] Exception stack(0xc0da1fb0 to 0xc0da1ff8)
+[   26.879488] 1fa0:                                     00000000 00000000 00000000 00000000
+[   26.879526] 1fc0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   26.879539] 1fe0: 00000000 00000000 00000000 00000000 00000013 00000000
+[   32.232867] Rebooting in 1 seconds..

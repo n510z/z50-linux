@@ -1,0 +1,11 @@
+sh sync; grep -E "Dirty|Writeback" /proc/meminfo; cat /sys/block/mmcblk0/stat; sleep 2; cat /sys/block/mmcblk0/stat; grep -E "Dirty|Writeback" /proc/meminfo; dmesg | grep -Ei "I/O error|exfat" |tail -3; uptime
+Dirty:                 0 kB
+Writeback:             4 kB
+WritebackTmp:          0 kB
+    4330      191   826695    29611      420      295    63972     6044        0    12408    35796        0        0        0        0       98      141
+    4330      191   826695    29611      420      295    63972     6044        0    12408    35796        0        0        0        0       98      141
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+[    3.507717] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+ 08:38:13 up 31 min,  0 users,  load average: 3.65, 3.69, 3.37

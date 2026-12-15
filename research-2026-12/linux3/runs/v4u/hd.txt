@@ -1,0 +1,17 @@
+sh if ! pidof movie >/dev/null; then /etc/z50-desktop/movie -movie -show -frames 36 -file /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV 2>&1; fi; cat /proc/interrupts | grep h264
+AVC 1920x1080 frames=600 period=16.683333ms
+TOTAL 10009 0
+segment 0:36 bytes=1877544
+POS 0
+  frame 1: bank=1 1920x1088 y=0xb1bdd800 c=0xb1ddb800 dec=6186us
+POS 100
+POS 200
+POS 300
+POS 400
+POS 500
+  frame 31: bank=5 1920x1088 y=0xb4b53800 c=0xb4d51800 dec=6752us
+POS 583
+  drain 36: bank=7 1920x1088 y=0xb630e800 c=0xb650c800 dec=0us
+shown=20 dropped=16
+outputs=36 total=1.25097779s shown=20 playing=1.171640082s
+ 28:       3736          0 GIC-0 110 Level     z50-h264

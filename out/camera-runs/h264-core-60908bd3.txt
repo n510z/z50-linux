@@ -1,0 +1,56 @@
+z50> cat /proc/sys/kernel/random/boot_id
+60908bd3-c9b6-41e6-975b-e2a9314e4c98
+z50> ls /sys/bus/platform/devices/24070000.video-codec
+dma_probe
+driver
+driver_override
+modalias
+of_node
+subsystem
+test_4k
+test_core
+test_pd1
+uevent
+z50> cat /run/lcd.log
+lcd-init attempt 1
+# r49: camera-proven r48b sequence, reserved framebuffer addresses.
+# replay-10-noise-start.txt
+# tg-a-island3.txt
+# tg-b-write.txt
+20145214: 00010000
+20146200: 00030001
+20146210: 02000301
+20146440: dfc00000
+201464c0: dfd80000
+20144210: dfe00000
+20144220: dfe80000
+lcd-init PASS: repeating frame flag, YYUV scanout in reserved DDR
+z50> cat /sys/module/z50_stages/parameters/ramfix
+0
+z50> write /sys/bus/platform/devices/24070000.video-codec/test_4k 1
+ok
+z50> cat /sys/bus/platform/devices/24070000.video-codec/dma_probe
+pool=0xa9000000 size=0x14000000 tested_page=0xa9000000 irq=28 cpu_readback=ok work_banks=2x12MiB layout_4k=verified
+z50> peek 0x04287000 7
+04287000: 00003110 00000000 00000001 0000003c
+04287010: 00000000 0000003c 0000003c
+z50> peek 0x04281040 1
+04281040: dd900900
+z50> peek 0x04280080 1
+04280080: 01ffc1ff
+z50> cat /proc/sys/kernel/random/boot_id
+60908bd3-c9b6-41e6-975b-e2a9314e4c98
+z50> write /sys/bus/platform/devices/24070000.video-codec/test_core reset-after-lcd
+ok
+z50> dmesg 256 (decoder messages)
+<6>[  197.172350] z50-h264 24070000.video-codec: codec local flags: 0x0 -> 0xf -> 0x0
+<6>[  197.172616] z50-h264 24070000.video-codec: codec core verified: PD1, clocks, reset, flags, power-off
+z50> peek 0x04287000 7
+04287000: 00003110 00000000 00000001 0000003c
+04287010: 00000000 0000003c 0000003c
+z50> peek 0x04281040 1
+04281040: dd900900
+z50> peek 0x04280080 1
+04280080: 01ffc1ff
+z50> cat /proc/sys/kernel/random/boot_id
+60908bd3-c9b6-41e6-975b-e2a9314e4c98

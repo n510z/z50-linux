@@ -1,0 +1,81 @@
+Linux (none) 6.1.176 #1 SMP PREEMPT 2026-12-10T00:00:00Z armv7l GNU/Linux
+configured
+137.44 119.98
+ls: /dev/snd: No such file or directory
+loops=11482 rx=744 invalid=40 timeouts=0 reprobes=29 slow2ms=4
+z50: power trace boot e51a8bd5-c249-42b8-9821-b2bc2dc54db2
+z50: power trace boot 5ea12d90-fca2-4ba0-969f-5e2bbf53380b
+z50: power trace boot b8f681fe-d339-41cd-8870-eb6b9bd61755
+z50: power trace boot a38068a7-09fa-4e11-8654-a2855b206ff5
+z50: power trace boot ed3d5a5a-c669-4b19-891a-ac266e1d51f9
+z50: power trace boot cce68867-cb01-4acf-a4db-3f4cce83471e
+z50: power trace boot 58530fea-3e0d-4471-94a5-54638a06bdbd
+z50: power trace boot 5cc7668d-2063-49e7-938d-b2de463fc6a2
+z50: power trace boot 8b280b9a-1de5-42b7-9065-355bc872c947
+z50: power trace boot a922c6ce-16ae-4c0a-844c-0bcbefeb9380
+z50: power trace boot 1d6e5241-a8fc-4147-ae5a-3a82110ca580
+z50: off26 ON -> OFF, MCU=02.10.00
+z50: off26 shifted cmd=08 arg=3 step=4
+z50: off26 shifted cmd=08 arg=4 step=6
+z50: off26 mode acknowledged, closing stores
+z50: stores closed, remounting SD read-only before rail-off
+z50: power trace boot e00f035c-0d4f-473e-b298-e4d3f5b58601
+z50: off26 ON -> OFF, MCU=02.10.00
+z50: off26 shifted cmd=08 arg=3 step=4
+z50: off26 shifted cmd=08 arg=2 step=6
+z50: off26 mode acknowledged, closing stores
+z50: stores closed, remounting SD read-only before rail-off
+z50: power trace boot d781527f-86bb-45ea-a7ca-07ab5be2d65f
+boot-e51a8bd5-c249-42b8-9821-b2bc2dc54db2.log
+boot-b265185f-6973-4d90-ac59-7c6f99f08407.log
+boot-ede0ca49-d553-482f-bf6e-aa74dfa8d451.log
+boot-ed3d5a5a-c669-4b19-891a-ac266e1d51f9.log
+boot-58530fea-3e0d-4471-94a5-54638a06bdbd.log
+boot-e51a8bd5-c249-42b8-9821-b2bc2dc54db2.log
+z50-init: stage=desktop.x11-ready elapsed=35.544653278s
+stage=usb.state state="not attached"
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+boot-b265185f-6973-4d90-ac59-7c6f99f08407.log
+stage=usb.state state="not attached"
+z50-init: stage=desktop.x11-ready elapsed=1m2.462012669s
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+stage=usb.state state="not attached"
+stage=usb.state state="configured"
+stage=usb.state state="not attached"
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+stage=usb.state state="not attached"
+boot-ede0ca49-d553-482f-bf6e-aa74dfa8d451.log
+stage=usb.state state="not attached"
+z50-init: stage=desktop.x11-ready elapsed=1m56.079387035s
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+stage=usb.state state="not attached"
+boot-ed3d5a5a-c669-4b19-891a-ac266e1d51f9.log
+z50-init: stage=desktop.x11-ready elapsed=38.652821545s
+stage=usb.state state="not attached"
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+stage=usb.state state="not attached"
+boot-58530fea-3e0d-4471-94a5-54638a06bdbd.log
+z50-init: stage=desktop.x11-ready elapsed=39.218773941s
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+tail: can't open '/run/z50-x/root/run/user/1000/retro.log': No such file or directory
+tail: no files
+5.38 2.49 0.95 2/99 465
+libasound.so.2
+libasound.so.2.0.0
+libavcodec.so.59
+libavcodec.so.59.37.100
+libavformat.so.59
+libavformat.so.59.27.100
+libpulse-simple.so.0
+libpulse-simple.so.0.1.1
+libpulse.so.0
+libpulse.so.0.24.2
+libsbc.so.1
+libsbc.so.1.3.1
+pulseaudio

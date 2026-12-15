@@ -1,0 +1,86 @@
+#!/bin/sh
+set -eu
+export HOME=/home/desktop USER=desktop LOGNAME=desktop DISPLAY=:0 XDG_RUNTIME_DIR=/run/user/1000
+# GTK client-side decorations hide the JWM frame: with a headerbar there is
+# nothing for the WM to grab, so windows cannot be dragged or tiled. SSD
+# keeps one titlebar style for every app.
+export GDK_BACKEND=x11 NO_AT_BRIDGE=1 JSC_useJIT=false LIBGL_ALWAYS_SOFTWARE=1 GTK_CSD=0
+# Off switches for A/B timing runs: 0 skips the hot-set prewarm and the
+# pre-launched Settings window.
+prewarm=1
+resident_settings=1
+cd "$HOME"
+ready="$XDG_RUNTIME_DIR/x-display"
+Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir "$XDG_RUNTIME_DIR" -nocursor -nolisten tcp -s 0 -noreset 3>"$ready" &
+xpid=$!
+trap 'kill "$xpid" 2>/dev/null || true' EXIT
+i=0
+until [ -s "$ready" ]; do
+    kill -0 "$xpid"
+    i=$((i+1))
+    [ "$i" -lt 160 ] || exit 1
+    sleep .25
+done
+if [ -x /usr/bin/xfsettingsd ]; then export XDG_CURRENT_DESKTOP=XFCE; fi
+jwm -f /opt/z50/jwmrc &
+wm=$!
+# One python process: pointer injection on stdin plus the damage ring.
+python3 /opt/z50/input.py < "$XDG_RUNTIME_DIR/pointer" &
+if [ -x /usr/bin/xfsettingsd ]; then
+    xfsettingsd --disable-wm-check &
+fi
+# The evdev setxkbmap call went away with xfconf; us is the X default.
+printf 'ready 0 0\n' > "$XDG_RUNTIME_DIR/pointer"
+if [ "$prewarm" = 1 ]; then
+    # Fill the page cache in idle gaps once taps are accepted: the helper
+    # reads in small pieces and waits while the pointer or the screen is
+    # busy. Missing files are skipped inside the helper.
+    nice -n 19 python3 -I /opt/z50/prewarm.py &
+fi
+if [ "$resident_settings" = 1 ]; then
+    # Pre-launch Settings once taps are accepted so a tray tap only raises
+    # the window (~0.6 s instead of a ~18 s cold start). Minimize it so it
+    # never covers the desktop before the user needs it. The old 1 s poll
+    # left a tap that raised the window in the same second to be swallowed
+    # by the minimize: poll at 0.25 s and run the whole helper at nice 19
+    # so a busy cold start cannot stretch the race. Minimize as soon as the
+    # window is on screen and never again after the half-second check, so
+    # any later tap that re-raises the window wins.
+    nice -n 19 sh -c '
+        i=0
+        while [ ! -f "$XDG_RUNTIME_DIR/input-ready" ]; do
+            i=$((i+1))
+            [ "$i" -lt 4800 ] || exit 0
+            sleep .25
+        done
+        sh /opt/z50/launch.sh --cold settings &
+        # --onlyvisible: the plain search also lists the window before its
+        # first map, and a minimize sent before the manager has it is
+        # dropped (seen in QEMU: Settings stayed on screen).
+        w=
+        i=0
+        while [ -z "$w" ]; do
+            i=$((i+1))
+            [ "$i" -lt 960 ] || break
+            w=$(xdotool search --onlyvisible --name "^Settings$" | tail -n 1)
+            [ -n "$w" ] || sleep .25
+        done
+        if [ -n "$w" ]; then
+            # A minimize sent before the manager has the window is dropped
+            # (seen in QEMU: Settings stayed on screen), so check once more
+            # half a second later. The second minimize only when no pointer
+            # command arrived in between: a tap that re-raised the window
+            # wins (input.py touches last-input on every command). On a busy
+            # machine this helper runs seconds late, and a blind second
+            # minimize swallowed a tap that came right after the first one.
+            seen=$(stat -c %.9Y "$XDG_RUNTIME_DIR/last-input" 2>/dev/null || echo)
+            xdotool windowminimize "$w"
+            sleep .5
+            if [ "$(stat -c %.9Y "$XDG_RUNTIME_DIR/last-input" 2>/dev/null || echo)" = "$seen" ] &&
+                [ -n "$(xdotool search --onlyvisible --name "^Settings$" | tail -n 1)" ]; then
+                xdotool windowminimize "$w"
+            fi
+        fi
+    ' &
+fi
+wait "$wm"

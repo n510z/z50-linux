@@ -1,0 +1,21 @@
+sh for p in 1 196 298 212 295; do n=$(cat /proc/$p/comm); case "$p:$n" in 1:init|196:exe|298:input) v=-5;; 212:Xvfb|295:jwm) v=-2;; *) continue;; esac; for f in /proc/$p/task/*; do busybox renice $v -p ${f##*/}; done; awk '{print $1,$2,$19}' /proc/$p/stat; done; cat /proc/loadavg
+1 (init) -5
+196 (exe) -5
+298 (input) -5
+212 (Xvfb) -2
+295 (jwm) -2
+9.80 5.92 3.11 5/122 833
+sh dmesg | grep -Ei "mmc0|exfat|I/O error|hung task|blocked for" | tail -16; ps | grep -E "vlc|WebKit" | cut -c1-90; cat /proc/pressure/io; cat /proc/pressure/cpu
+[    2.068116] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.107371] mmc0: new high speed SDXC card at address aaaa
+[    2.110164] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    3.370615] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+  454 1000     /usr/lib/arm-linux-gnueabi/webkit2gtk-4.1/WebKitNetworkProcess 2 15 17
+  834 0        /bin/busybox sh -c dmesg | grep -Ei "mmc0|exfat|I/O error|hung task|blocked
+  838 0        {ps} /bin/busybox sh -c dmesg | grep -Ei "mmc0|exfat|I/O error|hung task|bl
+  839 0        grep -E vlc|WebKit
+  840 0        {cut} /bin/busybox sh -c dmesg | grep -Ei "mmc0|exfat|I/O error|hung task|b
+cat: can't open '/proc/pressure/io': No such file or directory
+cat: can't open '/proc/pressure/cpu': No such file or directory
+
+[exit status 1]

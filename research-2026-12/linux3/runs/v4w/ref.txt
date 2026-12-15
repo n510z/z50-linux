@@ -1,0 +1,32 @@
+0
+1104000
+2208000
+3312000
+4416000
+<av.VideoStream #0 h264, yuvj420p 1920x1080 at 0x204176ce1f0> 0164002affe100196764002aac56c0780227e59b808080a000007d20003a98108001000468ce1f2c
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4w\movref.py", line 24, in <module>
+    for i,frame in enumerate(c.decode(video=0)):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/input.py", line 260, in decode
+    yield from packet.decode()
+^^^
+  File "av/packet.py", line 320, in av.packet.Packet.decode
+    return self._stream.decode(self)
+^^^^^^^
+  File "av/video/stream.py", line 56, in av.video.stream.VideoStream.decode
+    @cython.ccall
+^^^^^^^^^^^
+  File "av/video/stream.py", line 66, in av.video.stream.VideoStream.decode
+    return self.codec_context.decode(packet)
+^^^^^^^
+  File "av/codec/context.py", line 742, in av.codec.context.CodecContext.decode
+    return self._decode(packet)
+^^^^^^^
+  File "av/codec/context.py", line 756, in av.codec.context.CodecContext._decode
+    err_check(res, "avcodec_send_packet()")
+^^^^^^^
+  File "av/error.py", line 354, in av.error.err_check
+    raise cls(code, message, filename, log)
+^^^^^^^
+av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'

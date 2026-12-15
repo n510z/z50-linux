@@ -1,0 +1,186 @@
+=== RUN   TestHciPacketsSplitsAndResynchronises
+--- PASS: TestHciPacketsSplitsAndResynchronises (0.00s)
+=== RUN   TestHciReplyMatchesTheCommandCompletion
+--- PASS: TestHciReplyMatchesTheCommandCompletion (0.00s)
+=== RUN   TestStockPatchParses
+--- PASS: TestStockPatchParses (0.02s)
+=== RUN   TestHexCodec
+--- PASS: TestHexCodec (0.00s)
+=== RUN   TestCameraDirectionSmoothHoldAndRelease
+--- PASS: TestCameraDirectionSmoothHoldAndRelease (0.00s)
+=== RUN   TestLateMovieReply
+--- PASS: TestLateMovieReply (0.01s)
+=== RUN   TestClassicEventRouting
+--- PASS: TestClassicEventRouting (0.00s)
+=== RUN   TestController28Pro2
+--- PASS: TestController28Pro2 (0.00s)
+=== RUN   TestController28Generic
+--- PASS: TestController28Generic (0.00s)
+=== RUN   TestController28Route
+--- PASS: TestController28Route (0.02s)
+=== RUN   TestRetro28Span
+--- PASS: TestRetro28Span (0.00s)
+=== RUN   TestLegacyDamageFile
+--- PASS: TestLegacyDamageFile (0.00s)
+=== RUN   TestDamageRingEmpty
+--- PASS: TestDamageRingEmpty (0.00s)
+=== RUN   TestDamageRingOneRecord
+--- PASS: TestDamageRingOneRecord (0.00s)
+=== RUN   TestDamageRingWrapAround
+--- PASS: TestDamageRingWrapAround (0.00s)
+=== RUN   TestDamageRingRestartAndCorruption
+--- PASS: TestDamageRingRestartAndCorruption (0.00s)
+=== RUN   TestDamageRingClipAndEmpty
+--- PASS: TestDamageRingClipAndEmpty (0.00s)
+=== RUN   TestDamageBands
+--- PASS: TestDamageBands (0.00s)
+=== RUN   TestSnapshotBands
+--- PASS: TestSnapshotBands (0.43s)
+=== RUN   TestTouchSequence
+--- PASS: TestTouchSequence (0.01s)
+=== RUN   TestShield
+--- PASS: TestShield (0.18s)
+=== RUN   TestDragSnapshot
+--- PASS: TestDragSnapshot (0.11s)
+=== RUN   TestCameraButtonReports
+--- PASS: TestCameraButtonReports (0.00s)
+=== RUN   TestCameraVersionExchange
+--- PASS: TestCameraVersionExchange (0.00s)
+=== RUN   TestCameraReceiveAck
+--- PASS: TestCameraReceiveAck (0.00s)
+=== RUN   TestPowerLeverTransitions
+--- PASS: TestPowerLeverTransitions (0.00s)
+=== RUN   TestHealthRequest
+--- PASS: TestHealthRequest (0.00s)
+=== RUN   TestHealthNotice
+--- PASS: TestHealthNotice (0.00s)
+=== RUN   TestRadioPrepareStockPacket
+--- PASS: TestRadioPrepareStockPacket (0.00s)
+=== RUN   TestRadioRequests
+--- PASS: TestRadioRequests (0.00s)
+=== RUN   TestGameChord
+--- PASS: TestGameChord (0.00s)
+=== RUN   TestRearDialVolume33
+--- PASS: TestRearDialVolume33 (0.00s)
+=== RUN   TestPro2Input
+--- PASS: TestPro2Input (0.00s)
+=== RUN   TestClassicPairTransaction
+--- PASS: TestClassicPairTransaction (0.02s)
+=== RUN   TestMgmtControlVersion
+--- PASS: TestMgmtControlVersion (0.00s)
+=== RUN   TestLCDYCbCrPairMatchesStdlib
+--- PASS: TestLCDYCbCrPairMatchesStdlib (0.69s)
+=== RUN   TestEncodeXRowsMatchesMenuEncoder
+--- PASS: TestEncodeXRowsMatchesMenuEncoder (0.04s)
+=== RUN   TestEncodeXRowsWordLayout
+--- PASS: TestEncodeXRowsWordLayout (0.00s)
+=== RUN   TestLCDColors
+--- PASS: TestLCDColors (0.00s)
+=== RUN   TestLCDPackingAndStride
+--- PASS: TestLCDPackingAndStride (0.06s)
+=== RUN   TestNativeCursorMatchesFullFrame
+--- PASS: TestNativeCursorMatchesFullFrame (0.56s)
+=== RUN   TestPointerSpeedAcrossIntervals
+--- PASS: TestPointerSpeedAcrossIntervals (0.00s)
+=== RUN   TestCursorRenderCost
+    menu_render_linux_test.go:90: ARM QEMU, RAM surface: cursor region 39.567µs/move, full redraw 49.11205ms/move
+--- PASS: TestCursorRenderCost (0.34s)
+=== RUN   TestPanelLateCompletion
+--- PASS: TestPanelLateCompletion (0.00s)
+=== RUN   TestPanelRestartHeld
+--- PASS: TestPanelRestartHeld (0.00s)
+=== RUN   TestPollPauseActiveExchangeKeepsFastRate
+--- PASS: TestPollPauseActiveExchangeKeepsFastRate (0.00s)
+=== RUN   TestPollPauseSilenceUsesIdleRate
+--- PASS: TestPollPauseSilenceUsesIdleRate (0.00s)
+=== RUN   TestPollPauseDistantTimerStillIdles
+--- PASS: TestPollPauseDistantTimerStillIdles (0.00s)
+=== RUN   TestPollPauseNearTimerNotOverslept
+--- PASS: TestPollPauseNearTimerNotOverslept (0.00s)
+=== RUN   TestPollPauseDueTimerPollsFast
+--- PASS: TestPollPauseDueTimerPollsFast (0.00s)
+=== RUN   TestPollPauseBoundaryAtIdleDelay
+--- PASS: TestPollPauseBoundaryAtIdleDelay (0.00s)
+=== RUN   TestEarliestTimeIgnoresZeroAndPicksMinimum
+--- PASS: TestEarliestTimeIgnoresZeroAndPicksMinimum (0.00s)
+=== RUN   TestFrameWaitEndsOneIntervalAfterRead
+--- PASS: TestFrameWaitEndsOneIntervalAfterRead (0.00s)
+=== RUN   TestTouchPauseAdaptsAfterContactChange
+--- PASS: TestTouchPauseAdaptsAfterContactChange (0.00s)
+=== RUN   TestPower26Card
+--- PASS: TestPower26Card (0.00s)
+=== RUN   TestPower26Stages
+--- PASS: TestPower26Stages (0.01s)
+=== RUN   TestPower26FailClosed
+--- PASS: TestPower26FailClosed (0.00s)
+=== RUN   TestPower27NoChargeMode
+--- PASS: TestPower27NoChargeMode (0.00s)
+=== RUN   TestPower26IPC
+1970/01/01 00:00:04 stage=off.storage-error err=wrong board or supervisor
+--- PASS: TestPower26IPC (0.02s)
+=== RUN   TestV4TimingAndSpeed
+--- PASS: TestV4TimingAndSpeed (0.01s)
+=== RUN   TestHomeErrorFlag
+--- PASS: TestHomeErrorFlag (0.00s)
+=== RUN   TestCameraDragFlushAndDisconnect
+--- PASS: TestCameraDragFlushAndDisconnect (0.00s)
+=== RUN   TestSplashOnCameraBuffer
+1970/01/01 00:00:04 stage=display.shield initial=true
+1970/01/01 00:00:04 stage=display.splash-present
+--- PASS: TestSplashOnCameraBuffer (0.19s)
+=== RUN   TestHoldAt60Hz
+    recovery_linux_test.go:130: hold: 60 ticks, 54 continuous steps, 479 px + initial 6
+--- PASS: TestHoldAt60Hz (0.00s)
+=== RUN   TestPBKDF2KnownAnswer
+--- PASS: TestPBKDF2KnownAnswer (0.00s)
+=== RUN   TestRetroCameraKeys
+--- PASS: TestRetroCameraKeys (0.01s)
+=== RUN   TestTrashIsClose
+--- PASS: TestTrashIsClose (0.00s)
+=== RUN   TestRetro29Diff
+--- PASS: TestRetro29Diff (0.05s)
+=== RUN   TestRetro29LCH
+--- PASS: TestRetro29LCH (0.20s)
+=== RUN   TestRetro29Input
+--- PASS: TestRetro29Input (0.00s)
+=== RUN   TestRetro29Registers
+--- PASS: TestRetro29Registers (0.00s)
+=== RUN   TestRetro29Panel
+--- PASS: TestRetro29Panel (0.05s)
+=== RUN   TestRetroPadOK
+--- PASS: TestRetroPadOK (0.01s)
+=== RUN   TestRetro25LCD
+--- PASS: TestRetro25LCD (0.07s)
+=== RUN   TestBootTile25
+--- PASS: TestBootTile25 (0.01s)
+=== RUN   TestRetro27Pixels
+--- PASS: TestRetro27Pixels (0.01s)
+=== RUN   TestRetro27Queue
+--- PASS: TestRetro27Queue (0.00s)
+=== RUN   TestUHSSamples
+--- PASS: TestUHSSamples (0.11s)
+=== RUN   TestVideoPlaneAperture
+--- PASS: TestVideoPlaneAperture (0.07s)
+=== RUN   TestWiFiHTTPCheck
+--- PASS: TestWiFiHTTPCheck (0.13s)
+=== RUN   TestWiFiPackage
+1970/01/01 00:00:06 stage=wifi.tools elapsed=798.919008ms
+    wifi_tools_linux_test.go:49: iw version 5.19
+        
+    wifi_tools_linux_test.go:49: wpa_cli v2.10
+        Copyright (c) 2004-2022, Jouni Malinen <j@w1.fi> and contributors
+        
+    wifi_tools_linux_test.go:49: wpa_supplicant v2.10
+        Copyright (c) 2003-2022, Jouni Malinen <j@w1.fi> and contributors
+        
+    wifi_tools_linux_test.go:51: WIFI-PACKAGE-PASS
+--- PASS: TestWiFiPackage (5.72s)
+=== RUN   TestDesktopBlockVerification
+--- PASS: TestDesktopBlockVerification (0.69s)
+=== RUN   TestIWSSIDRoundTrip
+--- PASS: TestIWSSIDRoundTrip (0.00s)
+=== RUN   TestXDesktopNativeRowsAndPointer
+--- PASS: TestXDesktopNativeRowsAndPointer (0.58s)
+PASS
+ARM-PASS
+[   12.269512] reboot: Power down

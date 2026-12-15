@@ -1,0 +1,18 @@
+sh cat /run/filmrelay2.log; cat /run/z50-x/root/run/user/1000/filmtest2.txt; cat /proc/interrupts | grep h264; ps | grep -E "movie|z50/media|filmrelay" | cut -c1-84; dmesg | grep "codec close" | tail -6; cat /proc/loadavg; cat /run/exmcu.stats
+stage=v4.media-ready uptime=1539.485
+ 28:       2466          0 GIC-0 110 Level     z50-h264
+ 1194 0        /run/filmrelay.t
+ 1206 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+ 1230 0        /run/movie -movie -show -overlay -seek 0 -file /run/z50-log/DCIM/100N
+ 1241 0        /bin/busybox sh -c cat /run/filmrelay2.log; cat /run/z50-x/root/run/u
+ 1246 0        {ps} /bin/busybox sh -c cat /run/filmrelay2.log; cat /run/z50-x/root/
+ 1247 0        grep -E movie|z50/media|filmrelay
+ 1248 0        {cut} /bin/busybox sh -c cat /run/filmrelay2.log; cat /run/z50-x/root
+[ 1547.736204] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=169 result=0
+[ 1551.231948] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 1554.704107] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=3929 result=0
+[ 1558.114456] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=65 result=0
+[ 1561.441917] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=55 result=0
+[ 1564.246688] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=412 result=0
+4.65 4.00 3.56 3/125 1252
+loops=155072 rx=9979 invalid=473 timeouts=0 reprobes=270 slow2ms=55

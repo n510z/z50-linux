@@ -1,0 +1,16 @@
+sh grep -E "mmcblk|home/desktop |bluetooth " /proc/mounts|head -11; grep -E "Dirty|Writeback" /proc/meminfo; cat /sys/block/mmcblk0/stat; cat /proc/uptime; cat /sys/block/mmcblk0/device/cid
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+/dev/mmcblk0p1 /run/z50-x/root/opt/z50/yt-source.zip exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/DCIM exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/H264TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/VLC-TEST.MP4 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/Z50TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/rollback-WI exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/usbtrace4-run1-20261123 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    4330      191   826695    29611      405      290    63956     6011        0    12384    35760        0        0        0        0       94      137
+1857.68 2619.02
+0353445352363447869c5638f4019800

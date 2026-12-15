@@ -1,0 +1,4 @@
+user test "$(xdotool getwindowfocus getwindowname)" = Browser && printf 'move 291 354\ntouch 1 1\nmove 291 118\nbutton 1 0\n' | /opt/z50/input-v --replay; xdotool getmouselocation
+x:291 y:118 screen:0 window:10485762
+sh sleep 3; cat /proc/uptime
+2295.67 2338.97

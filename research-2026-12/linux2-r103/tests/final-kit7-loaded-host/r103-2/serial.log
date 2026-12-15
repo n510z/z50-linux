@@ -1,0 +1,367 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 6.1.176 (z50@builder) (arm-none-eabi-gcc (Alpine Linux) 16.1.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP 2026-11-22T00:00:00Z
+[    0.000000] stage=kernel.enter
+[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: linux,dummy-virt
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000040000000-0x000000006fffffff]
+[    0.000000]   HighMem  [mem 0x0000000070000000-0x000000009a9fffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] percpu: Embedded 9 pages/cpu s13588 r0 d23276 u36864
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 369664
+[    0.000000] Kernel command line: console=ttyAMA0 rdinit=/web-probe panic=3 z50.desktop_test=1
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] Memory: 1368316K/1484800K available (4522K kernel code, 550K rwdata, 1040K rodata, 180K init, 755K bss, 116484K reserved, 0K cma-reserved, 698368K highmem)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000149] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000342] Switching to timer-based delay loop, resolution 16ns
+[    0.000852] stage=kernel.time-init-returned
+[    0.018851] Console: colour dummy device 80x30
+[    0.021081] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.021285] CPU: Testing write buffer coherency: ok
+[    0.028270] pid_max: default: 32768 minimum: 301
+[    0.047801] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.047999] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.115423] Setting up static identity map for 0x40008400 - 0x40008460
+[    0.116737] rcu: Hierarchical SRCU implementation.
+[    0.116791] rcu: 	Max phase no-delay instances is 1000.
+[    0.143737] smp: Bringing up secondary CPUs ...
+[    0.176845] smp: Brought up 1 node, 2 CPUs
+[    0.177117] SMP: Total of 2 processors activated (250.00 BogoMIPS).
+[    0.177244] CPU: All CPU(s) started in SVC mode.
+[    0.219443] devtmpfs: initialized
+[    0.249901] VFP support v0.3: not present
+[    0.250958] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.251164] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.253762] pinctrl core: initialized pinctrl subsystem
+[    0.259318] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.267016] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.280198] Serial: AMBA PL011 UART driver
+[    0.320631] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 28, base_baud = 0) is a PL011 rev1
+[    0.373520] printk: console [ttyAMA0] enabled
+[    0.492369] Bluetooth: Core ver 2.22
+[    0.496681] NET: Registered PF_BLUETOOTH protocol family
+[    0.497012] Bluetooth: HCI device and connection manager initialized
+[    0.497761] Bluetooth: HCI socket layer initialized
+[    0.498259] Bluetooth: L2CAP socket layer initialized
+[    0.498676] Bluetooth: SCO socket layer initialized
+[    0.510276] clocksource: Switched to clocksource arch_sys_counter
+[    0.684651] NET: Registered PF_INET protocol family
+[    0.694608] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.718956] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.721424] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.725212] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.726907] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.728481] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.736012] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.737301] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.744372] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.764956] Initialise system trusted keyrings
+[    0.769777] workingset: timestamp_bits=30 max_order=19 bucket_order=0
+[    0.774195] Unpacking initramfs...
+[    0.797787] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.875640] Key type asymmetric registered
+[    0.876603] Asymmetric key parser 'x509' registered
+[    0.971791] loop: module loaded
+[    0.977524] virtio_blk virtio0: 1/0/0 default/read/poll queues
+[    0.991895] virtio_blk virtio0: [vda] 420712 512-byte logical blocks (215 MB/205 MiB)
+[    1.054675] UDC core: g_serial: couldn't find an available UDC
+[    1.056738] Bluetooth: HCI UART driver ver 2.3
+[    1.057129] Bluetooth: HCI UART protocol H4 registered
+[    1.057781] sdhci: Secure Digital Host Controller Interface driver
+[    1.058048] sdhci: Copyright(c) Pierre Ossman
+[    1.058437] sdhci-pltfm: SDHCI platform and OF driver helper
+[    1.058863] hid: raw HID events driver (C) Jiri Kosina
+[    1.067925] NET: Registered PF_INET6 protocol family
+[    1.103258] Segment Routing with IPv6
+[    1.104224] In-situ OAM (IOAM) with IPv6
+[    1.107060] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    1.117883] NET: Registered PF_PACKET protocol family
+[    1.118431] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    1.118823] Bluetooth: HIDP socket layer initialized
+[    1.120374] Registering SWP/SWPB emulation handler
+[    1.125526] Loading compiled-in X.509 certificates
+[    1.188297] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    1.208620] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    1.212038] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    1.214905] clk: Disabling unused clocks
+[    7.621090] Freeing initrd memory: 95716K
+[    7.709061] Freeing unused kernel image (initmem) memory: 180K
+[    7.709483] Kernel memory protection not selected by kernel config.
+[    7.710634] stage=kernel.exec-init
+[    7.711047] Run /web-probe as init process
+Mon Dec  7 00:16:03 UTC 2026
+WEB-PROBE-USERSPACE-START
+2026/12/07 00:16:03 stage=init.enter
+2026/12/07 00:16:03 stage=filesystems.ready
+2026/12/07 00:16:03 stage=modules.begin
+2026/12/07 00:16:03 open /modules/order: no such file or directory
+2026/12/07 00:16:03 stage=modules.done
+2026/12/07 00:16:03 stage=bluetooth.core socket=ready controllers=0
+2026/12/07 00:16:03 journal: serial only (z50.logdev unset)
+2026/12/07 00:16:03 stage=desktop.base-open elapsed=2.6236ms assembled=false
+2026/12/07 00:16:03 stage=mem MemAvailable=1312208 Committed_AS=122412
+2026/12/07 00:16:03 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 148 / 1429 MiB used
+2026/12/07 00:16:03 open /dev/fb0: no such file or directory
+[    8.418518] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    8.419170] unable to read xattr id index table
+[    8.475502] loop0: detected capacity change from 0 to 163600
+[    8.540121] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    8.540658] unable to read xattr id index table
+2026/12/07 00:16:05 stage=desktop.mount-ready elapsed=2.021949504s
+2026/12/07 00:16:13 stage=mem MemAvailable=1300868 Committed_AS=124952
+[   19.134689] random: crng init done
+2026/12/07 00:16:14 stage=desktop.image-verified layer=media elapsed=11.658694896s
+2026/12/07 00:16:23 stage=mem MemAvailable=1289404 Committed_AS=143128
+2026/12/07 00:16:24 stage=desktop.image-verified layer=base elapsed=21.647679792s
+2026/12/07 00:16:33 stage=mem MemAvailable=1283432 Committed_AS=151752
+2026/12/07 00:16:43 stage=mem MemAvailable=1276436 Committed_AS=165104
+2026/12/07 00:16:53 stage=mem MemAvailable=1267628 Committed_AS=171780
+2026/12/07 00:17:04 stage=mem MemAvailable=1263788 Committed_AS=175516
+2026/12/07 00:17:14 stage=mem MemAvailable=1262628 Committed_AS=185424
+2026/12/07 00:17:24 stage=mem MemAvailable=1242588 Committed_AS=208948
+dbus-daemon[139]: [session uid=1000 pid=139] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=186 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[139]: [session uid=1000 pid=139] Successfully activated service 'org.xfce.Xfconf'
+BENCH  32.5s desktop ready
+2026/12/07 00:17:27 stage=desktop.x11-ready elapsed=1m24.296229296s
+
+(xfsettingsd:186): libupower-glib-[1;33mWARNING[0m **: [34m00:17:27.636[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+2026/12/07 00:17:34 stage=mem MemAvailable=1237728 Committed_AS=269260
+BENCH  39.8s orphan probe: killed 254 (zombie under init until reaped)
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+2026/12/07 00:17:44 stage=mem MemAvailable=1235388 Committed_AS=270692
+2026/12/07 00:17:46 stage=reap pid=254 status=-1
+2026/12/07 00:17:54 stage=mem MemAvailable=1231332 Committed_AS=290584
+2026/12/07 00:18:04 stage=mem MemAvailable=1229592 Committed_AS=316372
+BENCH  73.5s resident settings minimized
+BENCH  76.5s resident settings raised by tap
+BENCH  76.5s settings tap: 1.782
+
+(xfce4-settings-manager:248): Gdk-[1;33mWARNING[0m **: [34m00:18:12.575[0m: GdkWindow 0xe00007 unexpectedly destroyed
+
+(xfce4-settings-manager:248): GLib-GObject-[1;33mWARNING[0m **: [34m00:18:12.601[0m: invalid (NULL) pointer instance
+
+(xfce4-settings-manager:248): GLib-GObject-[1;35mCRITICAL[0m **: [34m00:18:12.604[0m: g_signal_handler_disconnect: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(xfce4-settings-manager:248): Gdk-[1;35mCRITICAL[0m **: [34m00:18:12.605[0m: gdk_frame_clock_end_updating: assertion 'GDK_IS_FRAME_CLOCK (frame_clock)' failed
+BENCH  78.1s resident gone (signal 15)
+BENCH  79.2s resident settings closed
+2026/12/07 00:18:14 stage=mem MemAvailable=1233108 Committed_AS=270192
+2026/12/07 00:18:24 stage=mem MemAvailable=1229636 Committed_AS=314384
+BENCH  91.9s settings window mapped
+2026/12/07 00:18:27 stage=reap pid=248 status=-1
+BENCH  98.4s drag done: {"moves": 15, "step": [-2, 1], "press_point": [364, 20], "frame_extents": [2, 2, 40, 2], "start": [44, 40], "while_held": [14, 55], "after_release": [14, 55], "window_followed": true, "positions_seen_while_held": 15, "move_to_move_ms_median": 55.9, "move_to_move_ms_max": 155.0, "sample_s": 0.02, "duration_s": 3.351, "bench_s": 98.0, "prewarm_running": true, "prewarm_at_start": {"pid": 187, "cpu_s": 7.79}, "prewarm_at_end": {"pid": 187, "cpu_s": 7.84}, "damage_generations": 216, "damage_rects_while_held": 210, "damage_rect_sizes": [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]}
+2026/12/07 00:18:34 stage=mem MemAvailable=1227336 Committed_AS=316676
+BENCH 102.8s drag (early, 5 ms poll) done: {"moves": 15, "step": [2, -1], "press_point": [334, 35], "frame_extents": [2, 2, 40, 2], "start": [14, 55], "while_held": [44, 40], "after_release": [44, 40], "window_followed": true, "positions_seen_while_held": 14, "move_to_move_ms_median": 89.8, "move_to_move_ms_max": 188.0, "sample_s": 0.005, "duration_s": 3.134, "bench_s": 102.7, "prewarm_running": true, "prewarm_at_start": {"pid": 187, "cpu_s": 7.84}, "prewarm_at_end": {"pid": 187, "cpu_s": 7.86}, "damage_generations": 325, "damage_rects_while_held": 255, "damage_rect_sizes": [[1, 1], [1, 66], [1, 375], [1, 376], [1, 378], [1, 384], [1, 412], [1, 413]]}
+BENCH 106.7s drag (again, 5 ms poll) done: {"moves": 15, "step": [-2, 1], "press_point": [364, 20], "frame_extents": [2, 2, 40, 2], "start": [44, 40], "while_held": [14, 55], "after_release": [14, 55], "window_followed": true, "positions_seen_while_held": 15, "move_to_move_ms_median": 48.6, "move_to_move_ms_max": 88.7, "sample_s": 0.005, "duration_s": 2.692, "bench_s": 106.6, "prewarm_running": true, "prewarm_at_start": {"pid": 187, "cpu_s": 7.87}, "prewarm_at_end": {"pid": 187, "cpu_s": 7.89}, "damage_generations": 208, "damage_rects_while_held": 205, "damage_rect_sizes": [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]}
+2026/12/07 00:18:44 stage=mem MemAvailable=1223204 Committed_AS=321980
+2026/12/07 00:18:54 stage=mem MemAvailable=1218720 Committed_AS=342140
+BENCH 121.5s toggle pad mapped
+2026/12/07 00:19:04 stage=mem MemAvailable=1218480 Committed_AS=342620
+BENCH 138.2s click_to_damage: {"target": "GTK toggle button: first repaint / toggled callback / last repaint", "samples": [{"first_ms": 325.4, "toggled_ms": 293.0, "done_ms": 424.9}, {"first_ms": null, "toggled_ms": 249.6, "done_ms": null}, {"first_ms": 118.1, "toggled_ms": 348.3, "done_ms": 1287.8}, {"first_ms": 133.2, "toggled_ms": 246.2, "done_ms": 133.2}, {"first_ms": 54.7, "toggled_ms": 103.0, "done_ms": 657.4}, {"first_ms": 48.5, "toggled_ms": 114.1, "done_ms": 426.4}, null, {"first_ms": 42.2, "toggled_ms": 557.2, "done_ms": 1126.5}, {"first_ms": null, "toggled_ms": 179.6, "done_ms": null}, {"first_ms": 72.4, "toggled_ms": null, "done_ms": 72.4}], "hits": 8, "median_toggled_ms": 249.6, "median_first_ms": 72.4, "median_done_ms": 426.4, "prewarm_running": true}
+2026/12/07 00:19:14 stage=mem MemAvailable=1226852 Committed_AS=317144
+BENCH 142.0s settings raised again
+
+(xfce4-settings-manager:368): Gdk-[1;33mWARNING[0m **: [34m00:19:17.996[0m: The program 'xfce4-settings-manager' received an X Window System error.
+This probably reflects a bug in the program.
+The error was 'BadDrawable (invalid Pixmap or Window parameter)'.
+  (Details: serial 4079 error_code 9 request_code 62 (core protocol) minor_code 0)
+  (Note to programmers: normally, X errors are reported asynchronously;
+   that is, you will receive the error a while after causing it.
+   To debug your program, run it with the GDK_SYNCHRONIZE environment
+   variable to change this behavior. You can then get a meaningful
+   backtrace from your debugger if you break on the gdk_x_error() function.)
+BENCH 145.2s settings closed: True
+2026/12/07 00:19:24 stage=mem MemAvailable=1227904 Committed_AS=275360
+2026/12/07 00:19:34 stage=mem MemAvailable=1222084 Committed_AS=288540
+2026/12/07 00:19:44 stage=mem MemAvailable=1222208 Committed_AS=296764
+BENCH 173.0s browser window mapped
+BENCH 178.5s browser done
+2026/12/07 00:19:54 stage=mem MemAvailable=1232020 Committed_AS=270596
+BENCH 188.8s idle activity: {"seconds": 10, "pointer_commands": false, "input_age_s": 43.3, "damage_records": 31, "damage_sizes": [[54, 52]]}
+2026/12/07 00:20:04 stage=mem MemAvailable=1232020 Committed_AS=270596
+2026/12/07 00:20:14 stage=mem MemAvailable=1232164 Committed_AS=270596
+2026/12/07 00:20:24 stage=mem MemAvailable=1232068 Committed_AS=270596
+prewarm: 43 MiB at 207 s (held 145 s), so far
+2026/12/07 00:20:34 stage=mem MemAvailable=1232264 Committed_AS=270596
+2026/12/07 00:20:44 stage=mem MemAvailable=1232116 Committed_AS=270596
+prewarm: 123 MiB at 223 s (held 147 s), so far
+prewarm: 123 MiB at 225 s (held 147 s), done
+2026/12/07 00:20:54 stage=mem MemAvailable=1236140 Committed_AS=267200
+2026/12/07 00:21:04 stage=mem MemAvailable=1236140 Committed_AS=267200
+BENCH 257.6s idle_cpu total 64.5 (prewarm running: False)
+2026/12/07 00:21:14 stage=mem MemAvailable=1236140 Committed_AS=267200
+[[32;1m02982d38[0m] vlcpulse audio output error: [31;1mPulseAudio server connection failure: Connection refused[0m
+2026/12/07 00:21:24 stage=mem MemAvailable=1234408 Committed_AS=319196
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+2026/12/07 00:21:34 stage=mem MemAvailable=1220444 Committed_AS=358364
+[h264 @ 0xa7c6c090] co located POCs unavailable
+[h264 @ 0xa7c5bdc0] co located POCs unavailable
+[h264 @ 0xa7c6c090] mmco: unref short failure
+[h264 @ 0xa7c1fba0] co located POCs unavailable
+[h264 @ 0xa7c5bdc0] mmco: unref short failure
+[h264 @ 0xa7c6c090] co located POCs unavailable
+[h264 @ 0xa7c1fba0] mmco: unref short failure
+[h264 @ 0xa7c5bdc0] co located POCs unavailable
+[h264 @ 0xa7c6c090] mmco: unref short failure
+[h264 @ 0xa7c1fba0] co located POCs unavailable
+[h264 @ 0xa7c5bdc0] mmco: unref short failure
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0ebc0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[h264 @ 0xa7c6c090] co located POCs unavailable
+[h264 @ 0xa7c1fba0] mmco: unref short failure
+[h264 @ 0xa7c1fba0] co located POCs unavailable
+[h264 @ 0xa7c1fba0] co located POCs unavailable
+[h264 @ 0xa7c6c090] co located POCs unavailable
+[h264 @ 0xa7c1fba0] mmco: unref short failure
+[h264 @ 0xa7c5bdc0] co located POCs unavailable
+[h264 @ 0xa7c6c090] mmco: unref short failure
+2026/12/07 00:21:44 stage=mem MemAvailable=1216404 Committed_AS=361764
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+[h264 @ 0xa7c70870] co located POCs unavailable
+[h264 @ 0xa7c69480] co located POCs unavailable
+[h264 @ 0xa7c70870] mmco: unref short failure
+[h264 @ 0xa7c0e950] co located POCs unavailable
+[h264 @ 0xa7c69480] mmco: unref short failure
+[h264 @ 0xa7c70870] co located POCs unavailable
+[h264 @ 0xa7c0e950] mmco: unref short failure
+[h264 @ 0xa7c69480] co located POCs unavailable
+[h264 @ 0xa7c70870] mmco: unref short failure
+[h264 @ 0xa7c0e950] co located POCs unavailable
+[h264 @ 0xa7c69480] mmco: unref short failure
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[h264 @ 0xa7c69480] co located POCs unavailable
+[h264 @ 0xa7c70870] mmco: unref short failure
+[h264 @ 0xa7c70870] co located POCs unavailable
+[h264 @ 0xa7c0e950] co located POCs unavailable
+[h264 @ 0xa7c70870] co located POCs unavailable
+[h264 @ 0xa7c0e950] mmco: unref short failure
+[h264 @ 0xa7c69480] co located POCs unavailable
+[h264 @ 0xa7c70870] mmco: unref short failure
+2026/12/07 00:21:54 stage=mem MemAvailable=1213732 Committed_AS=350244
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+2026/12/07 00:22:05 stage=mem MemAvailable=1209192 Committed_AS=354384
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[h264 @ 0xa7c69610] mmco: unref short failure
+[h264 @ 0xa7c69610] co located POCs unavailable
+[h264 @ 0xa7c0da90] co located POCs unavailable
+[h264 @ 0xa7c69610] mmco: unref short failure
+[h264 @ 0xa7ceed40] co located POCs unavailable
+[h264 @ 0xa7c0da90] mmco: unref short failure
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[h264 @ 0xa7ceed40] co located POCs unavailable
+[h264 @ 0xa7c69610] co located POCs unavailable
+[h264 @ 0xa7ceed40] mmco: unref short failure
+[h264 @ 0xa7c0da90] co located POCs unavailable
+[h264 @ 0xa7ceed40] co located POCs unavailable
+[h264 @ 0xa7c0da90] mmco: unref short failure
+BENCH 319.9s toggle pad mapped
+2026/12/07 00:22:15 stage=mem MemAvailable=1206216 Committed_AS=371360
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma7c0dfb0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[h264 @ 0xa7c0da90] co located POCs unavailable
+[h264 @ 0xa7c69610] mmco: unref short failure
+[h264 @ 0xa7c69610] co located POCs unavailable
+2026/12/07 00:22:25 stage=mem MemAvailable=1209060 Committed_AS=370156
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+[h264 @ 0xa0e2f3b0] co located POCs unavailable
+[h264 @ 0xa0ed4630] co located POCs unavailable
+[h264 @ 0xa0e2f3b0] mmco: unref short failure
+[h264 @ 0xa0ecd2a0] co located POCs unavailable
+[h264 @ 0xa0ed4630] mmco: unref short failure
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+[[32;1ma0ecc4f0[0m] avcodec decoder error: [31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)[0m
+2026/12/07 00:22:35 stage=mem MemAvailable=1206704 Committed_AS=370396
+[h264 @ 0xa0ed4630] co located POCs unavailable
+[h264 @ 0xa0e2f3b0] mmco: unref short failure
+[h264 @ 0xa0e2f3b0] co located POCs unavailable
+2026/12/07 00:22:45 stage=mem MemAvailable=1218852 Committed_AS=310256
+2026/12/07 00:22:55 stage=mem MemAvailable=1203972 Committed_AS=390136
+2026/12/07 00:23:05 stage=mem MemAvailable=1214920 Committed_AS=331124
+2026/12/07 00:23:15 stage=mem MemAvailable=1210972 Committed_AS=335488
+2026/12/07 00:23:25 stage=mem MemAvailable=1206776 Committed_AS=375988
+2026/12/07 00:23:35 stage=mem MemAvailable=1204028 Committed_AS=382200
+2026/12/07 00:23:45 stage=mem MemAvailable=1199504 Committed_AS=384652

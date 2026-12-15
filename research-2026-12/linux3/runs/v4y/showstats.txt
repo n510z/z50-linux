@@ -1,0 +1,19 @@
+[  211.364705] z50-init: stage=movie.stats shown=426 dropped=6
+[  211.372697] z50-init: stage=movie.stats outputs=432 total=19.158918253s shown=426 playing=18.605779294s
+[  211.389780] z50-init: stage=movie.stop complete
+[  250.985258] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=636 result=0
+[  251.054719] z50-init: stage=movie.stats shown=426 dropped=6
+[  251.076725] z50-init: stage=movie.stats outputs=432 total=19.175146398s shown=426 playing=18.597740482s
+[  251.110581] z50-init: stage=movie.stop complete
+[  502.113071] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=164 result=0
+[  741.066031] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=46 result=0
+[  838.750174] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=4501 result=0
+[  838.791609] z50-init: stage=movie.stats shown=429 dropped=3
+[  838.805475] z50-init: stage=movie.stats outputs=432 total=19.186886461s shown=429 playing=18.64503167s
+[  838.847973] z50-init: stage=movie.stop complete
+panel 0x38 firmware register=91
+tap 1
+tap 2
+tap 3
+ 28:       5478          0 GIC-0 110 Level     z50-h264
+  442 0        /init panel-touch

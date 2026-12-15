@@ -1,0 +1,8 @@
+stage=v4.media-ready uptime=1106.633
+stage=v4.preview-frame uptime=1113.668
+  177 0        /proc/self/exe panel-touch
+  594 1000     /tmp/client-media-y /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+  595 1000     movie -preview -file /media/Card/DCIM/100NZ_50/DSC_0003.MOV -seek 0
+  601 1000     /opt/z50/media --frames
+ 28:        901          0 GIC-0 110 Level     z50-h264
+1116.42 1550.42

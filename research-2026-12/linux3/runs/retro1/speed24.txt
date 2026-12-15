@@ -1,0 +1,92 @@
+sh ps | grep -E "mednafen|retro|Xvfb|bluetoothd" | cut -c1-88 | head -10; ls -l /run/z50-log/Z50LINUX/BTSTORE.IMG; grep z50-private /proc/mounts | cut -c1-95; top -b -n 1 | head -13 | cut -c1-112
+242 1000     Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor
+ 1006 1000     /bin/sh -c /opt/z50/retro
+ 1007 1000     /opt/z50/retro
+ 1161 1000     /run/user/1000/cache/retro/mednafen -force_module snes_faust -video.drive
+ 1243 0        /bin/busybox sh -c ps | grep -E "mednafen|retro|Xvfb|bluetoothd" | cut -c
+ 1244 0        {ps} /bin/busybox sh -c ps | grep -E "mednafen|retro|Xvfb|bluetoothd" | c
+ 1245 0        grep -E mednafen|retro|Xvfb|bluetoothd
+ 1246 0        {cut} /bin/busybox sh -c ps | grep -E "mednafen|retro|Xvfb|bluetoothd" | 
+ 1247 0        {head} /bin/busybox sh -c ps | grep -E "mednafen|retro|Xvfb|bluetoothd" |
+-rwxr-xr-x    1 0        0          8388608 Dec 12  2026 /run/z50-log/Z50LINUX/BTSTORE.IMG
+Mem: 886528K used, 822116K free, 59620K shrd, 10452K buff, 783976K cached
+CPU:  55% usr  34% sys   0% nic  10% idle   0% io   0% irq   0% sirq
+Load average: 5.16 4.71 3.18 5/99 1254
+  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND
+ 1161  1007 1000     R    98080   6%  35% /run/user/1000/cache/retro/mednafen -force_module snes_faust -video.dr
+    1     0 0        S<    532m  32%  17% /init
+ 1252  1243 0        R<    2108   0%  17% top -b -n 1
+  158     1 0        S<    527m  31%  10% /proc/self/exe exmcu-rx
+  372     2 0        RW       0   0%   5% [z50usbpoll]
+  169     1 0        S     527m  31%   2% /proc/self/exe panel-touch
+ 1007  1006 1000     S     8432   0%   2% /opt/z50/retro
+   79     1 0        S     527m  31%   0% /proc/self/exe usb-recovery
+  268   241 1000     S    90036   5%   0% xfsettingsd --disable-wm-check
+user xwininfo -root -tree | grep -Ei "mednafen|Mario|Retro"; grep -E "^((snes_faust\.)?(video|xscale|yscale|stretch|.*thread|.*affin|.*filter|.*skip|.*aspect|.*res)|sound |ffspeed)" ~/.local/share/z50-retro/mednafen.cfg | head -42
+0xa00006 "Super Mario World Europe Rev 1": ("mednafen" "mednafen")  531x359+2+40  +96+65
+        0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+user if test "$(pidof mednafen)" = 1161 && xwininfo -id 0xa00006 | grep -q "IsViewable"; then xdotool windowactivate 0xa00006 key alt+Return; fi; sleep 2; xwininfo -root -tree | grep -i mednafen; tail -c 430 /run/user/1000/retro.log; ls -a ~/.local/share/z50-retro | head -19
+0xa00006 "Super Mario World Europe Rev 1": ("mednafen" "mednafen")  720x480+0+0  +0+0
+ W=531, H=359
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=6, Y=0, W=708, H=478
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=6, Y=0, W=708, H=478
+.
+..
+b
+cheats
+firmware
+mcm
+mcs
+mednafen.cfg
+mednafen.lck
+palettes
+pgconfig
+sav
+snaps
+user grep -E "^snes_faust\.(renderer|stretch|h_filter|correct_aspect|xres|yres|videoip|affinity|spec|ppu)|^video\.(fs|frameskip|blit|vsync)" ~/.local/share/z50-retro/mednafen.cfg; head -32 /opt/z50/launch.sh; xwininfo -root -tree | grep -i mednafen; pidof mednafen
+#!/bin/sh
+# Open one instance per shortcut. A second tap brings its window forward.
+set -eu
+cold=0
+standby=0
+if [ "$1" = --cold ]; then
+    cold=1
+    shift
+elif [ "$1" = --standby ]; then
+    standby=1
+    shift
+    [ "$1" = web ] || exit 2
+elif [ -f "$XDG_RUNTIME_DIR/input-ready" ]; then
+    case "$1" in
+        settings|web) printf 'open %s 0\n' "$1" > "$XDG_RUNTIME_DIR/pointer"; exit 0 ;;
+    esac
+fi
+case "$1" in
+    web) title=Browser
+         # HTTP cache churn on the synchronous SD home stalls the UI. Keep
+         # credentials and the expensive GStreamer registry in the user home.
+         export XDG_CACHE_HOME="$XDG_RUNTIME_DIR/web-cache"
+         export GST_REGISTRY="$HOME/.cache/gstreamer-1.0/registry.arm.bin"
+         mkdir -p "$XDG_CACHE_HOME" "$HOME/.cache/gstreamer-1.0"
+         set -- python3 /opt/z50/browser.py --resident ;;
+    wifi) title=Wi-Fi; set -- python3 /opt/z50/browser.py --wifi ;;
+    bt) title='Bluetooth input'; set -- python3 /opt/z50/bluetooth.py ;;
+    settings) title=Settings; set -- xfce4-settings-manager ;;
+    # Dialogs behind the jwm Settings submenu: the list is instant, the
+    # chosen dialog carries the cold GTK start alone. Which of them ship in
+    # the image is a stand check (ls /usr/bin/xfce4-*settings*); a missing
+    # one is skipped instead of hanging.
+        0xa00006 "Super Mario World Europe Rev 1": ("mednafen" "mednafen")  720x480+0+0  +0+0
+1161

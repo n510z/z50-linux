@@ -1,0 +1,5 @@
+user if [ "$(xdotool getactivewindow getwindowname)" = "Z50 Video" ]; then xdotool key Escape; fi; sleep 1; setsid /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV >/run/user/1000/panels.log 2>&1 </dev/null &
+
+sh sleep 4; cat /run/z50-x/root/run/user/1000/panels.log; cat /proc/interrupts|grep h264
+stage=v4.media-ready uptime=1103.926
+ 28:       5226          0 GIC-0 110 Level     z50-h264

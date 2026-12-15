@@ -1,0 +1,69 @@
+cat /run/lcd.log
+# r49: camera-proven r48b sequence, reserved framebuffer addresses.
+# replay-10-noise-start.txt
+# tg-a-island3.txt
+# tg-b-write.txt
+20145214: 00010000
+20146200: 00030001
+20146210: 02000301
+20146440: dfc00000
+201464c0: dfd00000
+20144210: dfe00000
+20144220: dfe80000
+lcd-init PASS: repeating frame flag, YYUV scanout in reserved DDR
+
+z50> 
+ls /run
+lcd.log
+z50> 
+peek 0x20145410
+20145410: 00000000
+z50> 
+peek 0x20146200
+20146200: 00030001
+z50> 
+peek 0x20146880
+20146880: 000000ff
+z50> 
+peek 0x20146100
+20146100: 00000003
+z50> 
+peek 0x80008000 4
+80008000: e1a0000d e3a02020 e3a01000 eb072cdb
+z50>  offset in Image 0x20000
+peek 0x80009000 4
+80009000: beffffa0 e92d4070 e3a02020 e1a04000
+z50>  offset in Image 0x21000
+peek 0x8000c000 4
+8000c000: e1500002 1a00001d e31c0001 1a00002d
+z50>  offset in Image 0x24000
+peek 0x80010000 4
+80010000: e2833c01 e5843004 e59fb184 e3a0300a
+z50>  offset in Image 0x18000
+peek 0x80107ff0 4
+80107ff0: e58d4000 e1a02005 e1a01007 e1a00006
+z50>  offset in Image 0xffff0
+peek 0x80018000 4
+80018000: e1a0000d e3a02020 e3a01000 eb072cdb
+z50>  offset in Image 0x20000
+peek 0x80028000 4
+80028000: e1a0000d e3a02020 e3a01000 eb072cdb
+z50>  offset in Image 0x20000
+peek 0x80038000 4
+80038000: f57ff05b ebfffebe e1901f9f e3a0c000
+z50>  offset in Image 0x30000
+peek 0x80048000 4
+80048000: e1a03009 e1c600f8 e1c601d0 ebffefb1
+z50>  offset in Image 0x40000
+peek 0x80088000 4
+80088000: e5943000 e3130902 08bd8010 e1a00004
+z50>  offset in Image 0x80000
+peek 0x80108000 4
+80108000: e3a03a01 ebfe6271 e2504000 ca000004
+z50>  offset in Image 0x100000
+peek 0x80208000 4
+80208000: 1a000009 e1a00005 e28dd014 e8bd8ff0
+z50>  offset in Image 0x200000
+peek 0x80308000 4
+80308000: 00000000 00000000 00000000 00000000
+z50>  offset in Image 0x3dc

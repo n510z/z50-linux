@@ -1,0 +1,14 @@
+user xdotool getwindowfocus; xdotool mousemove 640 456; sleep .5; xdotool mousedown 1; sleep .3; xdotool mouseup 1; sleep 2; xdotool getwindowfocus; xwininfo -root -tree|grep 'Z50 Keys' || echo HIDDEN; ps -eo pid,stat,etime,pcpu,comm |grep WebKit
+14680066
+14680066
+HIDDEN
+  856 S<Ll       01:45 30.7 WebKitNetworkPr
+  860 R<Ll       01:44 71.9 WebKitWebProces
+sh tail -10 /run/webcheck.log; date -u
+6.68s GTK
+9.56s window
+
+** (WebKitWebProcess:2): WARNING **: 08:35:54.178: Can't connect to a11y bus: Could not connect: No such file or directory
+111.19s ('page', True, 'Google')
+113.67s {"google":true,"style":48,"search":true,"js":5}
+Sun Dec 13 08:37:14 UTC 2026

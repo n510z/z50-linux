@@ -1,0 +1,59 @@
+﻿
+=== GEVG STOCK MASK BENCHMARK ===
+ok
+z50> z50> 
+
+=== GEVG RESULT & DMESG ===
+submitted=16 result=0
+
+z50> z50> 
+
+=== DMESG GEVG BENCH ===
+<12>[  658.218322] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  659.990061] z50: usb: t+580s: DSTS 0x83b290 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  668.241332] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<5>[  670.229956] z50: usb: t+590s: DSTS 0x83b268 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  678.250952] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<5>[  680.470062] z50: usb: t+600s: DSTS 0x83b250 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  680.981986] z50: alive 660s
+<12>[  688.264405] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<12>[  698.296254] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<6>[  699.957264] z50-gevg 20180000.graphics: mask benchmark count=16 cpu_total_ns=556251 gevg_total_ns=6150751
+z50> z50> 
+
+=== UPLOAD gevg_test.py ===
+
+z50> z50> 
+
+=== GEVG 4K NV12->Y0Y1UV TO ARENA (10x) ===
+Traceback (most recent call last):
+  File "/media/Card/H264TEST/gevg_test.py", line 19, in <module>
+    fcntl.ioctl(fd, IOC_BLIT, req, True)
+OSError: [Errno 22] Invalid argument
+
+[exit status 1]
+z50> z50> 
+
+=== GEVG 4K NV12->Y0Y1UV TO LIVE LCD 0xdfc00000 (10x) ===
+Traceback (most recent call last):
+  File "/media/Card/H264TEST/gevg_test.py", line 19, in <module>
+    fcntl.ioctl(fd, IOC_BLIT, req, True)
+OSError: [Errno 5] Input/output error
+
+[exit status 1]
+z50> z50> 
+
+=== DMESG AFTER GEVG BLIT ===
+<5>[  649.749923] z50: usb: t+570s: DSTS 0x83b2a8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  658.218322] z50-init: stage=mem MemAvailable=1509060 Committed_AS=485336
+<5>[  659.990061] z50: usb: t+580s: DSTS 0x83b290 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  668.241332] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<5>[  670.229956] z50: usb: t+590s: DSTS 0x83b268 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  678.250952] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<5>[  680.470062] z50: usb: t+600s: DSTS 0x83b250 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 15557 kicks 10 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  680.981986] z50: alive 660s
+<12>[  688.264405] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<12>[  698.296254] z50-init: stage=mem MemAvailable=1508808 Committed_AS=485336
+<6>[  699.957264] z50-gevg 20180000.graphics: mask benchmark count=16 cpu_total_ns=556251 gevg_total_ns=6150751
+<3>[  701.440881] z50-gevg 20180000.graphics: GEVG blit failed (-22), busy=0x0
+z50> z50> 

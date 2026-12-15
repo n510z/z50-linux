@@ -1,0 +1,419 @@
+﻿
+=== KERNEL & UPTIME ===
+unknown command; try help
+z50> z50> 
+
+=== LINUX3 DEVICES & DRIVERS ===
+open -la: no such file or directory
+z50> z50> 
+
+=== DMESG KEY LINES ===
+<6>[    0.000000] Booting Linux on physical CPU 0xf00
+<5>[    0.000000] Linux version 6.1.176+ (z50@linux3) (arm-none-eabi-gcc (Alpine Linux) 16.1.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP PREEMPT 2026-12-10T00:00:00Z
+<5>[    0.000000] stage=kernel.enter
+<6>[    0.000000] printk: console [z50card0] enabled
+<5>[    0.000000] z50: early card console from the SAPP mailbox arg0=0x119f00 step=0x1 sectors=512 boot=0x6af
+<6>[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+<6>[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+<6>[    0.000000] OF: fdt: Machine model: Nikon Z50 bring-up (sapp2)
+<5>[    0.000000] z50: card console moved to fixmap
+<5>[    0.000000] z50: card console already running (SAPP mailbox)
+<5>[    0.000000] stage=z50.led-3
+<6>[    0.000000] Memory policy: Data cache writealloc
+<6>[    0.000000] Reserved memory: created DMA memory pool at 0xa9000000, size 320 MiB
+<6>[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+<6>[    0.000000] Reserved memory: created DMA memory pool at 0xcd000000, size 8 MiB
+<6>[    0.000000] OF: reserved mem: initialized node gevg-dma-pool, compatible id shared-dma-pool
+<6>[    0.000000] Zone ranges:
+<6>[    0.000000]   Normal   [mem 0x0000000081000000-0x00000000a8ffffff]
+<6>[    0.000000]   HighMem  [mem 0x00000000a9000000-0x00000000ffffefff]
+<6>[    0.000000] Movable zone start for each node
+<6>[    0.000000] Early memory node ranges
+<6>[    0.000000]   node   0: [mem 0x0000000081000000-0x00000000a8ffffff]
+<6>[    0.000000]   node   0: [mem 0x00000000a9000000-0x00000000bcffffff]
+<6>[    0.000000]   node   0: [mem 0x00000000bd000000-0x00000000c0ffffff]
+<6>[    0.000000]   node   0: [mem 0x00000000c1000000-0x00000000c1609fff]
+<6>[    0.000000]   node   0: [mem 0x00000000c160a000-0x00000000c509cfff]
+<6>[    0.000000]   node   0: [mem 0x00000000c509d000-0x00000000c509dfff]
+<6>[    0.000000]   node   0: [mem 0x00000000c509e000-0x00000000ccffffff]
+<6>[    0.000000]   node   0: [mem 0x00000000cd000000-0x00000000cd7fffff]
+<6>[    0.000000]   node   0: [mem 0x00000000cd800000-0x00000000dfbfffff]
+<6>[    0.000000]   node   0: [mem 0x00000000dfc00000-0x00000000dfffffff]
+<6>[    0.000000]   node   0: [mem 0x00000000e0000000-0x00000000ffffefff]
+<6>[    0.000000] Initmem setup node 0 [mem 0x0000000081000000-0x00000000ffffefff]
+<5>[    0.000000] stage=kernel.arch-ready
+<5>[    0.000000] stage=z50.led-4
+<6>[    0.000000] percpu: Embedded 9 pages/cpu s14804 r0 d22060 u36864
+<7>[    0.000000] pcpu-alloc: s14804 r0 d22060 u36864 alloc=9*4096
+<7>[    0.000000] pcpu-alloc: [0] 0 [0] 1 
+<6>[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 518911
+<5>[    0.000000] Kernel command line: rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+<6>[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+<6>[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+<6>[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+<6>[    0.000000] Memory: 1697556K/2080764K available (6132K kernel code, 560K rwdata, 1172K rodata, 196K init, 759K bss, 383208K reserved, 0K cma-reserved, 1079248K highmem)
+<6>[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+<6>[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+<6>[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+<6>[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+<5>[    0.000000] stage=kernel.irq-init-returned
+<5>[    0.000000] stage=z50.led-5
+<6>[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+<6>[    0.000000] arch_timer: cp15 timer(s) running at 48.00MHz (virt).
+<5>[    0.000000] arch_timer: z50: clocksource reads CNTPCT (counter shared by all cores)
+<6>[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0xb11fd3bfb, max_idle_ns: 440795203732 ns
+<6>[    0.000007] sched_clock: 56 bits at 48MHz, resolution 20ns, wraps every 4398046511096ns
+<6>[    0.000061] Switching to timer-based delay loop, resolution 20ns
+<5>[    0.000127] stage=kernel.time-init-returned
+<5>[    0.000152] stage=z50.led-6
+<6>[    4.152248] Console: colour dummy device 80x30
+<6>[    4.152559] printk: console [tty0] enabled
+<6>[    4.152719] Calibrating delay loop (skipped), value calculated using timer frequency.. 96.00 BogoMIPS (lpj=192000)
+<6>[    4.152814] CPU: Testing write buffer coherency: ok
+<6>[    4.153026] pid_max: default: 32768 minimum: 301
+<6>[    4.153950] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+<6>[    4.154095] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+<6>[    4.162191] Setting up static identity map for 0x810083e0 - 0x81008440
+<5>[    4.162313] z50: vfp unlock (boot cpu): NSACR 0x0 -> 0x0 (write accepted: CPU is Secure), CPACR 0x0 -> 0x0 (cp10/cp11 stay off: no FPU access)
+<5>[    4.162376] z50: cpu regs (boot cpu, before smp) NSACR=0x0 CPACR=0x0 ID_PFR1=0x11011 ACTLR=0x6040 MPIDR=0x80000f00 CNTKCTL=0x2 CNTVCT=0xfe7fe7d8b73980c7 CNTPCT=0x15f7cb190 virt-phys=-2252353207 s online=1
+<6>[    4.163139] rcu: Hierarchical SRCU implementation.
+<6>[    4.163209] rcu: 	Max phase no-delay instances is 1000.
+<6>[    4.165831] smp: Bringing up secondary CPUs ...
+<5>[    4.169000] z50: releasing cpu1 (mpidr 0xf01) from the ROM park loop, entry 0x81009680
+<5>[    4.169489] z50: vfp unlock (secondary): NSACR 0x0 -> 0x0 (write accepted: CPU is Secure), CPACR 0x0 -> 0x0 (cp10/cp11 stay off: no FPU access)
+<5>[    4.169623] z50: cpu regs (secondary) NSACR=0x0 CPACR=0x0 ID_PFR1=0x11011 ACTLR=0x6040 MPIDR=0x80000f01 CNTKCTL=0x0 CNTVCT=0xa78b56f026e081ac CNTPCT=0x15f81ffd3 virt-phys=-132789693001 s online=1
+<6>[    4.170372] smp: Brought up 1 node, 2 CPUs
+<6>[    4.170474] SMP: Total of 2 processors activated (192.00 BogoMIPS).
+<6>[    4.170524] CPU: All CPU(s) started in SVC mode.
+<6>[    4.175036] devtmpfs: initialized
+<6>[    4.181490] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+<6>[    4.181672] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+<6>[    4.182246] pinctrl core: initialized pinctrl subsystem
+<6>[    4.185719] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+<6>[    4.186942] DMA: preallocated 256 KiB pool for atomic coherent allocations
+<6>[    4.191059] hw-breakpoint: found 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+<6>[    4.191178] hw-breakpoint: maximum watchpoint size is 8 bytes.
+<6>[    4.191908] Serial: AMBA PL011 UART driver
+<6>[    4.224948] mc: Linux media interface: v0.10
+<6>[    4.225267] videodev: Linux video capture interface: v2.00
+<6>[    4.228098] Bluetooth: Core ver 2.22
+<6>[    4.228441] NET: Registered PF_BLUETOOTH protocol family
+<6>[    4.228495] Bluetooth: HCI device and connection manager initialized
+<6>[    4.228612] Bluetooth: HCI socket layer initialized
+<6>[    4.228673] Bluetooth: L2CAP socket layer initialized
+<6>[    4.228818] Bluetooth: SCO socket layer initialized
+<6>[    4.229734] clocksource: Switched to clocksource arch_sys_counter
+<6>[    4.296911] NET: Registered PF_INET protocol family
+<6>[    4.298187] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+<6>[    4.306182] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+<6>[    4.306367] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+<6>[    4.306533] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+<6>[    4.306793] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+<6>[    4.307348] TCP: Hash tables configured (established 8192 bind 8192)
+<6>[    4.307808] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+<6>[    4.308018] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+<6>[    4.308993] NET: Registered PF_UNIX/PF_LOCAL protocol family
+<6>[    4.315389] Unpacking initramfs...
+<5>[    4.316377] Initialise system trusted keyrings
+<6>[    4.317878] workingset: timestamp_bits=30 max_order=19 bucket_order=0
+<6>[    4.341856] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+<5>[    4.580348] Key type asymmetric registered
+<5>[    4.580453] Asymmetric key parser 'x509' registered
+<6>[    4.597082] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+<6>[    4.597301] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+<6>[    4.598715] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+<6>[    4.600160] z50-gevg 20180000.graphics: assigned reserved memory node gevg-dma-pool
+<6>[    4.613868] z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+<6>[    4.616820] 2c090020.bt-uart: ttyUSI0 at MMIO 0x0 (irq = 29, base_baud = 6250000) is a mlb-usio-uart
+<6>[    4.653394] loop: module loaded
+<6>[    4.655484] UDC core: g_serial: couldn't find an available UDC
+<6>[    4.656577] Bluetooth: HCI UART driver ver 2.3
+<6>[    4.656665] Bluetooth: HCI UART protocol H4 registered
+<6>[    4.657062] sdhci: Secure Digital Host Controller Interface driver
+<6>[    4.657113] sdhci: Copyright(c) Pierre Ossman
+<6>[    4.657347] sdhci-pltfm: SDHCI platform and OF driver helper
+<6>[    4.657633] hid: raw HID events driver (C) Jiri Kosina
+<6>[    4.663528] NET: Registered PF_INET6 protocol family
+<6>[    4.670797] Segment Routing with IPv6
+<6>[    4.671242] In-situ OAM (IOAM) with IPv6
+<6>[    4.671608] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+<6>[    4.675074] NET: Registered PF_PACKET protocol family
+<6>[    4.675178] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+<6>[    4.675255] Bluetooth: HIDP socket layer initialized
+<5>[    4.675531] Registering SWP/SWPB emulation handler
+<5>[    4.678677] z50: lcd: cancelled (lcd_mode 0)
+<5>[    4.679748] z50: cpu regs (late) NSACR=0x0 CPACR=0x0 ID_PFR1=0x11011 ACTLR=0x6040 MPIDR=0x80000f01 CNTKCTL=0x2 CNTVCT=0xa78b56f028562188 CNTPCT=0x160f79faf virt-phys=-132789693001 s online=2
+<5>[    4.680505] Loading compiled-in X.509 certificates
+<5>[    4.702201] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+<5>[    4.710223] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+<5>[    4.716103] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+<6>[    4.716591] clk: Disabling unused clocks
+<5>[    5.685929] z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+<5>[    5.687025] z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 200000000 Hz
+<5>[    5.689906] z50: sd: creating the sdhci-milbeaut device: 0
+<6>[    5.734707] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+<6>[    5.784228] mmc0: new high speed SDXC card at address aaaa
+<6>[    5.787141] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+<6>[    5.792610]  mmcblk0: p1
+<5>[    6.198028] z50: card log: mmcblk0 open, KERNLOG sectors now written through the block layer
+<6>[    6.467378] Freeing initrd memory: 10892K
+<6>[    6.468899] Freeing unused kernel image (initmem) memory: 196K
+<4>[    6.468997] Kernel memory protection not selected by kernel config.
+<5>[    6.469092] stage=kernel.exec-init
+<5>[    6.469122] stage=z50.led-7
+<5>[    6.521132] z50: card log: first block-layer write done (sector 0)
+<6>[   11.136913] Run /init as init process
+<7>[   11.137003]   with arguments:
+<7>[   11.137023]     /init
+<7>[   11.137047]   with environment:
+<7>[   11.137063]     HOME=/
+<7>[   11.137080]     TERM=linux
+<5>[   14.869957] z50: alive 10s
+<12>[   15.336057] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+<12>[   16.760550] z50-init: stage=init.led-done
+<12>[   16.762644] z50-init: stage=modules.begin
+<12>[   16.763963] z50-init: open /modules/order: no such file or directory
+<12>[   16.764307] z50-init: stage=modules.done
+<12>[   16.766964] z50-init: stage=bluetooth.core socket=ready controllers=0
+<4>[   16.774309] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+<12>[   16.788140] z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 74 / 1668 MiB used
+<12>[   16.875285] z50-init: stage=mem MemAvailable=1632788 Committed_AS=32228
+<12>[   16.876749] z50-init: stage=display.open width=720 height=480
+<12>[   17.597124] z50: power trace boot 9ea071a0-4bca-45b8-8a82-d68273d057b4
+<12>[   17.666508] z50: starting lever receiver independently of USB
+<12>[   17.687750] z50-init: stage=sd.journal-attached
+<12>[   17.699853] z50: BT register 04282220: 0000011f -> 0000011f
+<12>[   17.722760] z50: BT pin mux restore done
+<12>[   17.744356] z50: BT wake pin restore done
+<12>[   17.752657] z50: BT register 0428212c: 0000000f -> 0000000f
+<12>[   17.761068] z50: BT register 0428202c: 000033b2 -> 000033b2
+<12>[   17.780755] z50: BT enable pin low done
+<12>[   17.794305] z50: BT register 04280088: 000000ee -> 000000ee
+<12>[   17.810048] z50: BT group selector restore done
+<12>[   17.827064] z50: BT power off request done
+<12>[   17.848306] z50: BT prepare off request done
+<12>[   17.880182] z50-init: stage=desktop.base-open elapsed=1.065492229s assembled=false
+<12>[   17.881596] z50: BT module line P9.0=0 listener=false
+<12>[   17.905444] z50: BT module line done
+<12>[   18.136158] z50-init: stage=sd.kernel-log-synced
+<6>[   18.408732] loop0: detected capacity change from 0 to 420712
+<3>[   18.430909] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   18.431008] unable to read xattr id index table
+<6>[   18.589012] loop1: detected capacity change from 0 to 163600
+<12>[   18.619470] z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+<3>[   18.632511] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   18.632636] unable to read xattr id index table
+<12>[   18.694646] z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+<12>[   18.703636] z50-init: stage=selftest.pass cpus=2 high_pages=0
+<6>[   20.274010] loop2: detected capacity change from 0 to 65536
+<4>[   20.308374] EXT4-fs (loop2): warning: mounting unchecked fs, running e2fsck is recommended
+<6>[   20.322663] EXT4-fs (loop2): mounted filesystem without journal. Quota mode: disabled.
+<12>[   20.334980] z50-init: stage=display.first-frame desktop-splash
+<12>[   21.170425] z50: power lever initial=1
+<12>[   23.048331] z50-init: stage=desktop.mount-ready elapsed=6.273455286s
+<5>[   25.109998] z50: alive 20s
+<2>[   25.407026] EXT4-fs error (device loop2): ext4_mb_generate_buddy:1123: group 1, block bitmap and bg descriptor inconsistent: 7382 vs 7391 free clusters
+<12>[   26.920564] z50-init: stage=mem MemAvailable=1614224 Committed_AS=59464
+<5>[   27.337974] random: crng init done
+<5>[   35.354372] z50: alive 30s
+<5>[   36.225297] z50: pll: 0x04264000 = 0x21, +0x20 = 0x153b0803, +0x24 0x55ff01f +0x40 0x3f0000; 4M-loop 359058 us; pll_fix 1
+<12>[   37.059344] z50-init: stage=mem MemAvailable=1603092 Committed_AS=77660
+<5>[   39.958160] z50: usb: before: 0x0428101c = 0x7030101; 0x2b100000 +0 0x0 +4 0x0 +8 0x0 +c 0x0 (ok)
+<5>[   40.695993] z50: usb: r12: gate 0x28000000 |= 0xf (bit 3 kept), 0x2b000004 0x0 -> 0x3c; next: reset release
+<5>[   41.430647] z50: usb: r25: RAM_PD 0x04281058 0x61c80040 0x0428105c 0x1 left alone (rampd=0)
+<5>[   42.166552] z50: usb: r41: RAM_PD 0x58 0x61c80040 0x5c 0x1, 0x04280024 0x1; next: 0x04280024 = 1 (EG FUN_104e1808)
+<5>[   42.903994] z50: usb: r41: 0x04280024 0x1; next: clear RAM_PD 0x58 bit 6 only
+<5>[   43.654179] z50: usb: r41: RAM_PD now 0x58 0x61c80000 0x5c 0x1
+<5>[   44.382394] z50: usb: power-up done: 0x0428101c 0x7030101; 0x2b100000 +0 0x101 +4 0x0 +8 0x1 +c 0x0; next: probe 0x2aa20000
+<5>[   45.111962] z50: usb: r45: 0x2b000004 0x3c -> 0x34 (stock USB start clears bit 3)
+<5>[   45.590018] z50: alive 40s
+<5>[   45.845975] z50: usb: probe 0x2aa20000: read 0x408
+<5>[   46.582138] z50: usb: probe 0x2aa20008: read 0x10
+<12>[   47.118727] z50-init: stage=mem MemAvailable=1601892 Committed_AS=77812
+<5>[   47.319144] z50: usb: probe 0x2aa20800: read 0x0
+<5>[   48.055463] z50: usb: probe 0x2aa0c120: read 0x5533290a
+<5>[   48.793939] z50: usb: probe 0x2aa31080: read 0x0
+<5>[   49.529171] z50: usb: glue +0 0x408 -> 0x403, controller reset pulsed; glue +8 0x10 +0x800 0x0
+<5>[   50.261942] z50: usb: GSNPSID = 0x5533290a GCTL = 0x2ee12004 GUSB2PHYCFG = 0x102500 GUSB3PIPECTL = 0x110c0002 DCTL = 0xf00000
+<5>[   51.002187] z50: usb: r40 addrtest r45 after 0x2b000004 bit 3 clear wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   51.002338] z50: usb: r40 addrtest r45 after 0x2b000004 bit 3 clear wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   51.002379] z50: usb: r40 addrtest r45 after 0x2b000004 bit 3 clear wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   51.002415] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   51.002445] z50: usb: r45 result: GEVNTADR HOLDS, SRAM 0x2aa10040 HOLDS, GDBGBMU 0x0, 0x2b000004 0x34
+<5>[   51.734125] z50: usb: r42: PHY status 0x2aa31108 0x50 (bit 4 set = no cable) DSTS 0xd32ae4; waiting up to 0 s for the USB cable
+<5>[   52.983241] z50: usb: r42: NO CABLE, going on after 0.0 s: 0x2aa31108 0x50 DSTS 0xd26264 GEVNTADR 0x90977872:0x78f21678
+<5>[   53.717947] z50: usb: r40 addrtest r42 after cable wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   53.718093] z50: usb: r40 addrtest r42 after cable wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   53.718132] z50: usb: r40 addrtest r42 after cable wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   53.718165] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   53.718195] z50: usb: r29 before CSFTRST: CKCTL 0x403 PHY 0x1026/0x1 PIPE 0x11080002 DCTL 0xf00000
+<5>[   54.453942] z50: usb: r40 addrtest r29 before CSFTRST wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   54.454079] z50: usb: r40 addrtest r29 before CSFTRST wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   54.454120] z50: usb: r40 addrtest r29 before CSFTRST wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   54.454157] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   54.454295] z50: usb: r29 CSFTRST complete polls 1 DCTL 0xf00000 CKCTL 0x403 PHY 0x1026/0x1
+<5>[   55.190025] z50: usb: r40 addrtest r29 after CSFTRST wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   55.190265] z50: usb: r40 addrtest r29 after CSFTRST wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   55.190329] z50: usb: r40 addrtest r29 after CSFTRST wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   55.190363] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   55.190393] z50: usb: r29 ALL_FIFO_FLUSH complete polls 0 DGCMD 0xa status 0
+<5>[   55.830757] z50: alive 50s
+<5>[   55.926248] z50: usb: r40 addrtest r29 after ALL_FIFO_FLUSH wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   55.926385] z50: usb: r40 addrtest r29 after ALL_FIFO_FLUSH wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   55.926424] z50: usb: r40 addrtest r29 after ALL_FIFO_FLUSH wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   55.926456] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   55.926489] z50: usb: r40 addrtest r29 EG global config wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   55.926521] z50: usb: r40 addrtest r29 EG global config wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   55.926549] z50: usb: r40 addrtest r29 EG global config wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   55.926578] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   55.926604] z50: usb: r29 LSP devsel 0 mux 0x0 data 0x0 BMU 0x0
+<5>[   55.926630] z50: usb: r29 LSP devsel 1 mux 0x10 data 0x0 BMU 0x0
+<5>[   55.926658] z50: usb: r29 LSP devsel 2 mux 0x20 data 0x0 BMU 0x0
+<5>[   55.926685] z50: usb: r29 LSP devsel 3 mux 0x30 data 0x0 BMU 0x0
+<5>[   55.926712] z50: usb: r29 LSP devsel 4 mux 0x40 data 0x1000 BMU 0x0
+<5>[   55.926738] z50: usb: r29 LSP devsel 5 mux 0x50 data 0x7c00000 BMU 0x0
+<5>[   55.926765] z50: usb: r29 LSP devsel 6 mux 0x60 data 0x0 BMU 0x0
+<5>[   55.926791] z50: usb: r29 LSP devsel 7 mux 0x70 data 0x7c03f000 BMU 0x0
+<5>[   55.926817] z50: usb: r29 LSP devsel 8 mux 0x80 data 0x3ffc BMU 0x0
+<5>[   55.926843] z50: usb: r29 LSP devsel 9 mux 0x90 data 0x0 BMU 0x0
+<5>[   55.926869] z50: usb: r29 LSP devsel 10 mux 0xa0 data 0x38 BMU 0x0
+<5>[   55.926899] z50: usb: r29 LSP devsel 11 mux 0xb0 data 0x38 BMU 0x0
+<5>[   55.926925] z50: usb: r29 LSP devsel 12 mux 0xc0 data 0x38 BMU 0x0
+<5>[   55.926952] z50: usb: r29 LSP devsel 13 mux 0xd0 data 0x38 BMU 0x0
+<5>[   55.926977] z50: usb: r29 LSP devsel 14 mux 0xe0 data 0x38 BMU 0x0
+<5>[   55.927004] z50: usb: r29 LSP devsel 15 mux 0xf0 data 0x38 BMU 0x0
+<5>[   55.927032] z50: usb: r29 FIFO type 0 space 0x420000
+<5>[   55.927054] z50: usb: r29 FIFO type 1 space 0x4850020
+<5>[   55.927074] z50: usb: r29 FIFO type 2 space 0x80040
+<5>[   55.927094] z50: usb: r29 FIFO type 3 space 0x80060
+<5>[   55.927114] z50: usb: r29 FIFO type 4 space 0x1a0080
+<5>[   55.927136] z50: usb: r29 FIFO type 5 space 0x1000a0
+<5>[   55.927156] z50: usb: r29 FIFO type 6 space 0xc0
+<5>[   55.927176] z50: usb: r29 FIFO type 7 space 0xe0
+<5>[   55.927196] z50: usb: r29 FIFO type 8 space 0x420000
+<5>[   55.927283] z50: usb: r25 sysctl 04281000: 00100000 00000000 00100000 00000000 32000000 00100001 00000000 07030101
+<5>[   55.927347] z50: usb: r25 sysctl 04281020: 00010101 00000000 310041d0 01630000 09032c00 20000000 00860b00 0e0f0000
+<5>[   55.927394] z50: usb: r25 sysctl 04281040: dd900900 b03db08a 00000080 30bbbbbb 00000000 00000000 61c80000 00000001
+<5>[   55.927441] z50: usb: r25 sysctl 04281060: 00000008 00000000 00080009 00000000 00000000 00000000 00000000 00000000
+<5>[   55.927544] z50: usb: r25 rst 2b100000: 00000101 00000000 00000001 00000000 00000000 00000000 00000000 00000000
+<5>[   55.927681] z50: usb: r25 phy 2aa31100: 00000000 000000aa 00000050 00000000 00000000 00000000 00000000 00000000
+<5>[   55.927776] z50: usb: r25 phy2 2aa32100: 00000000 00000000 002def42 003bc400 00000000 00000000 00000000 00000000
+<5>[   55.927873] z50: usb: r25 hwparams 2aa0c140: 40204048 0160c93b 00000001 028c5085 47822004 04202088 00de8020 0485054e
+<5>[   55.927955] z50: usb: irq unit 0x2b000000: +0 0x1f +4 0x34 +8 0x5a +c 0xff +14 0x0 +18 0xc1f
+<5>[   56.661982] z50: usb: DWC3 revision 0x5533290a, creating the controller (dwc3 + g_serial ttyGS0)
+<12>[   57.177912] z50-init: stage=mem MemAvailable=1593960 Committed_AS=87288
+<5>[   57.398231] z50: usb: GIC SPI 192..287 enable 0x0 0x40 0x0 pending 0x0 0x0 0x0; poller on
+<5>[   58.144717] z50: usb: r44 matrix off (0) or ioremap failed
+<5>[   58.144930] z50: usb: r40 addrtest r40 before driver wrote 0xa0001000 read 0xa0001000 SIZ 0x80000000
+<5>[   58.145011] z50: usb: r40 addrtest r40 before driver wrote 0xc95c8c00 read 0xc95c8c00 SIZ 0x80000000
+<5>[   58.145050] z50: usb: r40 addrtest r40 before driver wrote 0x1000 read 0x1000 SIZ 0x80000000
+<5>[   58.145085] z50: usb: r40 addrtest restored ADR 0x90977872:0x78f21678 SIZ 0x0
+<5>[   58.145113] z50: usb: r41 before driver: RAM_PD 0x58 0x61c80000 0x5c 0x1 GEVNTADR 0x90977872:0x78f21678
+<6>[   58.871487] dwc3 2aa00000.usb: z50: event buffer 0xa8452000 len 4096: GEVNTADR reads 0x0:0xa8452000 SIZ 0x1000 after 1 writes, DCTL 0xf00000
+<6>[   58.875486] dwc3 2aa00000.usb: z50: 3 IN + 2 OUT endpoints, physical 0..5
+<6>[   58.883284] g_serial gadget.0: Gadget Serial v2.4
+<6>[   58.883389] g_serial gadget.0: g_serial ready
+<6>[   58.902780] dwc3 2aa00000.usb: z50: event buffer 0xa8452000 len 4096: GEVNTADR reads 0x0:0xa8452000 SIZ 0x1000 after 1 writes, DCTL 0xf00000
+<5>[   58.906504] z50: usb: of_platform_populate: 0
+<12>[   59.297164] z50-init: stage=usb.console /dev/ttyGS0
+<5>[   59.638091] z50: dump 2aa20000: 00000403 1c1c7f05 00000010 00000000 00000000 00000000 00000000 00000000
+<5>[   59.638182] z50: dump 2aa20000 +0x20 done (0 all-zero rows skipped)
+<5>[   60.246430] z50: dump 2aa31000: 00000000 0000002a 08030300 00000900 2a729040 4100f000 00000000 00000000
+<5>[   60.246597] z50: dump 2aa31080: 00001026 00000001 00000000 00000000
+<5>[   60.246623] z50: dump 2aa31000 +0x90 done (3 all-zero rows skipped)
+<5>[   60.854079] z50: dump 2aa0c100: 00000001 00000300 00000000 08400000 2ee02004 00000000 00000000 05040002
+<5>[   60.854306] z50: dump 2aa0c120: 5533290a 00000000 000601b0 0a404010 00000000 00000000 00000000 00000000
+<5>[   60.854483] z50: dump 2aa0c140: 40204048 0160c93b 00000001 028c50cks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   70.134040] z50: usb: t+4s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   71.158007] z50: usb: t+5s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   72.182256] z50: usb: t+6s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   73.206075] z50: usb: t+7s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   74.229977] z50: usb: t+8s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   75.254093] z50: usb: t+9s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   76.278466] z50: usb: t+10s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   76.310361] z50: alive 70s
+<12>[   77.270840] z50-init: stage=mem MemAvailable=1576760 Committed_AS=120040
+<5>[   77.302652] z50: usb: t+11s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   78.326116] z50: usb: t+12s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   79.350008] z50: usb: t+13s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   80.374233] z50: usb: t+14s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   81.398587] z50: usb: t+15s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   82.422738] z50: usb: t+16s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   83.446075] z50: usb: t+17s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<12>[   83.767213] z50-init: stage=desktop.image-verified layer=media elapsed=1m6.895810374s
+<5>[   84.470098] z50: usb: t+18s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<12>[   85.142192] z50-init: stage=desktop.x11-ready elapsed=1m8.363747269s
+<5>[   85.493994] z50: usb: t+19s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   86.518218] z50: usb: t+20s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   86.550205] z50: alive 80s
+<12>[   87.290688] z50-init: stage=mem MemAvailable=1569692 Committed_AS=164860
+<5>[   87.542882] z50: usb: t+21s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   88.567548] z50: usb: t+22s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   89.590639] z50: usb: t+23s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   90.613970] z50: usb: t+24s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   91.638007] z50: usb: t+25s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   92.662209] z50: usb: t+26s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   93.686081] z50: usb: t+27s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   94.710037] z50: usb: t+28s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   95.734299] z50: usb: t+29s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   96.758597] z50: usb: t+30s: DSTS 0x920001 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x50 irq 32 count 0 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x20002 0x2123e4cd 0xb0ffecbb
+<5>[   96.790382] z50: alive 90s
+<12>[   97.304144] z50-init: stage=mem MemAvailable=1564704 Committed_AS=189808
+<5>[  103.925993] z50: usb: t+37s: DSTS 0x82b148 DCTL 0x8cf00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 41 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x10006 0x2123e4cd 0xb0ffecbb
+<4>[  104.941819] hrtimer: interrupt took 311105 ns
+<5>[  106.998013] z50: usb: t+40s: DSTS 0x83b140 DCTL 0x8cf00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 41 kicks 0 DALEPENA 0x3 DEPCMD 0x6 0x10006 0x2123e4cd 0xb0ffecbb
+<5>[  107.030002] z50: alive 100s
+<12>[  107.338806] z50-init: stage=mem MemAvailable=1560604 Committed_AS=225964
+<5>[  109.046187] z50: usb: t+42s: DSTS 0x83b148 DCTL 0x8cf00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 48 kicks 0 DALEPENA 0x3 DEPCMD 0x1 0x1 0x2123e4cd 0xb0ffecbb
+<5>[  110.070202] z50: usb: t+43s: DSTS 0x2b148 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 124 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  117.238476] z50: usb: t+50s: DSTS 0x3b140 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 124 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  117.271720] z50: alive 110s
+<12>[  117.406470] z50-init: stage=mem MemAvailable=1557156 Committed_AS=252540
+<12>[  127.419867] z50-init: stage=mem MemAvailable=1553316 Committed_AS=264988
+<5>[  127.478118] z50: usb: t+60s: DSTS 0x3b108 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 124 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  127.510099] z50: alive 120s
+<12>[  137.431097] z50-init: stage=mem MemAvailable=1553696 Committed_AS=263492
+<5>[  137.717911] z50: usb: t+70s: DSTS 0x3b0e0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 124 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  137.750094] z50: alive 130s
+<12>[  147.461051] z50-init: stage=mem MemAvailable=1559992 Committed_AS=216176
+<5>[  147.957848] z50: usb: t+80s: DSTS 0x3b0b8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 124 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  147.990193] z50: alive 140s
+<12>[  153.575495] z50-init: stage=desktop.image-verified layer=base elapsed=2m16.798619057s
+<12>[  157.474927] z50-init: stage=mem MemAvailable=1556168 Committed_AS=219352
+<5>[  158.197978] z50: usb: t+90s: DSTS 0x3b0a0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 124 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  158.234002] z50: alive 150s
+z50> z50> 
+
+=== INTERRUPTS ===
+           CPU0       CPU1       
+ 26:     144516     141118 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8084          0 GIC-0 230 Level     mmc0
+ 32:       1054          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2090       2023  Rescheduling interrupts
+IPI3:      15147      19261  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== SD IOS & CLKSEL ===
+open /sys/kernel/debug/mmc0/ios: no such file or directory
+z50> z50> 
+
+=== CLKSEL PEEK ===
+bad address (hex, 4-byte aligned)
+[peek ended: exit status 2]
+z50> z50> 
+
+=== FILESYSTEMS & SD CONTENTS ===
+unknown command; try help
+z50> z50> 
+
+=== CPU & PROCESSES ===
+open /proc/loadavg;: no such file or directory
+z50> z50> 

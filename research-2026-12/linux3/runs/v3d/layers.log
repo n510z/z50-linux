@@ -1,0 +1,248 @@
++ modprobe virtio_blk
++ ls /dev/vda /dev/vdb /dev/vdc /dev/vdd
+[1;35m/dev/vda[m  [1;35m/dev/vdb[m  [1;35m/dev/vdc[m  [1;35m/dev/vdd[m
++ apk verify /pkg/e2fsprogs-1.47.4-r0.apk /pkg/e2fsprogs-libs-1.47.4-r0.apk /pkg/libblkid-2.42.3-r1.apk /pkg/libbz2-1.0.8-r6.apk /pkg/libcom_err-1.47.4-r0.apk /pkg/libeconf-0.8.3-r0.apk /pkg/libintl-1.0-r0.apk /pkg/libuuid-2.42.3-r1.apk /pkg/lz4-libs-1.10.0-r1.apk /pkg/lzo-2.10-r5.apk /pkg/musl-1.2.6-r3.apk /pkg/squashfs-tools-4.7.5-r0.apk /pkg/xz-libs-5.8.5-r0.apk /pkg/zlib-1.4-r0.apk /pkg/zstd-libs-1.6.0-r1.apk
+/pkg/e2fsprogs-1.47.4-r0.apk: OK
+/pkg/e2fsprogs-libs-1.47.4-r0.apk: OK
+/pkg/libblkid-2.42.3-r1.apk: OK
+/pkg/libbz2-1.0.8-r6.apk: OK
+/pkg/libcom_err-1.47.4-r0.apk: OK
+/pkg/libeconf-0.8.3-r0.apk: OK
+/pkg/libintl-1.0-r0.apk: OK
+/pkg/libuuid-2.42.3-r1.apk: OK
+/pkg/lz4-libs-1.10.0-r1.apk: OK
+/pkg/lzo-2.10-r5.apk: OK
+/pkg/musl-1.2.6-r3.apk: OK
+/pkg/squashfs-tools-4.7.5-r0.apk: OK
+/pkg/xz-libs-5.8.5-r0.apk: OK
+/pkg/zlib-1.4-r0.apk: OK
+/pkg/zstd-libs-1.6.0-r1.apk: OK
++ mkdir /lab
++ tar -xzf /pkg/e2fsprogs-1.47.4-r0.apk -C /lab
++ tar -xzf /pkg/e2fsprogs-libs-1.47.4-r0.apk -C /lab
++ tar -xzf /pkg/libblkid-2.42.3-r1.apk -C /lab
++ tar -xzf /pkg/libbz2-1.0.8-r6.apk -C /lab
++ tar -xzf /pkg/libcom_err-1.47.4-r0.apk -C /lab
++ tar -xzf /pkg/libeconf-0.8.3-r0.apk -C /lab
++ tar -xzf /pkg/libintl-1.0-r0.apk -C /lab
++ tar -xzf /pkg/libuuid-2.42.3-r1.apk -C /lab
++ tar -xzf /pkg/lz4-libs-1.10.0-r1.apk -C /lab
++ tar -xzf /pkg/lzo-2.10-r5.apk -C /lab
++ tar -xzf /pkg/musl-1.2.6-r3.apk -C /lab
++ tar -xzf /pkg/squashfs-tools-4.7.5-r0.apk -C /lab
++ tar -xzf /pkg/xz-libs-5.8.5-r0.apk -C /lab
++ tar -xzf /pkg/zlib-1.4-r0.apk -C /lab
++ tar -xzf /pkg/zstd-libs-1.6.0-r1.apk -C /lab
++ export 'PATH=/lab/usr/sbin:/lab/sbin:/lab/usr/bin:/lab/bin:/bin:/sbin:/usr/bin:/usr/sbin'
++ export 'LD_LIBRARY_PATH=/lab/usr/lib:/lab/lib'
++ mkdir /data
++ mount -t tmpfs -o 'size=1900M' tmpfs /data
++ cd /data
++ repack /dev/vda /dev/vdc 1796371593
++ unsquashfs -no-progress -processors 2 -d tree /dev/vda
+Parallel unsquashfs: Using 2 processors
+16085 inodes (18182 blocks) to write
+
+
+created 14790 files
+created 1604 directories
+created 1259 symlinks
+created 0 devices
+created 0 fifos
+created 0 sockets
+created 36 hardlinks
++ mksquashfs tree packed -noappend -comp lz4 -b 131072 -processors 2 -mem 160M -no-progress -mkfs-time 1796371593
+Parallel mksquashfs: Using 2 processors
+Creating 4.0 filesystem on packed, block size 131072.
+
+Exportable Squashfs 4.0 filesystem, lz4 compressed, data block size 131072
+	compressed data, compressed metadata, compressed fragments,
+	compressed xattrs, compressed ids
+	duplicates are removed
+Filesystem size 296753.58 Kbytes (289.80 Mbytes)
+	53.63% of uncompressed filesystem size (553377.59 Kbytes)
+Inode table size 253782 bytes (247.83 Kbytes)
+	42.12% of uncompressed inode table size (602528 bytes)
+Directory table size 263296 bytes (257.12 Kbytes)
+	50.59% of uncompressed directory table size (520475 bytes)
+Xattr table size 40 bytes (0.04 Kbytes)
+	100.00% of uncompressed xattr table size (40 bytes)
+Number of duplicate files found 1234
+Number of inodes 17653
+Number of files 14790
+Number of fragments 914
+Number of symbolic links 1259
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 1604
+Number of hard-links 36
+Number of ids (unique uids + gids) 7
+Number of uids 2
+	root (0)
+	unknown (1000)
+Number of gids 7
+	root (0)
+	shadow (42)
+	unknown (1000)
+	unknown (43)
+	unknown (50)
+	unknown (4)
+	unknown (8)
++ unsquashfs -s packed
+Found a valid SQUASHFS 4:0 superblock on packed.
+Creation or last append time Fri Dec  4 08:06:33 2026
+Filesystem size 303875661 bytes (296753.58 Kbytes / 289.80 Mbytes)
+Compression lz4
+Block size 131072
+Filesystem is exportable via NFS
+Inodes are compressed
+Data is compressed
+Uids/Gids (Id table) are compressed
+Fragments are compressed
+Tailends are not packed into fragments
+Xattrs are compressed
+Duplicates are removed
+Number of fragments 914
+Number of inodes 17653
+Number of ids 7
+Number of xattr ids 1
++ unsquashfs -no-progress -processors 2 -d other packed
+Parallel unsquashfs: Using 2 processors
+16085 inodes (18182 blocks) to write
+
+
+created 14790 files
+created 1604 directories
+created 1259 symlinks
+created 0 devices
+created 0 fifos
+created 0 sockets
+created 36 hardlinks
++ cd tree
++ find . -type f -print0
++ sort -z
++ xargs -0 sha256sum
++ cd other
++ find . -type f -print0
++ sort -z
++ xargs -0 sha256sum
++ wc -l a.list b.list
+    14826 a.list
+    14826 b.list
+    29652 total
++ cmp a.list b.list
++ unsquashfs -lln /dev/vda
++ unsquashfs -lln packed
++ cmp a.meta b.meta
++ dd 'if=packed' 'of=/dev/vdc' 'bs=1M'
+289+1 records in
+289+1 records out
+303878144 bytes (289.8MB) copied, 2.954690 seconds, 98.1MB/s
++ sync
++ sha256sum packed
+06676cbf7b74f5e2a35378096957f89df156f8f212ed13698401f1961c40a222  packed
++ rm -rf /data/tree /data/other /data/packed
++ repack /dev/vdb /dev/vdd 1796398233
++ unsquashfs -no-progress -processors 2 -d tree /dev/vdb
+Parallel unsquashfs: Using 2 processors
+3179 inodes (4052 blocks) to write
+
+
+created 2948 files
+created 434 directories
+created 231 symlinks
+created 0 devices
+created 0 fifos
+created 0 sockets
+created 0 hardlinks
++ mksquashfs tree packed -noappend -comp lz4 -b 131072 -processors 2 -mem 160M -no-progress -mkfs-time 1796398233
+Parallel mksquashfs: Using 2 processors
+Creating 4.0 filesystem on packed, block size 131072.
+
+Exportable Squashfs 4.0 filesystem, lz4 compressed, data block size 131072
+	compressed data, compressed metadata, compressed fragments,
+	compressed xattrs, compressed ids
+	duplicates are removed
+Filesystem size 111627.62 Kbytes (109.01 Mbytes)
+	61.58% of uncompressed filesystem size (181269.67 Kbytes)
+Inode table size 59112 bytes (57.73 Kbytes)
+	46.58% of uncompressed inode table size (126902 bytes)
+Directory table size 52654 bytes (51.42 Kbytes)
+	51.30% of uncompressed directory table size (102635 bytes)
+Xattr table size 571 bytes (0.56 Kbytes)
+	13.11% of uncompressed xattr table size (4356 bytes)
+Number of duplicate files found 218
+Number of inodes 3613
+Number of files 2948
+Number of fragments 271
+Number of symbolic links 231
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 434
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
++ unsquashfs -s packed
+Found a valid SQUASHFS 4:0 superblock on packed.
+Creation or last append time Fri Dec  4 15:30:33 2026
+Filesystem size 114306688 bytes (111627.62 Kbytes / 109.01 Mbytes)
+Compression lz4
+Block size 131072
+Filesystem is exportable via NFS
+Inodes are compressed
+Data is compressed
+Uids/Gids (Id table) are compressed
+Fragments are compressed
+Tailends are not packed into fragments
+Xattrs are compressed
+Duplicates are removed
+Number of fragments 271
+Number of inodes 3613
+Number of ids 1
+Number of xattr ids 71
++ unsquashfs -no-progress -processors 2 -d other packed
+Parallel unsquashfs: Using 2 processors
+3179 inodes (4052 blocks) to write
+
+
+created 2948 files
+created 434 directories
+created 231 symlinks
+created 0 devices
+created 0 fifos
+created 0 sockets
+created 0 hardlinks
++ cd tree
++ find . -type f -print0
++ sort -z
++ xargs -0 sha256sum
++ cd other
++ find . -type f -print0
++ sort -z
++ xargs -0 sha256sum
++ wc -l a.list b.list
+     2948 a.list
+     2948 b.list
+     5896 total
++ cmp a.list b.list
++ unsquashfs -lln /dev/vdb
++ unsquashfs -lln packed
++ cmp a.meta b.meta
++ dd 'if=packed' 'of=/dev/vdd' 'bs=1M'
+109+1 records in
+109+1 records out
+114307072 bytes (109.0MB) copied, 1.984778 seconds, 54.9MB/s
++ sync
++ sha256sum packed
+6e57e3fab269f72a770b64819d11402a544b23227307f3c6bc13913e63908823  packed
++ rm -rf /data/tree /data/other /data/packed
++ echo LAB-PASS
+LAB-PASS
++ sync
++ poweroff -f
+[  167.342288] reboot: Power down

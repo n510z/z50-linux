@@ -1,0 +1,27 @@
+boot_id ed3da380-ff44-4fac-a23b-038e2167a9c7
+
+z50> cat /proc/sys/kernel/random/boot_id
+ed3da380-ff44-4fac-a23b-038e2167a9c7
+
+z50> ls /sys/bus/platform/devices/2a100000.mmc
+driver
+driver_override
+mmc_host
+modalias
+of_node
+subsystem
+uevent
+z50> ls /sys/class/mmc_host
+mmc0
+z50> peek 0x2a100028 2
+2a100028: 00000f16 000b0007
+z50> peek 0x2a100040 2
+2a100040: 21ea0c83 00002003
+z50> peek 0x2a100220 1
+2a100220: 01030c00
+z50> perf sd
+direct SD read: 16777216 bytes in 1.484063519s, 11039 KiB/s
+z50> perf sd
+direct SD read: 16777216 bytes in 1.476653332s, 11095 KiB/s
+z50> perf
+frames=41 cursor_frames=0 last_cursor_us=0 max_cursor_us=0

@@ -1,0 +1,12 @@
+user setsid /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV >/run/user/1000/v4u-film.log 2>&1 </dev/null &
+
+sh sleep 4; cat /run/z50-x/root/run/user/1000/v4u-film.log; cat /proc/interrupts|grep h264
+stage=v4.media-ready uptime=937.613
+stage=v4.first-pos uptime=939.744
+ 28:       3827          0 GIC-0 110 Level     z50-h264
+peek 0x20146880 1
+20146880: 00000000
+peek 0x20144200 9
+20144200: 00300004 010e01e0 03020100 00000000
+20144210: dff5e3c0 00000000 00000000 00000000
+20144220: dffc5f70

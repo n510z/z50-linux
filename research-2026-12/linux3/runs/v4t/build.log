@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\tools\build_v4.py", line 139, in <module>
+    k,r=kernel(),initramfs()
+                 ^^^^^^^^^^^
+  File "Z:\proshivka\linux3\tools\build_v4.py", line 30, in initramfs
+    check_init(edits['init'])
+  File "Z:\proshivka\linux3\tools\build_v3d.py", line 87, in check_init
+    raise ValueError(f"missing {marker!r}: rebuild with the full Go SDK")
+ValueError: missing b'image/jpeg.(*decoder)': rebuild with the full Go SDK

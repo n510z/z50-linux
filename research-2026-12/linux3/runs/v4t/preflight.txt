@@ -1,0 +1,31 @@
+sh cat /proc/uptime; cat /proc/mounts | grep " /run/z50-log "; ls -l /run/z50-log/*.new /run/z50-log/.upload.tmp; df -k /run/z50-log; cat /sys/block/mmcblk0/device/name; dmesg | grep -iE "mmc0|exfat|error -|I/O error" | tail -12; cat /proc/interrupts | grep h264
+1771.75 2330.48
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+ls: /run/z50-log/*.new: No such file or directory
+ls: /run/z50-log/.upload.tmp: No such file or directory
+Filesystem           1K-blocks      Used Available Use% Mounted on
+/dev/mmcblk0p1        62334976   7104384  55230592  11% /run/z50-log
+SR64G
+[    2.068116] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.107371] mmc0: new high speed SDXC card at address aaaa
+[    2.110164] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    3.370615] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[  597.622064] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.nikon,z50.bin failed with error -2
+[  597.632830] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.clm_blob failed with error -2
+ 28:       2521          0 GIC-0 110 Level     z50-h264
+sh cat /proc/meminfo | head -6; ps | grep -E "/run/movie |z50/media |filmrelay.t" | cut -c1-80; ls /run/z50-log/linux-backup-linux3-v4s
+MemTotal:        1708644 kB
+MemFree:          646820 kB
+MemAvailable:    1512192 kB
+Buffers:           20688 kB
+Cached:           924932 kB
+SwapCached:            0 kB
+ 1194 0        /run/filmrelay.t
+ 1206 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+ 1387 0        /bin/busybox sh -c cat /proc/meminfo | head -6; ps | grep -E "/ru
+ 1390 0        {ps} /bin/busybox sh -c cat /proc/meminfo | head -6; ps | grep -E
+ 1391 0        grep -E /run/movie |z50/media |filmrelay.t
+ 1392 0        {cut} /bin/busybox sh -c cat /proc/meminfo | head -6; ps | grep -
+ls: /run/z50-log/linux-backup-linux3-v4s: No such file or directory
+
+[exit status 1]

@@ -1,0 +1,6 @@
+b6dd37c5cdf97fea60871fb6a13e1d59b47400f18b218004b716fa1e372f8d09
+normal rc=0 calls=16 last=1
+short rc=10 calls=1 last=256
+long rc=11 calls=16 last=1
+changed rc=12 calls=16 last=1
+ROM-INTERFACE-PASS

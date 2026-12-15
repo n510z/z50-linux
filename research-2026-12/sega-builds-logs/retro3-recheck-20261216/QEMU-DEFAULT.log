@@ -1,0 +1,69 @@
+1970/01/01 00:00:21 stage=desktop.base-open elapsed=15.900096ms assembled=false
+2026/12/04 08:06:37 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:54 stage=desktop.mount-ready elapsed=21.918316608s
+BEGIN-MOV
+MOV-REQUEST b'0 /media/Card/ROMS/probe.mov\n'
+MOV PCM samples=61600 active=61446
+stage=v4.pcm.speaker31 uptime=129.777
+BEGIN-NES
+Z50 Retro
+od: /run/z50-x/root/run/user/1000/retro-mode: No such file or directory
+MODE=
+pack.gz: OK
+stage=v4.pcm.speaker31 uptime=169.837
+NES FCEUmm mix=48000 queue=3840
+stage=v4.nes.start uptime=169.867
+NES ms=5011 frames=164 displayed=107 target=60 direct=107 busy=0 late=72
+NES timing core_max_us=215216 gap_us=208530 presses=0 same=4
+NES PCM queued=0 dropped=0
+NES ms=5016 frames=201 displayed=121 target=60 direct=121 busy=0 late=101
+NES timing core_max_us=191032 gap_us=210468 presses=0 same=5
+NES PCM queued=0 dropped=0
+NES LCD packets=1 changed=1
+NES LCD packets=100 changed=99
+NES LCD packets=200 changed=199
+NES PCM samples=99830 active=99030
+BEGIN-SNES
+Z50 SNES
+MODE=4
+stage=v4.pcm.speaker31 uptime=197.985
+SNES 33B2 mix=16020 queue=1280
+stage=v4.snes.start uptime=197.989
+SNES ms=5013 frames=105 displayed=24 target=50 direct=24 busy=0 late=69
+SNES timing core_max_us=269117 gap_us=278151 presses=0 same=45
+SNES PCM queued=0 dropped=0
+SNES ms=5013 frames=73 displayed=21 target=50 direct=21 busy=0 late=54
+SNES timing core_max_us=291652 gap_us=389755 presses=0 same=36
+SNES PCM queued=0 dropped=0
+SNES ms=5042 frames=85 displayed=27 target=50 direct=27 busy=0 late=70
+SNES timing core_max_us=280982 gap_us=325847 presses=7 same=38
+SNES PCM queued=0 dropped=0
+SNES ms=5125 frames=97 displayed=49 target=50 direct=49 busy=0 late=74
+SNES timing core_max_us=185109 gap_us=278087 presses=48 same=27
+SNES PCM queued=0 dropped=0
+SNES ms=5007 frames=121 displayed=25 target=50 direct=25 busy=0 late=86
+SNES timing core_max_us=109205 gap_us=279561 presses=1 same=59
+SNES PCM queued=0 dropped=0
+SNES ms=5086 frames=149 displayed=25 target=50 direct=25 busy=0 late=95
+SNES timing core_max_us=165840 gap_us=308118 presses=0 same=69
+SNES PCM queued=0 dropped=0
+SNES ms=5032 frames=116 displayed=24 target=50 direct=24 busy=0 late=85
+SNES timing core_max_us=235084 gap_us=280439 presses=0 same=57
+SNES PCM queued=0 dropped=453
+SNES LCD packets=1 changed=1
+SNES LCD packets=100 changed=1
+SNES LCD packets=200 changed=1
+SNES PCM samples=252648 active=252620
+BEGIN-CLASSIC
+Z50 Retro
+od: /run/z50-x/root/run/user/1000/retro-mode: No such file or directory
+MODE=
+stage=v4.retro.ready uptime=144.060
+stage=v4.retro.start uptime=155.390
+stage=v4.retro.focus uptime=171.516
+stage=v4.retro.return uptime=181.070
+stage=v4.retro.start uptime=195.449
+stage=v4.retro.focus uptime=198.730
+stage=v4.retro.return uptime=236.712
+stage=v4.retro.start uptime=261.165
+RETRO-END

@@ -1,0 +1,8 @@
+/* 33B uses the timer until the IRQ mapping has been physically verified. */
+&{/} {
+    pcm-dma@2c030000 {
+        compatible = "nikon,z50-pcm-dma";
+        reg = <0x2c030000 0x30>, <0x2c080100 0x50>;
+        reg-names = "hdmac", "if0";
+    };
+};

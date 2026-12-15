@@ -1,0 +1,117 @@
+1970/01/01 00:00:06 stage=init.enter
+1970/01/01 00:00:06 stage=filesystems.ready
+1970/01/01 00:00:06 stage=init.version v4z
+1970/01/01 00:00:06 stage=modules.begin
+1970/01/01 00:00:06 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:06 open /modules/order: no such file or directory
+1970/01/01 00:00:06 stage=modules.done
+1970/01/01 00:00:06 stage=desktop.base-open elapsed=1.525904ms assembled=false
+1970/01/01 00:00:06 stage=bluetooth.core socket=ready controllers=0
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 501 / 1428 MiB used
+2026/12/04 08:06:33 stage=mem MemAvailable=948792 Committed_AS=486052
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:33 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:33 stage=apps.tools elapsed=679.784304ms
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:36 /run/surf-copy.tgz: OK
+stage=desktop.browser-ready
+stage=desktop.home-persistent
+2026/12/04 08:06:36 stage=desktop.mount-ready elapsed=3.8220208s
+stage=v4.session uptime=12.27
+stage=v4.xvfb uptime=13.68
+2026/12/04 08:06:40 stage=desktop.x-input-open elapsed=7.326638192s
+stage=v4.input uptime=13.887
+2026/12/04 08:06:51 stage=desktop.x11-ready elapsed=18.791647504s
+stage=v4.wm-input-ready uptime=25.23
+/run/z50-x/root/media/Card/:
+total 0
+drwxr-xr-x    2 0        0               60 Jan  1  1970 RETRO
+drwxr-xr-x    3 0        0               60 Jan  1  1970 ROMS
+
+/run/z50-x/root/run/z50-control/:
+total 0
+srw-rw----    1 0        1000             0 Dec  4 08:06 socket
+SEGA-MENU
+dbus-daemon[186]: [session uid=1000 pid=186] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=206 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[186]: [session uid=1000 pid=186] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:206): libupower-glib-[1;33mWARNING[0m **: [34m08:06:57.820[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:206): xfsettingsd-[1;33mWARNING[0m **: [34m08:06:58.036[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+Window 12582913
+  Position: 0,0 (screen: 0)
+  Geometry: 720x480
+MODE=4
+MD ms=5008 frames=300 displayed=141 target=60 direct=141 busy=0 late=3
+MD timing core_max_us=19646 gap_us=173995 presses=3 same=150
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=300 displayed=141 target=60 direct=141 busy=0 late=3
+MD timing core_max_us=19646 gap_us=173995 presses=3 same=150
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=289 displayed=241 target=60 direct=241 busy=0 late=16
+MD timing core_max_us=92835 gap_us=146497 presses=2 same=12
+MD PCM queued=0 dropped=0
+2026/12/04 08:07:33 stage=mem MemAvailable=868660 Committed_AS=652808
+MD ms=5014 frames=301 displayed=257 target=60 direct=257 busy=0 late=5
+MD timing core_max_us=35959 gap_us=58385 presses=1 same=0
+MD PCM queued=0 dropped=0
+MEASURED
+pack.gz: OK
+stage=v4.md.roll uptime=35.475
+stage=v4.pcm.speaker31 uptime=35.886
+MD hz=60 audio=1 queue=1280
+stage=v4.md.start uptime=35.890
+MD ms=5011 frames=295 displayed=76 target=60 direct=76 busy=0 late=7
+MD timing core_max_us=57123 gap_us=207549 presses=0 same=193
+MD PCM queued=0 dropped=0
+MD ms=5009 frames=300 displayed=114 target=60 direct=114 busy=0 late=4
+MD timing core_max_us=32765 gap_us=189955 presses=1 same=134
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=301 displayed=264 target=60 direct=264 busy=0 late=2
+MD timing core_max_us=25048 gap_us=52965 presses=2 same=0
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=300 displayed=141 target=60 direct=141 busy=0 late=3
+MD timing core_max_us=19646 gap_us=173995 presses=3 same=150
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=289 displayed=241 target=60 direct=241 busy=0 late=16
+MD timing core_max_us=92835 gap_us=146497 presses=2 same=12
+MD PCM queued=0 dropped=0
+MD ms=5014 frames=301 displayed=257 target=60 direct=257 busy=0 late=5
+MD timing core_max_us=35959 gap_us=58385 presses=1 same=0
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=299 displayed=257 target=60 direct=257 busy=0 late=13
+MD timing core_max_us=50030 gap_us=81044 presses=1 same=0
+MD PCM queued=0 dropped=0
+MD input=0de raw=f98 rolls=2 down=17
+FM polyphase FIR ratio=19/59 error=0.060%
+LCD packets=100 changed=74 time=15.294
+LCD packets=200 changed=165 time=19.237
+LCD packets=300 changed=265 time=21.165
+LCD packets=400 changed=365 time=22.912
+LCD packets=500 changed=465 time=24.779
+LCD packets=600 changed=550 time=29.240
+LCD packets=700 changed=649 time=31.731
+LCD packets=800 changed=749 time=33.395
+LCD packets=900 changed=849 time=35.175
+LCD packets=1000 changed=949 time=37.245
+LCD packets=1100 changed=1049 time=39.168
+LCD packets=1200 changed=1149 time=41.538
+LCD packets=1300 changed=1249 time=43.221
+PCM samples=562933 active=450990
+probe
+  Using module: md(Sega Genesis/MegaDrive)
+CLASSIC-OK
+stage=v4.retro.ready uptime=27.423
+stage=v4.retro.start uptime=30.432
+stage=v4.retro.focus uptime=35.954
+stage=v4.retro.return uptime=71.428
+stage=v4.retro.start uptime=74.206
+stage=v4.retro.focus uptime=79.980
+stage=v4.retro.focus uptime=81.063
+stage=v4.retro.focus uptime=82.116
+stage=v4.retro.return uptime=83.753
+SEGA-END
+[   84.964474] reboot: Power down

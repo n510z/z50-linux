@@ -1,0 +1,31 @@
+total 11776
+-rwxr-xr-x    1 0        0            44910 Jan  1  1980 BENCHHD.264
+-rwxr-xr-x    1 0        0           183769 Jan  1  1980 BENCHUHD.264
+-rwxr-xr-x    1 0        0          6939446 Dec  6  2026 HC06TEST.264
+-rwxr-xr-x    1 0        0             2904 Dec  6  2026 HC06TEST.JSON
+-rwxr-xr-x    1 0        0              947 Jan  1  1980 gevg_test.py
+-rwxr-xr-x    1 0        0             8416 Dec  5  2026 h264_feed.py
+-rwxr-xr-x    1 0        0             1456 Dec  5  2026 h264_memory_check.py
+-rwxr-xr-x    1 0        0              365 Dec  5  2026 input-reference.json
+-rwxr-xr-x    1 0        0             2028 Jan  1  1980 play4k.py
+drwxr-xr-x    2 0        0           131072 Dec  5  2026 r102-boot-backup
+-rwxr-xr-x    1 0        0              818 Jan  1  1980 topcpu.py
+-rwxr-xr-x    1 0        0           825760 Jan  1  1980 z50mvy12.264
+-rwxr-xr-x    1 0        0           847251 Jan  1  1980 z50test4k.264
+-rwxr-xr-x    1 0        0           799196 Jan  1  1980 z50test4k_jvt.264
+-rwxr-xr-x    1 0        0           799032 Jan  1  1980 z50test4k_stk.264
+AAAAAWdkACistAPAET8sIAAAAwAgAAAHgeMGVAAAAAFo7wZywAAAAQYF//8f3EXpvebZSLeWLNgg
+2SPu73gyNjQgLSBjbw==
+AAAAAWdkADOstAHgAh9CAAADAAIAAAMAeB4wZUAAAAABaO8GcsAAAAEGBf//H9xF6b3m2Ui3lizY
+INkj7u94MjY0IC0gYw==
+ 28:         20          0 GIC-0 110 Level     z50-h264
+[  349.063815] z50: usb: t+280s: DSTS 0x821cd0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82845000 phy 0x40 irq 33 count 7178 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  349.091925] z50: alive 340s
+[  359.299857] z50: usb: t+290s: DSTS 0x821bb8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82845000 phy 0x40 irq 33 count 7178 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  359.335910] z50: alive 350s
+[  363.589006] z50-init: stage=mem MemAvailable=1575956 Committed_AS=149808
+[  366.366641] z50-init: stage=reap pid=333 status=0
+[  369.539926] z50: usb: t+300s: DSTS 0x821b98 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82845000 phy 0x40 irq 33 count 7178 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  369.572021] z50: alive 360s
+[  379.811979] z50: usb: t+310s: DSTS 0x822380 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82845000 phy 0x40 irq 33 count 7178 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  379.812212] z50: alive 370s

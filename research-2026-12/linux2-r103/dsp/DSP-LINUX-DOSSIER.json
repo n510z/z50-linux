@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "generated": "2026-12-06",
+    "agent": "DX1 (DSP capture on the camera emulator)",
+    "scope": "Machine-readable dossier for a future DSP (CEVA CV core, Milbeaut SC2000A/EXPEED 6) Linux driver on Nikon Z50. Everything DSP-address-related for Z50 is CANDIDATE, never probed on hardware.",
+    "artifacts": {
+      "capture_app": "Z:\\proshivka\\linux2\\dsp\\dsp_capture.py",
+      "regions_config": "Z:\\proshivka\\linux2\\dsp\\dsp_regions.json",
+      "watchpoint_app": "Z:\\proshivka\\linux2\\dsp\\watch_dsp_irq.py",
+      "boot_capture": "Z:\\proshivka\\linux2\\dsp\\captures\\20261206-2152-boot\\",
+      "watch_capture": "Z:\\proshivka\\linux2\\dsp\\captures\\<date>-watch-dsp-irq\\watch-report.json",
+      "static_mine": "C:\\tmp\\z50-linux2-work\\DX1\\mined-flow\\{events.jsonl,summary.json}",
+      "report": "Z:\\proshivka\\linux2\\dsp\\REPORT-RU.md"
+    }
+  },
+  "irq": {
+    "camera_interrupt_table": {
+      "source": "Z:\\proshivka\\mv10\\evidence\\irq-name-table-z50-z6-z30.txt",
+      "lines": [
+        {"name": "DSP_0", "spi": 195, "intid": 227},
+        {"name": "DSP_1", "spi": 196, "intid": 228},
+        {"name": "DSP_2", "spi": 197, "intid": 229},
+        {"name": "TL4_0", "spi": 215, "intid": 247},
+        {"name": "TL4_1", "spi": 216, "intid": 248}
+      ],
+      "gicd_isenabler_word": 7, "gicd_isenabler_addr": "0x2c00111c",
+      "isenabler_bits": {"DSP_0": 3, "DSP_1": 4, "DSP_2": 5, "TL4_0": 15, "TL4_1": 16}
+    },
+    "emulator_gic": {
+      "type": "QEMU A15MPCORE_PRIV (GICv2 layout; revision 1 on some machine variants)",
+      "cbar": "0x2c000000", "gicd": "0x2c001000", "gicc": "0x2c002000", "num_irq": 256,
+      "source": "nikon-z50-display.c z50_common_init; firmware page table maps 0x20000000-0x2fffffff as device"
+    },
+    "dynamic_evidence_2026_12_06": {
+      "claim": "Stock firmware C2.60 ENABLES DSP_0/1/2 and TL4_0/1 in the GIC during early boot (emulator run) - REVISES part III of 2026-12-06-DSP-STATUS-ITOGI-RU.md ('no IRQ 227-229/247-248 registrations').",
+      "boot_run": {
+        "capture": "captures/20261206-2152-boot",
+        "at_checkpoint_11.9s": "GICD_ISENABLER7 = 0x00000000",
+        "by_snapshot1_plus_10_20s": "GICD_ISENABLER7 = 0x05802038 (bits 3,4,5=DSP_0/1/2; 15,16=TL4_0/1; 13=INTID245; 23,26,27=INTID251,254,255)",
+        "later": "GICD_ISENABLER7 = 0x05803078 (bit12=INTID244 added)",
+        "itargetsr_224_231": "0x01010102 => INTID227 (DSP_0) targeted to CPU0, INTID224 to CPU1",
+        "icfgr_224_231": "0x00000000 (level-triggered)",
+        "total_intids_enabled_final": 150
+      },
+      "watchpoint_run": {
+        "watch_addr": "0x2c00111c (write watchpoint, armed after checkpoint)",
+        "observed": "first writer activity immediately after checkpoint at PC 0x100359bc (inside FUN_1003594c, kernel/syscalls; LR 0x10053c45 = FUN_10053ba8+0x9d) in a loop that keeps the word at 0 (init/disable phase)",
+        "limit": "the ENABLING write (word -> nonzero) was NOT captured: 14-stop budget exhausted inside the zero-writing loop; PC of the enabler is still unknown"
+      }
+    }
+  },
+  "address_windows": [
+    {"name": "dsp_mmio_0x41000000", "base": "0x41000000", "size": "0x800000", "confidence": "candidate",
+     "provenance": "Ricoh GR IV (same M10V family) DSP MMIO window, 8 MiB (mv10/docs/31-AF-NEURAL-RESEARCH-RU.md)",
+     "emulator_mapping": "not modeled; covered by catch-all 'z50-lab-unmodeled' (4 GiB, priority -100); first guest access prints Z50_LAB_UNMODELED and STOPS the VM"},
+    {"name": "dsp_block_0x1d000000", "base": "0x1D000000", "size": "0x1000000", "confidence": "candidate",
+     "provenance": "GoPro GP2 XM6/DSP peripheral block (drivers/snidsp JMLDSPM20VH; karine dtsi)",
+     "emulator_mapping": "not modeled; same catch-all"},
+    {"name": "dsp_dtcm_0x1c000000", "base": "0x1C000000", "size": "0x80000", "confidence": "candidate",
+     "provenance": "GoPro GP2 DTCM 512 KiB", "emulator_mapping": "not modeled; same catch-all"},
+    {"name": "dsp_ptcm_0x1c200000", "base": "0x1C200000", "size": "0x10000", "confidence": "candidate",
+     "provenance": "GoPro GP2 PTCM 64 KiB", "emulator_mapping": "not modeled; same catch-all"},
+    {"name": "ipcu_0x1c251000", "base": "0x1C251000", "size": "0x1000", "confidence": "candidate",
+     "provenance": "GoPro GP2 IPCU mailbox A (DSP transport)", "emulator_mapping": "not modeled; same catch-all"},
+    {"name": "ipcu_0x1c252000", "base": "0x1C252000", "size": "0x1000", "confidence": "candidate",
+     "provenance": "GoPro GP2 IPCU mailbox B", "emulator_mapping": "not modeled; same catch-all"},
+    {"name": "crg_top_page_0x1d021000", "base": "0x1D021000", "size": "0x1000", "confidence": "candidate (SC2000 EVB)",
+     "provenance": "SC2000 RTOS chiptop page (CLKSEL*/CLKSTOP*/CRRRS); on Z50 the real controller sits at 0x0428xxxx instead",
+     "emulator_mapping": "not modeled; same catch-all"},
+    {"name": "nikon_power_0x04280000", "base": "0x04280000", "size": "0x20000", "confidence": "z50-verified-page",
+     "provenance": "Z50 power/clock/reset page: modeled by the emulator (z50_setup_access), used by z50_h264 driver (gates 0x04280078/0x04280080, resource lines 0x04281000)",
+     "emulator_mapping": "MODELED (setup regs + clock 0x04287000-0x04287010); DSP-domain bits inside this page are UNKNOWN",
+     "dynamic_access": "12,686 accesses in the 132 s boot trace; top writers: gpio_power_bits+2a (5,396), gpio_power_bits2+2a (5,378), FUN_101af0fa+a (679), FUN_1020681a (CLKSTOP mechanism, 454)"}
+  ],
+  "crg_fields_sdk_verified": {
+    "source": "Z:\\proshivka\\mv10\\sources\\m10v_ca7_rtos\\target\\cpu_tkernel\\basefw\\fj\\system\\src\\top.c + MILB_Header\\include\\Top\\_chiptop.h",
+    "clksel8": {"addr": "0x1D02101C", "field": "DSPCLK bits 2:0", "values": "100/200/266/400 MHz via fj_top_set_clock_select_dsp (top.c:1690-1707); enum encoding not read"},
+    "clkstop1": {"addr": "0x1D021054", "fields": {"DSPCK": "bits 1:0 (core clock gate)", "DSPAX": "bits 3:2 (bus clock gate)"}, "api": "top.c:46-60; 2-bit gate semantics as for other domains (start/stop/into-low-power) - exact values not read from dd_top"},
+    "crrrs": {"addr": "0x1D021090", "field": "DSPSR bit 5 (1=reset asserted)", "api": "fj_top_assert_reset_dsp / fj_top_negate_reset_dsp (top.c:2055-2077)"},
+    "caveat": "EVB addresses; Nikon Z50 maps the controller at 0x0428xxxx - the DSP bit positions there, if present at all, are unknown"
+  },
+  "gopro_linux_reference": {
+    "tree": "Z:\\proshivka\\mv10\\sources\\hypoxic_GP2-linux-4.19.124\\drivers\\snidsp\\ (13 files) + include/uapi/linux/dsp_userland.h, sni_dsp_ipcu_userland.h, include/linux/sni_dsp_ipcu_parts.h, shared_mem.h",
+    "enable_sequence": "SRAM ACSL/SLP/SD -> peripheral reset SR -> MCI with core held in reset -> release CORESR -> load TCM -> NMI/VINT + VINT_ADDR (karine.c; report 2026-12-06 part IV section 5)",
+    "ipcu": "9-word mailbox, misc device + IRQ (sni_dsp_ipcu_*); BSP twin: m10v_mono/linux-bsp/linux-4.4.15/drivers/sniipcu/*",
+    "userspace_protocol": "absent from all local trees (only IPCU_CARD_DETECT_COMMAND=0x0001 constant)"
+  },
+  "local_sources_available": [
+    "GoPro GP2 Linux driver: mv10/sources/hypoxic_GP2-linux-4.19.124/drivers/snidsp/",
+    "SC2000 RTOS SDK clock/reset API: mv10/sources/m10v_ca7_rtos/target/cpu_tkernel/basefw/fj/system/src/top.c (+ _chiptop.h, top.h)",
+    "SC2000 BSP (no DSP driver): mv10/sources/m10v_mono/linux-bsp/linux-4.4.15/ (drivers/sniipcu, sc2000.dtsi)",
+    "Sibling-camera evidence: mv10/docs/31-AF-NEURAL-RESEARCH-RU.md:98-111 (Pentax K-3 III 06_DSP.bin CEVA-CV 112384 B + NN weights; Ricoh GR IV 0x41000000 + DspService)",
+    "Firmware function index: firewere/firmware/INDEX.csv (51,616 functions)"
+  ],
+  "missing_pieces": [
+    "Z50 DSP base addresses (no window ever probed; emulator stops on first access - by design, no invented responses)",
+    "Z50 power/clock/reset bits for the DSP domain inside 0x0428xxxx (or confirmation that 0x1D021000 page exists on Z50)",
+    "Z50 IPCU address and IRQ for the DSP",
+    "DSP firmware image and its load format (none in stock Z50 C2.60 per static scan; K-3 III has one on the same silicon)",
+    "CEVA toolchain - licensee-only, cannot be obtained legally by the project",
+    "Service protocol over the mailbox (GoPro userspace is not in any local tree)",
+    "PC of the firmware code that SETS the DSP IRQ enable bits (watchpoint run caught only the zero-writing init loop)"
+  ],
+  "camera_side_checklist": {
+    "warning": "NOT EXECUTED and UNVERIFIED. Only registers that project notes already touch safely on the camera/emulator are listed. Do NOT read the DSP windows (0x41000000/0x1D000000/0x1C000000-0x1C2FFFFF): reading an unclocked block has hung the camera before (HDMI case).",
+    "safe_reads_0x0428xxxx": [
+      {"addr": "0x04280030-0x04280044", "what": "setup config words; read/write in static scans (mmio_flow) and modeled by emulator"},
+      {"addr": "0x04280074", "what": "near h264 gate area; static scan writer"},
+      {"addr": "0x04280078, 0x04280080", "what": "h264 clock gates - proven safe on the camera by our own Linux driver (z50_h264_regs.h)"},
+      {"addr": "0x04281020, 0x04281028, 0x0428102c", "what": "early config RMW at boot (emulator models; static scans)"},
+      {"addr": "0x04281030, 0x04281034, 0x04281048", "what": "static scan writers (purpose unknown)"},
+      {"addr": "0x04287000-0x04287010", "what": "clock transaction block (emulator model z50_clock_complete; static scans)"}
+    ],
+    "purpose": "a peek snapshot of the power/clock page could reveal whether any DSP-domain bit exists next to the known gates; every entry above is still UNVERIFIED for a read-only camera-side peek"
+  },
+  "limits": {
+    "emulator": "no DSP model: hardware replies cannot be observed; any experiment that touches a DSP window stops the VM (Z50_LAB_UNMODELED), so kernel/DSP experiments in the emulator need a model or a private log-device build",
+    "tracing": "GICD/GICC accesses go through QEMU's own device and are NOT in Z50_MMIO trace; evidence for IRQ changes comes from GDB snapshots and the watchpoint run",
+    "coverage": "one boot run 132.2 s wall (checkpoint 11.9 s + 120 s observation, scenario boot), one watchpoint run; menu/PTP/photo-probe scenario not run; camera (hardware) never touched"
+  }
+}

@@ -1,0 +1,182 @@
+6,0,0,-;Booting Linux on physical CPU 0xf00
+5,1,0,-;Linux version 6.1.176 (z50@linux3) (arm-none-eabi-gcc (Alpine Linux) 16.2.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP PREEMPT 2026-12-10T00:00:00Z
+5,2,0,-;stage=kernel.enter
+6,3,0,-;printk: console [z50card0] enabled
+5,4,0,-;z50: early card console from the SAPP mailbox arg0=0x119f00 step=0x1 sectors=512 boot=0x6af
+6,5,0,-;CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+6,6,0,-;CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+6,7,0,-;OF: fdt: Machine model: Nikon Z50 bring-up (sapp2)
+5,8,0,-;z50: card console moved to fixmap
+5,9,0,-;z50: card console already running (SAPP mailbox)
+5,10,0,-;stage=z50.led-3
+6,11,0,-;Memory policy: Data cache writealloc
+6,12,0,-;Reserved memory: created DMA memory pool at 0xa9000000, size 320 MiB
+6,13,0,-;OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+6,14,0,-;Reserved memory: created DMA memory pool at 0xcd000000, size 8 MiB
+6,15,0,-;OF: reserved mem: initialized node gevg-dma-pool, compatible id shared-dma-pool
+6,16,0,-;Zone ranges:
+6,17,0,-;  Normal   [mem 0x0000000081000000-0x00000000a8ffffff]
+6,18,0,-;  HighMem  [mem 0x00000000a9000000-0x00000000ffffefff]
+6,19,0,-;Movable zone start for each node
+6,20,0,-;Early memory node ranges
+6,21,0,-;  node   0: [mem 0x0000000081000000-0x00000000a8ffffff]
+6,22,0,-;  node   0: [mem 0x00000000a9000000-0x00000000bcffffff]
+6,23,0,-;  node   0: [mem 0x00000000bd000000-0x00000000c0ffffff]
+6,24,0,-;  node   0: [mem 0x00000000c1000000-0x00000000c1609fff]
+6,25,0,-;  node   0: [mem 0x00000000c160a000-0x00000000c509cfff]
+6,26,0,-;  node   0: [mem 0x00000000c509d000-0x00000000c509dfff]
+6,27,0,-;  node   0: [mem 0x00000000c509e000-0x00000000ccffffff]
+6,28,0,-;  node   0: [mem 0x00000000cd000000-0x00000000cd7fffff]
+6,29,0,-;  node   0: [mem 0x00000000cd800000-0x00000000dfbfffff]
+6,30,0,-;  node   0: [mem 0x00000000dfc00000-0x00000000dfffffff]
+6,31,0,-;  node   0: [mem 0x00000000e0000000-0x00000000ffffefff]
+6,32,0,-;Initmem setup node 0 [mem 0x0000000081000000-0x00000000ffffefff]
+5,33,0,-;stage=kernel.arch-ready
+5,34,0,-;stage=z50.led-4
+6,35,0,-;percpu: Embedded 9 pages/cpu s14804 r0 d22060 u36864
+7,36,0,-;pcpu-alloc: s14804 r0 d22060 u36864 alloc=9*4096
+7,37,0,-;pcpu-alloc: [0] 0 [0] 1 
+6,38,0,-;Built 1 zonelists, mobility grouping on.  Total pages: 518911
+5,39,0,-;Kernel command line: rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+6,40,0,-;Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+6,41,0,-;Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+6,42,0,-;mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+6,43,0,-;Memory: 1697548K/2080764K available (6132K kernel code, 560K rwdata, 1172K rodata, 196K init, 759K bss, 383216K reserved, 0K cma-reserved, 1079248K highmem)
+6,44,0,-;SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+6,45,0,-;rcu: Preemptible hierarchical RCU implementation.
+6,46,0,-;rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+6,47,0,-;NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+5,48,0,-;stage=kernel.irq-init-returned
+5,49,0,-;stage=z50.led-5
+6,50,0,-;rcu: srcu_init: Setting srcu_struct sizes based on contention.
+6,51,0,-;arch_timer: cp15 timer(s) running at 48.00MHz (virt).
+5,52,0,-;arch_timer: z50: clocksource reads CNTPCT (counter shared by all cores)
+6,53,0,-;clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0xb11fd3bfb, max_idle_ns: 440795203732 ns
+6,54,7,-;sched_clock: 56 bits at 48MHz, resolution 20ns, wraps every 4398046511096ns
+6,55,65,-;Switching to timer-based delay loop, resolution 20ns
+5,56,130,-;stage=kernel.time-init-returned
+5,57,154,-;stage=z50.led-6
+6,58,4152044,-;Console: colour dummy device 80x30
+6,59,4152359,-;printk: console [tty0] enabled
+6,60,4152510,-;Calibrating delay loop (skipped), value calculated using timer frequency.. 96.00 BogoMIPS (lpj=192000)
+6,61,4152605,-;CPU: Testing write buffer coherency: ok
+6,62,4152817,-;pid_max: default: 32768 minimum: 301
+6,63,4153768,-;Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+6,64,4153909,-;Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+6,65,4161973,-;Setting up static identity map for 0x810083e0 - 0x81008440
+5,66,4162097,-;z50: vfp unlock (boot cpu): NSACR 0x0 -> 0x0 (write accepted: CPU is Secure), CPACR 0x0 -> 0x0 (cp10/cp11 stay off: no FPU access)
+5,67,4162163,-;z50: cpu regs (boot cpu, before smp) NSACR=0x0 CPACR=0x0 ID_PFR1=0x11011 ACTLR=0x6040 MPIDR=0x80000f00 CNTKCTL=0x2 CNTVCT=0xfc7ec7f872c3b198 CNTPCT=0x15f975273 virt-phys=-5261347189 s online=1
+6,68,4162942,-;rcu: Hierarchical SRCU implementation.
+6,69,4163013,-;rcu: \x09Max phase no-delay instances is 1000.
+6,70,4165658,-;smp: Bringing up secondary CPUs ...
+5,71,4168816,-;z50: releasing cpu1 (mpidr 0xf01) from the ROM park loop, entry 0x81009680
+5,72,4169304,-;z50: vfp unlock (secondary): NSACR 0x0 -> 0x0 (write accepted: CPU is Secure), CPACR 0x0 -> 0x0 (cp10/cp11 stay off: no FPU access)
+5,73,4169436,-;z50: cpu regs (secondary) NSACR=0x0 CPACR=0x0 ID_PFR1=0x11011 ACTLR=0x6040 MPIDR=0x80000f01 CNTKCTL=0x0 CNTVCT=0xa78b54efa61b27e9 CNTPCT=0x15f9ca610 virt-phys=-132789738859 s online=1
+6,74,4170184,-;smp: Brought up 1 node, 2 CPUs
+6,75,4170286,-;SMP: Total of 2 processors activated (192.00 BogoMIPS).
+6,76,4170334,-;CPU: All CPU(s) started in SVC mode.
+6,77,4174849,-;devtmpfs: initialized
+6,78,4181709,-;clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+6,79,4181888,-;futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+6,80,4182467,-;pinctrl core: initialized pinctrl subsystem
+6,81,4186007,-;NET: Registered PF_NETLINK/PF_ROUTE protocol family
+6,82,4187226,-;DMA: preallocated 256 KiB pool for atomic coherent allocations
+6,83,4191477,-;hw-breakpoint: found 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+6,84,4191596,-;hw-breakpoint: maximum watchpoint size is 8 bytes.
+6,85,4192316,-;Serial: AMBA PL011 UART driver
+6,86,4226068,-;mc: Linux media interface: v0.10
+6,87,4226767,-;videodev: Linux video capture interface: v2.00
+6,88,4229273,-;Bluetooth: Core ver 2.22
+6,89,4229605,-;NET: Registered PF_BLUETOOTH protocol family
+6,90,4229660,-;Bluetooth: HCI device and connection manager initialized
+6,91,4229776,-;Bluetooth: HCI socket layer initialized
+6,92,4229836,-;Bluetooth: L2CAP socket layer initialized
+6,93,4229974,-;Bluetooth: SCO socket layer initialized
+6,94,4231297,-;clocksource: Switched to clocksource arch_sys_counter
+6,95,4299410,-;NET: Registered PF_INET protocol family
+6,96,4300648,-;IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+6,97,4307903,-;tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+6,98,4308419,-;Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+6,99,4308661,-;TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+6,100,4308923,-;TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+6,101,4309475,-;TCP: Hash tables configured (established 8192 bind 8192)
+6,102,4309946,-;UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+6,103,4310152,-;UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+6,104,4311126,-;NET: Registered PF_UNIX/PF_LOCAL protocol family
+6,105,4317956,-;Unpacking initramfs...
+5,106,4318151,-;Initialise system trusted keyrings
+6,107,4319564,-;workingset: timestamp_bits=30 max_order=19 bucket_order=0
+6,108,4343078,-;squashfs: version 4.0 (2009/01/31) Phillip Lougher
+5,109,4584905,-;Key type asymmetric registered
+5,110,4585009,-;Asymmetric key parser 'x509' registered
+6,111,4602000,-;z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+ SUBSYSTEM=platform
+ DEVICE=+platform:24070000.video-codec
+6,112,4602189,-;z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+ SUBSYSTEM=platform
+ DEVICE=+platform:24070000.video-codec
+6,113,4603677,-;z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+ SUBSYSTEM=platform
+ DEVICE=+platform:24070000.video-codec
+6,114,4605200,-;z50-gevg 20180000.graphics: assigned reserved memory node gevg-dma-pool
+ SUBSYSTEM=platform
+ DEVICE=+platform:20180000.graphics
+6,115,4618781,-;z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+ SUBSYSTEM=platform
+ DEVICE=+platform:20180000.graphics
+6,116,4622118,-;2c090020.bt-uart: ttyUSI0 at MMIO 0x0 (irq = 29, base_baud = 6250000) is a mlb-usio-uart
+6,117,4659517,-;loop: module loaded
+6,118,4661480,-;UDC core: g_serial: couldn't find an available UDC
+6,119,4662507,-;Bluetooth: HCI UART driver ver 2.3
+6,120,4662598,-;Bluetooth: HCI UART protocol H4 registered
+6,121,4663016,-;sdhci: Secure Digital Host Controller Interface driver
+6,122,4663063,-;sdhci: Copyright(c) Pierre Ossman
+6,123,4663546,-;sdhci-pltfm: SDHCI platform and OF driver helper
+6,124,4663921,-;hid: raw HID events driver (C) Jiri Kosina
+6,125,4669681,-;NET: Registered PF_INET6 protocol family
+6,126,4680419,-;Segment Routing with IPv6
+6,127,4680797,-;In-situ OAM (IOAM) with IPv6
+6,128,4681141,-;sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+6,129,4684209,-;NET: Registered PF_PACKET protocol family
+6,130,4684311,-;Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+6,131,4684392,-;Bluetooth: HIDP socket layer initialized
+5,132,4684681,-;Registering SWP/SWPB emulation handler
+5,133,4693588,-;z50: lcd: cancelled (lcd_mode 0)
+5,134,4699714,-;z50: cpu regs (late) NSACR=0x0 CPACR=0x0 ID_PFR1=0x11011 ACTLR=0x6040 MPIDR=0x80000f00 CNTKCTL=0x2 CNTVCT=0xfc7ec7f8744d676b CNTPCT=0x161210846 virt-phys=-5261347189 s online=2
+5,135,4700452,-;Loading compiled-in X.509 certificates
+5,136,4732877,-;cfg80211: Loading compiled-in X.509 certificates for regulatory database
+5,137,4741055,-;cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+5,138,4746990,-;cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+6,139,4747843,-;clk: Disabling unused clocks
+5,140,5719570,-;z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+5,141,5720727,-;z50: sd: CLKSEL 0x0428100c <- 0x110000 (now 0x10000)
+5,142,5720804,-;z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 200000000 Hz
+5,143,5723764,-;z50: sd: creating the sdhci-milbeaut device: 0
+6,144,5768415,-;mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+6,145,5807691,-;mmc0: new high speed SDXC card at address aaaa
+6,146,5810433,-;mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+6,147,5815549,-; mmcblk0: p1
+5,148,6231609,-;z50: card log: mmcblk0 open, KERNLOG sectors now written through the block layer
+6,149,6431707,-;Freeing initrd memory: 10900K
+6,150,6436717,-;Freeing unused kernel image (initmem) memory: 196K
+4,151,6436819,-;Kernel memory protection not selected by kernel config.
+5,152,6436892,-;stage=kernel.exec-init
+5,153,6436915,-;stage=z50.led-7
+5,154,6554955,-;z50: card log: first block-layer write done (sector 0)
+6,155,11104743,-;Run /init as init process
+7,156,11104830,-;  with arguments:
+7,157,11104851,-;    /init
+7,158,11104873,-;  with environment:
+7,159,11104888,-;    HOME=/
+7,160,11104906,-;    TERM=linux
+12,161,11207918,-;z50-init: stage=init.led-done
+12,162,11208958,-;z50-init: stage=init.version v3d
+12,163,11212981,-;z50-init: stage=modules.begin
+12,164,11213827,-;z50-init: open /modules/order: no such file or directory
+12,165,11214166,-;z50-init: stage=modules.done
+4,166,11225052,-;exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+12,167,11228910,-;z50-init: stage=bluetooth.core socket=ready controllers=0
+12,168,11262502,-;z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 73 / 1668 MiB used
+12,169,11322377,-;z50-init: camera display initialization pending; see /run/lcd.log
+12,170,12231942,-;z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+12,171,12257158,-;z50-init: stage=sd.journal-attached

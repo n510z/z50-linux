@@ -1,0 +1,83 @@
+{
+  "label": "final-card-1",
+  "mode": "card",
+  "duration_s": 480.33,
+  "ok": false,
+  "boot": {
+    "markers": {
+      "base-open": {
+        "wall_s": 16.03,
+        "elapsed_s": 1.02
+      },
+      "mount-ready": {
+        "wall_s": 22.44,
+        "elapsed_s": 7.783
+      },
+      "image-verified": {
+        "wall_s": 37.16,
+        "elapsed_s": 22.325
+      },
+      "x11-ready": {
+        "wall_s": 156.88,
+        "elapsed_s": 141.602
+      }
+    },
+    "qemu_wall_to_bench_s": 156.88
+  },
+  "bench": null,
+  "meta": {
+    "kernel": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b"
+    },
+    "initrd_source": {
+      "path": "C:\\tmp\\z50-linux2-work\\LC\\kit-r103-ui-7\\INITRD.GZ",
+      "bytes": 11101659,
+      "sha256": "4f669e68fdf63f923a8b6c2376c3acebb67d738c9b72bb37b72f87d2e43907c1"
+    },
+    "squashfs": null,
+    "media_metadata_stripped": false,
+    "media_parts_injected": false,
+    "host_timeout_s": 480,
+    "qemu_args": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\z50-go-sdk\\qemu\\qemu-system-arm.exe",
+      "-M",
+      "virt,highmem=off",
+      "-cpu",
+      "cortex-a7,neon=off,vfp-d32=off,vfp=off",
+      "-m",
+      "1450",
+      "-smp",
+      "2",
+      "-kernel",
+      "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "-initrd",
+      "C:\\tmp\\z50-linux2-work\\LC\\runs\\final-kit7\\card-1\\initrd.gz",
+      "-append",
+      "console=ttyAMA0 rdinit=/web-probe panic=3 z50.logdev=/dev/vda1",
+      "-netdev",
+      "user,id=net",
+      "-device",
+      "virtio-net-device,netdev=net",
+      "-drive",
+      "if=none,id=disk,format=raw,snapshot=on,file=C:\\tmp\\z50-linux2-work\\L-P\\card-r103.raw",
+      "-device",
+      "virtio-blk-device,drive=disk",
+      "-display",
+      "none",
+      "-serial",
+      "stdio",
+      "-monitor",
+      "none",
+      "-no-reboot"
+    ]
+  },
+  "screenshots": [
+    "1-desktop-ready.png",
+    "2-settings-open.png",
+    "3-during-drag.png",
+    "4-after-drag.png"
+  ],
+  "serial_tail": "ewarm_at_end\": {\"pid\": 224, \"cpu_s\": 30.54}, \"damage_generations\": 188, \"damage_rects_while_held\": 181, \"damage_rect_sizes\": [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 411], [2, 412], [2, 413]]}\r\n2026/12/07 00:29:47 stage=mem MemAvailable=1314628 Committed_AS=230156\r\n2026/12/07 00:29:58 stage=mem MemAvailable=1311884 Committed_AS=232864\r\n2026/12/07 00:30:08 stage=mem MemAvailable=1310676 Committed_AS=233712\r\n2026/12/07 00:30:18 stage=mem MemAvailable=1309212 Committed_AS=251268\r\nBENCH 270.0s toggle pad mapped\r\n2026/12/07 00:30:28 stage=mem MemAvailable=1308188 Committed_AS=252488\r\n2026/12/07 00:30:39 stage=mem MemAvailable=1308188 Committed_AS=252620\r\nBENCH 296.9s click_to_damage: {\"target\": \"GTK toggle button: first repaint / toggled callback / last repaint\", \"samples\": [{\"first_ms\": 205.2, \"toggled_ms\": 598.4, \"done_ms\": 837.9}, {\"first_ms\": 149.0, \"toggled_ms\": null, \"done_ms\": 698.0}, {\"first_ms\": 87.3, \"toggled_ms\": 324.5, \"done_ms\": 880.3}, null, {\"first_ms\": 213.0, \"toggled_ms\": 38.2, \"done_ms\": 1285.6}, null, {\"first_ms\": 40.4, \"toggled_ms\": 366.7, \"done_ms\": 321.8}, {\"first_ms\": 67.9, \"toggled_ms\": 543.5, \"done_ms\": 554.2}, null, {\"first_ms\": 170.1, \"toggled_ms\": 1172.6, \"done_ms\": 1222.7}], \"hits\": 6, \"median_toggled_ms\": 543.5, \"median_first_ms\": 149.0, \"median_done_ms\": 837.9, \"prewarm_running\": true}\r\n2026/12/07 00:30:49 stage=mem MemAvailable=1316524 Committed_AS=227432\r\nBENCH 303.5s settings raised again\r\n\r\n(xfce4-settings-manager:454): Gdk-\u001b[1;33mWARNING\u001b[0m **: \u001b[34m00:30:58.244\u001b[0m: GdkWindow 0xc00007 unexpectedly destroyed\r\n\r\n(xfce4-settings-manager:454): GLib-GObject-\u001b[1;33mWARNING\u001b[0m **: \u001b[34m00:30:58.256\u001b[0m: invalid (NULL) pointer instance\r\n\r\n(xfce4-settings-manager:454): GLib-GObject-\u001b[1;35mCRITICAL\u001b[0m **: \u001b[34m00:30:58.291\u001b[0m: g_signal_handler_disconnect: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed\r\n\r\n(xfce4-settings-manager:454): Gdk-\u001b[1;35mCRITICAL\u001b[0m **: \u001b[34m00:30:58.294\u001b[0m: gdk_frame_clock_end_updating: assertion 'GDK_IS_FRAME_CLOCK (frame_clock)' failed\r\n2026/12/07 00:30:59 stage=mem MemAvailable=1316284 Committed_AS=227144\r\n\r\n(xfce4-settings-manager:454): Gdk-\u001b[1;33mWARNING\u001b[0m **: \u001b[34m00:30:59.554\u001b[0m: The program 'xfce4-settings-manager' received an X Window System error.\r\nThis probably reflects a bug in the program.\r\nThe error was 'BadDrawable (invalid Pixmap or Window parameter)'.\r\n  (Details: serial 3760 error_code 9 request_code 53 (core protocol) minor_code 0)\r\n  (Note to programmers: normally, X errors are reported asynchronously;\r\n   that is, you will receive the error a while after causing it.\r\n   To debug your program, run it with the GDK_SYNCHRONIZE environment\r\n   variable to change this behavior. You can then get a meaningful\r\n   backtrace from your debugger if you break on the gdk_x_error() function.)\r\nBENCH 309.7s settings closed: True\r\n2026/12/07 00:31:09 stage=mem MemAvailable=1322140 Committed_AS=180696\r\nBENCH 323.4s idle activity: {\"seconds\": 10, \"pointer_commands\": false, \"input_age_s\": 24.1, \"damage_records\": 26, \"damage_sizes\": [[54, 52]]}\r\n2026/12/07 00:31:19 stage=mem MemAvailable=1322072 Committed_AS=180696\r\nprewarm: 43 MiB at 329 s (held 117 s), so far\r\n2026/12/07 00:31:29 stage=mem MemAvailable=1322232 Committed_AS=180696\r\nprewarm: 123 MiB at 336 s (held 117 s), so far\r\nprewarm: 123 MiB at 337 s (held 117 s), done\r\n2026/12/07 00:31:39 stage=mem MemAvailable=1324876 Committed_AS=177300\r\n2026/12/07 00:31:49 stage=mem MemAvailable=1324900 Committed_AS=177300\r\n"
+}

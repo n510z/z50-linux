@@ -1,0 +1,151 @@
+TEST-START
+stage=desktop.home-temporary
+Starting Mednafen 1.29.0
+ Build information:
+   Compiled with gcc 12.2.0
+   Compiled against zlib 1.2.11, running with zlib 1.2.13(flags=0x00000055)
+   Compiled against SDL 2.24.1(https://github.com/libsdl-org/SDL.git@a1d1946dcba6509f0679f507b57e7b228d32e6f8), running with SDL 2.26.5(SDL-release-2.26.5-0-gac13ca9ab (Debian 2.26.5+dfsg-1))
+   Running with libFLAC 1.4.2
+ Base directory: /tmp/med
+ Emulation modules: apple2 nes snes gb gba pce lynx md pcfx ngp psx ssfplay vb wswan sms gg sasplay snes_faust pce_fast demo cdplay
+ Opening lockfile...
+ Loading settings from "/tmp/med/mednafen.cfg"...
+  Loaded 0 valid settings and 0 unknown settings.
+Usage: /test/mednafen [OPTION]... [FILE]
+
+Options:
+
+ -help
+	Show help!
+ -remote <parameter>
+	Enable remote mode with the specified stdout key(EXPERIMENTAL AND INCOMPLETE).
+ -which_medium <parameter>
+	Start with specified disk/CD(numbered from 0) inserted.
+ -force_module <parameter>
+	Force usage of specified emulation module.
+ -soundrecord <parameter>
+	Record sound output to the specified filename in the MS WAV format.
+ -qtrecord <parameter>
+	Record video and audio output to the specified filename in the QuickTime format.
+ -dump_settings_def <parameter>
+	Dump settings definition data to specified file.
+ -dump_modules_def <parameter>
+command.exit keyboard 0x0 69 || keyboard 0x0 41
+command.load_state keyboard 0x0 64
+command.pause keyboard 0x0 72
+command.save_state keyboard 0x0 62
+md.input.port1.gamepad.a keyboard 0x0 89
+md.input.port1.gamepad.b keyboard 0x0 90
+md.input.port1.gamepad.c keyboard 0x0 91
+md.input.port1.gamepad.down keyboard 0x0 22
+md.input.port1.gamepad.left keyboard 0x0 4
+md.input.port1.gamepad.rapid_a 
+md.input.port1.gamepad.rapid_b 
+md.input.port1.gamepad.rapid_c 
+md.input.port1.gamepad.right keyboard 0x0 7
+md.input.port1.gamepad.start keyboard 0x0 40
+md.input.port1.gamepad.up keyboard 0x0 26
+md.input.port1.gamepad2.a 
+md.input.port1.gamepad2.b 
+md.input.port1.gamepad2.down 
+md.input.port1.gamepad2.left 
+md.input.port1.gamepad2.rapid_a 
+md.input.port1.gamepad2.rapid_b 
+md.input.port1.gamepad2.right 
+md.input.port1.gamepad2.start 
+md.input.port1.gamepad2.up 
+md.input.port1.gamepad6.a keyboard 0x0 89
+md.input.port1.gamepad6.b keyboard 0x0 90
+md.input.port1.gamepad6.c keyboard 0x0 91
+md.input.port1.gamepad6.down keyboard 0x0 22
+md.input.port1.gamepad6.left keyboard 0x0 4
+md.input.port1.gamepad6.mode keyboard 0x0 16
+md.input.port1.gamepad6.rapid_a 
+md.input.port1.gamepad6.rapid_b 
+md.input.port1.gamepad6.rapid_c 
+md.input.port1.gamepad6.rapid_x 
+md.input.port1.gamepad6.rapid_y 
+md.input.port1.gamepad6.rapid_z 
+md.input.port1.gamepad6.right keyboard 0x0 7
+md.input.port1.gamepad6.start keyboard 0x0 40
+md.input.port1.gamepad6.up keyboard 0x0 26
+md.input.port1.gamepad6.x keyboard 0x0 92
+md.input.port1.gamepad6.y keyboard 0x0 93
+md.input.port1.gamepad6.z keyboard 0x0 94
+md.input.port1.megamouse.left mouse 0x0 button_left
+md.input.port1.megamouse.middle mouse 0x0 button_middle
+md.input.port1.megamouse.motion_down mouse 0x0 rel_y+
+md.input.port1.megamouse.motion_left mouse 0x0 rel_x-
+md.input.port1.megamouse.motion_right mouse 0x0 rel_x+
+md.input.port1.megamouse.motion_up mouse 0x0 rel_y-
+md.input.port1.megamouse.right mouse 0x0 button_right
+md.input.port1.megamouse.start keyboard 0x0 40
+nes.input.port1.arkanoid.button mouse 0x0 button_left
+nes.input.port1.arkanoid.x_axis mouse 0x0 cursor_x-+
+nes.input.port1.gamepad.a keyboard 0x0 91
+nes.input.port1.gamepad.b keyboard 0x0 90
+nes.input.port1.gamepad.down keyboard 0x0 22
+nes.input.port1.gamepad.left keyboard 0x0 4
+nes.input.port1.gamepad.rapid_a 
+nes.input.port1.gamepad.rapid_b 
+nes.input.port1.gamepad.right keyboard 0x0 7
+nes.input.port1.gamepad.select keyboard 0x0 43
+nes.input.port1.gamepad.start keyboard 0x0 40
+nes.input.port1.gamepad.up keyboard 0x0 26
+nes.input.port1.powerpada.1 keyboard 0x0 18
+nes.input.port1.powerpada.10 keyboard 0x0 54
+nes.input.port1.powerpada.11 keyboard 0x0 55
+nes.input.port1.powerpada.12 keyboard 0x0 56
+nes.input.port1.powerpada.2 keyboard 0x0 19
+nes.input.port1.powerpada.3 keyboard 0x0 47
+nes.input.port1.powerpada.4 keyboard 0x0 48
+nes.input.port1.powerpada.5 keyboard 0x0 14
+nes.input.port1.powerpada.6 keyboard 0x0 15
+nes.input.port1.powerpada.7 keyboard 0x0 51
+nes.input.port1.powerpada.8 keyboard 0x0 52
+nes.input.port1.powerpada.9 keyboard 0x0 16
+nes.input.port1.powerpadb.1 keyboard 0x0 18
+nes.input.port1.powerpadb.10 keyboard 0x0 54
+nes.input.port1.powerpadb.11 keyboard 0x0 55
+nes.input.port1.powerpadb.12 keyboard 0x0 56
+nes.input.port1.powerpadb.2 keyboard 0x0 19
+nes.input.port1.powerpadb.3 keyboard 0x0 47
+nes.input.port1.powerpadb.4 keyboard 0x0 48
+nes.input.port1.powerpadb.5 keyboard 0x0 14
+nes.input.port1.powerpadb.6 keyboard 0x0 15
+nes.input.port1.powerpadb.7 keyboard 0x0 51
+nes.input.port1.powerpadb.8 keyboard 0x0 52
+nes.input.port1.powerpadb.9 keyboard 0x0 16
+nes.input.port1.zapper.away_trigger mouse 0x0 button_right
+nes.input.port1.zapper.trigger mouse 0x0 button_left
+nes.input.port1.zapper.x_axis mouse 0x0 cursor_x-+
+nes.input.port1.zapper.y_axis mouse 0x0 cursor_y-+
+snes_faust.input.port1.gamepad.a keyboard 0x0 94
+snes_faust.input.port1.gamepad.b keyboard 0x0 90
+snes_faust.input.port1.gamepad.down keyboard 0x0 22
+snes_faust.input.port1.gamepad.l keyboard 0x0 95
+snes_faust.input.port1.gamepad.left keyboard 0x0 4
+snes_faust.input.port1.gamepad.r keyboard 0x0 97
+snes_faust.input.port1.gamepad.rapid_a 
+snes_faust.input.port1.gamepad.rapid_b 
+snes_faust.input.port1.gamepad.rapid_x 
+snes_faust.input.port1.gamepad.rapid_y 
+snes_faust.input.port1.gamepad.right keyboard 0x0 7
+snes_faust.input.port1.gamepad.select keyboard 0x0 43
+snes_faust.input.port1.gamepad.start keyboard 0x0 40
+snes_faust.input.port1.gamepad.up keyboard 0x0 26
+snes_faust.input.port1.gamepad.x keyboard 0x0 96
+snes_faust.input.port1.gamepad.y keyboard 0x0 92
+video.blit_timesync 1
+video.cursorvis hidden
+video.deinterlacer weave
+video.disable_composition 1
+video.driver default
+video.force_bbclear 0
+video.frameskip 1
+video.fs 0
+video.fs.display -1
+video.glformat auto
+video.glvsync 1
+TEST-END
+[   19.461166] reboot: Power down

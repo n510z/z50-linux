@@ -1,0 +1,24 @@
+sh /bin/busybox nsenter --help; pidof jwm; readlink /proc/$(pidof jwm)/ns/mnt; ls /run/z50-x/root/usr/bin/nsenter; ls -l /run/z50-x/root/usr/bin/setpriv
+BusyBox v1.35.0 (Debian 1:1.35.0-4+deb12u1+b1) multi-call binary.
+
+Usage: nsenter [OPTIONS] [PROG ARGS]
+
+	-t PID		Target process to get namespaces from
+	-m[FILE]	Enter mount namespace
+	-u[FILE]	Enter UTS namespace (hostname etc)
+	-i[FILE]	Enter System V IPC namespace
+	-n[FILE]	Enter network namespace
+	-p[FILE]	Enter pid namespace
+	-U[FILE]	Enter user namespace
+	-S UID		Set uid in entered namespace
+	-G GID		Set gid in entered namespace
+	--preserve-credentials	Don't touch uids or gids
+	-r[DIR]		Set root directory
+	-w[DIR]		Set working directory
+	-F		Don't fork before exec'ing PROG
+241
+mnt:[4026532075]
+/run/z50-x/root/usr/bin/nsenter
+-rwxr-xr-x    1 0        0            67168 Nov 21  2024 /run/z50-x/root/usr/bin/setpriv
+sh pid=$(pidof jwm); /bin/busybox nsenter -t $pid -m -r -w /usr/bin/setpriv --reuid=1000 --regid=1000 --clear-groups /usr/bin/bwrap --ro-bind / / --unshare-user -- /bin/true && echo SANDBOX-PASS
+SANDBOX-PASS

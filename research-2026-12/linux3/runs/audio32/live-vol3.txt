@@ -1,0 +1,19 @@
+sh command -v socat; command -v nice; ls /run/z50-x/root/dev/mem; ls /run/z50-x/root/usr/bin/python3; cat /proc/554/status | head -9; cat /proc/554/stat | cut -d" " -f18,19; ls -l /run/z50-x/root/run/z50-control/ ls: /run/z50-x/root/dev/mem: No such file or directory
+/run/z50-x/root/usr/bin/python3
+Name:	snes25
+Umask:	0077
+State:	R (running)
+Tgid:	554
+Ngid:	0
+Pid:	554
+PPid:	552
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+20 0
+total 4
+srw-rw----    1 0        1000             0 Dec  4 08:07 movie
+-rw-r--r--    1 0        0                8 Dec  4 08:08 retro-tap
+srw-rw----    1 0        1000             0 Dec  4 08:07 snes27
+srw-rw----    1 0        1000             0 Dec  4 08:06 socket
+srw-rw----    1 0        1000             0 Dec  4 08:07 video
+user od -An -tu1 /home/desktop/.z50-volume 100

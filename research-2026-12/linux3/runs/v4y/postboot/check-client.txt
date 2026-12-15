@@ -1,0 +1,5 @@
+177 0        /proc/self/exe panel-touch
+tail: can't open '/run/z50-x/root/tmp/client-y.log': No such file or directory
+tail: no files
+ 28:        901          0 GIC-0 110 Level     z50-h264
+panel 0x38 firmware register=91

@@ -1,0 +1,60 @@
+sh ls /proc/self/ns; ls /proc/sys/user/; cat /proc/sys/kernel/unprivileged_userns_clone; cat /proc/sys/user/max_user_namespaces; zcat /proc/config.gz 2>/dev/null| grep -E 'CONFIG_(USER_NS|PID_NS|SECCOMP|UTS_NS|IPC_NS|NET_NS|NAMESPACES)'
+ipc
+mnt
+net
+pid
+pid_for_children
+user
+uts
+max_cgroup_namespaces
+max_inotify_instances
+max_inotify_watches
+max_ipc_namespaces
+max_mnt_namespaces
+max_net_namespaces
+max_pid_namespaces
+max_time_namespaces
+max_user_namespaces
+max_uts_namespaces
+cat: can't open '/proc/sys/kernel/unprivileged_userns_clone': No such file or directory
+13255
+CONFIG_NAMESPACES=y
+CONFIG_UTS_NS=y
+CONFIG_IPC_NS=y
+CONFIG_USER_NS=y
+CONFIG_PID_NS=y
+CONFIG_NET_NS=y
+CONFIG_SECCOMP=y
+CONFIG_SECCOMP_FILTER=y
+# CONFIG_SECCOMP_CACHE_DEBUG is not set
+# CONFIG_NET_NSH is not set
+user id; ls -ld /proc /tmp /dev /sys /run; ls -la /proc/self/ns; bwrap --ro-bind / / --unshare-user -- /bin/true; unshare -Ur /bin/true; grep -E 'NoNewPrivs|Cap|Seccomp' /proc/self/status; ls -l /usr/bin/bwrap; ls /usr/bin |grep -iE 'webkit|netsurf|surf|chrom|firefox'
+uid=1000(desktop) gid=1000(desktop) groups=1000(desktop)
+drwxr-xr-x   4 root root 300 Dec  4 08:06 /dev
+dr-xr-xr-x 124 root root   0 Dec  4 08:06 /proc
+drwxr-xr-x   6 root root 120 Dec  4 08:06 /run
+dr-xr-xr-x  11 root root   0 Jan  1  1970 /sys
+drwxrwxrwt   3 root root 100 Dec 13 08:33 /tmp
+total 0
+dr-x--x--x 2 desktop desktop 0 Dec 13 08:33 .
+dr-xr-xr-x 8 desktop desktop 0 Dec 13 08:33 ..
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 ipc -> ipc:[4026531839]
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 mnt -> mnt:[4026531841]
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 net -> net:[4026531840]
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 pid -> pid:[4026531836]
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 pid_for_children -> pid:[4026531836]
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 user -> user:[4026531837]
+lrwxrwxrwx 1 desktop desktop 0 Dec 13 08:33 uts -> uts:[4026531838]
+bwrap: No permissions to create new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.
+unshare: unshare failed: Operation not permitted
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	000001ffffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Seccomp_filters:	0
+-rwxr-xr-x 1 root root 63096 Aug 14  2024 /usr/bin/bwrap
+
+[exit status 1]

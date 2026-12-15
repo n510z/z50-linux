@@ -1,0 +1,25 @@
+https://github.com/search?q=F_SDH30_IO_CONTROL2+repo%3Atorvalds%2Flinux+is%3Apublic&type=code
+Public files on this page 3 incomplete False
+https://github.com/torvalds/linux/blob/368c8aaaef5e76664339c54d364cd65e0a1970b0/drivers/mmc/host/sdhci_f_sdh30.c
+  u32 ctrl = 0; usleep_range(2500, 3000); ctrl = sdhci_readl(host, F_SDH30_IO_CONTROL2); ctrl |= F_SDH30_CRES_O_DN; sdhci_writel(host, ctrl, F_SDH30_IO_CONTROL2); ctrl |= F_SDH30_MSEL_O_1_8;
+https://github.com/torvalds/linux/blob/368c8aaaef5e76664339c54d364cd65e0a1970b0/drivers/mmc/host/sdhci_f_sdh30.h
+  #define F_SDH30_TUNING_SETTING 0x108 #define F_SDH30_CMD_CHK_DIS BIT(16) #define F_SDH30_IO_CONTROL2 0x114 #define F_SDH30_CRES_O_DN BIT(19) #define F_SDH30_MSEL_O_1_8 BIT(18)
+https://github.com/torvalds/linux/blob/368c8aaaef5e76664339c54d364cd65e0a1970b0/drivers/mmc/host/sdhci-milbeaut.c
+  u32 ctrl = 0; usleep_range(2500, 3000); ctrl = sdhci_readl(host, F_SDH30_IO_CONTROL2); ctrl |= F_SDH30_CRES_O_DN; sdhci_writel(host, ctrl, F_SDH30_IO_CONTROL2); ctrl |= F_SDH30_MSEL_O_1_8;
+https://github.com/search?q=DCHREQ+repo%3Akillsmm%2Fm10v_mono+is%3Apublic&type=code
+Public files on this page 4 incomplete False
+https://github.com/killsmm/m10v_mono/blob/cebff0686425b739bf63e87c911591ab30b03c1a/linux-bsp/stubby/src/m8m-clk-io.c
+  | 0x13 << 16 // PERICLK (XCLK / 4) , IOADR_CLKSEL_E); // CLKSEL_G レジスタの DCHREQ ビットに 1を書いて反映
+  | 0x17 << 24 // APBCLK ( 50MHz, XCLK / 8) , IOADR_CLKSEL_F); // CLKSEL_G レジスタの DCHREQ ビットに 1を書いて反映 writel(1, IOADR_CLKSEL_G);
+https://github.com/killsmm/m10v_mono/blob/cebff0686425b739bf63e87c911591ab30b03c1a/linux-bsp/linux-4.4.15/drivers/clk/clk-mlb01.c
+  const char *cname; bool waitdchreq; u32 offset;
+  if (of_get_property(node, "wait-on-dchreq", NULL)) mdc->waitdchreq = true;
+https://github.com/killsmm/m10v_mono/blob/cebff0686425b739bf63e87c911591ab30b03c1a/linux-bsp/linux-4.4.15/drivers/clk/clk-m8m.c
+  const char *cname; bool waitdchreq; u32 offset;
+  if (of_get_property(node, "wait-on-dchreq", NULL)) mdc->waitdchreq = true;
+https://github.com/killsmm/m10v_mono/blob/cebff0686425b739bf63e87c911591ab30b03c1a/ca7_rtos/target/cpu_tkernel/basefw/fj/src/fj_top.c
+  FJ_ERR_CODE FJ_Top_Request_Clock_Select_DCHREQ( UINT8 req ) { fj_top_request_clock_select_dchreq( req ); return 0; }
+https://github.com/search?q=XDamageNotifyEvent+repo%3Amirror%2FlibXdamage+is%3Apublic&type=code
+Public files on this page 0 incomplete True
+https://github.com/search?q=milbeaut_clk_divider+repo%3Atorvalds%2Flinux+is%3Apublic&type=code
+Public files on this page 0 incomplete False

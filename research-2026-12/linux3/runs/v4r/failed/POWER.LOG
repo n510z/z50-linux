@@ -1,0 +1,2758 @@
+z50: power trace boot 335a229a-48bb-412b-8975-af529cb5ea45
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 73d53bcb-737c-4cd7-9089-13f68ec19576
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: backlight GPIO low
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 0799c7f6-5e63-447b-8e8b-b0c2ae7788a7
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: backlight GPIO low
+z50: sync complete, requesting kernel power-off
+z50: power trace boot ab6fbe14-cf92-411b-9cfc-57c10fb269d3
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 1189be31-8d2f-46df-a575-28168538689e
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: sync complete, requesting kernel power-off
+z50: power trace boot ee2ecda0-74b2-4e26-9c6a-6fc850e78c26
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 16d01816-848f-4b0a-aabd-db0eecbeb4d6
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot b14faacb-d3c7-4360-af53-929ca73f0bd7
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 4f727cfd-5f8d-4835-8e5c-d1071c281fe6
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot bd47725a-9ba1-461e-942e-c021986a0397
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot aca4fdd4-8283-419c-a6e1-5568dbd44501
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 43ae193d-0d0f-4ff6-845d-4f44cad898a7
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 37077eef-5d3b-49e2-a8e7-aa2e2655de60
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 59d42464-34a4-4dac-b11b-488d18eb77dd
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 7c1995e7-eeee-4dc2-a4b5-40324f3238ea
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 454ad071-a728-4451-9d18-3f4f814c92ca
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: final request 0c sent
+z50: backlight GPIO low
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: sync complete, requesting kernel power-off
+z50: power trace boot 1cc74490-ac7c-4291-836c-dc4dbc75834d
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot 7c1b6871-eeb5-4b9c-88d2-842d8d01bb89
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: BT power ON TX error=<nil>\nz50: BT power OFF TX error=<nil>\nz50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 948f5130-703c-4b07-bf11-413673b658b5
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: BT power ON TX error=<nil>
+z50: BT power OFF TX error=<nil>
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 91e0d363-acf8-47a9-8cee-90f1c4287a9e
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot ee3a4055-15c9-40f7-8564-6a7e15dcf04e
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: BT op1 TX error=<nil>
+z50: BT power ON TX error=<nil>
+z50: BT power OFF TX error=<nil>
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 980ed0ce-1f55-4825-a4c9-f2640927cb52
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: BT op1 TX error=<nil>
+z50: BT power ON TX error=<nil>
+z50: BT power OFF TX error=<nil>
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 894c0688-8adb-4c98-a13a-32ae60ab73de
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: BT op1 TX error=<nil>
+z50: BT power ON TX error=<nil>
+z50: BT power OFF TX error=<nil>
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 3c86ce73-dc91-4534-8564-624605c1a475
+z50: starting lever receiver independently of USB
+z50: power lever initial=1
+z50: BT op1 TX error=<nil>
+z50: BT power ON TX error=<nil>
+z50: BT power OFF TX error=<nil>
+z50: power trace boot 08bef6de-1455-4155-935e-dc463b6908ea
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT power off request done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: power lever initial=1
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin high failed: readback 000033b2 at 0428202c
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: power trace boot f0723572-5fab-4b64-aa3b-23d757e1b163
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT power off request done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: power lever initial=1
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin high failed: readback 000033b2 at 0428202c
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033ba
+z50: BT enable pin low failed: readback 000033ba at 0428202c
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04280088: 000000aa -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 344ed070-9ef4-423b-8f95-e2fa76bbfbdf
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true route=2 len=8 code=4 arg=0 payload=0400000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT mcu request 3 1 sent retry=false err=<nil>
+z50: BT power RX valid=true route=2 len=8 code=4 arg=1 payload=0400000001000000
+z50: BT reply 5 sent
+z50: BT mcu request 1 1 sent retry=false err=<nil>
+z50: BT mcu request 2 1 sent retry=false err=<nil>
+z50: BT mcu request 2 1 sent retry=false err=<nil>
+z50: BT mcu request 3 1 sent retry=false err=<nil>
+z50: BT power RX valid=true route=2 len=8 code=4 arg=1 payload=0400000001000000
+z50: BT reply 5 sent
+z50: BT mcu request 3 1 sent retry=false err=<nil>
+z50: BT power RX valid=true route=2 len=8 code=4 arg=1 payload=0400000001000000
+z50: BT reply 5 sent
+z50: BT mcu request 3 1 sent retry=false err=<nil>
+z50: BT power RX valid=true route=2 len=8 code=4 arg=1 payload=0400000001000000
+z50: BT reply 5 sent
+z50: BT mcu request 3 1 sent retry=false err=<nil>
+z50: BT power RX valid=true route=2 len=8 code=4 arg=1 payload=0400000001000000
+z50: BT reply 5 sent
+z50: BT mcu request 3 1 sent retry=false err=<nil>
+z50: BT power RX valid=true route=2 len=8 code=4 arg=1 payload=0400000001000000
+z50: BT reply 5 sent
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 12580935-8903-4339-bd07-78aab258768b
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000a11f -> 0000a11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot 4d60182d-8f74-4f92-affc-31cb1df7808b
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 614d3fc8-da29-4626-8a50-e5a3ba76e9da
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot 87c083eb-24b5-4d0b-81c7-fdb206c20c5d
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot fff10750-c40c-42d9-8d86-366cad6485ba
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 7cba319c-e087-4679-b47f-a3ea4055eb4e
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: power trace boot 6efc7c8a-bc9d-496f-beee-2913eafc184a
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 167a37ad-7598-4dde-a26c-7dc7542e053f
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 7069c32a-6ad5-48ac-ab4a-d12cabe9c808
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: power trace boot b8e32a36-9201-46d9-aa41-46acb8476810
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: BT register 04282220: 0000c11f -> 0000011f
+z50: BT pin mux restore done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033ba -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000aa -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 8036cfad-55ed-4259-9d1d-87c4206b54e8
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 5c448b06-2d3f-48a3-80f6-5f51bbb4a16a
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power trace boot 0a707e61-8ca2-4ca7-9778-c775b9479aed
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 0cf610f6-f139-48fa-a2fb-aecc1f4f994c
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power trace boot 84e10944-3334-4cc1-a068-d3e62f7bdc17
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000011020800
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot 5a3afa67-f436-4e93-92b9-df5761c68d8d
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power trace boot 88e25649-0ce2-4ab4-a679-bb948dbc47db
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 6a5ce2b6-0479-400b-97a1-f2fe92a825c4
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 9a740e06-0016-4738-9c4c-e6f834c3b5e4
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot da4965f6-50f8-4db4-853e-abf3384efbed
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 0328a4d1-ae8d-40f9-8426-fcfceca771a3
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 73285116-c375-4bad-9115-1c51e9ac2b9a
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot ede0ca49-d553-482f-bf6e-aa74dfa8d451
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=false family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power trace boot febbcdb3-e75d-43d5-887b-6e05ac82a93c
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 564881aa-b7fd-422b-b3d2-9d4d02cb9dcd
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 1e57c27d-bf45-49ec-b266-3aac1365f89e
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot a1f250a2-1925-4814-8ceb-dcb912baf0fb
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot e5a8d3d3-8798-4a3d-8ec6-1cbf1c35196b
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot fca6eb08-716b-4d73-ae27-4db1b5d81c2d
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 820a9536-f21a-46ca-b144-bcb6569c9f69
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 60908bd3-c9b6-41e6-975b-e2a9314e4c98
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 877dae21-76bd-45de-8390-edc3110e5f6e
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 857fbbba-f135-4b5a-922e-6ee28761a734
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot a5543c86-870c-492e-9dca-883ecbdc3beb
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 90fa345c-787a-4688-b6d0-69829dfe6828
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 596dc167-c3ee-4a69-91f8-489ccb151ad2
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot b1dfe817-2afd-43ce-af96-cbe9c19173a5
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot ed3da380-ff44-4fac-a23b-038e2167a9c7
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot cf243778-7aff-4920-a72b-269affeaad3c
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot b4c3d6c2-a91c-44ee-a58b-99df82e63fd5
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 01b29a96-cdb8-4d4c-ace2-d49276f4d8ef
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 8fe64ef3-7b26-4f2a-b65a-306169f8c0c5
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: power trace boot 50e04988-852d-4caf-86d0-76596693794b
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: mode 3 reply timeout, Linux still running
+z50: power trace boot 05a90642-3321-4171-b5cf-1900c5cc2c72
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 0ccca616-23fd-46c4-9fb0-880169116adb
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot c6a9c885-4fce-45bc-a87e-7bd5dca63821
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: power trace boot 3ba85c24-94ed-48f2-b899-278627cc48fd
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 14f59763-e8ea-4479-9a77-c15ae6213b7a
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: mode 3 reply timeout, Linux still running
+z50: power trace boot b265185f-6973-4d90-ac59-7c6f99f08407
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 5cf4a4a7-3233-4030-865d-90d6b5b93258
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: power trace boot 8e361778-c404-4838-8f5c-1e6c2805d880
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot c949835b-77b8-40db-ba93-5dd2bc4f3ded
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 380c917e-3bf9-46f0-bf75-9a4ae004e36a
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 24e2fcf7-5c72-484d-923e-ab83e1ab6819
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 79ff8353-ffa3-485f-9e3f-e6413f498406
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: power trace boot 8f72a499-e98d-4681-a398-cc2544f2c25d
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 5bcd1637-bfbc-4b87-87a5-3d4d22dfc9b6
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 3a5d62fc-54f4-454c-bf41-40c09da33baf
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 7d555b77-5f50-49cd-ae6d-b2e8a9289e66
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 8fc9f681-6145-48e6-ae7e-c5f4a326b671
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 2cdb9c21-10a3-43d7-97b6-e5afd82abc64
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 9ea071a0-4bca-45b8-8a82-d68273d057b4
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot d66c58ac-077d-4fa5-a5b6-454fe0ae9530
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot b4de831c-7098-47cd-a837-d8cd8f612d7c
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 547cdc8b-0f79-427a-8b38-6e479117fa15
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot a3be02aa-68e5-4839-8d23-20d7a026dcf9
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 440f4da5-5791-4e72-b57c-b34a2b7e4816
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot d0406cf9-32d5-4ec4-a343-9e6c673ec768
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 2805e2f5-f460-474a-a58c-c91a89dff4b6
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot fbb9afad-b7ab-429a-8c5a-63f9413fcc52
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot a381895d-1db9-4be5-a908-274bb84caa5f
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 37b2f24f-096a-4b69-b270-9cd3b734579a
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot e3efa579-4c18-4027-991a-90d69d787076
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot df3c3143-604a-4be7-bc83-e7c32acc1276
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: power trace boot 92c11e42-0416-4bc5-b5fc-d2b4dbd7737b
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 614b8c05-53f3-439a-8257-06ec4d246129
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: power trace boot 6832b596-9142-458c-a102-2ebbed061668
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power trace boot 0d69857f-ce03-41cf-8312-44d12d5d735d
+z50: starting lever receiver independently of USB
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power trace boot 2bb867dc-2eab-49f3-a388-a2280be6fb6e
+z50: starting lever receiver independently of USB
+z50: power trace boot 0968f13c-5bd9-4425-bd69-fd9acc67c58f
+z50: starting lever receiver independently of USB
+z50: SPI1 ready, entering poll loop
+z50: BT register 04282220: 0000011f -> 0000011f
+z50: BT pin mux restore done
+z50: BT wake pin restore done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033b2
+z50: BT enable pin low done
+z50: BT register 04280088: 000000ee -> 000000ee
+z50: BT group selector restore done
+z50: BT power off request done
+z50: BT prepare off request done
+z50: BT module line P9.0=0 listener=false
+z50: BT module line done
+z50: power lever initial=1
+z50: BT listener request done
+z50: BT power RX valid=true family=11 route=2 len=8 code=4 arg=0 payload=04000000000000000000000000000000
+z50: BT reply 6 sent
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: lever ON while SoC powered; Linux receiver active
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON

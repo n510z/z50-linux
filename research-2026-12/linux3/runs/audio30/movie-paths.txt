@@ -1,0 +1,28 @@
+/usr/bin/python3
+drwxr-xr-x 6 root root 120 Dec  4 08:06 /run
+drwxrwxrwt 3 root root  80 Dec  4 08:06 /tmp
+-rwxr-xr-x 1 root root   27896 Dec  4 08:06 /opt/z50/media
+-rwxr-xr-x 1 root root 2162872 Dec  4 08:06 /opt/z50/movie
+-rwxr-xr-x 1 root root  163471945 Jan 18  2019 /media/Card/DCIM/100NZ_50/DSC_0039.MOV
+-rwxr-xr-x 1 root root   72956009 Jan 18  2019 /media/Card/DCIM/100NZ_50/DSC_0038.MOV
+-rwxr-xr-x 1 root root   71782676 Jan 18  2019 /media/Card/DCIM/100NZ_50/DSC_0037.MOV
+-rwxr-xr-x 1 root root   75406492 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0036.MOV
+-rwxr-xr-x 1 root root  161370655 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0035.MOV
+-rwxr-xr-x 1 root root  103883494 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0034.MOV
+-rwxr-xr-x 1 root root  205563090 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0033.MOV
+-rwxr-xr-x 1 root root  141991982 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0032.MOV
+-rwxr-xr-x 1 root root  135094738 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0031.MOV
+-rwxr-xr-x 1 root root  135570457 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0030.MOV
+-rwxr-xr-x 1 root root  134734690 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0029.MOV
+-rwxr-xr-x 1 root root  961170752 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0028.MOV
+-rwxr-xr-x 1 root root  938002511 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0026.MOV
+-rwxr-xr-x 1 root root  112771186 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0025.MOV
+-rwxr-xr-x 1 root root  104588962 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0024.MOV
+-rwxr-xr-x 1 root root  931519108 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0022.MOV
+-rwxr-xr-x 1 root root  107863107 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0021.MOV
+-rwxr-xr-x 1 root root  935699382 Jan 17  2019 /media/Card/DCIM/100NZ_50/DSC_0019.MOV
+/media/Card/Z50TEST/r100-h264-main-360p30.mp4
+/media/Card/Z50TEST/Me-at-the-zoo.mp4
+/media/Card/Z50TEST/LCD-RED-BLUE.mp4
+drwxrwxrwt    3 0        0               80 Dec  4 08:06 /run/z50-x/root/tmp
+UNKNOWN

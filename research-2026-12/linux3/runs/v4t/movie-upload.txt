@@ -1,0 +1,15 @@
+633680
+saved /run/movie.xz 633680 bytes sha256 662b0568b7c48e4c6e09666bb132667b365ca8f9a3cc455fc33567ccc2a90061
+OK
+0001 AVC 1920x1080 frames=600 period=16.683333ms
+segment 0:4 bytes=326699
+0002 AVC 3840x2160 frames=501 period=33.366666ms
+segment 0:4 bytes=4089535
+0003 AVC 3840x2160 frames=2298 period=33.366666ms
+segment 0:4 bytes=5047026
+0006 unsupported 3216x2160
+
+[exit status 1]
+0011 unsupported 3216x2160
+
+[exit status 1]

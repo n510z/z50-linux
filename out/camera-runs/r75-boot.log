@@ -1,0 +1,45 @@
+1970/01/01 00:00:05 stage=init.enter
+1970/01/01 00:00:05 stage=filesystems.ready
+z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+z50-init: stage=init.led-done
+z50-init: stage=modules.begin
+z50-init: open /modules/order: no such file or directory
+z50-init: stage=modules.done
+z50-init: journal: waiting for /dev/mmcblk0p1: no such file or directory
+z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 58 / 2001 MiB used
+z50-init: stage=display.open width=720 height=480
+z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.pass cpus=2 high_pages=0
+z50-init: stage=display.first-frame
+z50-init: stage=sd.journal-attached
+z50-init: stage=sd.kernel-log-synced
+stage=radio.wait-for-input-and-usb
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+stage=radio.stage error=<nil>
+ARM926 DDR windows: before=a4 stock=c8 banks=80000000,c0000000
+ARM926 CPU test: MIDR=41069265 sent=bc54683c received=bc54683c
+ARM926 hold, vector SRAM and DDR scratch restored
+ARM926 staged and verified: bytes=2387648 sha256=c79725dfba665288168f047d2d3b3ceede1041de0295e5850675a38f9dde584e reset=held
+BT group selector before mux=000000ee
+BT P8 baseline DDR=de60 EPCR=011f PUDER=2180 PUDCR=0000
+BT P9 baseline data=0212 DDR=fd1e EPCR=0010 PUDER=0203 PUDCR=0200
+BT P10 baseline data=2200 DDR=bf6b EPCR=0140 PUDER=4080 PUDCR=4000
+BT P11 baseline data=33b2 DDR=000f EPCR=0000 PUDER=0ff0 PUDCR=03b0
+Stock IPCU notification seq=0 service=0 cmd=0 arg0=c1247800 sync=0
+Stock IPCU notification seq=1 service=0 cmd=1 arg0=00000000 sync=0
+Stock ARM926 ready received
+Stock IPCU reply seq=71500001 service=2 cmd=20 result=c104e008
+BT P8.14/15 mux and IPCU verified; idle restored
+Stock ARM926 held; vectors and windows restored; IPCU idle
+BT library version verified: 1.9
+stage=radio.image-check error=<nil>
+ARM926 address=c1000060 matches-stock=true
+ARM926 address=c1076be2 matches-stock=true
+ARM926 address=c11047ec matches-stock=true
+ARM926 C2.60 signatures=3/3
+stage=usb.state state="addressed"
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="configured"

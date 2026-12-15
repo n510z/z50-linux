@@ -1,0 +1,4 @@
+
+1070.61 423.48
+stage=retro.lcd elapsed_ms=5015 scans=123 changed=0 direct=123 max_gap_ms=161
+lr-x------    1 1000     1000            64 Dec  4 08:19 /proc/578/fd/5 -> /dev/z50pad

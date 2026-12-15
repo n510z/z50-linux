@@ -1,0 +1,10 @@
+stage=0x224 frequency=48000000 counter-low=1944892045 target=0x81008000
+ZIMAGE     read 16.665s  CRC 3.315s
+Z50.DTB    read 0.199s  CRC 0.003s
+INITRD.GZ  read 8.817s  CRC 1.736s
+files span 30.738s (adjacent intervals <89.478s)
+entry=5.703s io-phase=34.816s remap=18.648s total=59.166s
+LCD state=0x75 display stopped before DDR guard=0x0 fault=0x0
+frame-counter=8.319s after-entry=2.616s
+early scanout=32.200s until stop
+Hardware flags only. Check visible LCD and wall clock independently.

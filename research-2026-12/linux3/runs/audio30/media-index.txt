@@ -1,0 +1,82 @@
+total 1152
+drwxr-xr-x 3 root root 131072 Dec  4 08:19 DCIM
+drwxr-xr-x 3 root root 131072 Jan  1  1980 H264TEST
+drwxr-xr-x 2 root root 131072 Dec 13  2026 RETRO
+drwxr-xr-x 5 root root 131072 Dec 13  2026 ROMS
+-rwxr-xr-x 1 root root   2279 Dec  4 08:47 VLC-TEST.MP4
+drwxr-xr-x 2 root root 131072 Dec  4 08:42 Z50CACHE
+drwxr-xr-x 2 root root 131072 Dec  4 08:49 Z50TEST
+drwxr-xr-x 2 root root 131072 Nov 22 18:30 rollback-WI
+drwxr-xr-x 2 root root 131072 Nov 23 01:41 usbtrace4-run1-20261123
+/media/Card/DCIM/100NZ_50/DSC_0001.MOV 32611114
+/media/Card/DCIM/100NZ_50/DSC_0002.MOV 270419255
+/media/Card/DCIM/100NZ_50/DSC_0003.MOV 1182133348
+/media/Card/DCIM/100NZ_50/DSC_0004.MOV 81652882
+/media/Card/DCIM/100NZ_50/DSC_0006.MOV 74857359
+/media/Card/DCIM/100NZ_50/DSC_0007.MOV 74843238
+/media/Card/DCIM/100NZ_50/DSC_0008.MOV 90608085
+/media/Card/DCIM/100NZ_50/DSC_0009.MOV 75169810
+/media/Card/DCIM/100NZ_50/DSC_0010.MOV 75830463
+/media/Card/DCIM/100NZ_50/DSC_0011.MOV 933497597
+/media/Card/DCIM/100NZ_50/DSC_0012.MOV 104193469
+/media/Card/DCIM/100NZ_50/DSC_0013.MOV 104296328
+/media/Card/DCIM/100NZ_50/DSC_0014.MOV 104578047
+/media/Card/DCIM/100NZ_50/DSC_0015.MOV 107260670
+/media/Card/DCIM/100NZ_50/DSC_0016.MOV 935769833
+/media/Card/DCIM/100NZ_50/DSC_0018.MOV 103107914
+/media/Card/DCIM/100NZ_50/DSC_0019.MOV 935699382
+/media/Card/DCIM/100NZ_50/DSC_0021.MOV 107863107
+/media/Card/DCIM/100NZ_50/DSC_0022.MOV 931519108
+/media/Card/DCIM/100NZ_50/DSC_0024.MOV 104588962
+/media/Card/DCIM/100NZ_50/DSC_0025.MOV 112771186
+/media/Card/DCIM/100NZ_50/DSC_0026.MOV 938002511
+/media/Card/DCIM/100NZ_50/DSC_0028.MOV 961170752
+/media/Card/DCIM/100NZ_50/DSC_0029.MOV 134734690
+/media/Card/DCIM/100NZ_50/DSC_0030.MOV 135570457
+/media/Card/DCIM/100NZ_50/DSC_0031.MOV 135094738
+/media/Card/DCIM/100NZ_50/DSC_0032.MOV 141991982
+/media/Card/DCIM/100NZ_50/DSC_0033.MOV 205563090
+/media/Card/DCIM/100NZ_50/DSC_0034.MOV 103883494
+/media/Card/DCIM/100NZ_50/DSC_0035.MOV 161370655
+/media/Card/DCIM/100NZ_50/DSC_0036.MOV 75406492
+/media/Card/DCIM/100NZ_50/DSC_0037.MOV 71782676
+/media/Card/DCIM/100NZ_50/DSC_0038.MOV 72956009
+/media/Card/DCIM/100NZ_50/DSC_0039.MOV 163471945
+/media/Card/DCIM/SINTEL1080.MP4 14708775
+#!/bin/sh
+set -eu
+umask 077
+dir=/run/user/1000/cache/retro
+archive=/media/Card/RETRO/PLAYER.TGZ
+export MEDNAFEN_HOME="$HOME/.local/share/z50-retro"
+mkdir -p "$dir" "$MEDNAFEN_HOME"
+cd "$dir"
+if [ ! -x mednafen ] || [ ! -x snes25 ] || [ ! -f 2d8d8068b71d7a05ab05b6ac2a81d25d19ca0547f66aef506d4f87009b66a258.ok ]; then
+    rm -f 2d8d8068b71d7a05ab05b6ac2a81d25d19ca0547f66aef506d4f87009b66a258.ok
+    dd if="$archive" of=pack.gz bs=65536 count=128 2>/dev/null
+    echo '2d8d8068b71d7a05ab05b6ac2a81d25d19ca0547f66aef506d4f87009b66a258  pack.gz' | sha256sum -c -
+    tar -xzf pack.gz
+    rm -f pack.gz
+    touch 2d8d8068b71d7a05ab05b6ac2a81d25d19ca0547f66aef506d4f87009b66a258.ok
+fi
+export LD_LIBRARY_PATH="$dir/lib" SDL_VIDEODRIVER=x11 SDL_RENDER_DRIVER=software 
+sound=0
+export SDL_AUDIODRIVER=dummy
+if [ -c /dev/snd/pcmC0D0p ] && [ -w /dev/snd/pcmC0D0p ]; then
+    sound=1
+    export SDL_AUDIODRIVER=alsa
+fi
+cd "$MEDNAFEN_HOME"
+if [ "$1" = SNES ] && [ "$3" = fast ] && [ -x "$dir/snes25" ]; then
+    exec "$dir/snes25" "$2"
+fi
+case "$1" in
+NES) exec "$dir/mednafen" -force_module nes -video.driver softfb -video.fs 1 -nes.stretch aspect -video.blit_timesync 0 -video.frameskip 1 -sound "$sound" -nes.videoip 0 -nes.xscale 1.5 -nes.yscale 1.5 -nes.input.port1 gamepad -nes.input.port1.gamepad.up 'keyboard 0x0 82' -nes.input.port1.gamepad.down 'keyboard 0x0 81' -nes.input.port1.gamepad.left 'keyboard 0x0 80' -nes.input.port1.gamepad.right 'keyboard 0x0 79' -nes.input.port1.gamepad.start 'keyboard 0x0 40' -nes.input.port1.gamepad.a 'keyboard 0x0 27' -nes.input.port1.gamepad.b 'keyboard 0x0 29' -nes.input.port1.gamepad.select 'keyboard 0x0 43' "$2" ;;
+SEGA) exec "$dir/mednafen" -force_module md -video.driver softfb -video.fs 1 -md.stretch aspect -video.blit_timesync 0 -video.frameskip 1 -sound "$sound" -md.videoip 0 -md.xscale 1.5 -md.yscale 1.5 -md.input.port1 gamepad6 -md.input.port1.gamepad6.up 'keyboard 0x0 82' -md.input.port1.gamepad6.down 'keyboard 0x0 81' -md.input.port1.gamepad6.left 'keyboard 0x0 80' -md.input.port1.gamepad6.right 'keyboard 0x0 79' -md.input.port1.gamepad6.start 'keyboard 0x0 40' -md.input.port1.gamepad6.a 'keyboard 0x0 4' -md.input.port1.gamepad6.b 'keyboard 0x0 29' -md.input.port1.gamepad6.c 'keyboard 0x0 27' -md.input.port1.gamepad6.x 'keyboard 0x0 20' -md.input.port1.gamepad6.y 'keyboard 0x0 22' -md.input.port1.gamepad6.z 'keyboard 0x0 26' -md.input.port1.gamepad6.mode 'keyboard 0x0 43' "$2" ;;
+SNES) exec "$dir/mednafen" -force_module snes_faust -video.driver softfb -video.fs 1 -snes_faust.stretch 0 -video.blit_timesync 0 -video.frameskip 1 -sound "$sound" -snes_faust.videoip 0 -snes_faust.xscale 1.5 -snes_faust.yscale 1.5 -snes_faust.input.port1 gamepad -snes_faust.renderer mt -snes_faust.correct_aspect 0 -snes_faust.xscalefs 1 -snes_faust.yscalefs 1 -snes_faust.input.port1.gamepad.up 'keyboard 0x0 82' -snes_faust.input.port1.gamepad.down 'keyboard 0x0 81' -snes_faust.input.port1.gamepad.left 'keyboard 0x0 80' -snes_faust.input.port1.gamepad.right 'keyboard 0x0 79' -snes_faust.input.port1.gamepad.start 'keyboard 0x0 40' -snes_faust.input.port1.gamepad.a 'keyboard 0x0 27' -snes_faust.input.port1.gamepad.b 'keyboard 0x0 29' -snes_faust.input.port1.gamepad.select 'keyboard 0x0 43' -snes_faust.input.port1.gamepad.x 'keyboard 0x0 22' -snes_faust.input.port1.gamepad.y 'keyboard 0x0 4' -snes_faust.input.port1.gamepad.l 'keyboard 0x0 20' -snes_faust.input.port1.gamepad.r 'keyboard 0x0 26' "$2" ;;
+*) exit 2 ;;
+esac
+-rwxr-xr-x    1 0        0             3376 Nov 22 17:51 /run/z50-log/R40-RESULT.md
+-rwxr-xr-x    1 0        0             7754 Nov 23 00:47 /run/z50-log/README-USBTRACE4-RU.md
+-rwxr-xr-x    1 0        0             9766 Nov 22 17:40 /run/z50-log/USB-R40-REPORT.md
+-rwxr-xr-x    1 0        0             2279 Dec  4 08:47 /run/z50-log/VLC-TEST.MP4

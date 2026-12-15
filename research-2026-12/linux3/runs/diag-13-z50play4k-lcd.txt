@@ -1,0 +1,145 @@
+﻿
+=== LOADAVG & PROCS ===
+5.69 4.91 2.33 1/120 508
+1 init
+10 mm_percpu_wq
+102 kworker/1:2H-kblockd
+11 ksoftirqd/0
+12 rcu_preempt
+13 migration/0
+14 cpuhp/0
+15 cpuhp/1
+16 migration/1
+161 ext4-rsv-conver
+17 ksoftirqd/1
+19 kworker/1:0H-kblockd
+191 dbus-run-sessio
+197 kworker/0:2H-kblockd
+198 dbus-daemon
+199 sh
+2 kthreadd
+20 kworker/0:1-mm_percpu_wq
+200 Xvfb
+21 kdevtmpfs
+22 inet_frag_wq
+23 oom_reaper
+24 writeback
+25 kcompactd0
+26 kblockd
+269 jwm
+27 kworker/1:1-events_power_efficient
+270 python3
+271 xfsettingsd
+272 python3
+28 kworker/0:1H-mmc_complete
+287 z50usbpoll
+29 cfg80211
+290 irq/32-dwc3
+3 rcu_gp
+31 kswapd0
+32 mld
+34 ipv6_addrconf
+365 xfconfd
+372 xfce4-settings-
+38 z50beat
+4 rcu_par_gp
+41 z50usb
+472 WebKitNetworkPr
+473 bwrap
+
+z50> z50> 
+
+=== PREP /run/z50play4k ===
+-rwxr-xr-x    1 0        0           1.6M Jan  1 00:05 /run/z50play4k
+
+/run/z50-log/H264TEST/:
+total 8M     
+-rwxr-xr-x    1 0        0          43.9K Jan  1  1980 BENCHHD.264
+-rwxr-xr-x    1 0        0         179.5K Jan  1  1980 BENCHUHD.264
+-rwxr-xr-x    1 0        0           6.6M Dec  6  2026 HC06TEST.264
+-rwxr-xr-x    1 0        0           2.8K Dec  6  2026 HC06TEST.JSON
+-rwxr-xr-x    1 0        0           8.2K Dec  5  2026 h264_feed.py
+-rwxr-xr-x    1 0        0           1.4K Dec  5  2026 h264_memory_check.py
+-rwxr-xr-x    1 0        0            365 Dec  5  2026 input-reference.json
+drwxr-xr-x    2 0        0         128.0K Dec  5  2026 r102-boot-backup
+
+z50> z50> 
+
+=== z50play4k --help ===
+Usage of /run/z50play4k:
+  -blit
+    	enable hardware GEVG NV12 -> 720x405 LCD blit
+  -file string
+    	Annex-B H.264 bitstream path (default "/run/z50-log/H264TEST/HC06TEST.264")
+  -fps float
+    	optional target fps pacing (0 = unthrottled benchmark)
+  -frames int
+    	number of frames to decode (default 8)
+  -h uint
+    	coded height (multiple of 16) (default 2160)
+  -lcd uint
+    	physical LCD framebuffer address for GEVG blit (default 3753902080)
+  -w uint
+    	coded width (multiple of 16) (default 3840)
+
+z50> z50> 
+
+=== z50play4k DECODE ONLY (HC06TEST.264, 8 frames) ===
+z50play4k: /run/z50-log/H264TEST/HC06TEST.264 (6939446 bytes) 3840x2160 pool=0xa9000000 blit=false
+frame 1 step err: inappropriate ioctl for device
+
+[exit status 1]
+z50> z50> 
+
+=== z50play4k DECODE + HARDWARE GEVG LCD BLIT (HC06TEST.264, 8 frames) ===
+z50play4k: /run/z50-log/H264TEST/HC06TEST.264 (6939446 bytes) 3840x2160 pool=0xa9000000 blit=true
+frame 1 step err: inappropriate ioctl for device
+
+[exit status 1]
+z50> z50> 
+
+=== z50play4k DECODE + HARDWARE GEVG LCD BLIT (BENCHUHD.264, 30 frames) ===
+Z50_H264_IOC_START: connection timed out
+
+[exit status 1]
+z50> z50> 
+
+=== INTERRUPTS AFTER ===
+           CPU0       CPU1       
+ 26:     327807     337585 GIC-0  27 Level     arch_timer
+ 28:         52          0 GIC-0 110 Level     z50-h264
+ 31:       9052          0 GIC-0 230 Level     mmc0
+ 32:       7715          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       3777       3932  Rescheduling interrupts
+IPI3:      38463      41306  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== DMESG AFTER ===
+<5>[  301.590674] z50: alive 290s
+<12>[  307.733544] z50-init: stage=mem MemAvailable=1510660 Committed_AS=508876
+<5>[  311.798106] z50: usb: t+240s: DSTS 0x83aec8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 6521 kicks 5 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  311.830027] z50: alive 300s
+<12>[  317.746596] z50-init: stage=mem MemAvailable=1510660 Committed_AS=508876
+<5>[  320.537836] EXT4-fs (loop2): error count since last fsck: 4
+<5>[  320.537968] EXT4-fs (loop2): initial error at time 211: mb_free_blocks:1836: inode 2071: block 12289
+<5>[  320.538094] EXT4-fs (loop2): last error at time 21: ext4_mb_generate_buddy:1123
+<5>[  322.038014] z50: usb: t+250s: DSTS 0x83aea8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 6521 kicks 5 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  322.069952] z50: alive 310s
+<12>[  327.757374] z50-init: stage=mem MemAvailable=1510660 Committed_AS=508876
+<5>[  332.282813] z50: usb: t+260s: DSTS 0x83afb8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 6700 kicks 5 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  332.314031] z50: alive 320s
+<5>[  333.302073] z50: usb: t+261s: DSTS 0x82ae88 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 6966 kicks 5 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  334.326012] z50: usb: t+262s: DSTS 0x83ae80 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 7179 kicks 5 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  334.687782] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=38 result=0
+<5>[  335.350005] z50: usb: t+263s: DSTS 0x82ae80 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 7360 kicks 5 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  335.642797] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=1310 result=0
+<5>[  336.377913] z50: usb: t+264s: DSTS 0x83af70 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 7544 kicks 6 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  337.401969] z50: usb: t+265s: DSTS 0x82af70 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 7745 kicks 6 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+z50> z50> 

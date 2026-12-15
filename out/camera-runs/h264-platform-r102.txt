@@ -1,0 +1,30 @@
+boot_id 564881aa-b7fd-422b-b3d2-9d4d02cb9dcd
+
+z50> cat /sys/bus/platform/devices/24070000.video-codec/modalias
+of:Nvideo-codecT(null)Cnikon,z50-h264
+
+z50> cat /sys/bus/platform/devices/24070000.video-codec/waiting_for_supplier
+0
+
+z50> cat /proc/interrupts
+           CPU0       CPU1       
+ 26:     228420     241359 GIC-0  27 Level     arch_timer
+ 30:       5699          0 GIC-0 230 Level     mmc0
+ 31:       1072          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2462       2706  Rescheduling interrupts
+IPI3:      71024      71522  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> ls /sys/class/misc
+loop-control
+uhid
+uinput
+z50> ls /sys/class/uio
+open /sys/class/uio: no such file or directory
+z50> ls /sys/kernel/debug
+open /sys/kernel/debug: no such file or directory

@@ -1,0 +1,86 @@
+{
+  "label": "new-r103-kit-2",
+  "mode": "direct",
+  "duration_s": 900.39,
+  "ok": false,
+  "boot": {
+    "markers": {
+      "base-open": {
+        "wall_s": 5.34,
+        "elapsed_s": 0.003
+      },
+      "mount-ready": {
+        "wall_s": 6.36,
+        "elapsed_s": 1.152
+      },
+      "image-verified": {
+        "wall_s": 10.38,
+        "elapsed_s": 5.408
+      },
+      "x11-ready": {
+        "wall_s": 22.44,
+        "elapsed_s": 17.042
+      }
+    },
+    "qemu_wall_to_bench_s": 22.44
+  },
+  "bench": null,
+  "meta": {
+    "kernel": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b"
+    },
+    "initrd_source": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\build\\kit-r103-ui-4\\INITRD.GZ",
+      "bytes": 11099011,
+      "sha256": "59ae121e52abc46a32d46dbcaf5b316adb66e9304ac0254b2e7df40c3ad9616a"
+    },
+    "squashfs": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\build\\kit-r103-ui-4\\DESK93.SFS",
+      "bytes": 215404544,
+      "sha256": "84b57676d3575027e2ba3a18fcbf232053308df5596a7e60c765ef37fa486a50"
+    },
+    "media_metadata_stripped": false,
+    "media_parts_injected": true,
+    "host_timeout_s": 900,
+    "qemu_args": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\z50-go-sdk\\qemu\\qemu-system-arm.exe",
+      "-M",
+      "virt,highmem=off",
+      "-cpu",
+      "cortex-a7,neon=off,vfp-d32=off,vfp=off",
+      "-m",
+      "1450",
+      "-smp",
+      "2",
+      "-kernel",
+      "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "-initrd",
+      "C:\\tmp\\z50-linux2-work\\LT\\runs\\new-r103-kit-2\\initrd.gz",
+      "-append",
+      "console=ttyAMA0 rdinit=/web-probe panic=3 z50.desktop_test=1",
+      "-netdev",
+      "user,id=net",
+      "-device",
+      "virtio-net-device,netdev=net",
+      "-drive",
+      "if=none,id=disk,format=raw,readonly=on,file=C:\\tmp\\z50-linux2-work\\LT\\build\\kit-r103-ui-4\\DESK93.SFS",
+      "-device",
+      "virtio-blk-device,drive=disk",
+      "-display",
+      "none",
+      "-serial",
+      "stdio",
+      "-monitor",
+      "none",
+      "-no-reboot"
+    ]
+  },
+  "screenshots": [
+    "1-desktop-ready.png",
+    "2-settings-open.png",
+    "3-during-drag.png"
+  ],
+  "serial_tail": "\nDMG step pending=1\r\nDMG seq=763 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=765 rect=(0, 0, 720, 480)\r\n2026/12/06 20:07:47 stage=mem MemAvailable=1240624 Committed_AS=324780\r\nDMG step pending=1\r\nDMG seq=767 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=769 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=771 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=773 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=775 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=777 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=779 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=781 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=783 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=785 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=787 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=789 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=791 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=793 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=795 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=797 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=799 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=801 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=803 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=805 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=807 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=809 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=811 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=813 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=815 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=817 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=819 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=821 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=823 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=825 rect=(0, 0, 720, 480)\r\n2026/12/06 20:07:57 stage=mem MemAvailable=1240500 Committed_AS=324844\r\nDMG step pending=1\r\nDMG seq=827 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=829 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=831 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=833 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=835 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=837 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=839 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=841 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=843 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=845 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=847 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=849 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=851 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=853 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=855 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=857 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=859 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=861 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=863 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=865 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=867 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=869 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=871 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=873 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=875 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=877 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=879 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=881 rect=(0, 0, 720, 480)\r\nDMG step pending=1\r\nDMG seq=883 rect=(0, 0, 720, 480)\r\n"
+}

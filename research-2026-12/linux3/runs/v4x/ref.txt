@@ -1,0 +1,6 @@
+[timeout 20s]
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4x\ref.py", line 16, in <module>
+    raw=zlib.decompress(pull(b,f,int(b.cmd('sh stat -c %s '+f))))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: "stat: can't stat '/run/z50-x/root/tmp/ref-x.z': No such file or directory\n\n[exit status 1]"

@@ -1,0 +1,6 @@
+=== RUN   TestRetro27Pixels
+--- PASS: TestRetro27Pixels (0.00s)
+=== RUN   TestRetro27Queue
+--- PASS: TestRetro27Queue (0.00s)
+PASS
+ok  	command-line-arguments	0.929s

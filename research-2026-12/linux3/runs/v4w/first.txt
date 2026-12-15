@@ -1,0 +1,89 @@
+sh cat /proc/uptime; date -u; cat /proc/interrupts|grep -Ei 'h264|gevg'; ip -4 addr show dev wlan0|grep inet|wc -l; cat /proc/cpuinfo|head -14; ls -l /run/z50-log/*BIN|head -20
+205.61 220.58
+Fri Dec  4 08:09:55 UTC 2026
+ 28:       1802          0 GIC-0 110 Level     z50-h264
+1
+processor	: 0
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 96.00
+Features	: half thumb fastmult edsp tls idiva idivt lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 1
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 96.00
+Features	: half thumb fastmult edsp tls idiva idivt lpae 
+-rwxr-xr-x    1 0        0              512 Dec  4  2026 /run/z50-log/BOOTLOG.BIN
+-rwxr-xr-x    1 0        0            20504 Jan  2  2019 /run/z50-log/BTUP00.BIN
+-rwxr-xr-x    1 0        0             3704 Jan  2  2019 /run/z50-log/BTUP01.BIN
+-rwxr-xr-x    1 0        0             4824 Jan  2  2019 /run/z50-log/BTUP02.BIN
+-rwxr-xr-x    1 0        0             4624 Jan  3  2019 /run/z50-log/BTUP03.BIN
+-rwxr-xr-x    1 0        0             4464 Jan  3  2019 /run/z50-log/BTUP04.BIN
+-rwxr-xr-x    1 0        0             6024 Jan  4  2019 /run/z50-log/BTUP05.BIN
+-rwxr-xr-x    1 0        0         31428926 Nov 23 00:30 /run/z50-log/EG1630XX.BIN
+-rwxr-xr-x    1 0        0               36 Jan 11  2019 /run/z50-log/GV00.BIN
+-rwxr-xr-x    1 0        0           490232 Jan 11  2019 /run/z50-log/GV00RUN.BIN
+-rwxr-xr-x    1 0        0               36 Jan 11  2019 /run/z50-log/GV01.BIN
+-rwxr-xr-x    1 0        0           490232 Jan 11  2019 /run/z50-log/GV01RUN.BIN
+-rwxr-xr-x    1 0        0               36 Jan 11  2019 /run/z50-log/GV02.BIN
+-rwxr-xr-x    1 0        0           102608 Jan 11  2019 /run/z50-log/GV02CMD.BIN
+-rwxr-xr-x    1 0        0           490232 Jan 11  2019 /run/z50-log/GV02RUN.BIN
+-rwxr-xr-x    1 0        0           754672 Jan 14  2019 /run/z50-log/GVR00.BIN
+-rwxr-xr-x    1 0        0               64 Jan 14  2019 /run/z50-log/GVS00.BIN
+-rwxr-xr-x    1 0        0              296 Jan  9  2019 /run/z50-log/H01P0000.BIN
+-rwxr-xr-x    1 0        0             2780 Jan  9  2019 /run/z50-log/H01P0001.BIN
+-rwxr-xr-x    1 0        0             2780 Jan  9  2019 /run/z50-log/H01P0002.BIN
+user ps -eo pid,stat,pcpu,comm|head -30; ls -lt /run/user/1000|head -25; ls -l /media/Card/DCIM/100NZ_50/*.MOV|head -10
+PID STAT %CPU COMMAND
+    1 S<l  20.4 init
+    2 S     0.0 kthreadd
+    3 I<    0.0 rcu_gp
+    4 I<    0.0 rcu_par_gp
+    5 I<    0.0 slub_flushwq
+    6 I<    0.0 netns
+    7 I     0.0 kworker/0:0-events
+    8 I<    0.0 kworker/0:0H-mmc_complete
+    9 I     1.1 kworker/u4:0-loop0
+   10 I<    0.0 mm_percpu_wq
+   11 S     0.0 ksoftirqd/0
+   12 I     0.6 rcu_preempt
+   13 S     0.0 migration/0
+   14 S     0.0 cpuhp/0
+   15 S     0.0 cpuhp/1
+   16 S     0.0 migration/1
+   17 S     0.0 ksoftirqd/1
+   18 I     0.0 kworker/1:0-mm_percpu_wq
+   19 I<    0.0 kworker/1:0H-events_highpri
+   20 I     0.1 kworker/0:1-events
+   21 S     0.0 kdevtmpfs
+   22 I<    0.0 inet_frag_wq
+   23 S     0.0 oom_reaper
+   24 I<    0.0 writeback
+   25 S     0.0 kcompactd0
+   26 I<    0.0 kblockd
+   27 I     0.0 kworker/1:1-ipv6_addrconf
+   28 I<    0.0 kworker/1:1H-kblockd
+   29 I<    0.0 cfg80211
+total 1364
+-rw-r--r-- 1 desktop desktop       0 Dec  4 08:07 wm-ready
+drwx------ 3 desktop desktop      60 Dec  4 08:06 cache
+-rw------- 1 desktop desktop       0 Dec  4 08:06 input-ready
+-rw------- 1 desktop desktop    4084 Dec  4 08:06 damage
+-rw-r--r-- 1 desktop desktop       2 Dec  4 08:06 x-display
+-rw-r--r-- 1 desktop desktop 1385632 Dec  4 08:06 Xvfb_screen0
+drwx------ 3 desktop desktop      60 Dec  4 08:06 dbus-1
+prw------- 1 desktop desktop       0 Dec  4 08:06 pointer
+-rwxr-xr-x 1 root root   32611114 Jan  9  2019 /media/Card/DCIM/100NZ_50/DSC_0001.MOV
+-rwxr-xr-x 1 root root  270419255 Jan  9  2019 /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+-rwxr-xr-x 1 root root 1182133348 Jan 15  2019 /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+-rwxr-xr-x 1 root root   81652882 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0004.MOV
+-rwxr-xr-x 1 root root   74857359 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0006.MOV
+-rwxr-xr-x 1 root root   74843238 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0007.MOV
+-rwxr-xr-x 1 root root   90608085 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0008.MOV
+-rwxr-xr-x 1 root root   75169810 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0009.MOV
+-rwxr-xr-x 1 root root   75830463 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0010.MOV
+-rwxr-xr-x 1 root root  933497597 Jan 16  2019 /media/Card/DCIM/100NZ_50/DSC_0011.MOV

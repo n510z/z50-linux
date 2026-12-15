@@ -1,0 +1,10 @@
+[  203.210926] z50-init: stage=movie.stats MATRIX flat16
+[  211.821703] z50-init: stage=movie.stats MATRIX cached-preview
+[  223.213065] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=95 result=0
+[  223.224423] z50-init: stage=movie.stats shown=256 dropped=44
+[  223.247239] z50-init: stage=movie.stats outputs=300 total=11.412040426s shown=256 playing=10.724180698s
+[  223.256688] z50-init: stage=movie.stats DISPLAY flips=256 max_gap_ms=178 stalls150=1
+[  223.287839] z50-init: stage=movie.stop complete
+[  245.389780] z50-init: stage=movie.stop complete
+  177 0        /proc/self/exe panel-touch
+panel 0x38 firmware register=91

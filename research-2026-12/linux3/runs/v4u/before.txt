@@ -1,0 +1,63 @@
+sh uptime; cat /proc/interrupts | grep h264; ps | grep movie; ls -l /run/z50-log/DCIM/100NZ_50/*MOV; ls /run/z50-x/root/opt/z50
+08:16:10 up 9 min,  0 users,  load average: 4.38, 4.02, 2.29
+ 28:       3602          0 GIC-0 110 Level     z50-h264
+  355 0        /bin/busybox sh -c uptime; cat /proc/interrupts | grep h264; ps | grep movie; ls -l /run/z50-log/DCIM/100NZ_50/*MOV; ls /run/z50-x/root/opt/z50
+  359 0        {ps} /bin/busybox sh -c uptime; cat /proc/interrupts | grep h264; ps | grep movie; ls -l /run/z50-log/DCIM/100NZ_50/*MOV; ls /run/z50-x/root/opt/z50
+  360 0        grep movie
+-rwxr-xr-x    1 0        0         32611114 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV
+-rwxr-xr-x    1 0        0        270419255 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV
+-rwxr-xr-x    1 0        0        1182133348 Jan 15  2019 /run/z50-log/DCIM/100NZ_50/DSC_0003.MOV
+-rwxr-xr-x    1 0        0         81652882 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0004.MOV
+-rwxr-xr-x    1 0        0         74857359 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0006.MOV
+-rwxr-xr-x    1 0        0         74843238 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0007.MOV
+-rwxr-xr-x    1 0        0         90608085 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0008.MOV
+-rwxr-xr-x    1 0        0         75169810 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0009.MOV
+-rwxr-xr-x    1 0        0         75830463 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0010.MOV
+-rwxr-xr-x    1 0        0        933497597 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0011.MOV
+-rwxr-xr-x    1 0        0        104193469 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0012.MOV
+-rwxr-xr-x    1 0        0        104296328 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0013.MOV
+-rwxr-xr-x    1 0        0        104578047 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0014.MOV
+-rwxr-xr-x    1 0        0        107260670 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0015.MOV
+-rwxr-xr-x    1 0        0        935769833 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0016.MOV
+-rwxr-xr-x    1 0        0        103107914 Jan 17  2019 /run/z50-log/DCIM/100NZ_50/DSC_0018.MOV
+-rwxr-xr-x    1 0        0        935699382 Jan 17  2019 /run/z50-log/DCIM/100NZ_50/DSC_0019.MOV
+-rwxr-xr-x    1 0        0        107863107 Jan 17  2019 /run/z50-log/DCIM/100NZ_50/DSC_0021.MOV
+-rwxr-xr-x    1 0        0        931519108 Jan 17  2019 /run/z50-log/DCIM/100NZ_50/DSC_0022.MOV
+bluetooth.py
+bluetoothd
+browser.py
+focus.py
+input
+input.py
+jwmrc
+launch.sh
+lcd_video.py
+media
+prewarm.py
+quick
+reader
+session.sh
+startup-pages.json
+vlc-lite
+wallpaper.jpg
+youtube.py
+yt-source.zip
+yt.sha256
+user xdotool getactivewindow getwindowname; ls /run/user/1000
+XGetWindowProperty[_NET_ACTIVE_WINDOW] failed (code=1)
+xdo_get_active_window reported an error
+Xvfb_screen0
+cache
+damage
+dbus-1
+input-ready
+pointer
+wm-ready
+x-display
+sh dmesg |grep -Ei "h264|timeout|movie|touch" |tail -30
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.906257] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.906440] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.907934] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[   71.976305] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=63 result=0
+[   87.636591] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=95 result=0

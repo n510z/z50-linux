@@ -1,0 +1,16 @@
+=== RUN   TestRetro29Diff
+--- PASS: TestRetro29Diff (0.00s)
+=== RUN   TestRetro29LCH
+--- PASS: TestRetro29LCH (0.00s)
+=== RUN   TestRetro29Input
+--- PASS: TestRetro29Input (0.00s)
+=== RUN   TestRetro29Registers
+--- PASS: TestRetro29Registers (0.00s)
+=== RUN   TestRetro27Pixels
+--- PASS: TestRetro27Pixels (0.00s)
+=== RUN   TestRetro27Queue
+--- PASS: TestRetro27Queue (0.00s)
+=== RUN   TestRetro28Span
+--- PASS: TestRetro28Span (0.00s)
+PASS
+ok  	command-line-arguments	0.294s

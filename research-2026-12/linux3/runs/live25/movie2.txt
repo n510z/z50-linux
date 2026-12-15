@@ -1,0 +1,41 @@
+[exit status 1]
+start=1152.41
+pid=1008
+1175.55 1495.42
+[  830.024624] z50-init: stage=movie.reply error=write unix /run/z50-x/root/run/z50-control/movie->@: write: broken pipe
+[  842.338993] z50-init: stage=movie.stats CODEC continuous primed=134217728
+[  847.006726] z50-init: stage=movie.stats CODEC retired=1 frame=134 consumed=67390816 uploaded=134217728
+[  851.966517] z50-init: stage=movie.stats CODEC retired=2 frame=268 consumed=134671653 uploaded=201326592
+[  857.013133] z50-init: stage=movie.stats CODEC retired=3 frame=401 consumed=201537768 uploaded=255852544
+[  863.009751] z50-init: stage=movie.stats CODEC retired=4 frame=535 consumed=268663934 uploaded=320864256
+[  869.121305] z50-init: stage=movie.stats CODEC retired=5 frame=668 consumed=335577602 uploaded=389021696
+[  875.175345] z50-init: stage=movie.stats CODEC retired=6 frame=796 consumed=403326037 uploaded=452984832
+[  879.926246] z50-init: stage=movie.stats shown=731 dropped=187
+[  879.934024] z50-init: stage=movie.stats outputs=918 total=49.699402765s shown=731 playing=49.454648224s
+[  879.942939] z50-init: stage=movie.stats DISPLAY flips=731 max_gap_ms=1314 stalls150=9
+[  879.967036] z50-init: stage=movie.stop complete
+[ 1158.760362] z50-init: stage=movie.stats CODEC continuous primed=134217728
+[ 1162.792225] z50-init: stage=movie.stats CODEC retired=1 frame=117 consumed=67399700 uploaded=134217728
+[ 1167.650577] z50-init: stage=movie.stats CODEC retired=2 frame=245 consumed=134605056 uploaded=201326592
+[ 1172.604738] z50-init: stage=movie.stats CODEC retired=3 frame=376 consumed=201617250 uploaded=264457420
+stage=v4.media-ready uptime=1153.219
+stage=v4.first-pos uptime=1158.328
+1008
+    6427        0  2294092   176197      422       15      338     1675        0    75668   178036        0        0        0        0      126      162
+1176.78 1495.50
+[  879.967036] z50-init: stage=movie.stop complete
+[ 1158.760362] z50-init: stage=movie.stats CODEC continuous primed=134217728
+[ 1162.792225] z50-init: stage=movie.stats CODEC retired=1 frame=117 consumed=67399700 uploaded=134217728
+[ 1167.650577] z50-init: stage=movie.stats CODEC retired=2 frame=245 consumed=134605056 uploaded=201326592
+[ 1172.604738] z50-init: stage=movie.stats CODEC retired=3 frame=376 consumed=201617250 uploaded=264457420
+[ 1176.860314] z50-init: stage=movie.stats shown=404 dropped=97
+[ 1176.868969] z50-init: stage=movie.stats outputs=501 total=22.972571811s shown=404 playing=22.795389041s
+[ 1176.877571] z50-init: stage=movie.stats DISPLAY flips=404 max_gap_ms=172 stalls150=2
+[ 1176.931464] z50-init: stage=movie.stop complete
+1195.89 1522.77
+128
+1008
+-rwxr-xr-x 1 root root 524288 Dec  4 08:18 /media/Card/ROMS/SNES/Super_Mario_World_Europe_Rev_1.sfc
+ls: cannot access '/run/user/1000/cache/retro/mednafen': No such file or directory
+overlay            32768 10884     21884  34% /
+Z50 Video

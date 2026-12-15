@@ -1,0 +1,6 @@
+['etc/z50-desktop/apps-manifest', 'etc/z50-desktop/media', 'init']
+
+settings CLOSE-PASS
+
+files CLOSE-PASS
+LIVE-FILES-PASS

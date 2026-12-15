@@ -1,0 +1,49 @@
+sh busybox --list | grep -E "xz|zcat|gzip|bzip|dd|time|base64"; cat /proc/loadavg; cat /proc/uptime; cat /proc/stat | head -3; ls -l /run/z50-x/root/usr/bin/vlc; ls /run/z50-x/root/usr/lib/arm-linux-gnueabi/vlc/plugins/audio_output; ls /dev/snd
+adjtimex
+base64
+bzcat
+bzip2
+dd
+gzip
+lzcat
+time
+timeout
+unxz
+uptime
+xz
+xzcat
+zcat
+9.11 6.02 3.20 3/122 883
+606.30 559.02
+cpu  38017 0 20378 55903 415 0 42 0 0 0
+cpu0 18448 0 10700 27876 211 0 24 0 0 0
+cpu1 19569 0 9677 28026 203 0 18 0 0 0
+-rwxr-xr-x    1 0        0             9760 Jan  7  2026 /run/z50-x/root/usr/bin/vlc
+libadummy_plugin.so
+libafile_plugin.so
+libalsa_plugin.so
+libamem_plugin.so
+libpulse_plugin.so
+ls: /dev/snd: No such file or directory
+
+[exit status 1]
+sh for i in 0001 0002 0003 0004 0006 0011; do echo $i; dd if=/run/z50-log/DCIM/100NZ_50/DSC_$i.MOV bs=4096 count=1 2>/dev/null | strings | head -32 | grep -E "avc|hvc|jpeg|NIKO|Niko|264|HEVC"; done; cat /proc/loadavg
+0001
+avc1
+0avcC
+0002
+avc1
+0avcC
+0003
+avc1
+0avcC
+0004
+avc1
+0avcC
+0006
+avc1
+2avcC
+0011
+avc1
+2avcC
+9.11 6.02 3.20 3/121 913

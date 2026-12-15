@@ -1,0 +1,5 @@
+925.85 1251.82
+  165 0        /proc/self/exe exmcu-rx
+tmpfs
+free
+04281028: 310041d0

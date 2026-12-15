@@ -1,0 +1,32 @@
+sh ls /sys/class/net; dmesg |grep -iE "mmc1|brcm|wlan|cfg80211"; ls /run/*wifi*; date -u
+lo
+sit0
+[    1.035926] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    1.044199] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    1.049853] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+ls: /run/*wifi*: No such file or directory
+Fri Dec  4 08:14:10 UTC 2026
+user ls /usr/share/icons/Adwaita/*/devices/*keyboard*; ls -l /etc/resolv.conf; cat /proc/net/route; ls -l /opt/z50/jwmrc; ls /run/user/1000/; which xdotool; ls -l /usr/bin/links*
+/usr/share/icons/Adwaita/16x16/devices/input-keyboard-symbolic.symbolic.png
+/usr/share/icons/Adwaita/24x24/devices/input-keyboard-symbolic.symbolic.png
+/usr/share/icons/Adwaita/32x32/devices/input-keyboard-symbolic.symbolic.png
+/usr/share/icons/Adwaita/48x48/devices/input-keyboard-symbolic.symbolic.png
+/usr/share/icons/Adwaita/512x512/devices/input-keyboard.png
+/usr/share/icons/Adwaita/64x64/devices/input-keyboard-symbolic.symbolic.png
+/usr/share/icons/Adwaita/96x96/devices/input-keyboard-symbolic.symbolic.png
+/usr/share/icons/Adwaita/scalable/devices/input-keyboard-symbolic.svg
+lrwxrwxrwx 1 root root 20 Dec  4 08:06 /etc/resolv.conf -> /run/net/resolv.conf
+Iface	Destination	Gateway 	Flags	RefCnt	Use	Metric	Mask		MTU	Window	IRTT                                                       
+-rw-r--r-- 1 root root 2868 Dec  4 08:06 /opt/z50/jwmrc
+Xvfb_screen0
+cache
+damage
+dbus-1
+input-ready
+pointer
+wm-ready
+x-display
+/usr/bin/xdotool
+ls: cannot access '/usr/bin/links*': No such file or directory
+
+[exit status 2]

@@ -1,0 +1,228 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 6.1.176 (z50@builder) (arm-none-eabi-gcc (Alpine Linux) 16.1.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP 2026-11-22T00:00:00Z
+[    0.000000] stage=kernel.enter
+[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: linux,dummy-virt
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000040000000-0x000000006fffffff]
+[    0.000000]   HighMem  [mem 0x0000000070000000-0x000000009a9fffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] percpu: Embedded 9 pages/cpu s13588 r0 d23276 u36864
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 369664
+[    0.000000] Kernel command line: console=ttyAMA0 rdinit=/web-probe panic=3 z50.logdev=/dev/vda1
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] Memory: 1452756K/1484800K available (4522K kernel code, 550K rwdata, 1040K rodata, 180K init, 755K bss, 32044K reserved, 0K cma-reserved, 698368K highmem)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.001241] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.002261] Switching to timer-based delay loop, resolution 16ns
+[    0.002757] stage=kernel.time-init-returned
+[    0.009814] Console: colour dummy device 80x30
+[    0.011891] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.012083] CPU: Testing write buffer coherency: ok
+[    0.013811] pid_max: default: 32768 minimum: 301
+[    0.019114] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.019216] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.168550] Setting up static identity map for 0x40008400 - 0x40008460
+[    0.177127] rcu: Hierarchical SRCU implementation.
+[    0.177234] rcu: 	Max phase no-delay instances is 1000.
+[    0.296546] smp: Bringing up secondary CPUs ...
+[    0.309619] smp: Brought up 1 node, 2 CPUs
+[    0.309800] SMP: Total of 2 processors activated (250.00 BogoMIPS).
+[    0.309860] CPU: All CPU(s) started in SVC mode.
+[    0.412929] devtmpfs: initialized
+[    0.459297] VFP support v0.3: not present
+[    0.462461] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.462707] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.464674] pinctrl core: initialized pinctrl subsystem
+[    0.468814] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.488408] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.505906] Serial: AMBA PL011 UART driver
+[    0.606593] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 28, base_baud = 0) is a PL011 rev1
+[    0.656490] printk: console [ttyAMA0] enabled
+[    0.794291] Bluetooth: Core ver 2.22
+[    0.796279] NET: Registered PF_BLUETOOTH protocol family
+[    0.798128] Bluetooth: HCI device and connection manager initialized
+[    0.799960] Bluetooth: HCI socket layer initialized
+[    0.802119] Bluetooth: L2CAP socket layer initialized
+[    0.803522] Bluetooth: SCO socket layer initialized
+[    0.838927] clocksource: Switched to clocksource arch_sys_counter
+[    1.209576] NET: Registered PF_INET protocol family
+[    1.215616] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.224902] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    1.226335] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.226900] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    1.227681] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    1.228398] TCP: Hash tables configured (established 8192 bind 8192)
+[    1.232534] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    1.235213] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    1.237949] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.262696] Initialise system trusted keyrings
+[    1.266646] Unpacking initramfs...
+[    1.366905] workingset: timestamp_bits=30 max_order=19 bucket_order=0
+[    1.557500] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.878903] Key type asymmetric registered
+[    1.887786] Asymmetric key parser 'x509' registered
+[    2.107298] loop: module loaded
+[    2.141098] virtio_blk virtio0: 1/0/0 default/read/poll queues
+[    2.178397] virtio_blk virtio0: [vda] 696320 512-byte logical blocks (357 MB/340 MiB)
+[    2.240395]  vda: vda1
+[    2.556290] UDC core: g_serial: couldn't find an available UDC
+[    2.562737] Bluetooth: HCI UART driver ver 2.3
+[    2.567424] Bluetooth: HCI UART protocol H4 registered
+[    2.570833] sdhci: Secure Digital Host Controller Interface driver
+[    2.571144] sdhci: Copyright(c) Pierre Ossman
+[    2.572695] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.573791] hid: raw HID events driver (C) Jiri Kosina
+[    2.582918] NET: Registered PF_INET6 protocol family
+[    2.679614] Segment Routing with IPv6
+[    2.700699] In-situ OAM (IOAM) with IPv6
+[    2.703651] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    2.710549] NET: Registered PF_PACKET protocol family
+[    2.711109] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    2.711468] Bluetooth: HIDP socket layer initialized
+[    2.712438] Registering SWP/SWPB emulation handler
+[    2.716320] Loading compiled-in X.509 certificates
+[    2.763782] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    2.790649] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    2.817697] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    2.821862] clk: Disabling unused clocks
+[    4.280874] Freeing initrd memory: 11276K
+[    4.398600] Freeing unused kernel image (initmem) memory: 180K
+[    4.399536] Kernel memory protection not selected by kernel config.
+[    4.400792] stage=kernel.exec-init
+[    4.402019] Run /web-probe as init process
+Mon Dec  7 00:24:11 UTC 2026
+WEB-PROBE-USERSPACE-START
+2026/12/07 00:24:12 stage=init.enter
+2026/12/07 00:24:12 stage=filesystems.ready
+2026/12/07 00:24:12 stage=modules.begin
+2026/12/07 00:24:12 open /modules/order: no such file or directory
+2026/12/07 00:24:12 stage=modules.done
+2026/12/07 00:24:12 stage=mem MemAvailable=1400328 Committed_AS=32256
+2026/12/07 00:24:12 stage=bluetooth.core socket=ready controllers=0
+2026/12/07 00:24:12 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 62 / 1429 MiB used
+2026/12/07 00:24:12 open /dev/fb0: no such file or directory
+2026/12/07 00:24:12 stage=sd.journal-attached
+2026/12/07 00:24:13 stage=sd.kernel-log-synced
+2026/12/07 00:24:13 stage=desktop.base-open elapsed=1.019572496s assembled=false
+[    7.896989] loop0: detected capacity change from 0 to 420712
+[    8.069949] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    8.073793] unable to read xattr id index table
+[    8.222491] loop1: detected capacity change from 0 to 163600
+[    8.320147] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    8.321620] unable to read xattr id index table
+2026/12/07 00:24:20 stage=desktop.mount-ready elapsed=7.7829348s
+2026/12/07 00:24:22 stage=mem MemAvailable=1388524 Committed_AS=34088
+[   17.782480] hrtimer: interrupt took 35449200 ns
+[   25.946232] random: crng init done
+2026/12/07 00:24:32 stage=mem MemAvailable=1387888 Committed_AS=34960
+2026/12/07 00:24:34 stage=desktop.image-verified layer=media elapsed=22.325231904s
+2026/12/07 00:24:43 stage=mem MemAvailable=1383944 Committed_AS=52632
+2026/12/07 00:24:53 stage=mem MemAvailable=1376264 Committed_AS=52972
+2026/12/07 00:24:58 stage=desktop.image-verified layer=base elapsed=45.815775504s
+2026/12/07 00:25:03 stage=mem MemAvailable=1376196 Committed_AS=53104
+2026/12/07 00:25:13 stage=mem MemAvailable=1372332 Committed_AS=60528
+2026/12/07 00:25:24 stage=mem MemAvailable=1364292 Committed_AS=74388
+2026/12/07 00:25:34 stage=mem MemAvailable=1360228 Committed_AS=77768
+2026/12/07 00:25:44 stage=mem MemAvailable=1356204 Committed_AS=80004
+2026/12/07 00:25:54 stage=mem MemAvailable=1353056 Committed_AS=83180
+2026/12/07 00:26:04 stage=mem MemAvailable=1351800 Committed_AS=84292
+2026/12/07 00:26:14 stage=mem MemAvailable=1348092 Committed_AS=97756
+2026/12/07 00:26:25 stage=mem MemAvailable=1334680 Committed_AS=117916
+dbus-daemon[149]: [session uid=1000 pid=149] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=223 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[149]: [session uid=1000 pid=149] Successfully activated service 'org.xfce.Xfconf'
+2026/12/07 00:26:34 stage=desktop.x11-ready elapsed=2m21.601820704s
+BENCH  42.6s desktop ready
+
+(xfsettingsd:223): libupower-glib-[1;33mWARNING[0m **: [34m00:26:34.423[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+2026/12/07 00:26:35 stage=mem MemAvailable=1329528 Committed_AS=179140
+BENCH  53.8s orphan probe: killed 293 (zombie under init until reaped)
+2026/12/07 00:26:45 stage=mem MemAvailable=1326932 Committed_AS=179224
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+2026/12/07 00:26:55 stage=mem MemAvailable=1325732 Committed_AS=180160
+2026/12/07 00:27:00 stage=reap pid=293 status=-1
+2026/12/07 00:27:05 stage=mem MemAvailable=1323556 Committed_AS=182292
+2026/12/07 00:27:15 stage=mem MemAvailable=1322432 Committed_AS=181876
+2026/12/07 00:27:26 stage=mem MemAvailable=1321064 Committed_AS=199380
+2026/12/07 00:27:36 stage=mem MemAvailable=1319796 Committed_AS=201224
+2026/12/07 00:27:46 stage=mem MemAvailable=1319500 Committed_AS=201492
+2026/12/07 00:27:56 stage=mem MemAvailable=1319608 Committed_AS=217720
+2026/12/07 00:28:06 stage=mem MemAvailable=1319156 Committed_AS=217440
+2026/12/07 00:28:16 stage=mem MemAvailable=1320132 Committed_AS=217900
+2026/12/07 00:28:26 stage=mem MemAvailable=1319816 Committed_AS=218128
+2026/12/07 00:28:37 stage=mem MemAvailable=1319648 Committed_AS=217948
+2026/12/07 00:28:47 stage=mem MemAvailable=1318696 Committed_AS=218544
+BENCH 178.8s resident settings minimized
+BENCH 184.1s resident settings raised by tap
+BENCH 184.2s settings tap: 4.125
+2026/12/07 00:28:57 stage=mem MemAvailable=1316432 Committed_AS=219656
+BENCH 188.6s resident gone (signal 15)
+BENCH 191.0s resident settings closed
+2026/12/07 00:29:07 stage=mem MemAvailable=1321464 Committed_AS=182052
+2026/12/07 00:29:17 stage=reap pid=287 status=-1
+2026/12/07 00:29:17 stage=mem MemAvailable=1319108 Committed_AS=216608
+BENCH 209.0s settings window mapped
+2026/12/07 00:29:27 stage=mem MemAvailable=1315052 Committed_AS=229020
+BENCH 219.1s drag done: {"moves": 15, "step": [-2, 1], "press_point": [364, 20], "frame_extents": [2, 2, 40, 2], "start": [44, 40], "while_held": [14, 55], "after_release": [14, 55], "window_followed": true, "positions_seen_while_held": 14, "move_to_move_ms_median": 96.4, "move_to_move_ms_max": 357.2, "sample_s": 0.02, "duration_s": 5.774, "bench_s": 218.4, "prewarm_running": true, "prewarm_at_start": {"pid": 224, "cpu_s": 30.31}, "prewarm_at_end": {"pid": 224, "cpu_s": 30.35}, "damage_generations": 222, "damage_rects_while_held": 214, "damage_rect_sizes": [[1, 1], [2, 1], [2, 5], [2, 32], [2, 33], [2, 34], [2, 164], [2, 248]]}
+BENCH 225.3s drag (early, 5 ms poll) done: {"moves": 15, "step": [2, -1], "press_point": [334, 35], "frame_extents": [2, 2, 40, 2], "start": [14, 55], "while_held": [40, 40], "after_release": [42, 40], "window_followed": true, "positions_seen_while_held": 8, "move_to_move_ms_median": 136.2, "move_to_move_ms_max": 779.7, "sample_s": 0.005, "duration_s": 4.019, "bench_s": 224.6, "prewarm_running": true, "prewarm_at_start": {"pid": 224, "cpu_s": 30.37}, "prewarm_at_end": {"pid": 224, "cpu_s": 30.47}, "damage_generations": 204, "damage_rects_while_held": 164, "damage_rect_sizes": [[1, 1], [1, 66], [1, 375], [1, 412], [2, 1], [2, 2], [2, 4], [2, 21]]}
+2026/12/07 00:29:37 stage=mem MemAvailable=1316736 Committed_AS=226848
+BENCH 231.9s drag (again, 5 ms poll) done: {"moves": 15, "step": [-2, 1], "press_point": [362, 20], "frame_extents": [2, 2, 40, 2], "start": [42, 40], "while_held": [12, 55], "after_release": [12, 55], "window_followed": true, "positions_seen_while_held": 12, "move_to_move_ms_median": 133.2, "move_to_move_ms_max": 371.6, "sample_s": 0.005, "duration_s": 4.408, "bench_s": 231.5, "prewarm_running": true, "prewarm_at_start": {"pid": 224, "cpu_s": 30.48}, "prewarm_at_end": {"pid": 224, "cpu_s": 30.54}, "damage_generations": 188, "damage_rects_while_held": 181, "damage_rect_sizes": [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 411], [2, 412], [2, 413]]}
+2026/12/07 00:29:47 stage=mem MemAvailable=1314628 Committed_AS=230156
+2026/12/07 00:29:58 stage=mem MemAvailable=1311884 Committed_AS=232864
+2026/12/07 00:30:08 stage=mem MemAvailable=1310676 Committed_AS=233712
+2026/12/07 00:30:18 stage=mem MemAvailable=1309212 Committed_AS=251268
+BENCH 270.0s toggle pad mapped
+2026/12/07 00:30:28 stage=mem MemAvailable=1308188 Committed_AS=252488
+2026/12/07 00:30:39 stage=mem MemAvailable=1308188 Committed_AS=252620
+BENCH 296.9s click_to_damage: {"target": "GTK toggle button: first repaint / toggled callback / last repaint", "samples": [{"first_ms": 205.2, "toggled_ms": 598.4, "done_ms": 837.9}, {"first_ms": 149.0, "toggled_ms": null, "done_ms": 698.0}, {"first_ms": 87.3, "toggled_ms": 324.5, "done_ms": 880.3}, null, {"first_ms": 213.0, "toggled_ms": 38.2, "done_ms": 1285.6}, null, {"first_ms": 40.4, "toggled_ms": 366.7, "done_ms": 321.8}, {"first_ms": 67.9, "toggled_ms": 543.5, "done_ms": 554.2}, null, {"first_ms": 170.1, "toggled_ms": 1172.6, "done_ms": 1222.7}], "hits": 6, "median_toggled_ms": 543.5, "median_first_ms": 149.0, "median_done_ms": 837.9, "prewarm_running": true}
+2026/12/07 00:30:49 stage=mem MemAvailable=1316524 Committed_AS=227432
+BENCH 303.5s settings raised again
+
+(xfce4-settings-manager:454): Gdk-[1;33mWARNING[0m **: [34m00:30:58.244[0m: GdkWindow 0xc00007 unexpectedly destroyed
+
+(xfce4-settings-manager:454): GLib-GObject-[1;33mWARNING[0m **: [34m00:30:58.256[0m: invalid (NULL) pointer instance
+
+(xfce4-settings-manager:454): GLib-GObject-[1;35mCRITICAL[0m **: [34m00:30:58.291[0m: g_signal_handler_disconnect: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(xfce4-settings-manager:454): Gdk-[1;35mCRITICAL[0m **: [34m00:30:58.294[0m: gdk_frame_clock_end_updating: assertion 'GDK_IS_FRAME_CLOCK (frame_clock)' failed
+2026/12/07 00:30:59 stage=mem MemAvailable=1316284 Committed_AS=227144
+
+(xfce4-settings-manager:454): Gdk-[1;33mWARNING[0m **: [34m00:30:59.554[0m: The program 'xfce4-settings-manager' received an X Window System error.
+This probably reflects a bug in the program.
+The error was 'BadDrawable (invalid Pixmap or Window parameter)'.
+  (Details: serial 3760 error_code 9 request_code 53 (core protocol) minor_code 0)
+  (Note to programmers: normally, X errors are reported asynchronously;
+   that is, you will receive the error a while after causing it.
+   To debug your program, run it with the GDK_SYNCHRONIZE environment
+   variable to change this behavior. You can then get a meaningful
+   backtrace from your debugger if you break on the gdk_x_error() function.)
+BENCH 309.7s settings closed: True
+2026/12/07 00:31:09 stage=mem MemAvailable=1322140 Committed_AS=180696
+BENCH 323.4s idle activity: {"seconds": 10, "pointer_commands": false, "input_age_s": 24.1, "damage_records": 26, "damage_sizes": [[54, 52]]}
+2026/12/07 00:31:19 stage=mem MemAvailable=1322072 Committed_AS=180696
+prewarm: 43 MiB at 329 s (held 117 s), so far
+2026/12/07 00:31:29 stage=mem MemAvailable=1322232 Committed_AS=180696
+prewarm: 123 MiB at 336 s (held 117 s), so far
+prewarm: 123 MiB at 337 s (held 117 s), done
+2026/12/07 00:31:39 stage=mem MemAvailable=1324876 Committed_AS=177300
+2026/12/07 00:31:49 stage=mem MemAvailable=1324900 Committed_AS=177300

@@ -1,0 +1,15 @@
+user setsid /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV >/run/user/1000/filmtest2.txt 2>&1 </dev/null &
+
+user sleep 2; cat /run/user/1000/filmtest2.txt; xdotool search --onlyvisible --name "^Z50 Video$" getwindowgeometry
+stage=v4.media-ready uptime=1539.485
+Window 10485761
+  Position: 0,0 (screen: 0)
+  Geometry: 720x480
+sh cat /run/filmrelay2.log; ps | grep -E "movie|/opt/z50/media" | cut -c1-91; cat /proc/interrupts | grep h264
+1206 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+ 1210 0        /run/movie -movie -show -overlay -seek 0 -file /run/z50-log/DCIM/100NZ_50/DS
+ 1222 0        /bin/busybox sh -c cat /run/filmrelay2.log; ps | grep -E "movie|/opt/z50/med
+ 1224 0        {ps} /bin/busybox sh -c cat /run/filmrelay2.log; ps | grep -E "movie|/opt/z5
+ 1225 0        grep -E movie|/opt/z50/media
+ 1226 0        {cut} /bin/busybox sh -c cat /run/filmrelay2.log; ps | grep -E "movie|/opt/z
+ 28:        874          0 GIC-0 110 Level     z50-h264

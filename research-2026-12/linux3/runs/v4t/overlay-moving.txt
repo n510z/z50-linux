@@ -1,0 +1,23 @@
+user w=$(xdotool search --onlyvisible --name "^Z50 Video$" | head -1); if test -n "$w"; then xdotool key --window "$w" space; fi; echo $w
+10485761
+sh sleep 3; cat /proc/interrupts | grep h264; ps | grep "/run/movie " | cut -c1-124 | head -2
+28:       2521          0 GIC-0 110 Level     z50-h264
+ 1294 0        /bin/busybox sh -c sleep 3; cat /proc/interrupts | grep h264; ps | grep "/run/movie " | cut -c1-124 | head -2
+ 1302 0        {ps} /bin/busybox sh -c sleep 3; cat /proc/interrupts | grep h264; ps | grep "/run/movie " | cut -c1-124 | he
+peek 0x20146880 1
+20146880: 000000ff
+peek 0x20146200 2
+20146200: 00030001 01e002d0
+peek 0x20144200 3
+20144200: 00300000 01e002d0 03020100
+peek 0xdfd9a600 2
+dfd9a600: ffffffff ffffffff
+peek 0xdfd80000 2
+dfd80000: ffffffff ffffffff
+peek 0xdfdc9000 2
+dfdc9000: ffffffff ffffffff
+sh cat /proc/interrupts | grep h264; dmesg | grep "z50-h264" | tail -3
+28:       2521          0 GIC-0 110 Level     z50-h264
+[ 1561.441917] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=55 result=0
+[ 1564.246688] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=412 result=0
+[ 1612.528182] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=70 result=0

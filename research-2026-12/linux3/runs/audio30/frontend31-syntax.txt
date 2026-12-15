@@ -1,0 +1,6 @@
+syntax quick ok
+syntax media ok
+syntax retro ok
+syntax keys ok
+syntax reader ok
+syntax front ok

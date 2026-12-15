@@ -1,0 +1,54 @@
+721.28 255.42
+33.25 [309] []
+33.46 [] []
+35.61 [306] []
+35.83 [] []
+73.35 [] ['Up']
+73.57 [] []
+74.76 [] ['Right']
+74.93 [] []
+75.35 [] ['Down']
+75.49 [] []
+75.91 [] ['Left']
+76.0 [] []
+78.77 [] ['B']
+79.07 [] []
+81.79 [] ['Select']
+82.03 [] []
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 01
+button change 01 -> 00
+button change 00 -> 04
+button change 04 -> 00
+button change 00 -> 02
+button change 02 -> 00
+button change 00 -> 01
+button change 01 -> 00
+button change 00 -> 01
+button change 01 -> 00
+button change 00 -> 04
+button change 04 -> 00
+button change 00 -> 01
+button change 01 -> 00
+button change 00 -> 08
+button change 08 -> 00
+button change 00 -> 02
+button change 02 -> 00
+button change 00 -> 10
+button change 10 -> 00
+button change 00 -> 100
+0000000   5  53  52  39  23  36  38  25  36   0
+0000012
+stage=retro.lcd elapsed_ms=5034 scans=119 changed=1 direct=118 max_gap_ms=116

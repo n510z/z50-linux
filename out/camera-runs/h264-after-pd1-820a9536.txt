@@ -1,0 +1,11 @@
+boot_id 820a9536-f21a-46ca-b144-bcb6569c9f69
+
+z50> cat /proc/sys/kernel/random/boot_id
+820a9536-f21a-46ca-b144-bcb6569c9f69
+
+z50> peek 0x04281040 1
+04281040: dd900900
+z50> peek 0x04280080 1
+04280080: 01ffc1ff
+z50> sha256 /run/z50-log/H264TEST/HC06TEST.264
+84e9d5c4d7d497dc21b7e754a8a51f7f649dda6d96e37986603935a59cd2275b  /run/z50-log/H264TEST/HC06TEST.264

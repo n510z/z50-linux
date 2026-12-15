@@ -1,0 +1,47 @@
+sh zcat /proc/config.gz | grep -E "CONFIG_(MODULES |SOUND |MILBEAUT_HDMAC=|DMA_ENGINE=|OF_OVERLAY |SND=|DMA_CMA=|DEBUG_FS=)"
+# CONFIG_MODULES is not set
+# CONFIG_OF_OVERLAY is not set
+# CONFIG_SOUND is not set
+CONFIG_DMA_ENGINE=y
+CONFIG_MILBEAUT_HDMAC=y
+CONFIG_DEBUG_FS=y
+sh cat /proc/interrupts | head -36; grep -i "2c0" /proc/iomem; ls -al /sys/bus/platform/drivers/milbeaut-m10v-hdmac; ls -al /sys/class/dma; ls /proc/asound
+CPU0       CPU1       
+ 26:     358438     367882 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8770          0 GIC-0 230 Level     mmc0
+ 32:       6476          0 GIC-0 233 Level     mmc1
+ 33:        670          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       1846       1980  Rescheduling interrupts
+IPI3:      40921      43511  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+total 0
+drwxr-xr-x    2 0        0                0 Dec  4 08:07 .
+drwxr-xr-x   19 0        0                0 Dec  4 08:07 ..
+--w-------    1 0        0             4096 Dec  4 08:13 bind
+--w-------    1 0        0             4096 Dec  4 08:13 uevent
+--w-------    1 0        0             4096 Dec  4 08:13 unbind
+total 0
+drwxr-xr-x    2 0        0                0 Dec  4 08:07 .
+drwxr-xr-x   21 0        0                0 Jan  1  1970 ..
+ls: /proc/asound: No such file or directory
+
+[exit status 1]
+sh cat /proc/uptime; grep -E "MemAvailable|Cma" /proc/meminfo; ls /sys/firmware/devicetree/base/reserved-memory; ls /sys/kernel/debug | head
+432.56 549.53
+MemAvailable:    1578796 kB
+#address-cells
+#size-cells
+bt-config@c509d000
+gevg-dma-pool
+h264-dma-pool
+name
+radio@c1000000
+ranges
+region@a0000000
+region@dfc00000

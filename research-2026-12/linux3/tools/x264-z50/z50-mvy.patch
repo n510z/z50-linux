@@ -1,0 +1,63 @@
+--- x264orig/x264-master/encoder/analyse.c	2025-09-10 04:40:56.000000000 +0300
++++ x264dl/x264-master/encoder/analyse.c	2026-12-11 02:27:20.370817900 +0200
+@@ -30,6 +30,8 @@
+ #include "me.h"
+ #include "ratecontrol.h"
+ #include "analyse.h"
++
++int x264_z50_mvy = -1;
+ #include "rdo.c"
+ 
+ typedef struct
+@@ -394,6 +396,24 @@
+                 h->mb.mv_max_spel[1] = X264_MIN3( h->mb.mv_max[1], i_fmv_range-1, 4*thread_mvy_range );
+                 h->mb.mv_limit_fpel[0][1] = (h->mb.mv_min_spel[1]>>2) + i_fpel_border;
+                 h->mb.mv_limit_fpel[1][1] = (h->mb.mv_max_spel[1]>>2) - i_fpel_border;
++                /* Z50 patch: hardware decoder only fetches reference rows within
++                 * +-1 MB row, so cap vertical MVs at X264_MVY pixels. */
++                {
++                    if( x264_z50_mvy < 0 )
++                    {
++                        const char *s = getenv( "X264_MVY" );
++                        x264_z50_mvy = s ? atoi( s ) : 0;
++                        if( x264_z50_mvy > 0 )
++                            x264_log( h, X264_LOG_INFO, "Z50 patch: vertical MV limit +-%d px\n", x264_z50_mvy );
++                    }
++                    if( x264_z50_mvy > 0 )
++                    {
++                        h->mb.mv_min_spel[1] = X264_MAX( h->mb.mv_min_spel[1], -4*x264_z50_mvy );
++                        h->mb.mv_max_spel[1] = X264_MIN( h->mb.mv_max_spel[1], 4*x264_z50_mvy );
++                        h->mb.mv_limit_fpel[0][1] = (h->mb.mv_min_spel[1]>>2) + 3;
++                        h->mb.mv_limit_fpel[1][1] = (h->mb.mv_max_spel[1]>>2) - 3;
++                    }
++                }
+             }
+         }
+         if( PARAM_INTERLACED )
+--- x264orig/x264-master/encoder/me.c	2025-09-10 04:40:56.000000000 +0300
++++ x264dl/x264-master/encoder/me.c	2026-12-11 02:27:20.365322800 +0200
+@@ -823,6 +823,8 @@
+     COPY3_IF_LT( bcost, cost, bmx, mx, bmy, my ); \
+ }
+ 
++extern int x264_z50_mvy;
++
+ #define COST_MV_SATD( mx, my, dir ) \
+ if( b_refine_qpel || (dir^1) != odir ) \
+ { \
+@@ -922,6 +924,15 @@
+         bcost >>= 6;
+     }
+ 
++    /* Z50 patch: hard clamp of the vertical MV after the hpel step
++     * (the qpel step below never leaves [mv_min_spel, mv_max_spel]). */
++    if( x264_z50_mvy > 0 && (bmy < h->mb.mv_min_spel[1] || bmy > h->mb.mv_max_spel[1]) )
++    {
++        bmy = x264_clip3( bmy, h->mb.mv_min_spel[1], h->mb.mv_max_spel[1] );
++        bcost = COST_MAX;
++        COST_MV_SATD( bmx, bmy, -1 );
++    }
++
+     if( !b_refine_qpel && (h->pixf.mbcmp_unaligned[0] != h->pixf.fpelcmp[0] || b_chroma_me) )
+     {
+         bcost = COST_MAX;

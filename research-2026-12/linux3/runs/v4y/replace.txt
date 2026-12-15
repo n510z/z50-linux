@@ -1,0 +1,9 @@
+5afd19b4e494e977c5f3f64a7e00152f61c8e5924e30b0e5a2254cb399e9267b  /run/z50-log/DCIM/SINTEL1080.MP4.new
+5afd19b4e494e977c5f3f64a7e00152f61c8e5924e30b0e5a2254cb399e9267b  /run/z50-log/DCIM/SINTEL1080.MP4
+AVC 1920x1080 frames=432 period=41.666666ms
+TOTAL 17999 0
+segment 0:432 bytes=14705940
+panel 0x38 firmware register=91
+tap 1
+  442 0        /init panel-touch
+CLIP-Y-PASS

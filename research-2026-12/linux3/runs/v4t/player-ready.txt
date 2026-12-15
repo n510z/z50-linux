@@ -1,0 +1,20 @@
+sh setsid /run/filmrelay >/run/filmrelay.log 2>&1 </dev/null &
+
+sh sleep 1; cat /run/filmrelay.log; ls -l /run/z50-x/root/run/z50-control/movie; ps | grep filmrelay | cut -c1-56; cat /proc/loadavg
+srw-rw----    1 0        1000             0 Dec  4 08:28 /run/z50-x/root/run/z50-control/movie
+ 1074 0        /run/filmrelay
+ 1075 0        /bin/busybox sh -c sleep 1; cat /run/film
+ 1082 0        {ps} /bin/busybox sh -c sleep 1; cat /run
+ 1083 0        grep filmrelay
+ 1084 0        {cut} /bin/busybox sh -c sleep 1; cat /ru
+3.25 3.60 3.32 3/111 1084
+user jwm -p -f /opt/z50/jwmrc.test; echo rc=$?; /opt/z50/quick files --probe; /opt/z50/quick settings --probe; echo done
+rc=0
+stage=v4.files-ready uptime=1303.557
+visible=6
+stage=v4.settings-ready uptime=1304.972
+done
+sh /run/movie -movie -probe -seek 8400 -file /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV
+AVC 3840x2160 frames=501 period=33.366666ms
+TOTAL 16716 8007
+segment 240:315 bytes=38324821

@@ -1,0 +1,20 @@
+exe
+/proc/self/exe
+exmcu-rx
+Cpus_allowed_list:	0-1
+exe
+/proc/self/exe
+panel-touch
+Cpus_allowed_list:	0-1
+snes25
+/run/user/1000/cache/retro/snes2
+/media/Card/ROMS/SNES/Super_Mari
+Cpus_allowed_list:	0-1
+renice
+taskset
+cat: can't open '/proc/sys/kernel/sched_autogroup_enabled': No such file or directory
+z50_stages
+cat: can't open '/proc/514/schedstat': No such file or directory
+SNES ms=5014 frames=211 displayed=56 target=50
+SNES ms=5024 frames=207 displayed=62 target=50
+SNES ms=5007 frames=235 displayed=86 target=50

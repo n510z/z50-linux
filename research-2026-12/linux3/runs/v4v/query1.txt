@@ -1,0 +1,10 @@
+sh tail -7 /run/querycheck.log; date -u; cat /proc/uptime
+6.66s GTK
+9.92s window
+Sun Dec 13 08:45:41 UTC 2026
+1685.54 2037.54
+user xwininfo -root -tree |grep -E 'Browser|NetSurf'|head -6; ps -eo pid,stat,etime,pcpu,comm|grep -E 'WebKit|python|netsurf'
+0xa00002 "Browser": ("querycheck.py" "Querycheck.py")  716x384+2+40  +2+40
+        0x600002 "Google Search - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42
+ 1066 S<l        03:50 21.0 netsurf-gtk
+ 1293 R<sl       00:21 89.6 python3

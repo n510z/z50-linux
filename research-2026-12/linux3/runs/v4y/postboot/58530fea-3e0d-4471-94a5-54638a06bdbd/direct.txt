@@ -1,0 +1,17 @@
+segment 0:105 bytes=61241206
+shown=101 dropped=4
+segment 105:210 bytes=55835992
+shown=0 dropped=0
+DISPLAY flips=101 max_gap_ms=65 stalls150=0
+TIMEOUT
+Z50_H264_IOC_START: connection timed out
+shown=0 dropped=0
+DISPLAY flips=101 max_gap_ms=65 stalls150=0
+TIMEOUT
+Z50_H264_IOC_START: connection timed out
+ 28:       1309          0 GIC-0 110 Level     z50-h264
+[   77.534636] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=70 result=0
+[   81.626583] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=198 result=0
+[   85.906076] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=53 result=0
+[  135.346754] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=161 result=0
+  473 0        [movie]

@@ -1,0 +1,11 @@
+AVC 1920x1080 frames=432 period=41.666666ms
+TOTAL 17999 0
+segment 0:432 bytes=14705940
+ok
+pid=2798
+POS 0
+  frame 1: bank=0 1920x1088 y=0xb1000000 c=0xb11fe000 dec=6133us
+POS 249
+POS 499
+POS 749
+POS 999

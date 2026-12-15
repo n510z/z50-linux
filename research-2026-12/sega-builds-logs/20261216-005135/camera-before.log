@@ -1,0 +1,193 @@
+pack.gz: OK
+stage=v4.pcm.speaker31 uptime=103.648
+MD hz=60 audio=1 queue=1280
+stage=v4.md.start uptime=103.651
+MD ms=5000 frames=276 displayed=58 target=60 direct=58 busy=0 late=13
+MD timing core_max_us=234437 gap_us=236498 presses=1 same=167
+MD PCM queued=0 dropped=1390
+MD ms=5002 frames=295 displayed=84 target=60 direct=84 busy=0 late=26
+MD timing core_max_us=42075 gap_us=193150 presses=1 same=130
+MD PCM queued=0 dropped=0
+MD ms=5022 frames=274 displayed=89 target=60 direct=89 busy=0 late=79
+MD timing core_max_us=73945 gap_us=201649 presses=4 same=79
+MD PCM queued=0 dropped=0
+MD ms=5004 frames=244 displayed=134 target=60 direct=134 busy=0 late=158
+MD timing core_max_us=67660 gap_us=77012 presses=8 same=2
+MD PCM queued=0 dropped=0
+MD ms=5002 frames=264 displayed=111 target=60 direct=111 busy=0 late=113
+MD timing core_max_us=130430 gap_us=175690 presses=2 same=53
+MD PCM queued=0 dropped=0
+MD ms=5013 frames=301 displayed=30 target=60 direct=30 busy=0 late=0
+MD timing core_max_us=28135 gap_us=191764 presses=0 same=246
+MD PCM queued=0 dropped=0
+MD ms=5005 frames=298 displayed=29 target=60 direct=29 busy=0 late=12
+MD timing core_max_us=47363 gap_us=202513 presses=0 same=209
+MD PCM queued=0 dropped=0
+MD ms=5001 frames=300 displayed=30 target=60 direct=30 busy=0 late=0
+MD timing core_max_us=28767 gap_us=191237 presses=0 same=232
+MD PCM queued=0 dropped=0
+MD ms=5013 frames=296 displayed=29 target=60 direct=29 busy=0 late=4
+MD timing core_max_us=57355 gap_us=207970 presses=0 same=227
+MD PCM queued=0 dropped=0
+MD ms=5017 frames=301 displayed=30 target=60 direct=30 busy=0 late=0
+MD timing core_max_us=26080 gap_us=190310 presses=0 same=238
+MD PCM queued=0 dropped=0
+MD ms=5012 frames=296 displayed=29 target=60 direct=29 busy=0 late=8
+MD timing core_max_us=58427 gap_us=195982 presses=0 same=219
+MD PCM queued=0 dropped=0
+MD ms=5022 frames=301 displayed=30 target=60 direct=30 busy=0 late=0
+MD timing core_max_us=32402 gap_us=185328 presses=0 same=234
+MD PCM queued=0 dropped=0
+MD ms=5006 frames=254 displayed=100 target=60 direct=100 busy=0 late=103
+MD timing core_max_us=72355 gap_us=179145 presses=9 same=71
+MD PCM queued=0 dropped=0
+MD ms=5000 frames=257 displayed=141 target=60 direct=141 busy=0 late=167
+MD timing core_max_us=42827 gap_us=61168 presses=4 same=0
+MD PCM queued=0 dropped=0
+MD ms=5018 frames=241 displayed=132 target=60 direct=132 busy=0 late=162
+MD timing core_max_us=77643 gap_us=105551 presses=5 same=3
+MD PCM queued=0 dropped=0
+MD ms=5031 frames=236 displayed=134 target=60 direct=134 busy=0 late=159
+MD timing core_max_us=48840 gap_us=67306 presses=9 same=0
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=242 displayed=127 target=60 direct=127 busy=0 late=159
+MD timing core_max_us=49706 gap_us=106372 presses=7 same=10
+MD PCM queued=0 dropped=0
+MD ms=5014 frames=228 displayed=123 target=60 direct=123 busy=0 late=176
+MD timing core_max_us=46950 gap_us=75335 presses=4 same=4
+MD PCM queued=0 dropped=0
+MD ms=5001 frames=245 displayed=131 target=60 direct=131 busy=0 late=182
+MD timing core_max_us=115529 gap_us=116319 presses=1 same=0
+MD PCM queued=0 dropped=0
+MD ms=5009 frames=237 displayed=127 target=60 direct=127 busy=0 late=171
+MD timing core_max_us=43495 gap_us=60373 presses=1 same=0
+MD PCM queued=0 dropped=0
+MD ms=5009 frames=233 displayed=130 target=60 direct=130 busy=0 late=168
+MD timing core_max_us=67156 gap_us=72066 presses=8 same=2
+MD PCM queued=0 dropped=0
+MD ms=5009 frames=231 displayed=131 target=60 direct=131 busy=0 late=166
+MD timing core_max_us=100918 gap_us=101114 presses=3 same=2
+MD PCM queued=0 dropped=0
+MD ms=5012 frames=285 displayed=102 target=60 direct=102 busy=0 late=108
+MD timing core_max_us=64074 gap_us=124088 presses=0 same=50
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=286 displayed=87 target=60 direct=87 busy=0 late=64
+MD timing core_max_us=51311 gap_us=182593 presses=6 same=92
+MD PCM queued=0 dropped=0
+MD ms=5004 frames=292 displayed=60 target=60 direct=60 busy=0 late=23
+MD timing core_max_us=79011 gap_us=184358 presses=9 same=147
+MD PCM queued=0 dropped=0
+MD ms=5002 frames=257 displayed=136 target=60 direct=136 busy=0 late=127
+MD timing core_max_us=49206 gap_us=164488 presses=11 same=15
+MD PCM queued=0 dropped=0
+MD ms=5022 frames=272 displayed=152 target=60 direct=152 busy=1 late=107
+MD timing core_max_us=48044 gap_us=61733 presses=5 same=0
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=252 displayed=138 target=60 direct=138 busy=0 late=160
+MD timing core_max_us=101359 gap_us=133959 presses=7 same=1
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=195 displayed=119 target=60 direct=119 busy=0 late=158
+MD timing core_max_us=79088 gap_us=85902 presses=21 same=1
+MD PCM queued=0 dropped=0
+MD ms=5011 frames=238 displayed=134 target=60 direct=134 busy=0 late=166
+MD timing core_max_us=50810 gap_us=69077 presses=7 same=1
+MD PCM queued=0 dropped=0
+MD ms=5001 frames=280 displayed=96 target=60 direct=96 busy=0 late=86
+MD timing core_max_us=45925 gap_us=189921 presses=2 same=87
+MD PCM queued=0 dropped=0
+MD ms=5002 frames=294 displayed=49 target=60 direct=49 busy=0 late=41
+MD timing core_max_us=45590 gap_us=190638 presses=0 same=184
+MD PCM queued=0 dropped=0
+MD ms=5003 frames=269 displayed=79 target=60 direct=79 busy=0 late=90
+MD timing core_max_us=78932 gap_us=192838 presses=2 same=86
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=223 displayed=124 target=60 direct=124 busy=0 late=161
+MD timing core_max_us=114187 gap_us=211470 presses=5 same=2
+MD PCM queued=0 dropped=0
+MD ms=5049 frames=208 displayed=115 target=60 direct=115 busy=0 late=158
+MD timing core_max_us=118541 gap_us=127897 presses=6 same=7
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=247 displayed=132 target=60 direct=132 busy=0 late=198
+MD timing core_max_us=88686 gap_us=92215 presses=6 same=0
+MD PCM queued=0 dropped=0
+MD ms=5010 frames=231 displayed=118 target=60 direct=118 busy=0 late=168
+MD timing core_max_us=48486 gap_us=164583 presses=8 same=12
+MD PCM queued=0 dropped=0
+MD ms=5015 frames=242 displayed=124 target=60 direct=124 busy=0 late=167
+MD timing core_max_us=52507 gap_us=141433 presses=8 same=13
+MD PCM queued=0 dropped=0
+MD ms=5017 frames=242 displayed=90 target=60 direct=90 busy=0 late=128
+MD timing core_max_us=72031 gap_us=183854 presses=4 same=46
+MD PCM queued=0 dropped=0
+MD ms=5009 frames=247 displayed=119 target=60 direct=119 busy=0 late=164
+MD timing core_max_us=46229 gap_us=180808 presses=4 same=19
+MD PCM queued=0 dropped=0
+MD ms=5027 frames=239 displayed=110 target=60 direct=110 busy=0 late=166
+MD timing core_max_us=54417 gap_us=152330 presses=8 same=24
+MD PCM queued=0 dropped=0
+MD ms=5000 frames=203 displayed=120 target=60 direct=120 busy=0 late=183
+MD timing core_max_us=126381 gap_us=127343 presses=7 same=1
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=241 displayed=132 target=60 direct=132 busy=0 late=171
+MD timing core_max_us=53193 gap_us=70110 presses=4 same=1
+MD PCM queued=0 dropped=0
+MD ms=5010 frames=220 displayed=107 target=60 direct=107 busy=0 late=174
+MD timing core_max_us=70672 gap_us=198870 presses=8 same=19
+MD PCM queued=0 dropped=0
+MD ms=5022 frames=246 displayed=119 target=60 direct=119 busy=0 late=162
+MD timing core_max_us=64280 gap_us=213307 presses=12 same=18
+MD PCM queued=0 dropped=0
+MD ms=5002 frames=250 displayed=133 target=60 direct=133 busy=0 late=189
+MD timing core_max_us=85862 gap_us=96158 presses=3 same=0
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=245 displayed=132 target=60 direct=132 busy=0 late=213
+MD timing core_max_us=49556 gap_us=75495 presses=6 same=0
+MD PCM queued=0 dropped=0
+MD ms=5006 frames=215 displayed=126 target=60 direct=126 busy=0 late=173
+MD timing core_max_us=56444 gap_us=85060 presses=7 same=0
+MD PCM queued=0 dropped=0
+MD ms=5004 frames=228 displayed=131 target=60 direct=131 busy=0 late=180
+MD timing core_max_us=43919 gap_us=65348 presses=4 same=0
+MD PCM queued=0 dropped=0
+MD ms=5028 frames=204 displayed=119 target=60 direct=119 busy=0 late=153
+MD timing core_max_us=99332 gap_us=99495 presses=8 same=3
+MD PCM queued=0 dropped=0
+MD ms=5006 frames=196 displayed=117 target=60 direct=117 busy=0 late=177
+MD timing core_max_us=60307 gap_us=97364 presses=10 same=4
+MD PCM queued=0 dropped=0
+MD ms=5031 frames=215 displayed=129 target=60 direct=129 busy=0 late=153
+MD timing core_max_us=77606 gap_us=98814 presses=8 same=0
+MD PCM queued=0 dropped=0
+MD ms=5025 frames=252 displayed=138 target=60 direct=138 busy=0 late=170
+MD timing core_max_us=62791 gap_us=67093 presses=7 same=0
+MD PCM queued=0 dropped=0
+MD ms=5005 frames=235 displayed=131 target=60 direct=131 busy=0 late=171
+MD timing core_max_us=80049 gap_us=91495 presses=11 same=1
+MD PCM queued=0 dropped=0
+MD ms=5018 frames=254 displayed=133 target=60 direct=133 busy=0 late=186
+MD timing core_max_us=47169 gap_us=71582 presses=4 same=0
+MD PCM queued=0 dropped=0
+MD ms=5003 frames=257 displayed=132 target=60 direct=132 busy=0 late=169
+MD timing core_max_us=70935 gap_us=103065 presses=7 same=3
+MD PCM queued=0 dropped=0
+MD ms=5006 frames=251 displayed=98 target=60 direct=98 busy=0 late=143
+MD timing core_max_us=92670 gap_us=186426 presses=9 same=55
+MD PCM queued=0 dropped=0
+MD ms=5008 frames=256 displayed=136 target=60 direct=136 busy=0 late=148
+MD timing core_max_us=74970 gap_us=95645 presses=1 same=0
+MD PCM queued=0 dropped=0
+MD ms=5007 frames=293 displayed=83 target=60 direct=83 busy=0 late=60
+MD timing core_max_us=40950 gap_us=175341 presses=2 same=144
+MD PCM queued=0 dropped=0
+MD ms=5015 frames=298 displayed=30 target=60 direct=30 busy=0 late=16
+MD timing core_max_us=47319 gap_us=215845 presses=0 same=231
+MD PCM queued=0 dropped=0
+MD ms=5003 frames=300 displayed=30 target=60 direct=30 busy=0 late=0
+MD timing core_max_us=29643 gap_us=183547 presses=0 same=253
+MD PCM queued=0 dropped=0
+MD ms=5004 frames=298 displayed=29 target=60 direct=29 busy=0 late=4
+MD timing core_max_us=69927 gap_us=190880 presses=0 same=233
+MD PCM queued=0 dropped=0
+MD ms=5005 frames=299 displayed=30 target=60 direct=30 busy=0 late=2
+MD timing core_max_us=32522 gap_us=226170 presses=0 same=255
+MD PCM queued=0 dropped=0

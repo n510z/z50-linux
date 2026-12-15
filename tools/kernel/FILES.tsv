@@ -1,0 +1,21 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+apply_z50_stage_led.py	8689	2026-11-21	Apply the Z50 LED stage marks to a Linux 6.1.176 tree that already has kernel-stages.patch.		
+build_h264_memory_probe.py	4127	2026-12-06	Build the R102 SD boot files for a decoder DMA reservation test.	build_sapp_linux	FWREF
+h264_memory_check.py	1456	2026-12-05	Verify the decoder reservation on the running camera without touching MMIO.		
+h264_reference.py	6807	2026-12-05	Generate one baseline IDR and check the visible bytes of a Z50 decoder dump.	av, numpy	
+test_h264_pool_arm.py	4556	2026-12-06	Boot the decoder kernel on QEMU virt and exercise its Linux DMA allocator.	pack	
+test_h264_power_usb.py	8761	2026-12-07	Exercise one PD1 cycle on a booted Nikon Z50 after its LCD handoff.	bt_console	FWREF
+test_h264_sequence.py	1991	2026-12-06	Check the USB sequence verifier against software-decoded Nikon pictures.	av	
+test_z50_h264_regs.py	26170	2026-12-06	Compare compiled decoder operations with the C2.60 ARM code on simulated MMIO.	build_nka, unicorn	
+z50_gevg_submit.c	1266	2026-12-05	include "z50_gevg_submit.h ifdef __KERNEL__		
+z50_gevg_submit.h	696	2026-12-05	Internal submission interface for the Z50's two GEVG command channels. */ ifndef Z50_GEVG_SUBMIT_H		
+z50_h264_platform.c	24061	2026-12-07	Z50 decoder bring-up. Verify the Linux DMA allocation before enabling a job. */ include <linux/dma-mapping.h>		
+z50_h264_regs.c	10959	2026-12-07	include "z50_h264_regs.h		
+z50_h264_regs.h	3723	2026-12-07	Nikon Z50 C2.60 H.264 decode register interface. */ ifndef Z50_H264_REGS_H		
+buildvm/build.sh	934	2026-11-20			
+buildvm/h264-probe.sh	1343	2026-12-05	Build on a scratch overlay of the VM that produced the R99/R102 kernel.		
+buildvm/post.sh	527	2026-11-20			
+buildvm/rebuild.sh	561	2026-11-20			
+buildvm/vm.py	4071	2026-11-20	Tiny controller for the Alpine x86_64 build VM (QEMU serial over TCP).		
+src/include/linux/z50-stage.h	691	2026-11-21	ifndef _LINUX_Z50_STAGE_H define _LINUX_Z50_STAGE_H		
+z50-stage-led.patch	25208	2026-11-21	diff --git a/arch/arm/boot/compressed/head.S b/arch/arm/boot/compressed/head.S		

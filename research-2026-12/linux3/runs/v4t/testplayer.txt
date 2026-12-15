@@ -1,0 +1,15 @@
+user /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV >/run/user/1000/filmtest.txt 2>&1 & p=$!; sleep 3; w=$(xdotool search --onlyvisible --name "^Z50 Video$" | head -1); echo win=$w; if test -n "$w"; then xdotool key --window "$w" Right; sleep 4; xdotool key --window "$w" space; sleep 1; xdotool key --window "$w" Escape; fi; cat /run/user/1000/filmtest.txt
+win=10485761
+stage=v4.media-ready uptime=1361.673
+sh cat /proc/interrupts | grep h264; ps | grep -E "movie|filmrelay|z50/media" | cut -c1-80; cat /run/filmrelay.log; dmesg | grep "codec close" | tail -5
+28:        830          0 GIC-0 110 Level     z50-h264
+ 1074 0        /run/filmrelay
+ 1146 0        /bin/busybox sh -c cat /proc/interrupts | grep h264; ps | grep -E
+ 1149 0        {ps} /bin/busybox sh -c cat /proc/interrupts | grep h264; ps | gr
+ 1150 0        grep -E movie|filmrelay|z50/media
+ 1151 0        {cut} /bin/busybox sh -c cat /proc/interrupts | grep h264; ps | g
+[  789.237201] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=1234 result=0
+[  808.494860] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=71 result=0
+[  886.275376] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=81 result=0
+[ 1365.898338] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=1245 result=0
+[ 1370.640223] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=171 result=0

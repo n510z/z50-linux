@@ -1,0 +1,18 @@
+[ 1773.833491] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=228 result=0
+[ 1778.660278] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=55 result=0
+[ 1783.649942] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=87 result=0
+[ 1785.366989] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=65 result=0
+[ 1796.851780] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=91 result=0
+[ 2051.577032] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=816 result=0
+[ 2055.958385] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 2059.318465] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 2108.543489] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=64 result=0
+[ 2245.737503] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=112 result=0
+[ 2250.666142] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=54 result=0
+  442 0        /init panel-touch
+ 3154 1000     media /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+tap 2
+tap 3
+tap 4
+tap 5
+tap 6

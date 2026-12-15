@@ -1,0 +1,13 @@
+boot_id e5a8d3d3-8798-4a3d-8ec6-1cbf1c35196b
+
+z50> peek 0x04281038 6
+04281038: 00860b00 0e0f0000 dd900900 b03db08a
+04281048: 00000080 30bbbbbb
+z50> peek 0x0428700c 1
+0428700c: 0000003c
+z50> peek 0x04280080 1
+04280080: 01ffc1ff
+z50> sha256 /run/z50-log/SNAKE.NKA
+67946b0ef712c1de905bea01fcaba59718ff16e33faebc995f048eed535daf53  /run/z50-log/SNAKE.NKA
+z50> cat /sys/bus/platform/devices/24070000.video-codec/dma_probe
+pool=0xa9000000 size=0x14000000 tested_page=0xa9000000 irq=28 cpu_readback=ok layout_4k=verified

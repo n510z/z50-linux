@@ -1,0 +1,12 @@
+BAudioService 0x11e0b02f service 0x4
+CSoundService 0x11e0b437 service 0x14
+Z50 builder=0x10072c34 msg=0x43140014 args= 0x1010502 0x3e80 0x0
+Z50 builder=0x10072dea msg=0x4314001a args= 0x20014440 0x3e80 0x1 0x0 0x0 0x0
+S141 playback 43/318 output=5,1,5,0 ring=4 x 96096 bytes
+S141 469 pointers at 0xc1808b94 = 0xc9954acb, inferred codec table 0xc994f040
+Synthetic F0 header and five-byte register write decoded. Stopped before hardware.
+stock-eg.bin candidate tables (file offset, counts) []
+ex1630_021000.bi candidate tables (file offset, counts) []
+nor-13420000.bin candidate tables (file offset, counts) []
+nor-13e80000.bin candidate tables (file offset, counts) []
+PASS: offline messages and recorded state only. No speaker test.

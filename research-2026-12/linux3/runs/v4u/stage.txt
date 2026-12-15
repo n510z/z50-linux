@@ -1,0 +1,21 @@
+correctly rejected kernel chunk CRC 94
+direct 0x231 0xe05e8000 0x2ca6fe4d 0x805e8000 0xd7978eeb
+matched BOOTLOG.BIN code, alias, expected CRC and target. Last alias contains synthetic zeros.
+correctly rejected DTB relocation at 0x1a3e
+\\vmware-host\Shared Folders\proshivka\linux3\runs\v4\release {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '3ba593e864d7dc4a6dbf261ee8477398c66a78a77029e833d905c632afdabc18', 'SAPP.BIN': 'a8861590928b02e439e37aae36cd846c6d494e44df0a93ac043fb4e0a56509cf', 'LNXSTG.BIN': 'bdc30fb5733a39ed23f5be14420e107aef7f1ba830e7e31b41340ce4840cd595', 'Z50.DTB': '94e1317c8a1cc68823fdde1a2afef75f235be14fba989ea0fd4eb200369c21dc'}
+HS-PASS
+PREKERNEL-CRC-LOG-PASS
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+PREKERNEL-CRC-LOG-PASS
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG_BASE.BIN
+STAGE-PASS

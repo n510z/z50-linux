@@ -1,0 +1,24 @@
+AVC 1920x1080 frames=600 period=16.683333ms
+TOTAL 10009 0
+segment 0:12 bytes=640698
+POS 0
+  frame 1: bank=1 1920x1088 y=0xb1bdd800 c=0xb1ddb800 dec=6359us
+POS 100
+POS 183
+  drain 12: bank=9 1920x1088 y=0xb9bdd800 c=0xb9ddb800 dec=0us
+outputs=12 total=591.005021ms shown=0 playing=0s
+ 28:       2593          0 GIC-0 110 Level     z50-h264
+frame-ready
+bank 0 best 12 type 3 mae 32.363 mean 123.3
+bank 1 best 13 type 3 mae 32.368 mean 123.3
+bank 2 best 19 type 3 mae 32.414 mean 123.4
+bank 3 best 6 type 3 mae 32.303 mean 123.3
+bank 4 best 3 type 3 mae 32.384 mean 123.5
+bank 5 best 9 type 3 mae 32.386 mean 123.5
+bank 6 best 9 type 3 mae 32.310 mean 123.3
+bank 7 best 6 type 3 mae 32.329 mean 123.4
+bank 8 best 7 type 3 mae 32.330 mean 123.4
+bank 9 best 13 type 3 mae 32.232 mean 123.4
+bank 10 best 9 type 3 mae 32.320 mean 123.5
+bank 11 best 10 type 3 mae 32.315 mean 123.5
+bank 12 best 60 type 3 mae 103.190 mean 0.0

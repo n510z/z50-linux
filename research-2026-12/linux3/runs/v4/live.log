@@ -1,0 +1,40 @@
+289+1 records in
+289+1 records out
+109+1 records in
+109+1 records out
+1970/01/01 00:00:17 stage=init.enter
+1970/01/01 00:00:17 stage=filesystems.ready
+1970/01/01 00:00:17 stage=init.version v4
+1970/01/01 00:00:17 stage=modules.begin
+1970/01/01 00:00:18 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:18 stage=desktop.base-open elapsed=66.348192ms assembled=false
+1970/01/01 00:00:18 stage=mem MemAvailable=958752 Committed_AS=474088
+1970/01/01 00:00:18 open /modules/order: no such file or directory
+1970/01/01 00:00:18 stage=modules.done
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:33 stage=bluetooth.core socket=ready controllers=0
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 492 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:34 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:35 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:35 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:38 stage=desktop.home-persistent
+2026/12/04 08:06:38 stage=desktop.mount-ready elapsed=6.4646332s
+stage=v4.session uptime=27.87
+stage=v4.xvfb uptime=43.78
+stage=v4.input uptime=45.164
+2026/12/04 08:07:31 stage=desktop.x11-ready elapsed=59.301946s
+stage=v4.wm-input-ready uptime=77.74
+2026/12/04 08:07:32 stage=mem MemAvailable=925560 Committed_AS=519832
+x:217 y:159 screen:0 window:1293
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         72
+stage=v4.settings-ready uptime=85.208
+stage=v4.files-ready uptime=87.211
+visible=0
+        125
+  264 1000     /opt/z50/input
+  387 0        /bin/busybox grep /opt/z50/input
+X11-CHECK-END
+[   88.438784] reboot: Power down

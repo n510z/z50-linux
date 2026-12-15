@@ -1,0 +1,37 @@
+boot_id fca6eb08-716b-4d73-ae27-4db1b5d81c2d
+
+z50> cat /proc/sys/kernel/random/boot_id
+fca6eb08-716b-4d73-ae27-4db1b5d81c2d
+
+z50> peek 0x04287000 7
+04287000: 00003110 00000000 00000001 0000003c
+04287010: 00000000 0000003c 0000003c
+z50> cat /proc/interrupts
+           CPU0       CPU1       
+ 26:    1773632    1782703 GIC-0  27 Level     arch_timer
+ 31:       5641          0 GIC-0 230 Level     mmc0
+ 32:       3934          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:      13735      13414  Rescheduling interrupts
+IPI3:     545792     545165  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> cat /proc/iomem
+2a100000-2a100fff : 2a100000.mmc mmc@2a100000
+2aa0c100-2aa0ffff : 2aa00000.usb usb@2aa00000
+81000000-a8ffffff : System RAM
+  81008000-815a1fff : Kernel code
+  815d0000-817168df : Kernel data
+bd000000-c0ffffff : System RAM
+c160a000-c509cfff : System RAM
+c509e000-dfbfffff : System RAM
+e0000000-fffffffe : System RAM
+
+z50> ls /lib/modules
+open /lib/modules: no such file or directory
+z50> help
+help | perf [sd] | tap X Y | dmesg [N] | cat FILE | ls DIR | write FILE TEXT | peek ADDR [WORDS] | poke ADDR VALUE | mcu | sha256 FILE | bt ... | wifi status|probe|scan|join|stop | upload ... | activate | reboot

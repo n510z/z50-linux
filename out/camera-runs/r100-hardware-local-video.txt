@@ -1,0 +1,60 @@
+[01f3aa00] vlcpulse audio output error: PulseAudio server connection failure: Connection refused
+Failed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[h264 @ 0xb5658ec0] mmco: unref short failure
+[h264 @ 0xb5658ec0] co located POCs unavailable
+[h264 @ 0xb5648c70] co located POCs unavailable
+[h264 @ 0xb5658ec0] mmco: unref short failure
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[h264 @ 0xb5637190] mmco: unref short failure
+[h264 @ 0xb5637190] co located POCs unavailable
+[h264 @ 0xb5658ec0] co located POCs unavailable
+[h264 @ 0xb5637190] mmco: unref short failure
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+[b5621ba8] avcodec decoder error: more than 5 seconds of late video -> dropping frame (computer too slow ?)
+Z50-VIDEO-TIMING {"decoded_video": 192, "displayed": 280, "lost": 23, "first_observed_s": 12.222, "wall_s": 33.552, "process_cpu_s": 24.233}
+Z50-DECODE-TIMING {"output_buffers": 180, "wall_s": 37.734, "process_cpu_s": 21.783}

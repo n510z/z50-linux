@@ -1,0 +1,57 @@
+AVC 3840x2160 frames=2298 period=33.366666ms
+TOTAL 76676 0
+segment 0:30 bytes=20790109
+POS 0
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24377us
+POS 200
+POS 400
+POS 600
+POS 800
+POS 967
+  drain 30: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=0us
+shown=27 dropped=3
+segment 30:135 bytes=56257602
+POS 1000
+  frame 31: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23832us
+POS 1201
+POS 1401
+POS 1601
+POS 1801
+POS 2001
+  frame 61: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=24331us
+POS 2202
+POS 2402
+POS 2602
+POS 2802
+POS 3002
+  frame 91: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23962us
+POS 3203
+POS 3403
+POS 3603
+POS 3803
+POS 4003
+  frame 121: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24631us
+POS 4204
+POS 4404
+POS 4471
+  drain 135: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=0us
+shown=103 dropped=2
+segment 135:216 bytes=43239148
+POS 4504
+POS 4704
+POS 4904
+  frame 151: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23827us
+POS 5105
+POS 5305
+POS 5505
+POS 5705
+POS 5905
+  frame 181: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23991us
+POS 6106
+POS 6306
+POS 6506
+POS 6706
+POS 6906
+  frame 211: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23775us
+
+[timeout 10s]

@@ -1,0 +1,8 @@
+SYNC
+Dirty:                 0 kB
+Writeback:             0 kB
+    6262        0  2739283    97291      928      538   143548    12488        0    46592   110003        0        0        0        0      195      222
+Dirty:                 0 kB
+Writeback:             0 kB
+    6262        0  2739283    97291      928      538   143548    12488        0    46592   110003        0        0        0        0      195      222
+[    2.239572] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.

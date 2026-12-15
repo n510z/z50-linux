@@ -1,0 +1,11 @@
+boot_id 564881aa-b7fd-422b-b3d2-9d4d02cb9dcd
+
+z50> sha256 /run/z50-log/ZIMAGE /run/z50-log/INITRD.GZ /run/z50-log/Z50.DTB /run/z50-log/LNXSTG.BIN /run/z50-log/SAPP.BIN
+3a66bcbb72b408c61150dd9f1f840ed26bbb6faa3fed0fad0013b86171237fd4  /run/z50-log/ZIMAGE
+bbc0b8add7725fa2fcbd21a7521ab2db3d62f2d4e908328effabfea76ef59d04  /run/z50-log/INITRD.GZ
+70570b3927d4aa2cacec879503266743ea4699c0427bdc9e566b71fcd58b9e83  /run/z50-log/Z50.DTB
+6bbf922a151cd0eac39f8f108bf57f5db28f54d61f6f0bb4f47b8bbad48c8f72  /run/z50-log/LNXSTG.BIN
+07616fbc1552a7f8b1ac614de4ef2945b1db4654217152fa820357d73e1b3b1e  /run/z50-log/SAPP.BIN
+z50> sha256 /proc/device-tree/video-codec@24070000/memory-region /proc/device-tree/reserved-memory/h264-dma-pool/phandle
+1bc5d0e3df0ea12c4d0078668d14924f95106bbe173e196de50fe13a900b0937  /proc/device-tree/video-codec@24070000/memory-region
+1bc5d0e3df0ea12c4d0078668d14924f95106bbe173e196de50fe13a900b0937  /proc/device-tree/reserved-memory/h264-dma-pool/phandle

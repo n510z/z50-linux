@@ -1,0 +1,55 @@
+289+1 records in
+289+1 records out
+109+1 records in
+109+1 records out
+1970/01/01 00:00:10 stage=init.enter
+1970/01/01 00:00:10 stage=filesystems.ready
+1970/01/01 00:00:10 stage=init.version v4
+1970/01/01 00:00:10 stage=modules.begin
+1970/01/01 00:00:10 open /modules/order: no such file or directory
+1970/01/01 00:00:10 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:10 stage=modules.done
+1970/01/01 00:00:10 stage=desktop.base-open elapsed=62.536608ms assembled=false
+1970/01/01 00:00:10 stage=mem MemAvailable=958092 Committed_AS=474088
+1970/01/01 00:00:10 stage=bluetooth.core socket=ready controllers=0
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 492 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:33 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:34 stage=desktop.home-persistent
+2026/12/04 08:06:34 stage=desktop.mount-ready elapsed=1.598716496s
+stage=v4.session uptime=13.90
+stage=v4.xvfb uptime=19.24
+stage=v4.input uptime=19.459
+2026/12/04 08:06:51 stage=desktop.x11-ready elapsed=18.782310608s
+stage=v4.wm-input-ready uptime=29.51
+x:217 y:159 screen:0 window:1293
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         72
+stage=v4.settings-ready uptime=34.818
+stage=v4.files-ready uptime=35.716
+visible=0
+dbus-daemon[159]: [session uid=1000 pid=159] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=229 comm="xfsettingsd --disable-wm-check")
+        130
+  230 1000     /opt/z50/input
+  299 0        /bin/busybox grep /opt/z50/input
+dbus-daemon[159]: [session uid=1000 pid=159] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:229): libupower-glib-[1;33mWARNING[0m **: [34m08:06:59.286[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:229): xfsettingsd-[1;33mWARNING[0m **: [34m08:06:59.534[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+stage=v4.settings-ready uptime=37.635
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+Quick Settings
+panel settings 6291457 46 98
+cat: can't open '/run/z50-x/root/run/user/1000/pointer-speed': No such file or directory
+CLOSE-PASS
+stage=v4.files-ready uptime=44.241
+Quick Files
+panel files 6291457 46 98
+CLOSE-PASS
+X11-CHECK-END
+[   50.593668] reboot: Power down

@@ -1,0 +1,9 @@
+﻿MODE=0 rate=32040 frames=50 samples=0 out=0 sec=0.004353 us_per_frame=87.1
+MODE=1 rate=32040 frames=50 samples=31836 out=31796 sec=0.004781 us_per_frame=95.6
+MODE=2 rate=16020 frames=50 samples=15918 out=31796 sec=0.004252 us_per_frame=85.0
+MODE=0 rate=32040 frames=50 samples=0 out=0 sec=0.003749 us_per_frame=75.0
+MODE=1 rate=32040 frames=50 samples=31836 out=31796 sec=0.005321 us_per_frame=106.4
+MODE=2 rate=16020 frames=50 samples=15918 out=31796 sec=0.004665 us_per_frame=93.3
+MODE=0 rate=32040 frames=50 samples=0 out=0 sec=0.003644 us_per_frame=72.9
+MODE=1 rate=32040 frames=50 samples=31836 out=31796 sec=0.005081 us_per_frame=101.6
+MODE=2 rate=16020 frames=50 samples=15918 out=31796 sec=0.004592 us_per_frame=91.8

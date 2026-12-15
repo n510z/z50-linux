@@ -1,0 +1,23 @@
+first frame 89704aab2cb37909cf34cd2bdad90b2169390fdea36cd42eab7486efddc1e58e instructions 1448862
+progress 196 steps {'instructions': 350306, 'bytes': 450176}
+first frame 89704aab2cb37909cf34cd2bdad90b2169390fdea36cd42eab7486efddc1e58e instructions 301842
+progress 196 steps {'instructions': 14830, 'bytes': 4512}
+PASS first frame, every progress step and final 4 MiB equal
+SAPP.BIN 436 91e014870c4c139055acb102ac2c366c291a52b3209202005f45837d820e4ab7
+LNXSTG.BIN 30992 cf9c60aa505f44fed68217e6ac2b46fefa1a12622e6e796ea7be88349975af5a
+SAPP 30992 read and checksum PASS
+SAPP 30992 checksum rejection PASS
+normal events [113, 114, 115, 116] writes 1089 delay_ms 2484.5
+retry events [] writes 0 delay_ms 0.0
+gate events [113, 124] writes 0 delay_ms 0.0
+spi events [113, 114, 115, 124] writes 172 delay_ms 224.5
+island events [113, 114, 115, 124] writes 1062 delay_ms 2241.0
+frame events [113, 114, 115, 124] writes 1087 delay_ms 2484.5
+force events [113, 114, 115, 116] writes 1091 delay_ms 2484.5
+stuck events [113, 114, 115, 116, 125] writes 1090 delay_ms 2483.5
+normal rc=0 calls=9 last=1
+short rc=10 calls=1 last=508
+long rc=11 calls=9 last=1
+changed rc=12 calls=9 last=1
+EARLY-2-PASS
+EARLY-2-REGRESSION-PASS

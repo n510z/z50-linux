@@ -1,0 +1,78 @@
+boot_id 564881aa-b7fd-422b-b3d2-9d4d02cb9dcd
+
+z50> cat /proc/iomem
+2a100000-2a100fff : 2a100000.mmc mmc@2a100000
+2aa0c100-2aa0ffff : 2aa00000.usb usb@2aa00000
+81000000-a8ffffff : System RAM
+  81008000-815a0fff : Kernel code
+  815ce000-817148df : Kernel data
+bd000000-c0ffffff : System RAM
+c160a000-c509cfff : System RAM
+c509e000-dfbfffff : System RAM
+e0000000-fffffffe : System RAM
+
+z50> ls /proc/device-tree/reserved-memory/h264-dma-pool
+alignment
+alloc-ranges
+compatible
+name
+no-map
+phandle
+size
+z50> ls /sys/bus/platform/devices/24070000.video-codec
+driver_override
+modalias
+of_node
+subsystem
+uevent
+waiting_for_supplier
+z50> ls /run/z50-log/H264TEST
+h264_feed.py
+h264_memory_check.py
+input-reference.json
+r102-boot-backup
+z50> cat /proc/meminfo
+MemTotal:        1718588 kB
+MemFree:         1117656 kB
+MemAvailable:    1491892 kB
+Buffers:            1172 kB
+Cached:           529760 kB
+SwapCached:            0 kB
+Active:            65004 kB
+Inactive:         523696 kB
+Active(anon):      11060 kB
+Inactive(anon):   156672 kB
+Active(file):      53944 kB
+Inactive(file):   367024 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+HighTotal:       1087440 kB
+HighFree:         498768 kB
+LowTotal:         631148 kB
+LowFree:          618888 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:         57784 kB
+Mapped:            72004 kB
+Shmem:            109964 kB
+KReclaimable:       2376 kB
+Slab:               6916 kB
+SReclaimable:       2376 kB
+SUnreclaim:         4540 kB
+KernelStack:         680 kB
+PageTables:         1112 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      859292 kB
+Committed_AS:     255180 kB
+VmallocTotal:     376832 kB
+VmallocUsed:         116 kB
+VmallocChunk:          0 kB
+Percpu:               96 kB
+
+z50> help
+help | perf [sd] | tap X Y | dmesg [N] | cat FILE | ls DIR | write FILE TEXT | peek ADDR [WORDS] | poke ADDR VALUE | mcu | sha256 FILE | bt ... | wifi status|probe|scan|join|stop | upload ... | activate | reboot

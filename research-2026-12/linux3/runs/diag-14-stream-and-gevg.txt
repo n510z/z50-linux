@@ -1,0 +1,84 @@
+﻿
+=== CHECK USER MOUNTS ===
+ls: cannot access '/dev/z50*': No such file or directory
+ls: cannot access '/sdcard': No such file or directory
+/media:
+total 0
+drwxr-xr-x 1 root root  60 Jan  1 00:00 .
+drwxr-xr-x 1 root root 240 Jan  1 00:00 ..
+drwxr-xr-x 7 root root 160 Jan  1 00:00 Card
+
+/mnt:
+total 0
+drwxr-xr-x 2 root root   3 Jul 13  2026 .
+drwxr-xr-x 1 root root 240 Jan  1 00:00 ..
+
+/run:
+total 0
+drwxr-xr-x 6 root root 120 Jan  1 00:00 .
+drwxr-xr-x 1 root root 240 Jan  1 00:00 ..
+drwxr-xr-x 2 root root  40 Jan  1 00:00 dbus
+drwxr-xr-x 2 root root  40 Jan  1 00:00 net
+drwxr-xr-x 3 root root  60 Jan  1 00:00 user
+drwxr-xr-x 2 root root  80 Jan  1 00:01 z50-control
+overlay / overlay rw,relatime,lowerdir=/run/z50-x/apps:/run/z50-x/lower,upperdir=/run/z50-x/upper,workdir=/run/z50-x/work 0 0
+proc /proc proc rw,nosuid,nodev,noexec,relatime 0 0
+sysfs /sys sysfs ro,nosuid,nodev,noexec,relatime 0 0
+devpts /dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=666 0 0
+devtmpfs /dev/null devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+devtmpfs /dev/zero devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+devtmpfs /dev/full devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+devtmpfs /dev/random devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+devtmpfs /dev/urandom devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+devtmpfs /dev/tty devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+devtmpfs /dev/uhid devtmpfs rw,relatime,size=848776k,nr_inodes=154577,mode=755 0 0
+/dev/loop2 /home/desktop ext4 rw,sync,nosuid,nodev,noexec,relatime 0 0
+/dev/mmcblk0p1 /opt/z50/yt-source.zip exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /media/Card/DCIM exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /media/Card/H264TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /media/Card/VLC-TEST.MP4 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /media/Card/Z50TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /media/Card/rollback-WI exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /media/Card/usbtrace4-run1-20261123 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+
+z50> z50> 
+
+=== UPLOAD /run/z50-log/play4k.py ===
+-rwxr-xr-x    1 0        0             2028 Jan  1  1980 /run/z50-log/play4k.py
+
+z50> z50> 
+
+=== RUN play4k.py DECODE ONLY (HC06TEST.264, 8 frames) ===
+python3: can't open file '/run/z50-log/play4k.py': [Errno 2] No such file or directory
+
+[exit status 2]
+z50> z50> 
+
+=== RUN play4k.py DECODE + GEVG LCD BLIT (HC06TEST.264, 8 frames) ===
+python3: can't open file '/run/z50-log/play4k.py': [Errno 2] No such file or directory
+
+[exit status 2]
+z50> z50> 
+
+=== DMESG TAIL ===
+<12>[  407.856752] z50-init: stage=mem MemAvailable=1509264 Committed_AS=510544
+<5>[  414.229970] z50: alive 400s
+<5>[  414.230022] z50: usb: t+340s: DSTS 0x83b588 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 8123 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  417.866553] z50-init: stage=mem MemAvailable=1510020 Committed_AS=485332
+<12>[  421.409373] z50-init: stage=reap pid=365 status=0
+<5>[  424.469948] z50: alive 410s
+<5>[  424.470088] z50: usb: t+350s: DSTS 0x83b570 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 8123 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  427.876507] z50-init: stage=mem MemAvailable=1510020 Committed_AS=485332
+<5>[  434.710009] z50: alive 420s
+<5>[  434.714049] z50: usb: t+360s: DSTS 0x83b648 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 8123 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  437.886578] z50-init: stage=mem MemAvailable=1510020 Committed_AS=485332
+<5>[  444.949870] z50: usb: t+370s: DSTS 0x83b520 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 9059 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  444.949963] z50: alive 430s
+<12>[  447.900209] z50-init: stage=mem MemAvailable=1510272 Committed_AS=485336
+<5>[  450.069973] z50: usb: t+375s: DSTS 0x82b518 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 9087 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  455.189937] z50: alive 440s
+<5>[  455.189994] z50: usb: t+380s: DSTS 0x83b508 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 9087 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<12>[  457.914831] z50-init: stage=mem MemAvailable=1510272 Committed_AS=485336
+<5>[  465.429900] z50: usb: t+390s: DSTS 0x83b4e0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 9355 kicks 7 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  465.430077] z50: alive 450s
+z50> z50> 

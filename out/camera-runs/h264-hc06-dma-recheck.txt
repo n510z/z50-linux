@@ -1,0 +1,6 @@
+boot_id e5a8d3d3-8798-4a3d-8ec6-1cbf1c35196b
+
+z50> write /sys/bus/platform/devices/24070000.video-codec/test_4k 1
+ok
+z50> cat /sys/bus/platform/devices/24070000.video-codec/dma_probe
+pool=0xa9000000 size=0x14000000 tested_page=0xa9000000 irq=28 cpu_readback=ok layout_4k=verified

@@ -1,0 +1,7 @@
+﻿irq, 1 ms latency          PASS  completions/s=62.5 writer_wakes/s=50.0 timer/s=250.0 underflow=1(steady 0) zeros_steady=0 slot_underruns=0 dropped=0 max_latency=52.0 ms order_err=0
+irq, 3 ms latency jitter   PASS  completions/s=62.5 writer_wakes/s=50.0 timer/s=250.0 underflow=1(steady 0) zeros_steady=0 slot_underruns=0 dropped=0 max_latency=52.0 ms order_err=0
+timer only (wrong IRQ)     PASS  completions/s=62.5 writer_wakes/s=50.0 timer/s=250.0 underflow=1(steady 0) zeros_steady=0 slot_underruns=0 dropped=0 max_latency=52.0 ms order_err=0
+game stall 300 ms          PASS  completions/s=62.5 writer_wakes/s=50.0 timer/s=250.0 underflow=1(steady 0) zeros_steady=0 slot_underruns=19 dropped=4800 max_latency=52.0 ms order_err=0
+producer 1% fast           PASS  completions/s=62.5 writer_wakes/s=50.5 timer/s=250.0 underflow=1(steady 0) zeros_steady=0 slot_underruns=0 dropped=0 max_latency=97.0 ms order_err=0
+producer 1% slow           PASS  completions/s=62.5 writer_wakes/s=49.5 timer/s=250.0 underflow=1(steady 0) zeros_steady=3008 slot_underruns=49 dropped=3136 max_latency=52.8 ms order_err=0
+Z50-PCM-RING-PASS

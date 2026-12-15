@@ -1,0 +1,27 @@
+boot_id 60908bd3-c9b6-41e6-975b-e2a9314e4c98
+
+z50> perf
+frames=3 cursor_frames=0 last_cursor_us=0 max_cursor_us=0
+z50> ls /sys/class/drm
+open /sys/class/drm: no such file or directory
+z50> ls /sys/bus/platform/drivers
+alarmtimer
+dwc3
+gpio-clk
+m10v-ccu
+mlb-usio-uart
+of_fixed_clk
+of_fixed_factor_clk
+sbsa-uart
+sdhci-milbeaut
+simple-framebuffer
+simple-pm-bus
+virtio-mmio
+z50-h264
+z50> ls /run/z50-log/H264TEST
+HC06TEST.264
+HC06TEST.JSON
+h264_feed.py
+h264_memory_check.py
+input-reference.json
+r102-boot-backup

@@ -1,0 +1,13 @@
+736.62 984.41
+/run/z50-x/root/media/Card/DCIM/100NZ_50/DSC_0001.MOV
+/run/z50-x/root/media/Card/DCIM/100NZ_50/DSC_0002.MOV
+/run/z50-x/root/media/Card/DCIM/100NZ_50/DSC_0003.MOV
+/run/z50-x/root/media/Card/DCIM/100NZ_50/DSC_0004.MOV
+/run/z50-x/root/media/Card/DCIM/100NZ_50/DSC_0006.MOV
+/run/z50-x/root/media/Card/DCIM/100NZ_50/DSC_0007.MOV
+[    2.080559] z50-init: stage=init.version v4z
+[   44.511996] z50-init: stage=display.x11-frame
+tail: cannot open '/run/user/1000/retro.log' for reading: No such file or directory
+ls: cannot access '/run/user/1000/retro-mode': No such file or directory
+
+[exit status 2]

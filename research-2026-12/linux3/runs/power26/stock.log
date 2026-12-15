@@ -1,0 +1,5 @@
+EG wake branch 1 body identical 106 bytes 0xc2554a54
+EG wake branch 4 body identical 106 bytes 0xc2554a54
+EXMCU event 4, wake bits 01030000010000000000000000000000
+EXMCU off=0 holdoff=30 checksum 0x66
+STOCK-26-PASS

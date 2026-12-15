@@ -1,0 +1,19 @@
+user xdotool mousemove 640 456; sleep 1; xdotool getmouselocation; xdotool mousedown 1; sleep .4; xdotool mouseup 1; sleep 4; xdotool getmouselocation; xwininfo -root -tree |grep -E 'Keys|Browser'; ps -eo pid,stat,comm |grep -E 'keys|WebKit|jwm'
+x:640 y:456 screen:0 window:4196468
+x:640 y:456 screen:0 window:4196468
+     0x1600001 "Z50 Keys": ()  720x240+0+186  +0+186
+     0xc00191 "browser.py": ("browser.py" "Browser.py")  574x356+52+70  +52+70
+        0xe00002 "Browser": ("check_web.py" "Check_web.py")  716x384+2+40  +2+40
+        0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+  241 S    jwm
+  338 Z    keys
+  856 R<Ll WebKitNetworkPr
+  860 R<Ll WebKitWebProces
+  943 S    keys
+sh tail -8 /run/webcheck.log; ls -l /run/z50-x/root/opt/z50/keys; ls -l /proc/$(pidof jwm)/root/opt/z50/keys; grep -E 'keys|jwm' /run/z50-log/Z50LINUX/boot-$(cat /proc/sys/kernel/random/boot_id).log |tail -7
+6.68s GTK
+9.56s window
+
+** (WebKitWebProcess:2): WARNING **: 08:35:54.178: Can't connect to a11y bus: Could not connect: No such file or directory
+-rwxr-xr-x    1 0        0             8804 Dec  4 08:17 /run/z50-x/root/opt/z50/keys
+-rwxr-xr-x    1 0        0             8804 Dec  4 08:17 /proc/241/root/opt/z50/keys

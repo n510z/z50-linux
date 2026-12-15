@@ -1,0 +1,4 @@
+ready
+c99e3d89c3975ab5b3313de164716e651136d2d63f022ad677eba9c1d739bef2  /run/sintel30.mov
+-rwxr-xr-x    1 0        0          2162872 Dec  4 08:06 /etc/z50-desktop/movie
+3100.72 4266.57

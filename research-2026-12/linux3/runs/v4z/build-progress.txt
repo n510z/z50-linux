@@ -1,0 +1,65 @@
+2026-12-13 17:59:18 HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/sumversion.o
+  UPD     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/mod/file2alias.o
+2
+2026-12-13 18:01:18 /w/r76-src/include/linux/kernel.h:49:9: note: this is the location of the previous definition
+   49 | #define READ                    0
+      |         ^~~~
+  CC      drivers/soc/z50_gevg_blit.o
+8
+2026-12-13 18:03:19 OBJCOPY arch/arm/vdso/vdso.so
+  AS      arch/arm/vdso/vdso.o
+  AR      arch/arm/vdso/built-in.a
+  CC      arch/arm/mach-milbeaut/platsmp.o
+13
+2026-12-13 18:05:19 CC      arch/arm/kernel/irq.o
+  CC      arch/arm/mach-milbeaut/z50-stages.o
+  CC      arch/arm/kernel/opcodes.o
+  CC      init/do_mounts.o
+17
+2026-12-13 18:07:19 CC      arch/arm/kernel/ptrace.o
+  CC      init/do_mounts_initrd.o
+  AR      arch/arm/mach-milbeaut/built-in.a
+  CC      init/initramfs.o
+21
+2026-12-13 18:09:19 CC      init/calibrate.o
+  CC      arch/arm/kernel/io.o
+  CC      arch/arm/kernel/setup.o
+  CC      init/init_task.o
+28
+2026-12-13 18:11:20 AR      arch/arm/common/built-in.a
+  CC      kernel/sched/core.o
+  AS      arch/arm/kernel/sigreturn_codes.o
+  CC      arch/arm/kernel/stacktrace.o
+36
+2026-12-13 18:13:20 CC      arch/arm/mm/ioremap.o
+  AS      arch/arm/kernel/sleep.o
+  CC      arch/arm/kernel/suspend.o
+  CC      kernel/sched/fair.o
+46
+2026-12-13 18:15:20 CC      arch/arm/kernel/devtree.o
+  CC      arch/arm/mm/alignment.o
+  CC      arch/arm/kernel/swp_emulate.o
+  CC      arch/arm/kernel/hw_breakpoint.o
+59
+2026-12-13 18:17:20 AR      arch/arm/crypto/built-in.a
+  AR      arch/arm/built-in.a
+  CC      kernel/power/qos.o
+  CC      kernel/locking/spinlock.o
+79
+2026-12-13 18:19:20 CC      kernel/irq/irqdesc.o
+  CC      fs/notify/fdinfo.o
+  CC      mm/folio-compat.o
+  CC      kernel/irq/handle.o
+100
+2026-12-13 18:21:20 AR      fs/iomap/built-in.a
+  AR      fs/quota/built-in.a
+  CC      fs/proc/task_mmu.o
+  CC      mm/shmem.o
+120
+2026-12-13 18:23:20 CC      mm/backing-dev.o
+  CC      fs/proc/array.o
+  CC      kernel/rcu/tree.o
+  CC      mm/mm_init.o
+138

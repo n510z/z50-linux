@@ -1,0 +1,54 @@
+BusyBox v1.35.0 (Debian 1:1.35.0-4+deb12u1+b1) multi-call binary.
+
+Usage: dd [if=FILE] [of=FILE] [ibs=N obs=N/bs=N] [count=N] [skip=N] [seek=N]
+	[conv=notrunc|noerror|sync|fsync]
+	[iflag=skip_bytes|count_bytes|fullblock|direct] [oflag=seek_bytes|append|direct]
+
+Copy a file with converting and formatting
+
+	if=FILE		Read from FILE instead of stdin
+	of=FILE		Write to FILE instead of stdout
+	bs=N		Read and write N bytes at a time
+	ibs=N		Read N bytes at a time
+	obs=N		Write N bytes at a time
+	count=N		Copy only N input blocks
+	skip=N		Skip N input blocks
+	seek=N		Skip N output blocks
+	conv=notrunc	Don't truncate output file
+	conv=noerror	Continue after read errors
+-rwxr-xr-x    1 0        0        1182133348 Jan 15  2019 /run/z50-log/DCIM/100NZ_50/DSC_0003.MOV
+714
+mmcblk0
+mmcblk0p1
+z50-gevg
+z50-h264
+/usr/bin/dd
+/usr/bin/python3
+Z50 Video
+1016.64 1304.27
+-rwxr-xr-x 1 root root 1182133348 Jan 15  2019 /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+4.01 4.27 3.11 1/97 913
+1046.63 1347.37
+    5963        0  1828389   146987      389       13      314     1445        0    57700   148581        0        0        0        0      115      148
+48+0 records in
+48+0 records out
+1051.12 1352.01
+    6059        0  1926693   153467      389       13      314     1445        0    61988   155061        0        0        0        0      115      148
+1051.25 1352.11
+96+0 records in
+96+0 records out
+1055.81 1355.16
+    6155        0  2024997   157819      389       13      314     1445        0    66352   159413        0        0        0        0      115      148
+128
+1092.44 1407.95
+40+0 records in
+40+0 records out
+1094.35 1409.26
+    6195        0  2065957   159630      392       13      316     1450        0    68172   161231        0        0        0        0      116      149
+0-1
+cpu  28148 214 24682 140931 969 0 27 0 0 0
+2a100000-2a100fff : 2a100000.mmc mmc@2a100000
+1094.59 1409.35
+714
+[none] 
+type

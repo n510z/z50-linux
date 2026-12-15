@@ -1,0 +1,161 @@
+sh uptime; cat /proc/sys/kernel/random/boot_id; ls -l /dev/z50*; cat /run/exmcu.stats; ps | grep -E "vlc|play|browser|exmcu|desktop|Xvfb|jwm|input|WebKit" | cut -c1-105
+08:12:02 up 5 min,  0 users,  load average: 4.57, 3.98, 1.90
+0a6a8e31-c520-4bac-9468-af51869ad499
+crw-rw-rw-    1 0        0          10, 126 Jan  1  1970 /dev/z50-gevg
+crw-rw-rw-    1 0        0          10, 127 Jan  1  1970 /dev/z50-h264
+loops=34854 rx=2101 invalid=104 timeouts=0 reprobes=79 slow2ms=8
+  196 0        /proc/self/exe exmcu-rx
+  212 1000     Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -nolisten tcp -s
+  295 1000     jwm -f /opt/z50/jwmrc
+  298 1000     /opt/z50/input
+  430 1000     python3 /opt/z50/browser.py --resident
+  454 1000     /usr/lib/arm-linux-gnueabi/webkit2gtk-4.1/WebKitNetworkProcess 2 15 17
+  459 1000     /usr/bin/bwrap --args 26 -- /usr/lib/arm-linux-gnueabi/webkit2gtk-4.1/WebKitWebProcess 4 2
+  460 1000     /usr/bin/bwrap --args 26 -- /usr/lib/arm-linux-gnueabi/webkit2gtk-4.1/WebKitWebProcess 4 2
+  461 1000     /usr/lib/arm-linux-gnueabi/webkit2gtk-4.1/WebKitWebProcess 4 20 22
+  490 0        /bin/busybox sh -c uptime; cat /proc/sys/kernel/random/boot_id; ls -l /dev/z50*; cat /run/
+  495 0        {ps} /bin/busybox sh -c uptime; cat /proc/sys/kernel/random/boot_id; ls -l /dev/z50*; cat 
+  496 0        grep -E vlc|play|browser|exmcu|desktop|Xvfb|jwm|input|WebKit
+  497 0        {cut} /bin/busybox sh -c uptime; cat /proc/sys/kernel/random/boot_id; ls -l /dev/z50*; cat
+sh ls -l /bin/*play* /run/z50-x/root/opt/z50; dmesg | grep -Ei "h264|gevg|oom|segfault|unhandled|I/O error" | tail -14; ls -l /run/z50-log/H264TEST | head -20
+ls: /bin/*play*: No such file or directory
+/run/z50-x/root/opt/z50:
+total 10552
+-rw-r--r--    1 0        0            11874 Dec  4 08:06 bluetooth.py
+-rwxr-xr-x    1 0        0          1267156 Dec  4 08:06 bluetoothd
+-rw-r--r--    1 0        0            10819 Dec  4 08:06 browser.py
+-rw-r--r--    1 0        0             3939 Dec  4 08:06 focus.py
+-rwxr-xr-x    1 0        0             7216 Dec  4 08:06 input
+-rw-r--r--    1 0        0             5868 Dec  4 08:06 input.py
+-rw-r--r--    1 0        0             2697 Dec  4 08:06 jwmrc
+-rw-r--r--    1 0        0             3525 Dec  4 08:06 launch.sh
+-rw-r--r--    1 0        0             7655 Dec  4 08:06 lcd_video.py
+-rw-r--r--    1 0        0             9199 Dec  4 08:06 prewarm.py
+-rwxr-xr-x    1 0        0            19260 Dec  4 08:06 quick
+-rw-r--r--    1 0        0             1718 Dec  4 08:06 session.sh
+-rw-r--r--    1 0        0             9938 Dec  4 08:06 startup-pages.json
+-rw-r--r--    1 0        0           103245 Dec  4 08:06 wallpaper.jpg
+-rw-r--r--    1 0        0             7416 Dec  4 08:06 youtube.py
+-rwxr-xr-x    1 0        0          9268563 Dec  4  2026 yt-source.zip
+-rw-r--r--    1 0        0               64 Dec  4 08:06 yt.sha256
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: initialized node gevg-dma-pool, compatible id shared-dma-pool
+[    0.898672] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.898851] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.900364] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    0.901790] z50-gevg 20180000.graphics: assigned reserved memory node gevg-dma-pool
+[    0.915363] z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+total 11776
+-rwxr-xr-x    1 0        0            44910 Jan  1  1980 BENCHHD.264
+-rwxr-xr-x    1 0        0           183769 Jan  1  1980 BENCHUHD.264
+-rwxr-xr-x    1 0        0          6939446 Dec  6  2026 HC06TEST.264
+-rwxr-xr-x    1 0        0             2904 Dec  6  2026 HC06TEST.JSON
+-rwxr-xr-x    1 0        0              947 Jan  1  1980 gevg_test.py
+-rwxr-xr-x    1 0        0             8416 Dec  5  2026 h264_feed.py
+-rwxr-xr-x    1 0        0             1456 Dec  5  2026 h264_memory_check.py
+-rwxr-xr-x    1 0        0              365 Dec  5  2026 input-reference.json
+-rwxr-xr-x    1 0        0             2028 Jan  1  1980 play4k.py
+drwxr-xr-x    2 0        0           131072 Dec  5  2026 r102-boot-backup
+-rwxr-xr-x    1 0        0              818 Jan  1  1980 topcpu.py
+-rwxr-xr-x    1 0        0           825760 Jan  1  1980 z50mvy12.264
+-rwxr-xr-x    1 0        0           847251 Jan  1  1980 z50test4k.264
+-rwxr-xr-x    1 0        0           799196 Jan  1  1980 z50test4k_jvt.264
+-rwxr-xr-x    1 0        0           799032 Jan  1  1980 z50test4k_stk.264
+user ls -l /usr/bin/*vlc* /usr/bin/*links* /usr/bin/*web* /usr/bin/*curl* /usr/bin/*dillo*; ls -l /dev/z50*; ls /usr/lib/arm-linux-gnueabi*/vlc/plugins/codec | head -20; cat /opt/z50/launch.sh | head -65
+ls: cannot access '/usr/bin/*links*': No such file or directory
+ls: cannot access '/usr/bin/*web*': No such file or directory
+ls: cannot access '/usr/bin/*dillo*': No such file or directory
+-rwxr-xr-x 1 root root 235036 May  8  2026 /usr/bin/curl
+-rwxr-xr-x 1 root root     45 Jan  7  2026 /usr/bin/cvlc
+-rwxr-xr-x 1 root root     47 Jan  7  2026 /usr/bin/nvlc
+-rwxr-xr-x 1 root root     42 Jan  7  2026 /usr/bin/qvlc
+-rwxr-xr-x 1 root root     42 Jan  7  2026 /usr/bin/rvlc
+-rwxr-xr-x 1 root root   9760 Jan  7  2026 /usr/bin/vlc
+-rwxr-xr-x 1 root root   9760 Jan  7  2026 /usr/bin/vlc-wrapper
+crw-rw-rw- 1 root root 10, 126 Jan  1  1970 /dev/z50-gevg
+crw-rw-rw- 1 root root 10, 127 Jan  1  1970 /dev/z50-h264
+liba52_plugin.so
+libadpcm_plugin.so
+libaes3_plugin.so
+libaraw_plugin.so
+libaribsub_plugin.so
+libavcodec_plugin.so
+libcc_plugin.so
+libcdg_plugin.so
+libcvdsub_plugin.so
+libdav1d_plugin.so
+libdca_plugin.so
+libddummy_plugin.so
+libdvbsub_plugin.so
+libedummy_plugin.so
+libfaad_plugin.so
+libflac_plugin.so
+libg711_plugin.so
+libjpeg_plugin.so
+libkate_plugin.so
+liblibass_plugin.so
+#!/bin/sh
+# Open one instance per shortcut. A second tap brings its window forward.
+set -eu
+cold=0
+standby=0
+if [ "$1" = --cold ]; then
+    cold=1
+    shift
+elif [ "$1" = --standby ]; then
+    standby=1
+    shift
+    [ "$1" = web ] || exit 2
+elif [ -f "$XDG_RUNTIME_DIR/input-ready" ]; then
+    case "$1" in
+        settings|web) printf 'open %s 0\n' "$1" > "$XDG_RUNTIME_DIR/pointer"; exit 0 ;;
+    esac
+fi
+case "$1" in
+    web) title=Browser
+         # HTTP cache churn on the synchronous SD home stalls the UI. Keep
+         # credentials and the expensive GStreamer registry in the user home.
+         export XDG_CACHE_HOME="$XDG_RUNTIME_DIR/web-cache"
+         export GST_REGISTRY="$HOME/.cache/gstreamer-1.0/registry.arm.bin"
+         mkdir -p "$XDG_CACHE_HOME" "$HOME/.cache/gstreamer-1.0"
+         set -- python3 /opt/z50/browser.py --resident ;;
+    wifi) title=Wi-Fi; set -- python3 /opt/z50/browser.py --wifi ;;
+    bt) title='Bluetooth input'; set -- python3 /opt/z50/bluetooth.py ;;
+    settings) title=Settings; set -- xfce4-settings-manager ;;
+    # Dialogs behind the jwm Settings submenu: the list is instant, the
+    # chosen dialog carries the cold GTK start alone. Which of them ship in
+    # the image is a stand check (ls /usr/bin/xfce4-*settings*); a missing
+    # one is skipped instead of hanging.
+    settings-display) title=Display; set -- xfce4-display-settings ;;
+    settings-keyboard) title=Keyboard; set -- xfce4-keyboard-settings ;;
+    settings-mouse) title=Mouse; set -- xfce4-mouse-settings ;;
+    files) title=Files
+           dir="$HOME"
+           [ ! -d /media/Card ] || dir=/media/Card
+           set -- thunar "$dir" ;;
+    *) exit 2 ;;
+esac
+# Dialogs are not tracked: exec with the instance lock held (fd 9 survives
+# exec, so the dialog itself owns the lock until it exits).
+track=1
+case "$title" in Display|Keyboard|Mouse) track=0 ;; esac
+if [ "$track" = 0 ]; then
+    command -v "$1" >/dev/null || exit 0
+fi
+if [ "$title" = Browser ] && [ "$standby" = 0 ]; then
+    : > "$XDG_RUNTIME_DIR/browser.open"
+fi
+exec 9>"$XDG_RUNTIME_DIR/$title.lock"
+# A tap received while this shortcut is starting must never turn into a
+# delayed activation after the user has moved on to another window.
+flock -n 9 || exit 0
+if [ "$title" = Browser ]; then
+    if [ "$standby" = 0 ]; then : > "$XDG_RUNTIME_DIR/last-launch"; fi
+    exec "$@"
+fi
+# A starting program has the card to itself for a while: prewarm.py keeps
+# quiet after this mark.
+mark_launch() { : > "$XDG_RUNTIME_DIR/last-launch" 2>/dev/null || true; }
+if [ "$track" = 0 ]; then
+    mark_launch
+    exec "$@"

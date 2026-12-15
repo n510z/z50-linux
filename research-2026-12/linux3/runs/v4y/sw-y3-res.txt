@@ -1,0 +1,17 @@
+SEEK=0
+stage=v4.media-ready uptime=257.143
+  177 0        /proc/self/exe panel-touch
+  452 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+  496 1000     /bin/sh -c for t in 0 4505 75000; do echo SEEK=$t; /opt/z50/movie -color -file /media/Card/DCIM/100NZ_50/DSC_0003.MOV -seek "$t" -frames 3 | wc -c; done; echo DONE
+  497 1000     /opt/z50/movie -color -file /media/Card/DCIM/100NZ_50/DSC_0003.MOV -seek 0 -frames 3
+  503 1000     /opt/z50/media --color-frames
+panel 0x38 firmware register=91
+591.40 775.53
+cce68867-cb01-4acf-a4db-3f4cce83471e
+[  245.389780] z50-init: stage=movie.stop complete
+[  262.429645] z50-init: stage=movie.stats shown=0 dropped=0
+[  262.438078] z50-init: stage=movie.stats DISPLAY flips=0 max_gap_ms=0 stalls150=0
+[  262.533864] z50-init: stage=movie.stop error=TIMEOUT
+[  276.513427] z50-init: stage=movie.stats shown=0 dropped=0
+[  276.525656] z50-init: stage=movie.stats DISPLAY flips=0 max_gap_ms=0 stalls150=0
+[  276.602612] z50-init: stage=movie.stop error=TIMEOUT

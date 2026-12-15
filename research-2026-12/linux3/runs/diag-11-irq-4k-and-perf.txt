@@ -1,0 +1,109 @@
+﻿
+=== PERF GENERAL ===
+frames=133 cursor_frames=2 last_cursor_us=528 max_cursor_us=547
+z50> z50> 
+
+=== LOAD & TOP PROCESSES ===
+sh: can't open 'top': No such file or directory
+
+z50> z50> 
+
+=== H264 SYSFS LIST ===
+clip_nv16
+dma_probe
+driver
+driver_override
+frame_samples
+modalias
+of_node
+preview_nv12
+sequence_samples
+subsystem
+test_4k
+test_core
+test_pd1
+uevent
+z50> z50> 
+
+=== INTERRUPTS BEFORE ===
+           CPU0       CPU1       
+ 26:     210641     214842 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8361          0 GIC-0 230 Level     mmc0
+ 32:       4704          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2633       2692  Rescheduling interrupts
+IPI3:      21831      24796  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== 4K TEST RUN #1 (sequence-after-lcd) ===
+write /sys/devices/platform/24070000.video-codec/test_4k: invalid argument
+z50> z50> 
+
+=== 4K RESULT #1 ===
+open /sys/devices/platform/24070000.video-codec/test_4k: permission denied
+z50> z50> 
+
+=== 4K FRAME SAMPLES #1 ===
+unavailable
+
+z50> z50> 
+
+=== INTERRUPTS AFTER #1 ===
+           CPU0       CPU1       
+ 26:     211181     215209 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8361          0 GIC-0 230 Level     mmc0
+ 32:       4799          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2633       2723  Rescheduling interrupts
+IPI3:      21880      24812  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== 4K TEST RUN #2 (reopen verify) ===
+write /sys/devices/platform/24070000.video-codec/test_4k: invalid argument
+z50> z50> 
+
+=== 4K RESULT #2 ===
+open /sys/devices/platform/24070000.video-codec/test_4k: permission denied
+z50> z50> 
+
+=== INTERRUPTS AFTER #2 ===
+           CPU0       CPU1       
+ 26:     211475     215467 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8361          0 GIC-0 230 Level     mmc0
+ 32:       4871          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2633       2730  Rescheduling interrupts
+IPI3:      21929      24835  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== H264TEST DIR ===
+BENCHHD.264
+BENCHUHD.264
+HC06TEST.264
+HC06TEST.JSON
+h264_feed.py
+h264_memory_check.py
+input-reference.json
+r102-boot-backup
+z50> z50> 

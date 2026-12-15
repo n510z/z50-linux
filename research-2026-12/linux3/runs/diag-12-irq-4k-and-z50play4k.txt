@@ -1,0 +1,165 @@
+﻿
+=== LOADAVG NOW ===
+7.06 4.88 2.13 4/122 502
+
+z50> z50> 
+
+=== INTERRUPTS BEFORE ===
+           CPU0       CPU1       
+ 26:     241287     252277 GIC-0  27 Level     arch_timer
+ 28:          0          0 GIC-0 110 Level     z50-h264
+ 31:       8413          0 GIC-0 230 Level     mmc0
+ 32:       5407          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2873       3020  Rescheduling interrupts
+IPI3:      26233      29436  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== 4K RUN #1 (test_core sequence-after-lcd) ===
+ok
+z50> z50> 
+
+=== 4K DMESG #1 ===
+<12>[  247.660346] z50-init: stage=mem MemAvailable=1508648 Committed_AS=508876
+<5>[  250.358004] z50: usb: t+180s: DSTS 0x3af88 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5266 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  250.393878] z50: alive 240s
+<12>[  257.670669] z50-init: stage=mem MemAvailable=1508396 Committed_AS=508876
+<5>[  260.597944] z50: usb: t+190s: DSTS 0x83af60 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5266 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<5>[  260.630118] z50: alive 250s
+<5>[  264.698064] z50: usb: t+194s: DSTS 0x83b058 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5341 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  265.693564] z50-h264 24070000.video-codec: codec layout: alternate=0 input=0xa9000000 pictures=0xb1000000 tail=0xb9000000
+<5>[  265.721934] z50: usb: t+195s: DSTS 0x82b050 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5540 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  266.462099] z50-h264 24070000.video-codec: codec table setup: dma=0xb86ec000 elapsed_us=103 result=0
+<6>[  266.654714] z50-h264 24070000.video-codec: output drain: descriptor=0x747 pictures=8 outputs=8 result=0
+<6>[  266.654880] z50-h264 24070000.video-codec: first-frame (irq=24) result=0 events=0x880 count=24 size=0xef86 status=0x9
+<6>[  266.654943] z50-h264 24070000.video-codec: codec waits (us): open=108 select=1276 submit_to_frame=190172 save=586
+<6>[  266.654995] z50-h264 24070000.video-codec: picture waits (us): 23734 23732 23931 23767 23745 23756 23762 23745
+<6>[  266.655234] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=167 result=0
+z50> z50> 
+
+=== 4K SAMPLES #1 ===
+completed=8
+1 0 48226 bfbfc0c0bfbebebebebfbebdbebebebec9c9c9c9cacacacacac9c9c9c9c9caca9797979595949595969696979797979724212c29292b2633343843473a2e2c2b6f866f866f866f867086708670867086857f857f857f857f867f867f867f867f4a9f4a9f499f489f48a047a047a048a0827e827e827e827e827e817e817e827e
+2 1 72341 bebfbfbebebebebebebfbfbebebebebec9c9c9cac9cacacacac9c9c9c9c9c9ca9b9a97959797979899989797979998942721242a2b26272e31343e44382c2c307085708570857085708570856f856f86857e857e857e857e857e857e857e857e4aa04aa04aa049a049a049a049a049a0817f817f817f827f817f817f817f827f
+3 2 96631 c0bebebfbfbebebebebfbfbebebebebec8c8c8c9c8c9c9c9c9cac9cac8c8c8c9919799949595949496969596969697972e24262c2f2b262a37343a4835392e1b7084708570857086708570856f856f86867f867f867f867f857f857f857f857f49a048a048a048a048a048a048a048a0817f817f817f827f817f817f817f827f
+4 3 120567 c1bcbdc1bfbfbfbebdbebebebdbebfbfc9c8c8c8c7c9c8c9c9c9c8c9c9c8c9c8949799959999969896969596979796952e2123292e2c2e3533353d4a4039322a70857185708570856f85708570857085867e867e867e867e867f857f857f867f49a048a048a048a048a048a048a048a0817f817f817f827f817f817f817f827f
+5 4 144527 bfbebdbdbdbdbdbdbdbfbdbdbebebdbcc9c8c9c8c8c9c8c9c9c8c9cac9c9c9ca98979b989797969595969597959695962b21252a2e2c30353c3d454c3e38302b6f867086708570866f866f866f867086867e867e867e867e877f867f867f867f48a048a048a048a049a049a049a04aa0817f817f817f827f817f827f817f827f
+6 5 168507 bdbdbebdbebebebdbdbdbdbebdbebebcc8c8c9c8c8c8c8c8c9c9c8c9c8c9c8c7969696949395969596959597979898972b20212a312b2c33303e3d473731252b70857085708670866f8670866f867086867f867f867f867f867f867e867e867e48a048a048a048a049a049a049a04aa0817f817f817f817f827f827f827f827f
+7 6 192404 bdbcbcbdbdbdbdbdbcbcbcbcbcbebdbcc7c7c8c8c8c8c8c8c8c8c7c7c8c8c7c7989696969796959695939394969797952c27252831303034373b3a443b30282b70857185718571867085708571867186867e867e867e867f867f867f867f867f499f499f499f4a9f499f499f4a9f4a9f817f817f817f817f827f827f827f827f
+8 7 192427 bcbdbdbebebebebdbdbebebebebebebec7c7c8c7c8c8c8c8c8c8c7c7c9c9c8c8959595959494979897979495959595952f2b26292f2f2c2e3741434742382c2670857085708670866f85708570857085857f857f857f8580857e857e857e857e499f499f499f499f48a048a048a048a0817f817f817f817f827f827f827f827f
+
+z50> z50> 
+
+=== INTERRUPTS AFTER #1 ===
+           CPU0       CPU1       
+ 26:     243045     254530 GIC-0  27 Level     arch_timer
+ 28:         25          0 GIC-0 110 Level     z50-h264
+ 31:       8443          0 GIC-0 230 Level     mmc0
+ 32:       5783          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2892       3030  Rescheduling interrupts
+IPI3:      26468      29668  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== 4K RUN #2 (reopen test!) ===
+ok
+z50> z50> 
+
+=== 4K DMESG #2 ===
+<6>[  266.654714] z50-h264 24070000.video-codec: output drain: descriptor=0x747 pictures=8 outputs=8 result=0
+<6>[  266.654880] z50-h264 24070000.video-codec: first-frame (irq=24) result=0 events=0x880 count=24 size=0xef86 status=0x9
+<6>[  266.654943] z50-h264 24070000.video-codec: codec waits (us): open=108 select=1276 submit_to_frame=190172 save=586
+<6>[  266.654995] z50-h264 24070000.video-codec: picture waits (us): 23734 23732 23931 23767 23745 23756 23762 23745
+<6>[  266.655234] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=167 result=0
+<5>[  266.742519] z50: usb: t+196s: DSTS 0x83af70 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5715 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  267.500365] z50-h264 24070000.video-codec: codec layout: alternate=0 input=0xa9000000 pictures=0xb1000000 tail=0xb9000000
+<12>[  267.684429] z50-init: stage=mem MemAvailable=1501800 Committed_AS=508876
+<6>[  267.696353] z50-h264 24070000.video-codec: codec table setup: dma=0xb86ec000 elapsed_us=93 result=0
+<5>[  267.770689] z50: usb: t+197s: DSTS 0x82b078 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5953 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  267.889283] z50-h264 24070000.video-codec: output drain: descriptor=0x747 pictures=8 outputs=8 result=0
+<6>[  267.889419] z50-h264 24070000.video-codec: first-frame (irq=49) result=0 events=0x880 count=24 size=0xef86 status=0x9
+<6>[  267.889483] z50-h264 24070000.video-codec: codec waits (us): open=207 select=743 submit_to_frame=189944 save=1522
+<6>[  267.889531] z50-h264 24070000.video-codec: picture waits (us): 23764 23700 23773 23731 23761 23762 23735 23718
+<6>[  267.889990] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=377 result=0
+z50> z50> 
+
+=== INTERRUPTS AFTER #2 ===
+           CPU0       CPU1       
+ 26:     244455     255689 GIC-0  27 Level     arch_timer
+ 28:         50          0 GIC-0 110 Level     z50-h264
+ 31:       8453          0 GIC-0 230 Level     mmc0
+ 32:       6023          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2921       3032  Rescheduling interrupts
+IPI3:      26586      29744  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== PREP z50play4k ===
+cp: can't create '/tmp/z50play4k': No such file or directory
+
+[exit status 1]
+z50> 
+
+=== z50play4k DECODE BENCHUHD (30 frames, no blit) ===
+z50> sh: /tmp/z50play4k: not found
+
+[exit status 127]
+z50> z50> 
+
+=== INTERRUPTS AFTER z50play4k ===
+           CPU0       CPU1       
+ 26:     244640     256069 GIC-0  27 Level     arch_timer
+ 28:         50          0 GIC-0 110 Level     z50-h264
+ 31:       8453          0 GIC-0 230 Level     mmc0
+ 32:       6103          0 GIC-0 236 Level     dwc3
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:       2925       3035  Rescheduling interrupts
+IPI3:      26641      29778  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:          0          0  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
+
+z50> z50> 
+
+=== DMESG AFTER z50play4k ===
+<5>[  260.630118] z50: alive 250s
+<5>[  264.698064] z50: usb: t+194s: DSTS 0x83b058 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5341 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  265.693564] z50-h264 24070000.video-codec: codec layout: alternate=0 input=0xa9000000 pictures=0xb1000000 tail=0xb9000000
+<5>[  265.721934] z50: usb: t+195s: DSTS 0x82b050 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5540 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  266.462099] z50-h264 24070000.video-codec: codec table setup: dma=0xb86ec000 elapsed_us=103 result=0
+<6>[  266.654714] z50-h264 24070000.video-codec: output drain: descriptor=0x747 pictures=8 outputs=8 result=0
+<6>[  266.654880] z50-h264 24070000.video-codec: first-frame (irq=24) result=0 events=0x880 count=24 size=0xef86 status=0x9
+<6>[  266.654943] z50-h264 24070000.video-codec: codec waits (us): open=108 select=1276 submit_to_frame=190172 save=586
+<6>[  266.654995] z50-h264 24070000.video-codec: picture waits (us): 23734 23732 23931 23767 23745 23756 23762 23745
+<6>[  266.655234] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=167 result=0
+<5>[  266.742519] z50: usb: t+196s: DSTS 0x83af70 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5715 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  267.500365] z50-h264 24070000.video-codec: codec layout: alternate=0 input=0xa9000000 pictures=0xb1000000 tail=0xb9000000
+<12>[  267.684429] z50-init: stage=mem MemAvailable=1501800 Committed_AS=508876
+<6>[  267.696353] z50-h264 24070000.video-codec: codec table setup: dma=0xb86ec000 elapsed_us=93 result=0
+<5>[  267.770689] z50: usb: t+197s: DSTS 0x82b078 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa8452000 phy 0x40 irq 32 count 5953 kicks 4 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+<6>[  267.889283] z50-h264 24070000.video-codec: output drain: descriptor=0x747 pictures=8 outputs=8 result=0
+<6>[  267.889419] z50-h264 24070000.video-codec: first-frame (irq=49) result=0 events=0x880 count=24 size=0xef86 status=0x9
+<6>[  267.889483] z50-h264 24070000.video-codec: codec waits (us): open=207 select=743 submit_to_frame=189944 save=1522
+<6>[  267.889531] z50-h264 24070000.video-codec: picture waits (us): 23764 23700 23773 23731 23761 23762 23735 23718
+<6>[  267.889990] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=377 result=0
+z50> z50> 

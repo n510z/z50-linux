@@ -1,0 +1,616 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 6.1.176 (z50@builder) (arm-none-eabi-gcc (Alpine Linux) 16.1.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP 2026-11-22T00:00:00Z
+[    0.000000] stage=kernel.enter
+[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: linux,dummy-virt
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000040000000-0x000000006fffffff]
+[    0.000000]   HighMem  [mem 0x0000000070000000-0x000000009a9fffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] percpu: Embedded 9 pages/cpu s13588 r0 d23276 u36864
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 369664
+[    0.000000] Kernel command line: console=ttyAMA0 rdinit=/web-probe panic=3 z50.desktop_test=1
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] Memory: 1368740K/1484800K available (4522K kernel code, 550K rwdata, 1040K rodata, 180K init, 755K bss, 116060K reserved, 0K cma-reserved, 698368K highmem)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000148] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000311] Switching to timer-based delay loop, resolution 16ns
+[    0.000821] stage=kernel.time-init-returned
+[    0.003235] Console: colour dummy device 80x30
+[    0.004705] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.004851] CPU: Testing write buffer coherency: ok
+[    0.006726] pid_max: default: 32768 minimum: 301
+[    0.013741] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.013828] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.040212] Setting up static identity map for 0x40008400 - 0x40008460
+[    0.041211] rcu: Hierarchical SRCU implementation.
+[    0.041251] rcu: 	Max phase no-delay instances is 1000.
+[    0.045541] smp: Bringing up secondary CPUs ...
+[    0.051342] smp: Brought up 1 node, 2 CPUs
+[    0.051443] SMP: Total of 2 processors activated (250.00 BogoMIPS).
+[    0.051510] CPU: All CPU(s) started in SVC mode.
+[    0.066281] devtmpfs: initialized
+[    0.078178] VFP support v0.3: not present
+[    0.078847] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.079025] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.080249] pinctrl core: initialized pinctrl subsystem
+[    0.082269] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.086391] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.091525] Serial: AMBA PL011 UART driver
+[    0.116614] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 28, base_baud = 0) is a PL011 rev1
+[    0.137655] printk: console [ttyAMA0] enabled
+[    0.175361] Bluetooth: Core ver 2.22
+[    0.175924] NET: Registered PF_BLUETOOTH protocol family
+[    0.176143] Bluetooth: HCI device and connection manager initialized
+[    0.176629] Bluetooth: HCI socket layer initialized
+[    0.176931] Bluetooth: L2CAP socket layer initialized
+[    0.177275] Bluetooth: SCO socket layer initialized
+[    0.181194] clocksource: Switched to clocksource arch_sys_counter
+[    0.208952] NET: Registered PF_INET protocol family
+[    0.211322] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.217057] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.217540] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.218062] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.218559] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.219081] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.221162] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.221596] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.223759] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.229025] Initialise system trusted keyrings
+[    0.233593] workingset: timestamp_bits=30 max_order=19 bucket_order=0
+[    0.234347] Unpacking initramfs...
+[    0.248600] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.299178] Key type asymmetric registered
+[    0.299604] Asymmetric key parser 'x509' registered
+[    0.324098] loop: module loaded
+[    0.325884] virtio_blk virtio0: 1/0/0 default/read/poll queues
+[    0.330381] virtio_blk virtio0: [vda] 420712 512-byte logical blocks (215 MB/205 MiB)
+[    0.355327] UDC core: g_serial: couldn't find an available UDC
+[    0.356804] Bluetooth: HCI UART driver ver 2.3
+[    0.357282] Bluetooth: HCI UART protocol H4 registered
+[    0.357832] sdhci: Secure Digital Host Controller Interface driver
+[    0.358083] sdhci: Copyright(c) Pierre Ossman
+[    0.358396] sdhci-pltfm: SDHCI platform and OF driver helper
+[    0.358843] hid: raw HID events driver (C) Jiri Kosina
+[    0.362645] NET: Registered PF_INET6 protocol family
+[    0.374623] Segment Routing with IPv6
+[    0.375175] In-situ OAM (IOAM) with IPv6
+[    0.376034] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    0.379318] NET: Registered PF_PACKET protocol family
+[    0.379603] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    0.379995] Bluetooth: HIDP socket layer initialized
+[    0.380441] Registering SWP/SWPB emulation handler
+[    0.381752] Loading compiled-in X.509 certificates
+[    0.418292] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    0.430436] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    0.433083] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    0.434994] clk: Disabling unused clocks
+[    2.385811] Freeing initrd memory: 95292K
+[    2.425261] Freeing unused kernel image (initmem) memory: 180K
+[    2.425623] Kernel memory protection not selected by kernel config.
+[    2.426141] stage=kernel.exec-init
+[    2.426347] Run /web-probe as init process
+Sun Dec  6 20:20:54 UTC 2026
+WEB-PROBE-USERSPACE-START
+2026/12/06 20:20:54 stage=init.enter
+2026/12/06 20:20:54 stage=filesystems.ready
+2026/12/06 20:20:54 stage=modules.begin
+2026/12/06 20:20:54 open /modules/order: no such file or directory
+2026/12/06 20:20:54 stage=modules.done
+2026/12/06 20:20:54 journal: serial only (z50.logdev unset)
+2026/12/06 20:20:54 stage=bluetooth.core socket=ready controllers=0
+2026/12/06 20:20:54 stage=desktop.base-open elapsed=1.523488ms assembled=false
+2026/12/06 20:20:54 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 149 / 1429 MiB used
+2026/12/06 20:20:54 stage=mem MemAvailable=1311008 Committed_AS=121976
+2026/12/06 20:20:54 open /dev/fb0: no such file or directory
+[    2.819177] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    2.819658] unable to read xattr id index table
+[    2.844234] loop0: detected capacity change from 0 to 163600
+[    2.881323] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    2.881697] unable to read xattr id index table
+2026/12/06 20:20:55 stage=desktop.mount-ready elapsed=1.120072096s
+2026/12/06 20:20:59 stage=desktop.image-verified layer=media elapsed=4.887116192s
+[    8.791003] random: crng init done
+2026/12/06 20:21:02 stage=desktop.image-verified layer=base elapsed=8.564034896s
+2026/12/06 20:21:04 stage=mem MemAvailable=1286948 Committed_AS=145180
+DMG setup base=91 fd=3 size=4084
+dbus-daemon[137]: [session uid=1000 pid=137] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=158 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[137]: [session uid=1000 pid=137] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:158): libupower-glib-[1;33mWARNING[0m **: [34m20:21:12.237[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+DMG step pending=1
+DMG seq=1 rect=(0, 0, 720, 480)
+2026/12/06 20:21:12 stage=desktop.x11-ready elapsed=18.160782s
+BENCH   4.4s desktop ready
+DMG step pending=1
+DMG seq=3 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=5 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=7 rect=(0, 0, 720, 480)
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+DMG step pending=1
+DMG seq=9 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=11 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=13 rect=(0, 0, 720, 480)
+2026/12/06 20:21:14 stage=mem MemAvailable=1237488 Committed_AS=301872
+DMG step pending=1
+DMG seq=15 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=17 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=19 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=21 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=23 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=25 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=27 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=29 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=31 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=33 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=35 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=37 rect=(0, 0, 720, 480)
+BENCH   8.6s resident settings minimized
+DMG step pending=1
+DMG seq=39 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=41 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=43 rect=(0, 0, 720, 480)
+BENCH   8.9s resident settings raised by tap
+BENCH   8.9s settings tap: 0.299
+DMG step pending=1
+DMG seq=45 rect=(0, 0, 720, 480)
+
+(xfce4-settings-manager:197): Gdk-[1;33mWARNING[0m **: [34m20:21:17.131[0m: The program 'xfce4-settings-manager' received an X Window System error.
+This probably reflects a bug in the program.
+The error was 'BadWindow (invalid Window parameter)'.
+  (Details: serial 1400 error_code 3 request_code 131 (XInputExtension) minor_code 40)
+  (Note to programmers: normally, X errors are reported asynchronously;
+   that is, you will receive the error a while after causing it.
+   To debug your program, run it with the GDK_SYNCHRONIZE environment
+   variable to change this behavior. You can then get a meaningful
+   backtrace from your debugger if you break on the gdk_x_error() function.)
+DMG step pending=1
+DMG seq=47 rect=(0, 0, 720, 480)
+BENCH   9.3s resident settings closed
+DMG step pending=1
+DMG seq=49 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=51 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=53 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=55 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=57 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=59 rect=(0, 0, 720, 480)
+BENCH  11.2s settings window mapped
+DMG step pending=1
+DMG seq=61 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=63 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=65 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=67 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=69 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=71 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=73 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=75 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=77 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=79 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=81 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=83 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=85 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=87 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=89 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=91 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=93 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=95 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=97 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=99 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=101 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=103 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=105 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=107 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=109 rect=(0, 0, 720, 480)
+2026/12/06 20:21:24 stage=mem MemAvailable=1234220 Committed_AS=319972
+DMG step pending=1
+DMG seq=111 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=113 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=115 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=117 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=119 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=121 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=123 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=125 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=127 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=129 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=131 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=133 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=135 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=137 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=139 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=141 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=143 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=145 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=147 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=149 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=151 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=153 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=155 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=157 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=159 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=161 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=163 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=165 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=167 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=169 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=171 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=173 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=175 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=177 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=179 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=181 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=183 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=185 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=187 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=189 rect=(0, 0, 720, 480)
+2026/12/06 20:21:34 stage=mem MemAvailable=1233972 Committed_AS=320064
+DMG step pending=1
+DMG seq=191 rect=(0, 0, 720, 480)
+BENCH  26.5s drag done: {"moves": 60, "duration_s": 14.559, "damage_generations": 124, "first_move_to_first_damage_ms": 133.0, "last_move_to_last_damage_ms": 331.6, "window_moved_px": [0, 0], "damage_followed_every_move": null}
+DMG step pending=1
+DMG seq=193 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=195 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=197 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=199 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=201 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=203 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=205 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=207 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=209 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=211 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=213 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=215 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=217 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=219 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=221 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=223 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=225 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=227 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=229 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=231 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=233 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=235 rect=(0, 0, 720, 480)
+BENCH  28.6s click_to_damage: {"samples": [278.8, 32.0, 31.5, 15.7, 15.2, 16.0, 16.0, 15.3, 9.5, 16.0], "hits": 10, "median_ms": 16.0}
+DMG step pending=1
+DMG seq=237 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=239 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=241 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=243 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=245 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=247 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=249 rect=(0, 0, 720, 480)
+BENCH  29.6s settings raised again
+DMG step pending=1
+
+(xfce4-settings-manager:249): Gdk-[1;33mWARNING[0m **: [34m20:21:37.650[0m: GdkWindow 0xc00007 unexpectedly destroyed
+DMG seq=251 rect=(0, 0, 720, 480)
+
+(xfce4-settings-manager:249): GLib-GObject-[1;33mWARNING[0m **: [34m20:21:37.661[0m: invalid (NULL) pointer instance
+
+(xfce4-settings-manager:249): GLib-GObject-[1;35mCRITICAL[0m **: [34m20:21:37.662[0m: g_signal_handler_disconnect: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(xfce4-settings-manager:249): Gdk-[1;35mCRITICAL[0m **: [34m20:21:37.663[0m: gdk_frame_clock_end_updating: assertion 'GDK_IS_FRAME_CLOCK (frame_clock)' failed
+DMG step pending=1
+DMG seq=253 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=255 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=257 rect=(0, 0, 720, 480)
+BENCH  30.9s settings closed: True
+DMG step pending=1
+DMG seq=259 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=261 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=263 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=265 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=267 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=269 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=271 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=273 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=275 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=277 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=279 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=281 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=283 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=285 rect=(0, 0, 720, 480)
+BENCH  35.3s browser window mapped
+DMG step pending=1
+DMG seq=287 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=289 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=291 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=293 rect=(0, 0, 720, 480)
+2026/12/06 20:21:44 stage=mem MemAvailable=1235208 Committed_AS=319540
+DMG step pending=1
+DMG seq=295 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=297 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=299 rect=(0, 0, 720, 480)
+BENCH  37.1s browser done
+DMG step pending=1
+DMG seq=301 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=303 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=305 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=307 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=309 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=311 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=313 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=315 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=317 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=319 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=321 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=323 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=325 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=327 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=329 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=331 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=333 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=335 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=337 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=339 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=341 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=343 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=345 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=347 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=349 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=351 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=353 rect=(0, 0, 720, 480)
+2026/12/06 20:21:54 stage=mem MemAvailable=1234832 Committed_AS=319540
+DMG step pending=1
+DMG seq=355 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=357 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=359 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=361 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=363 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=365 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=367 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=369 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=371 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=373 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=375 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=377 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=379 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=381 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=383 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=385 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=387 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=389 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=391 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=393 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=395 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=397 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=399 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=401 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=403 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=405 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=407 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=409 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=411 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=413 rect=(0, 0, 720, 480)
+2026/12/06 20:22:04 stage=mem MemAvailable=1234832 Committed_AS=319540
+DMG step pending=1
+DMG seq=415 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=417 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=419 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=421 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=423 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=425 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=427 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=429 rect=(0, 0, 720, 480)
+DMG step pending=1
+DMG seq=431 rect=(0, 0, 720, 480)
+BENCH  59.3s idle_cpu total 6.04
+BENCH  59.3s player: {"skipped": "no test clip (needs --video or a card fixture)"}
+BENCH  59.3s done
+Z50-UI-BENCH {"boot": {"bench_start_s": 20.21, "xvfb_display_s": 12.723, "wm_ready_s": 19.243, "input_ready_s": 20.833, "damage_ready_s": 20.833, "method": "guest uptime at script start plus runtime file mtimes; x11-ready itself is reported by the host from the serial log"}, "settings_resident": true, "settings_tap_s": 0.299, "settings_cold_s": 1.867, "settings_cold_found": true, "settings_cold_damage_generations": 12, "drag": {"moves": 60, "duration_s": 14.559, "damage_generations": 124, "first_move_to_first_damage_ms": 133.0, "last_move_to_last_damage_ms": 331.6, "window_moved_px": [0, 0], "damage_followed_every_move": null}, "click_to_damage_ms": {"samples": [278.8, 32.0, 31.5, 15.7, 15.2, 16.0, 16.0, 15.3, 9.5, 16.0], "hits": 10, "median_ms": 16.0}, "settings_focus_s": 0.438, "settings_focus_raised": true, "settings_closed": true, "browser_cold_s": 4.365, "browser_cold_found": true, "browser_cold_damage_generations": 28, "browser_closed": true, "idle_cpu": {"sample_s": 20.08, "hz": 100, "top": [{"percent": 3.24, "pid": 1, "comm": "desktop-init"}, {"percent": 1.05, "pid": 157, "comm": "python3"}, {"percent": 0.9, "pid": 156, "comm": "jwm"}, {"percent": 0.5, "pid": 139, "comm": "Xvfb"}, {"percent": 0.3, "pid": 161, "comm": "python3"}, {"percent": 0.05, "pid": 12, "comm": "rcu_sched"}, {"percent": 0.0, "pid": 295, "comm": "python3"}, {"percent": 0.0, "pid": 249, "comm": "xfce4-settings-"}, {"percent": 0.0, "pid": 197, "comm": "xfce4-settings-"}, {"percent": 0.0, "pid": 193, "comm": "xfconfd"}, {"percent": 0.0, "pid": 158, "comm": "xfsettingsd"}, {"percent": 0.0, "pid": 138, "comm": "sh"}], "total_percent": 6.04}, "mem_available_kb": 1234832, "player": {"skipped": "no test clip (needs --video or a card fixture)"}}
+DMG step pending=1
+DMG seq=433 rect=(0, 0, 720, 480)

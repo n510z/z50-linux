@@ -1,0 +1,6 @@
+[  203.210926] z50-init: stage=movie.stats MATRIX flat16
+[  211.821703] z50-init: stage=movie.stats MATRIX cached-preview
+  177 0        /proc/self/exe panel-touch
+  397 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0001.MOV
+  399 0        /etc/z50-desktop/movie -movie -show -overlay -seek 0 -file /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV
+panel 0x38 firmware register=91

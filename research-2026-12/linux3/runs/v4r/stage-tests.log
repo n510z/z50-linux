@@ -1,0 +1,31 @@
+correctly rejected kernel chunk CRC 94
+direct 0x231 0xe05e8000 0x2ca6fe4d 0x805e8000 0xd7978eeb
+matched BOOTLOG.BIN code, alias, expected CRC and target. Last alias contains synthetic zeros.
+correctly rejected DTB relocation at 0x1a3e
+\\vmware-host\Shared Folders\proshivka\linux3\runs\v4\release {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191', 'SAPP.BIN': 'af14708be32e00e4c2ec7363876303af6c882a67876b93cf0e90c340e1a6b602', 'LNXSTG.BIN': '6944dafeab0c69ea4802e644ccb6742b6c9fc2b370ef9233afaddb6541895caf', 'Z50.DTB': 'c7f0f54ed19060ea9da88e611bdf71253cebce2941fd85d92f5f218e9f86c1f6'}
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG_BASE.BIN
+\\vmware-host\Shared Folders\proshivka\linux3\runs\v4\sdr50 {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '795ea0f51bfa9fd546b92d7ff1c6d852f2e1516808fc6d30a7f4e953c8421191', 'SAPP.BIN': 'c7c9d31e129d0d905b3720f30eadeb3b513dc7bd016aad78d6e6096724634743', 'LNXSTG.BIN': '03043db53144b81c7247eae9a0fa84f9e1422a924e2c93a5995d4c73542442fe', 'Z50.DTB': 'c939923384ed80f2dda566318f4b0f9a1507516b8e75bfd1ae9f76d354b6954b'}
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG_BASE.BIN
+STAGE-PASS

@@ -1,0 +1,19 @@
+total 0
+lr-x------    1 1000     1000            64 Dec  4 08:11 0 -> /dev/null
+lrwx------    1 1000     1000            64 Dec  4 08:11 1 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 2 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 3 -> socket:[2123]
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+stage=retro.lcd elapsed_ms=5009 scans=102 changed=102 direct=102 max_gap_ms=99
+359.93 142.25
+crw-r-----    1 0        1000       13,  64 Dec  4 08:08 /run/z50-x/root/dev/z50pad
+retro.log
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<string>", line 3
+    for s,u,k,c,v in struct.iter_unpack("<IIHHi",os.read(f,4096)):
+    ^
+IndentationError: expected an indented block after 'if' statement on line 2
+0000ffff
+
+[exit status 1]

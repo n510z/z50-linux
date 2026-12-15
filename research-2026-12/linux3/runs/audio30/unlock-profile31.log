@@ -1,0 +1,5 @@
+Set D1F0=1 0x2001
+LiveView 0x2001
+MovieRecord 0x2001
+EndMovieRecord 0x2001
+EndLiveView 0x2001

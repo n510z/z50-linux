@@ -1,0 +1,571 @@
+{
+ "generated": "2026-12-06T21:59:13",
+ "input": {
+  "capturedir": "Z:/proshivka/linux2/dsp/captures/20261206-2152-boot",
+  "trace": null,
+  "formats": [
+   "devices.log"
+  ]
+ },
+ "total_mmio_events": 306953,
+ "per_class": {
+  "nikon_power": 12686,
+  "unmapped": 294267
+ },
+ "per_region": {
+  "nikon_power_0x04280000": 12686,
+  "unmapped:0x20000000": 1861,
+  "unmapped:0x20100000": 8882,
+  "unmapped:0x20200000": 10,
+  "unmapped:0x20300000": 12,
+  "unmapped:0x24000000": 521,
+  "unmapped:0x28000000": 1,
+  "unmapped:0x2a100000": 158,
+  "unmapped:0x2b000000": 141,
+  "unmapped:0x2b100000": 7,
+  "unmapped:0x2c000000": 281982,
+  "unmapped:0x4200000": 692
+ },
+ "dsp_related_events": 12699,
+ "unmodeled_accesses": [
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583174.5373373
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583184.6000016
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583194.650282
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583204.7064013
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583214.7520406
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583224.789024
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583234.818879
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583244.8429458
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583254.879613
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583264.8816586
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583274.9068227
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583284.9466214
+  },
+  {
+   "kind": "gic_snapshot",
+   "wall": 1796583294.5827267
+  }
+ ],
+ "qemu_invalid_events": [],
+ "irq": {
+  "final_enabled_intids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   65,
+   67,
+   68,
+   69,
+   70,
+   71,
+   74,
+   80,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   110,
+   111,
+   112,
+   114,
+   115,
+   116,
+   118,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   129,
+   130,
+   131,
+   132,
+   133,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   187,
+   188,
+   189,
+   192,
+   193,
+   194,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   216,
+   217,
+   218,
+   227,
+   228,
+   229,
+   230,
+   236,
+   237,
+   247,
+   248,
+   250
+  ],
+  "interest_enabled_ever": [
+   "DSP_0",
+   "DSP_1",
+   "DSP_2",
+   "TL4_0",
+   "TL4_1"
+  ],
+  "interest_final": {
+   "DSP_0": true,
+   "DSP_1": true,
+   "DSP_2": true,
+   "TL4_0": true,
+   "TL4_1": true
+  },
+  "changes": [
+   {
+    "new": [
+     29,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     65,
+     67,
+     68,
+     69,
+     70,
+     71,
+     74,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     132,
+     133,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156,
+     157,
+     158,
+     167,
+     168,
+     169,
+     170,
+     171,
+     172,
+     173,
+     174,
+     175,
+     176,
+     177,
+     178,
+     179,
+     180,
+     181,
+     182,
+     183,
+     187,
+     188,
+     189,
+     192,
+     193,
+     194,
+     195,
+     196,
+     197,
+     198,
+     199,
+     200,
+     201,
+     202,
+     203,
+     204,
+     205,
+     206,
+     207,
+     208,
+     209,
+     210,
+     211,
+     212,
+     213,
+     214,
+     216,
+     217,
+     218,
+     227,
+     228,
+     229,
+     237,
+     247,
+     248,
+     250
+    ],
+    "gone": []
+   },
+   {
+    "new": [
+     80,
+     110,
+     230,
+     236
+    ],
+    "gone": []
+   },
+   {
+    "new": [
+     129,
+     130,
+     131
+    ],
+    "gone": []
+   }
+  ]
+ },
+ "dsp_pc_top": [
+  {
+   "pc": "gpio_power_bits+2a",
+   "events": 5396
+  },
+  {
+   "pc": "gpio_power_bits2+2a",
+   "events": 5378
+  },
+  {
+   "pc": "FUN_101af0fa+a",
+   "events": 679
+  },
+  {
+   "pc": "FUN_1020681a+28",
+   "events": 227
+  },
+  {
+   "pc": "FUN_1020681a+2e",
+   "events": 227
+  },
+  {
+   "pc": "FUN_101af0d4+22",
+   "events": 112
+  },
+  {
+   "pc": "FUN_101af110+1e",
+   "events": 80
+  },
+  {
+   "pc": "FUN_101af110+28",
+   "events": 80
+  },
+  {
+   "pc": "FUN_101af144+1e",
+   "events": 54
+  },
+  {
+   "pc": "FUN_101af144+28",
+   "events": 54
+  },
+  {
+   "pc": "FUN_101af178+50",
+   "events": 31
+  },
+  {
+   "pc": "FUN_101af178+2a",
+   "events": 26
+  },
+  {
+   "pc": "FUN_101af178+36",
+   "events": 26
+  },
+  {
+   "pc": "FUN_101af178+3c",
+   "events": 26
+  },
+  {
+   "pc": "FUN_101d91e4+c",
+   "events": 15
+  },
+  {
+   "pc": "FUN_101d95d2+1c",
+   "events": 13
+  },
+  {
+   "pc": "FUN_100539bc+26",
+   "events": 12
+  },
+  {
+   "pc": "FUN_100539bc+2a",
+   "events": 12
+  },
+  {
+   "pc": "FUN_100539bc+30",
+   "events": 12
+  },
+  {
+   "pc": "FUN_100539bc+36",
+   "events": 12
+  },
+  {
+   "pc": "FUN_100539bc+40",
+   "events": 12
+  },
+  {
+   "pc": "FUN_101d95d2+38",
+   "events": 10
+  },
+  {
+   "pc": "FUN_1005392e+a",
+   "events": 9
+  },
+  {
+   "pc": "FUN_101d91da+6",
+   "events": 6
+  },
+  {
+   "pc": "FUN_101af178+4a",
+   "events": 5
+  }
+ ],
+ "boot": {
+  "scenario": "boot",
+  "outcome": "completed",
+  "wall_seconds": 132.2,
+  "checkpoint_reached": true,
+  "checkpoint_wall_seconds": 11.9,
+  "firmware": "Z:\\proshivka\\mv10\\apps\\out\\usbw\\EG1630WO.BIN",
+  "provenance": null,
+  "device_options": [
+   "Z50_EXMCU_BOOT_FRAMES",
+   "Z50_EXMCU_LENS_ACK",
+   "Z50_EXMCU_SYSTEM",
+   "Z50_EXMCU_SYSTEM_PUSH",
+   "Z50_EXMCU_SYSTEM_STATUS",
+   "Z50_EXMCU_TEST_DEVICE",
+   "Z50_FRAME_DIR",
+   "Z50_NOR_FLASH",
+   "Z50_NOR_IMAGE",
+   "Z50_ORIENTATION_MODEL",
+   "Z50_ORIENTATION_VARIANT",
+   "Z50_RESEARCH_LENGTH",
+   "Z50_RESEARCH_SHA256",
+   "Z50_TG_PAIRED_TEST",
+   "Z50_TG_PERIODIC_TEST"
+  ],
+  "samples": 24,
+  "power_states": [
+   0,
+   1,
+   2
+  ],
+  "final_state": {
+   "power": 2,
+   "battery_result": 1,
+   "settings_restored": 1,
+   "pending_mask": 0,
+   "initialization_ready": 1,
+   "calibration": {
+    "raw": "0239",
+    "version": 35,
+    "predicted_native_error": 0,
+    "version_accepted": true,
+    "full_calibration_verified": false,
+    "buffer_address": "0xcaf7ed80"
+   },
+   "setup_state": 2,
+   "display_state_raw": "000000000000000080821dcb808c1dcb00000000",
+   "lcd": {
+    "live_on": "0x0",
+    "live_format": "0x0",
+    "live_size": "0x0",
+    "live_position": "0x0",
+    "osd_on": "0x0",
+    "osd_format": "0x0",
+    "osd_size": "0x0",
+    "osd_color": "0x0",
+    "osd_alpha": "0x0"
+   },
+   "elapsed_wall_seconds": 132.0
+  }
+ },
+ "limits": {
+  "emulator_dsp_model": null,
+  "note": "The emulator has no DSP model: accesses to DSP windows would stop the guest (Z50_LAB_UNMODELED); absence of such lines plus zero DSP-window MMIO events is evidence of no access on the traced paths only."
+ }
+}

@@ -1,0 +1,125 @@
+=== RUN   TestHciPacketsSplitsAndResynchronises
+--- PASS: TestHciPacketsSplitsAndResynchronises (0.01s)
+=== RUN   TestHciReplyMatchesTheCommandCompletion
+--- PASS: TestHciReplyMatchesTheCommandCompletion (0.00s)
+=== RUN   TestStockPatchParses
+    bt_hci_test.go:46: stock image not extracted here: open firmware/brcm/BCM4345C0.hcd: no such file or directory
+--- SKIP: TestStockPatchParses (0.02s)
+=== RUN   TestHexCodec
+--- PASS: TestHexCodec (0.00s)
+=== RUN   TestClassicEventRouting
+--- PASS: TestClassicEventRouting (0.00s)
+=== RUN   TestLegacyDamageFile
+--- PASS: TestLegacyDamageFile (0.00s)
+=== RUN   TestDamageRingEmpty
+--- PASS: TestDamageRingEmpty (0.00s)
+=== RUN   TestDamageRingOneRecord
+--- PASS: TestDamageRingOneRecord (0.00s)
+=== RUN   TestDamageRingWrapAround
+--- PASS: TestDamageRingWrapAround (0.00s)
+=== RUN   TestDamageRingRestartAndCorruption
+--- PASS: TestDamageRingRestartAndCorruption (0.00s)
+=== RUN   TestDamageRingClipAndEmpty
+--- PASS: TestDamageRingClipAndEmpty (0.00s)
+=== RUN   TestDamageBands
+--- PASS: TestDamageBands (0.01s)
+=== RUN   TestCameraButtonReports
+--- PASS: TestCameraButtonReports (0.00s)
+=== RUN   TestCameraVersionExchange
+--- PASS: TestCameraVersionExchange (0.00s)
+=== RUN   TestCameraReceiveAck
+--- PASS: TestCameraReceiveAck (0.01s)
+=== RUN   TestPowerLeverTransitions
+--- PASS: TestPowerLeverTransitions (0.00s)
+=== RUN   TestShutdownFinalRequest
+--- PASS: TestShutdownFinalRequest (0.00s)
+=== RUN   TestShutdownFinalNotice
+--- PASS: TestShutdownFinalNotice (0.00s)
+=== RUN   TestRadioPrepareStockPacket
+--- PASS: TestRadioPrepareStockPacket (0.00s)
+=== RUN   TestRadioRequests
+--- PASS: TestRadioRequests (0.00s)
+=== RUN   TestPro2Input
+--- PASS: TestPro2Input (0.00s)
+=== RUN   TestClassicPairTransaction
+--- PASS: TestClassicPairTransaction (0.04s)
+=== RUN   TestMgmtControlVersion
+--- PASS: TestMgmtControlVersion (0.01s)
+=== RUN   TestLCDYCbCrPairMatchesStdlib
+--- PASS: TestLCDYCbCrPairMatchesStdlib (0.53s)
+=== RUN   TestEncodeXRowsMatchesMenuEncoder
+--- PASS: TestEncodeXRowsMatchesMenuEncoder (0.05s)
+=== RUN   TestEncodeXRowsWordLayout
+--- PASS: TestEncodeXRowsWordLayout (0.00s)
+=== RUN   TestLCDColors
+--- PASS: TestLCDColors (0.00s)
+=== RUN   TestLCDPackingAndStride
+--- PASS: TestLCDPackingAndStride (0.12s)
+=== RUN   TestNativeCursorMatchesFullFrame
+--- PASS: TestNativeCursorMatchesFullFrame (1.42s)
+=== RUN   TestPointerSpeedAcrossIntervals
+--- PASS: TestPointerSpeedAcrossIntervals (0.00s)
+=== RUN   TestCursorRenderCost
+    menu_render_linux_test.go:90: ARM QEMU, RAM surface: cursor region 48.977µs/move, full redraw 79.462616ms/move
+--- PASS: TestCursorRenderCost (0.61s)
+=== RUN   TestPollPauseActiveExchangeKeepsFastRate
+--- PASS: TestPollPauseActiveExchangeKeepsFastRate (0.00s)
+=== RUN   TestPollPauseSilenceUsesIdleRate
+--- PASS: TestPollPauseSilenceUsesIdleRate (0.00s)
+=== RUN   TestPollPauseDistantTimerStillIdles
+--- PASS: TestPollPauseDistantTimerStillIdles (0.00s)
+=== RUN   TestPollPauseNearTimerNotOverslept
+--- PASS: TestPollPauseNearTimerNotOverslept (0.00s)
+=== RUN   TestPollPauseDueTimerPollsFast
+--- PASS: TestPollPauseDueTimerPollsFast (0.00s)
+=== RUN   TestPollPauseBoundaryAtIdleDelay
+--- PASS: TestPollPauseBoundaryAtIdleDelay (0.00s)
+=== RUN   TestEarliestTimeIgnoresZeroAndPicksMinimum
+--- PASS: TestEarliestTimeIgnoresZeroAndPicksMinimum (0.00s)
+=== RUN   TestFrameWaitEndsOneIntervalAfterRead
+--- PASS: TestFrameWaitEndsOneIntervalAfterRead (0.00s)
+=== RUN   TestTouchPauseAdaptsAfterContactChange
+--- PASS: TestTouchPauseAdaptsAfterContactChange (0.00s)
+=== RUN   TestVideoPlaneAperture
+--- PASS: TestVideoPlaneAperture (0.25s)
+=== RUN   TestWiFiHTTPCheck
+--- PASS: TestWiFiHTTPCheck (0.45s)
+=== RUN   TestDesktopBlockVerification
+--- PASS: TestDesktopBlockVerification (1.08s)
+=== RUN   TestIWSSIDRoundTrip
+--- PASS: TestIWSSIDRoundTrip (0.00s)
+=== RUN   TestXDesktopNativeRowsAndPointer
+--- PASS: TestXDesktopNativeRowsAndPointer (1.04s)
+PASS
+[    8.678526] Kernel panic - not syncing: Attempted to kill init! exitcode=0x00000000
+[    8.679876] CPU: 1 PID: 63 Comm: z50.test Not tainted 6.1.176 #1
+[    8.681187] Hardware name: Generic DT based system
+[    8.682666]  unwind_backtrace from show_stack+0x10/0x14
+[    8.684319]  show_stack from dump_stack_lvl+0x40/0x4c
+[    8.684734]  dump_stack_lvl from panic+0xe8/0x2e8
+[    8.685366]  panic from do_exit+0x1b4/0x790
+[    8.686897]  do_exit from sys_exit_group+0x0/0x10
+[    8.687923] CPU0: stopping
+[    8.688061] CPU: 0 PID: 0 Comm: swapper/0 Not tainted 6.1.176 #1
+[    8.688084] Hardware name: Generic DT based system
+[    8.688113]  unwind_backtrace from show_stack+0x10/0x14
+[    8.688158]  show_stack from dump_stack_lvl+0x40/0x4c
+[    8.688176]  dump_stack_lvl from do_handle_IPI+0x68/0x110
+[    8.688189]  do_handle_IPI from ipi_handler+0x14/0x20
+[    8.688200]  ipi_handler from handle_percpu_devid_irq+0x4c/0xe0
+[    8.688217]  handle_percpu_devid_irq from handle_irq_desc+0x64/0x7c
+[    8.688249]  handle_irq_desc from gic_handle_irq+0x60/0x70
+[    8.688275]  gic_handle_irq from generic_handle_arch_irq+0x28/0x3c
+[    8.688292]  generic_handle_arch_irq from call_with_stack+0x18/0x20
+[    8.688323]  call_with_stack from __irq_svc+0x6c/0x7c
+[    8.688396] Exception stack(0xc05cff28 to 0xc05cff70)
+[    8.689346] ff20:                   00000005 00000000 000034e1 c0015ea0 00000001 c05d5680
+[    8.689387] ff40: 00000000 00000000 c05d2cd0 00000000 10c5387d 00000000 c05d1d00 c05cff78
+[    8.689398] ff60: c000e0d8 c000e0c8 60000013 ffffffff
+[    8.689423]  __irq_svc from arch_cpu_idle+0x1c/0x38
+[    8.689455]  arch_cpu_idle from default_idle_call+0x24/0x30
+[    8.689475]  default_idle_call from do_idle+0xcc/0x128
+[    8.689491]  do_idle from cpu_startup_entry+0x28/0x2c
+[    8.689504]  cpu_startup_entry from rest_init+0x8c/0xa8
+[    8.689517]  rest_init from arch_post_acpi_subsys_init+0x0/0x8
+[    8.705853] Rebooting in 3 seconds..

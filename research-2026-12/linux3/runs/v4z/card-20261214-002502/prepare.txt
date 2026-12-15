@@ -1,0 +1,4 @@
+PASS 14 hashes, kernel, boot stages, ARM, X11, apps
+DESK3D verified
+MEDIA3D verified
+PREPARED

@@ -1,0 +1,31 @@
+verified /run/z50-log/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified /run/z50-log/INITRD.GZ 18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a
+verified /run/z50-log/SAPP.BIN e3daf4d0d4ad0ac4d1a78c9b737651277299179cf524f5985d886d88824b05e4
+verified /run/z50-log/LNXSTG.BIN b6dd37c5cdf97fea60871fb6a13e1d59b47400f18b218004b716fa1e372f8d09
+verified /run/z50-log/Z50.DTB 02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f
+verified /run/z50-log/WIFI4V.BIN e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd
+verified /run/z50-log/SURF4V.TGZ 4fb8d52310db970c88fc7214c92de69ab1724ab37356c6188cb74c775c4ec475
+verified /run/z50-log/APPS4W.BIN c4017925df02c599e3f7f55242f8fb3cea448ae9adf1e5cc48dcb702a7323f96
+verified /run/z50-log/linux-backup-linux3-v4w/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified /run/z50-log/linux-backup-linux3-v4w/INITRD.GZ 18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a
+verified /run/z50-log/linux-backup-linux3-v4w/SAPP.BIN e3daf4d0d4ad0ac4d1a78c9b737651277299179cf524f5985d886d88824b05e4
+verified /run/z50-log/linux-backup-linux3-v4w/LNXSTG.BIN b6dd37c5cdf97fea60871fb6a13e1d59b47400f18b218004b716fa1e372f8d09
+verified /run/z50-log/linux-backup-linux3-v4w/Z50.DTB 02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f
+verified /run/z50-log/linux-backup-linux3-v4w/WIFI4V.BIN e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd
+verified /run/z50-log/linux-backup-linux3-v4w/SURF4V.TGZ 4fb8d52310db970c88fc7214c92de69ab1724ab37356c6188cb74c775c4ec475
+verified /run/z50-log/linux-backup-linux3-v4w/APPS4W.BIN c4017925df02c599e3f7f55242f8fb3cea448ae9adf1e5cc48dcb702a7323f96
+verified /run/z50-log/APPS4X.BIN d2e61171f164a727e1c54480d097768e8932ae050d3a78cd11aa3ec837bc3230
+verified /run/z50-log/SAPP.BIN.new abefddb7d51b3c104490845358291ae6c568da3b7e17a74bde265dae49f2ef54
+verified /run/z50-log/INITRD.GZ.new ee438a3afaec51d7dd77103b73827c71f549e293ad1fd8a074eb52316c2c31c0
+verified /run/z50-log/Z50.DTB.new 28eea20d819fc5aa19519da9e754ddbd689f0d6bbb199a333054a991152356cd
+verified /run/z50-log/LNXSTG.BIN.new 83819314ac3b6db0a15fdedf75da6a595c5652dd105a93029e061e1f3c40ed98
+activated SAPP.BIN, INITRD.GZ, Z50.DTB, LNXSTG.BIN; power-cycle the camera
+verified /run/z50-log/ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified /run/z50-log/INITRD.GZ ee438a3afaec51d7dd77103b73827c71f549e293ad1fd8a074eb52316c2c31c0
+verified /run/z50-log/SAPP.BIN abefddb7d51b3c104490845358291ae6c568da3b7e17a74bde265dae49f2ef54
+verified /run/z50-log/LNXSTG.BIN 83819314ac3b6db0a15fdedf75da6a595c5652dd105a93029e061e1f3c40ed98
+verified /run/z50-log/Z50.DTB 28eea20d819fc5aa19519da9e754ddbd689f0d6bbb199a333054a991152356cd
+verified /run/z50-log/WIFI4V.BIN e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd
+verified /run/z50-log/SURF4V.TGZ 4fb8d52310db970c88fc7214c92de69ab1724ab37356c6188cb74c775c4ec475
+verified /run/z50-log/APPS4X.BIN d2e61171f164a727e1c54480d097768e8932ae050d3a78cd11aa3ec837bc3230
+ACTIVE-X

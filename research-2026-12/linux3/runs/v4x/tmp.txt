@@ -1,0 +1,8 @@
+-rw-r--r--    1 1000     1000        866435 Dec  4 08:19 /run/z50-x/root/tmp/ref-x.z
+  632 1000     [movie]
+  644 0        /bin/busybox sh -c ls -l /run/z50-x/root/tmp/ref-x.z; ps | grep -E 'movie|m
+  646 0        {ps} /bin/busybox sh -c ls -l /run/z50-x/root/tmp/ref-x.z; ps | grep -E 'mo
+  647 0        grep -E movie|media --|python3 -I
+  648 0        {cut} /bin/busybox sh -c ls -l /run/z50-x/root/tmp/ref-x.z; ps | grep -E 'm
+-rwxr-xr-x    1 0        0             4116 Jan 10  2019 /run/z50-log/H09TABLE.BIN
+767.10 1048.54

@@ -1,0 +1,33 @@
+sh busybox renice --help; cat /proc/1/comm; cat /proc/196/comm; cat /proc/298/comm; ls /run/z50-x/root/usr/bin/*message*; ls -l /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV; head -c 128 /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV | od -tx1
+BusyBox v1.35.0 (Debian 1:1.35.0-4+deb12u1+b1) multi-call binary.
+
+Usage: renice [-n] PRIORITY [[-p|g|u] ID...]...
+
+Change scheduling priority of a running process
+
+	-n	Add PRIORITY to current nice value
+		Without -n, nice value is set to PRIORITY
+	-p	Process ids (default)
+	-g	Process group ids
+	-u	Process user names
+init
+exe
+input
+/run/z50-x/root/usr/bin/xmessage
+-rwxr-xr-x    1 0        0         32611114 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV
+0000000 00 00 00 18 66 74 79 70 71 74 20 20 20 16 09 00
+0000020 71 74 20 20 6e 69 6b 6f 00 09 1c 41 6d 6f 6f 76
+0000040 00 00 00 6c 6d 76 68 64 00 00 00 00 d8 5b e5 6a
+0000060 d8 5b e5 6a 00 00 ea 60 00 09 2a 18 00 01 00 00
+0000100 01 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00
+0000120 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00
+0000140 00 00 00 00 00 00 00 00 00 00 00 00 40 00 00 00
+0000160 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0000200
+user timeout 8 vlc --no-qt-privacy-ask --no-audio --avcodec-hw=none -I dummy --vout=dummy --play-and-exit --stop-time=0.4 -vv /media/Card/DCIM/100NZ_50/DSC_0001.MOV 2>&1 | grep -Ei "avc1|fps|dimension|[0-9]x[0-9]|error:|failed to" | cut -c 1-120 | tail -15
+[018ddde0] main stream debug: stream filter added to 0x18dd468
+[018e6228] vlcpulse audio output error: PulseAudio server connection failure: Connection refused
+[b2b02c18] cache_read stream error: cannot pre fill buffer
+[b2b00998] mjpeg demux error: cannot peek
+
+[timeout 20s]

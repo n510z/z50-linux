@@ -1,0 +1,25 @@
+=== RUN   TestCameraDirectionSmoothHoldAndRelease
+--- PASS: TestCameraDirectionSmoothHoldAndRelease (0.00s)
+=== RUN   TestController28Pro2
+--- PASS: TestController28Pro2 (0.00s)
+=== RUN   TestController28Generic
+--- PASS: TestController28Generic (0.00s)
+=== RUN   TestController28Route
+--- PASS: TestController28Route (0.03s)
+=== RUN   TestRetro28Span
+--- PASS: TestRetro28Span (0.00s)
+=== RUN   TestRetroCameraKeys
+--- PASS: TestRetroCameraKeys (0.03s)
+=== RUN   TestTrashIsClose
+--- PASS: TestTrashIsClose (0.02s)
+=== RUN   TestRetroPadOK
+--- PASS: TestRetroPadOK (0.06s)
+=== RUN   TestRetro27Pixels
+--- PASS: TestRetro27Pixels (0.00s)
+=== RUN   TestRetro27Queue
+--- PASS: TestRetro27Queue (0.00s)
+=== RUN   TestHoldAt60Hz
+    rows_test.go:73: hold: 60 ticks, 54 continuous steps, 479 px + initial 6
+--- PASS: TestHoldAt60Hz (0.00s)
+PASS
+ok  	command-line-arguments	0.948s

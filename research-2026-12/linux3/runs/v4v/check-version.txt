@@ -1,0 +1,7 @@
+sh cat /proc/sys/kernel/random/boot_id; cat /proc/uptime; dmesg|grep -E 'stage=init.version|stage=display.x11-frame|stage=wifi.tools'; grep -E 'Dirty:|Writeback:' /proc/meminfo
+e51a8bd5-c249-42b8-9821-b2bc2dc54db2
+2758.01 2679.00
+[    3.514605] z50-init: stage=init.version v4u
+[   40.502265] z50-init: stage=display.x11-frame
+Dirty:                 0 kB
+Writeback:             0 kB

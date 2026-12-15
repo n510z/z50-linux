@@ -1,0 +1,21 @@
+Filesystem           1K-blocks      Used Available Use% Mounted on
+/dev/mmcblk0p1        62334976   9371904  52963072  15% /run/z50-log
+/run/z50-log/SINTEL1080.MP4 1344000 8309856 357 KiB/s
+/run/z50-log/SINTEL1080.MP4 2688000 8309856 316 KiB/s
+/run/z50-log/SINTEL1080.MP4 4032000 8309856 271 KiB/s
+/run/z50-log/SINTEL1080.MP4 5376000 8309856 254 KiB/s
+/run/z50-log/SINTEL1080.MP4 6720000 8309856 261 KiB/s
+/run/z50-log/SINTEL1080.MP4 8064000 8309856 256 KiB/s
+saved /run/z50-log/SINTEL1080.MP4 8309856 bytes sha256 74fde294eb5e4784cf6282c9af774ef858ea68abb2b4dd1f655de6d5e06ecc15
+74fde294eb5e4784cf6282c9af774ef858ea68abb2b4dd1f655de6d5e06ecc15  /run/z50-log/SINTEL1080.MP4
+AVC 1920x1080 frames=432 period=41.666666ms
+TOTAL 17999 0
+segment 0:432 bytes=8304798
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4x\upload.py", line 14, in <module>
+    print(b.check('user test -r /media/Card/'+name+' && echo READABLE','READABLE'))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\linux3\tools\v4_usb.py", line 24, in check
+    if want not in out:raise ValueError((line[:32],out[-300:]))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('user test -r /media/Card/SINTEL1', '[exit status 1]')

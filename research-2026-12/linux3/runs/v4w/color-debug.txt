@@ -1,0 +1,37 @@
+lapsed=1.791194896s
+2026/12/04 08:06:35 stage=desktop.mount-begin
+2026/12/04 08:06:35 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:36 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:36 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:41 /run/surf-copy.tgz: OK
+stage=desktop.browser-ready
+stage=desktop.home-persistent
+2026/12/04 08:06:42 stage=desktop.mount-ready elapsed=11.717226096s
+stage=v4.session uptime=33.02
+stage=v4.xvfb uptime=36.77
+2026/12/04 08:06:50 stage=desktop.x-input-open elapsed=19.704534096s
+stage=v4.input uptime=45.054
+2026/12/04 08:07:22 stage=desktop.x11-ready elapsed=52.119687888s
+stage=v4.wm-input-ready uptime=69.88
+MATRIX flat16
+AVC 1920x1080 frames=600 period=16.683333ms
+TOTAL 10009 0
+segment 0:4 bytes=326710
+2026/12/04 08:07:32 stage=mem MemAvailable=871880 Committed_AS=614896
+2327056
+dbus-daemon[189]: [session uid=1000 pid=189] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=219 comm="xfsettingsd --disable-wm-check")
+203fef4934c30d5dd63ff351c54cd24077a4e11dc4a31578f3e4a4ea75347fc5  /run/color.raw
+          0      10009
+dbus-daemon[189]: [session uid=1000 pid=189] Successfully activated service 'org.xfce.Xfconf'
+2928a6f26c535d3ca2c70dcf26b9e39e587add79275bcb5d034c88893270b209  -
+         16      10009
+
+(xfsettingsd:219): libupower-glib-[1;33mWARNING[0m **: [34m08:07:40.272[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:219): xfsettingsd-[1;33mWARNING[0m **: [34m08:07:41.222[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+abbfeab270fdbb29538e80c729f24616a901dd5c256f73d4fa99711af3873ac9  -
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+X11-CHECK-END
+[   90.779413] reboot: Power down
+

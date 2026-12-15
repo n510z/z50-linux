@@ -1,0 +1,91 @@
+1919.14 739.04
+stage=retro.lcd elapsed_ms=5027 scans=108 changed=108 direct=108 max_gap_ms=103
+SNES ms=5011 frames=220 displayed=104 target=50 direct=104 busy=0 late=89
+cpu  188130 214 95066 73904 305 0 43 0 0 0
+1 (init) 39552 27145 1
+155 (exe) 21041 15827 0
+242 (Xvfb) 1936 2615 0
+266 (input) 49 77 1
+578 (retro) 1525 3783 1
+587 (snes25) 102441 9076 0
+371 (z50usbpoll) 0 15773 1
+1924.56 740.63
+stage=retro.lcd elapsed_ms=5033 scans=96 changed=96 direct=96 max_gap_ms=188
+SNES ms=5014 frames=205 displayed=97 target=50 direct=97 busy=0 late=62
+cpu  188690 214 95360 74064 305 0 43 0 0 0
+1 (init) 39689 27226 1
+155 (exe) 21098 15868 0
+242 (Xvfb) 1950 2635 0
+266 (input) 49 77 1
+578 (retro) 1535 3806 1
+587 (snes25) 102742 9101 0
+371 (z50usbpoll) 0 15818 0
+1929.99 742.32
+stage=retro.lcd elapsed_ms=5007 scans=110 changed=79 direct=110 max_gap_ms=140
+SNES ms=5006 frames=230 displayed=112 target=50 direct=112 busy=0 late=68
+cpu  189266 214 95653 74232 305 0 43 0 0 0
+1 (init) 39830 27299 1
+155 (exe) 21153 15915 0
+242 (Xvfb) 1956 2645 1
+266 (input) 49 77 1
+578 (retro) 1542 3820 1
+587 (snes25) 103063 9131 0
+371 (z50usbpoll) 0 15867 0
+1935.34 744.26
+stage=retro.lcd elapsed_ms=5027 scans=113 changed=60 direct=113 max_gap_ms=136
+SNES ms=5002 frames=229 displayed=112 target=50 direct=112 busy=0 late=27
+cpu  189791 214 95914 74426 305 0 43 0 0 0
+1 (init) 39951 27371 1
+155 (exe) 21209 15962 0
+242 (Xvfb) 1958 2651 1
+266 (input) 49 77 1
+578 (retro) 1545 3831 0
+587 (snes25) 103377 9156 1
+371 (z50usbpoll) 0 15913 0
+1940.80 746.01
+stage=retro.lcd elapsed_ms=5001 scans=111 changed=34 direct=111 max_gap_ms=116
+SNES ms=5004 frames=236 displayed=114 target=50 direct=114 busy=0 late=54
+cpu  190358 214 96204 74602 305 0 43 0 0 0
+1 (init) 40063 27455 1
+155 (exe) 21272 16006 0
+242 (Xvfb) 1963 2658 1
+266 (input) 49 77 1
+578 (retro) 1550 3844 0
+587 (snes25) 103714 9179 1
+371 (z50usbpoll) 0 15958 1
+1946.25 747.41
+stage=retro.lcd elapsed_ms=5029 scans=114 changed=56 direct=114 max_gap_ms=171
+SNES ms=5043 frames=227 displayed=105 target=50 direct=105 busy=0 late=85
+cpu  190904 214 96540 74742 305 0 43 0 0 0
+1 (init) 40201 27547 1
+155 (exe) 21327 16055 1
+242 (Xvfb) 1977 2680 0
+266 (input) 49 77 1
+578 (retro) 1560 3870 0
+587 (snes25) 104012 9207 1
+371 (z50usbpoll) 0 16007 0
+1951.76 748.99
+stage=retro.lcd elapsed_ms=5098 scans=92 changed=92 direct=92 max_gap_ms=131
+SNES ms=5006 frames=187 displayed=88 target=50 direct=88 busy=0 late=81
+cpu  191478 214 96851 74899 305 0 43 0 0 0
+1 (init) 40320 27617 1
+155 (exe) 21386 16102 1
+242 (Xvfb) 1991 2705 1
+266 (input) 49 77 1
+578 (retro) 1571 3899 1
+587 (snes25) 104341 9232 1
+371 (z50usbpoll) 0 16055 0
+1957.22 750.98
+stage=retro.lcd elapsed_ms=5007 scans=117 changed=48 direct=117 max_gap_ms=130
+SNES ms=5017 frames=220 displayed=97 target=50 direct=97 busy=0 late=85
+cpu  191986 214 97158 75098 305 0 43 0 0 0
+1 (init) 40443 27711 1
+155 (exe) 21435 16149 0
+242 (Xvfb) 1996 2712 1
+266 (input) 49 77 1
+578 (retro) 1575 3915 1
+587 (snes25) 104636 9261 0
+371 (z50usbpoll) 0 16106 1
+2004.34 765.55
+lr-x------    1 1000     1000            64 Dec  4 08:19 /proc/578/fd/5 -> /dev/z50pad
+ 29:    1745741          0 GIC-0 190 Level     2c090020.bt-uart

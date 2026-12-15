@@ -1,0 +1,313 @@
+﻿
+=== PREP ===
+-rwxr-xr-x    1 0        0          6939446 Dec  6  2026 /run/z50-log/H264TEST/HC06TEST.264
+-rwxr-xr-x    1 0        0          1704120 Jan  1 00:04 /run/z50play4k
+
+z50> z50> 
+
+=== 4K + LCD (120, unpaced, FULL) ===
+z50play4k: /run/z50-log/H264TEST/HC06TEST.264 (6939446 bytes) 3840x2160 pool=0xa9000000 blit=true
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23888us blit=10us
+  frame 2: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=24272us blit=8us
+  frame 3: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23960us blit=8us
+  frame 4: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23957us blit=7us
+  frame 5: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23956us blit=7us
+  frame 6: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=24442us blit=10us
+  frame 7: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=25467us blit=8us
+  frame 8: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=324499us blit=7us
+  frame 9: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=24970us blit=8us
+  frame 10: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23803us blit=7us
+  frame 11: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=24748us blit=8us
+  frame 12: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23751us blit=7us
+  frame 13: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23845us blit=8us
+  frame 14: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=25680us blit=7us
+  frame 15: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23858us blit=9us
+  frame 16: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=324022us blit=8us
+  frame 17: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=25832us blit=8us
+  frame 18: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=25277us blit=8us
+  frame 19: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=25572us blit=7us
+  frame 20: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=24057us blit=8us
+  frame 21: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=25245us blit=8us
+  frame 22: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=25226us blit=8us
+  frame 23: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=26184us blit=7us
+  frame 24: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=324584us blit=8us
+  frame 25: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=25777us blit=8us
+  frame 26: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23747us blit=8us
+  frame 27: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23823us blit=7us
+  frame 28: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23761us blit=7us
+  frame 29: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23765us blit=8us
+  frame 30: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23794us blit=7us
+  frame 31: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23769us blit=8us
+  frame 32: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=323290us blit=8us
+  frame 33: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23957us blit=7us
+  frame 34: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23805us blit=8us
+  frame 35: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23779us blit=8us
+  frame 36: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23793us blit=8us
+  frame 37: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23874us blit=9us
+  frame 38: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23765us blit=7us
+  frame 39: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23806us blit=7us
+  frame 40: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=323034us blit=8us
+  frame 41: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23756us blit=7us
+  frame 42: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23782us blit=8us
+  frame 43: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23776us blit=7us
+  frame 44: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23744us blit=8us
+  frame 45: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23777us blit=8us
+  frame 46: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23816us blit=8us
+  frame 47: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23781us blit=8us
+  frame 48: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=323236us blit=8us
+  frame 49: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23793us blit=7us
+  frame 50: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23807us blit=9us
+  frame 51: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23976us blit=7us
+  frame 52: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23889us blit=7us
+  frame 53: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23791us blit=9us
+  frame 54: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23804us blit=10us
+  frame 55: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23799us blit=7us
+  frame 56: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=323251us blit=8us
+  frame 57: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23870us blit=8us
+  frame 58: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23759us blit=7us
+  frame 59: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23760us blit=8us
+  frame 60: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23819us blit=7us
+  frame 61: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23760us blit=8us
+  frame 62: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23764us blit=7us
+  frame 63: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23968us blit=7us
+  frame 64: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=323103us blit=8us
+  frame 65: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23813us blit=89us
+  frame 66: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23741us blit=8us
+  frame 67: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23814us blit=8us
+  frame 68: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23777us blit=7us
+  frame 69: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23801us blit=8us
+  frame 70: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23771us blit=8us
+  frame 71: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23861us blit=7us
+  frame 72: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=323126us blit=7us
+  frame 73: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23772us blit=7us
+  frame 74: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23876us blit=8us
+  frame 75: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=24816us blit=8us
+  frame 76: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23984us blit=8us
+  frame 77: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=25457us blit=8us
+  frame 78: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24805us blit=8us
+  frame 79: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24899us blit=8us
+  frame 80: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=323520us blit=8us
+  frame 81: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=24080us blit=8us
+  frame 82: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23728us blit=8us
+  frame 83: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23841us blit=10us
+  frame 84: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23801us blit=8us
+  frame 85: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23798us blit=7us
+  frame 86: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23887us blit=7us
+  frame 87: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23829us blit=8us
+  frame 88: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=323291us blit=7us
+  frame 89: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23904us blit=8us
+  frame 90: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23768us blit=7us
+  frame 91: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23782us blit=10us
+  frame 92: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23748us blit=8us
+  frame 93: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23981us blit=8us
+  frame 94: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23781us blit=7us
+  frame 95: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23919us blit=9us
+  frame 96: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=323202us blit=7us
+  frame 97: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23846us blit=7us
+  frame 98: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23791us blit=7us
+  frame 99: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=24030us blit=8us
+  frame 100: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23795us blit=8us
+  frame 101: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23770us blit=8us
+  frame 102: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=24072us blit=9us
+  frame 103: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=24484us blit=8us
+  frame 104: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=323205us blit=7us
+  frame 105: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23802us blit=8us
+  frame 106: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23757us blit=7us
+  frame 107: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23789us blit=8us
+  frame 108: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23806us blit=7us
+  frame 109: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23781us blit=8us
+  frame 110: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23776us blit=7us
+  frame 111: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23795us blit=7us
+  frame 112: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=323434us blit=8us
+  frame 113: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23906us blit=8us
+  frame 114: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23771us blit=8us
+  frame 115: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23937us blit=8us
+  frame 116: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=24809us blit=7us
+  frame 117: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24061us blit=8us
+  frame 118: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=25229us blit=8us
+  frame 119: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=24957us blit=8us
+  drain 120: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 blit=7us
+DONE: steps=120 outputs=120 wall=7218.17ms avg_dec=59.03ms (16.62 fps) total_blit=1.01ms
+
+z50> z50> 
+
+=== 4K + LCD (120, 30fps, FULL) ===
+z50play4k: /run/z50-log/H264TEST/HC06TEST.264 (6939446 bytes) 3840x2160 pool=0xa9000000 blit=true
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24621us blit=7us
+  frame 2: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=24134us blit=7us
+  frame 3: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=24518us blit=7us
+  frame 4: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=24216us blit=8us
+  frame 5: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=24399us blit=8us
+  frame 6: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=24226us blit=8us
+  frame 7: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=24873us blit=8us
+  frame 8: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=323643us blit=7us
+  frame 9: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=25028us blit=8us
+  frame 10: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=24288us blit=7us
+  frame 11: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=24073us blit=9us
+  frame 12: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=24625us blit=8us
+  frame 13: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24646us blit=7us
+  frame 14: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24513us blit=8us
+  frame 15: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=24756us blit=7us
+  frame 16: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=324011us blit=7us
+  frame 17: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23773us blit=8us
+  frame 18: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23777us blit=8us
+  frame 19: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=24067us blit=10us
+  frame 20: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23781us blit=8us
+  frame 21: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23775us blit=7us
+  frame 22: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23792us blit=7us
+  frame 23: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23744us blit=8us
+  frame 24: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=323224us blit=8us
+  frame 25: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23763us blit=8us
+  frame 26: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23774us blit=7us
+  frame 27: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24262us blit=8us
+  frame 28: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=24056us blit=7us
+  frame 29: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=24154us blit=8us
+  frame 30: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=24398us blit=8us
+  frame 31: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=24214us blit=7us
+  frame 32: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=323630us blit=8us
+  frame 33: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=25547us blit=7us
+  frame 34: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=24015us blit=7us
+  frame 35: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23966us blit=7us
+  frame 36: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=24377us blit=8us
+  frame 37: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=24001us blit=8us
+  frame 38: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=27613us blit=10us
+  frame 39: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23814us blit=8us
+  frame 40: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=323276us blit=7us
+  frame 41: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23759us blit=7us
+  frame 42: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23846us blit=8us
+  frame 43: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23944us blit=7us
+  frame 44: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23957us blit=7us
+  frame 45: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=24289us blit=7us
+  frame 46: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=24477us blit=8us
+  frame 47: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23892us blit=7us
+  frame 48: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=323325us blit=8us
+  frame 49: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=26190us blit=8us
+  frame 50: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23762us blit=8us
+  frame 51: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23794us blit=8us
+  frame 52: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23779us blit=8us
+  frame 53: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23847us blit=7us
+  frame 54: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23819us blit=7us
+  frame 55: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23854us blit=8us
+  frame 56: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=323373us blit=8us
+  frame 57: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23779us blit=7us
+  frame 58: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23830us blit=8us
+  frame 59: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23761us blit=7us
+  frame 60: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23746us blit=8us
+  frame 61: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23824us blit=8us
+  frame 62: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23800us blit=7us
+  frame 63: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23805us blit=7us
+  frame 64: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=323267us blit=169us
+  frame 65: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23772us blit=10us
+  frame 66: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23778us blit=8us
+  frame 67: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23818us blit=7us
+  frame 68: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=26708us blit=7us
+  frame 69: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23895us blit=9us
+  frame 70: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23746us blit=9us
+  frame 71: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23741us blit=8us
+  frame 72: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=323219us blit=8us
+  frame 73: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23885us blit=8us
+  frame 74: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23758us blit=7us
+  frame 75: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23928us blit=8us
+  frame 76: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23864us blit=10us
+  frame 77: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23812us blit=8us
+  frame 78: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24013us blit=8us
+  frame 79: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23798us blit=8us
+  frame 80: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=323360us blit=10us
+  frame 81: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23782us blit=7us
+  frame 82: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=23876us blit=8us
+  frame 83: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23793us blit=7us
+  frame 84: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23760us blit=8us
+  frame 85: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23782us blit=8us
+  frame 86: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23960us blit=7us
+  frame 87: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23795us blit=7us
+  frame 88: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=323225us blit=8us
+  frame 89: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23787us blit=8us
+  frame 90: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23898us blit=9us
+  frame 91: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23745us blit=8us
+  frame 92: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23795us blit=7us
+  frame 93: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=23759us blit=7us
+  frame 94: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=23912us blit=9us
+  frame 95: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=24425us blit=7us
+  frame 96: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=323426us blit=7us
+  frame 97: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23782us blit=8us
+  frame 98: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=24356us blit=7us
+  frame 99: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=23813us blit=8us
+  frame 100: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23768us blit=8us
+  frame 101: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=23906us blit=7us
+  frame 102: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=23756us blit=8us
+  frame 103: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=23746us blit=7us
+  frame 104: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=323302us blit=7us
+  frame 105: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23754us blit=8us
+  frame 106: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=25689us blit=9us
+  frame 107: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=24140us blit=8us
+  frame 108: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=25247us blit=8us
+  frame 109: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23903us blit=8us
+  frame 110: bank=5 3840x2160 y=0xb4b53800 c=0xb533c800 dec=23813us blit=8us
+  frame 111: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=23796us blit=7us
+  frame 112: bank=7 3840x2160 y=0xb630e800 c=0xb6af7800 dec=323188us blit=8us
+  frame 113: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=24044us blit=8us
+  frame 114: bank=9 3840x2160 y=0xb9bdd800 c=0xba3c6800 dec=24071us blit=8us
+  frame 115: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=25320us blit=7us
+  frame 116: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=24463us blit=8us
+  frame 117: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24563us blit=7us
+  frame 118: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23989us blit=8us
+  frame 119: bank=1 3840x2160 y=0xb1bdd800 c=0xb23c6800 dec=24123us blit=7us
+  drain 120: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 blit=8us
+DONE: steps=120 outputs=120 wall=8216.39ms avg_dec=59.07ms (14.60 fps) total_blit=1.09ms
+
+z50> z50> 
+
+=== INTERRUPTS ===
+ 28:       1217          0 GIC-0 110 Level     z50-h264
+ 31:       8713          0 GIC-0 230 Level     mmc0
+ 32:       8273          0 GIC-0 236 Level     dwc3
+
+z50> z50> 
+
+=== TOP ===
+Mem: 529772K used, 1178872K free, 30856K shrd, 1180K buff, 463572K cached
+CPU:  20% usr  24% sys   0% nic  56% idle   0% io   0% irq   0% sirq
+Load average: 4.79 4.06 2.18 1/80 438
+  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND
+   90     1 0        S     560m  33%  18% /proc/self/exe exmcu-rx
+  437   436 0        R     2108   0%  15% top -b -n 1
+    1     0 0        S     566m  34%  11% /init
+   91     1 0        S     560m  33%   0% /proc/self/exe panel-touch
+   87     1 0        S     560m  33%   0% /proc/self/exe usb-recovery
+  268   203 1000     S     229m  14%   0% xfsettingsd --disable-wm-check
+  204   203 1000     S     196m  12%   0% Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -nolisten tcp -s 0 -noreset
+  266   203 1000     S    84880   5%   0% jwm -f /opt/z50/jwmrc
+  267   203 1000     S    14620   1%   0% python3 /opt/z50/input.py
+  202   197 1000     S     6908   0%   0% dbus-daemon --nofork --print-address 4 --session
+  197     1 1000     S     5328   0%   0% /usr/bin/dbus-run-session -- /bin/sh /opt/z50/session.sh
+
+z50> z50> 
+
+=== DMESG TAIL ===
+[  427.748566] z50-init: stage=mem MemAvailable=1566616 Committed_AS=278468
+[  434.711596] z50: usb: t+360s: DSTS 0x83a7a0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 5233 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  434.711814] z50: alive 420s
+[  437.592806] z50-init: stage=reap pid=288 status=0
+[  437.760381] z50-init: stage=mem MemAvailable=1566616 Committed_AS=278468
+[  444.955596] z50: usb: t+370s: DSTS 0x83a880 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 5233 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  444.956504] z50: alive 430s
+[  447.773786] z50-init: stage=mem MemAvailable=1566616 Committed_AS=278468
+[  455.191574] z50: alive 440s
+[  455.191709] z50: usb: t+380s: DSTS 0x83a768 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 5233 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  457.794572] z50-init: stage=mem MemAvailable=1566620 Committed_AS=278468
+[  465.431501] z50: alive 450s
+[  465.431558] z50: usb: t+390s: DSTS 0x83a740 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 5233 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  467.809227] z50-init: stage=mem MemAvailable=1566620 Committed_AS=278468
+[  475.674327] z50: alive 460s
+[  475.677486] z50: usb: t+400s: DSTS 0x83a898 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 5372 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  477.821387] z50-init: stage=mem MemAvailable=1559564 Committed_AS=292096
+[  480.792091] z50: usb: t+405s: DSTS 0x82a730 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 6227 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  480.792256] z50: usb: events waiting, GIC SPI pending 192..287: 0x0 0x2000 0x0
+[  483.607001] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=60 result=0
+[  485.911558] z50: usb: t+410s: DSTS 0x83a700 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 7107 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  485.915619] z50: alive 470s
+[  487.831945] z50-init: stage=mem MemAvailable=1559816 Committed_AS=292096
+[  491.035585] z50: usb: t+415s: DSTS 0x82a7f0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0xa852a000 phy 0x40 irq 32 count 7961 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  492.633870] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=371 result=0
+
+z50> z50> 

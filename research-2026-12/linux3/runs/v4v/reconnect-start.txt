@@ -1,0 +1,4 @@
+user jwm -restart; sleep 2; setsid python3 -B /opt/z50/wifi_profile.py --connect >/run/user/1000/reconnect.log 2>&1 </dev/null &
+
+sh sleep 5; cat /run/z50-x/root/run/user/1000/reconnect.log
+

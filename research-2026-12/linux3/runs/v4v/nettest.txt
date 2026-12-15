@@ -1,0 +1,19 @@
+saved /run/surf 738 bytes sha256 15081632374b446a8a372507bbe9ebabf997ca62871965077818777cafad1ce3
+-rwxr-xr-x    1 0        0          4894768 Jan  1  1970 /run/z50-x/root/usr/bin/netsurf-gtk
+lrwxrwxrwx 1 root root   7 Dec  4 07:23 /lib -> usr/lib
+drwxr-xr-x 1 root root 274 Dec  4 15:29 /usr/lib
+drwxr-xr-x 2 root root 530 Dec  4 07:59 /var/cache/fontconfig
+pid=1064
+1455.92 1760.78
+1457.19 1761.45
+1461.76 1763.52
+1466.25 1765.64
+1470.55 1767.78
+1475.07 1769.81
+1479.65 1771.82
+        0x600002 "about:blank - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42
+1484.22 1773.76
+        0x600002 "about:blank - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42
+1488.73 1775.83
+        0x600002 "about:blank - NetSurf": ("netsurf-gtk" "Netsurf-gtk")  716x382+2+40  +2+42
+

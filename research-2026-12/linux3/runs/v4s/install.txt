@@ -1,0 +1,23 @@
+ROLLBACK-PASS
+MIGRATION-READY {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '83243610c3155f16a5d2e92042de5a52e4db7bcc6884f1b890c388fab013edd6', 'SAPP.BIN': 'be78afa914bb77699bddf1c3ee5ad45b7f9412a3dc69c3522614c6b2fa6eb0c3', 'LNXSTG.BIN': 'd07e374459f42634950af021e3cb6ce0fbb54f125ac01dd7865aedbbd69040f7', 'Z50.DTB': 'b4d1948e0f52b43d7a2813a585a96658efef0555427590e867345242eb70c8f5'}
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\SAPP_BASE.BIN
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\LNXSTG_BASE.BIN
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\board-linux3.dts
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\boot_info.json
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\tools\v4s_install.py", line 74, in <module>
+    migrate(bool(sys.argv[1:]))
+  File "Z:\proshivka\linux3\tools\v4s_install.py", line 68, in migrate
+    os.replace(target/(n+'.v4s'),target/n)
+PermissionError: [WinError 5] Отказано в доступе: '\\\\vmware-host\\Shared Folders\\proshivka\\linux3\\boot\\SAPP.BIN.v4s' -> '\\\\vmware-host\\Shared Folders\\proshivka\\linux3\\boot\\SAPP.BIN'
+ROLLBACK-PASS
+MIGRATION-READY {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '83243610c3155f16a5d2e92042de5a52e4db7bcc6884f1b890c388fab013edd6', 'SAPP.BIN': 'be78afa914bb77699bddf1c3ee5ad45b7f9412a3dc69c3522614c6b2fa6eb0c3', 'LNXSTG.BIN': 'd07e374459f42634950af021e3cb6ce0fbb54f125ac01dd7865aedbbd69040f7', 'Z50.DTB': 'b4d1948e0f52b43d7a2813a585a96658efef0555427590e867345242eb70c8f5'}
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\SAPP.BIN
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\INITRD.GZ
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\Z50.DTB
+installed \\vmware-host\Shared Folders\proshivka\linux3\boot\LNXSTG.BIN
+installed E:\SAPP.BIN
+installed E:\INITRD.GZ
+installed E:\Z50.DTB
+installed E:\LNXSTG.BIN
+MIGRATION-PASS

@@ -1,0 +1,8 @@
+80.24 33.23
+ls: /sys/bus/spi/devices: No such file or directory
+ls: /dev/snd: No such file or directory
+ls: /run/id30: No such file or directory
+  174 0        /proc/self/exe exmcu-rx
+  550 0        /bin/busybox sh -c cat /proc/uptime; grep ' /run ' /proc/mounts; ls /sys/bus/spi/devices; ls /dev/snd; grep -iE '2c0a|04282|spi|gpio|audio' /proc/iomem; ls /run/id30; ps | grep -E 'mcu|snd|audio|spi|record|retro|player'
+  557 0        {ps} /bin/busybox sh -c cat /proc/uptime; grep ' /run ' /proc/mounts; ls /sys/bus/spi/devices; ls /dev/snd; grep -iE '2c0a|04282|spi|gpio|audio' /proc/iomem; ls /run/id30; ps | grep -E 'mcu|snd|audio|spi|record|retro|player'
+  558 0        grep -E mcu|snd|audio|spi|record|retro|player

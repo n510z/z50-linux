@@ -1,0 +1,25 @@
+boot_id febbcdb3-e75d-43d5-887b-6e05ac82a93c
+
+z50> peek 0x24070400 2
+24070400: 00000000 00000000
+z50> peek 0x240704d4 1
+240704d4: 00000000
+z50> peek 0x24070c20 1
+24070c20: 00000000
+z50> peek 0x24070c24 1
+24070c24: 00000000
+z50> peek 0x24070d08 1
+24070d08: 00000000
+z50> peek 0x24070f1c 1
+24070f1c: 00000000
+z50> peek 0x04280088 1
+04280088: 000000ee
+z50> cat /proc/iomem
+2a100000-2a100fff : 2a100000.mmc mmc@2a100000
+2aa0c100-2aa0ffff : 2aa00000.usb usb@2aa00000
+81000000-c0ffffff : System RAM
+  81008000-815a0fff : Kernel code
+  815ce000-817148df : Kernel data
+c160a000-c509cfff : System RAM
+c509e000-dfbfffff : System RAM
+e0000000-fffffffe : System RAM

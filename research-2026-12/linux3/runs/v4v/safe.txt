@@ -1,0 +1,11 @@
+0xa00002 1
+0x600002 1
+ 1293 Z<s  python3
+ 1316 Z<   WebKitNetworkPr
+Dirty:                 0 kB
+Writeback:             4 kB
+   46538       10   574761    53271     2212     1380    86309    14753        0    33808    68526        0        0        0        0      408      500
+   46538       10   574761    53271     2212     1380    86309    14753        0    33808    68526        0        0        0        0      408      500
+Dirty:                 0 kB
+Writeback:             0 kB
+[    3.547706] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.

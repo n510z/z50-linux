@@ -1,0 +1,13 @@
+179 0        /proc/self/exe panel-touch
+SYNCED
+1710.33 2534.80
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    6553        0  2988717   112229      347       11      282      716        0    41660   113077        0        0        0        0      103      131
+1713.45 2539.54
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    6553        0  2988717   112229      347       11      282      716        0    41660   113077        0        0        0        0      103      131
+ 28:       1309          0 GIC-0 110 Level     z50-h264

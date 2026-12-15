@@ -1,0 +1,23 @@
+v4u {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': 'b1c8c1c40b19ee6ae59258de6f181891c59747aac17932b0c62329eb60849f9b', 'SAPP.BIN': '79bec1995de81908d7297712cf3094959fd0913b56d9266b9c16c1d0997177b1', 'LNXSTG.BIN': '7da4827b5bc62bf0b43d28220ecba9850830c5a8aabed2a4d3d47835fa529a7a', 'Z50.DTB': '25a0edc5c00160fbfd1aef15a7c8d4b84e7f8129109ed24b9056b480c644797e'}
+correctly rejected kernel chunk CRC 94
+direct 0x231 0xe05e8000 0x2ca6fe4d 0x805e8000 0xd7978eeb
+matched BOOTLOG.BIN code, alias, expected CRC and target. Last alias contains synthetic zeros.
+correctly rejected DTB relocation at 0x1a3e
+Z:\proshivka\linux3\runs\v4\release {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': 'b1c8c1c40b19ee6ae59258de6f181891c59747aac17932b0c62329eb60849f9b', 'SAPP.BIN': '79bec1995de81908d7297712cf3094959fd0913b56d9266b9c16c1d0997177b1', 'LNXSTG.BIN': '7da4827b5bc62bf0b43d28220ecba9850830c5a8aabed2a4d3d47835fa529a7a', 'Z50.DTB': '25a0edc5c00160fbfd1aef15a7c8d4b84e7f8129109ed24b9056b480c644797e'}
+HS-PASS
+PREKERNEL-CRC-LOG-PASS
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+PREKERNEL-CRC-LOG-PASS
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG_BASE.BIN
+STAGE-PASS
+Candidate in Z:\proshivka\linux3\runs\v4\release. No card writes.

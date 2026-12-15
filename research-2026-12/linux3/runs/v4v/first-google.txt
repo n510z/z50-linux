@@ -1,0 +1,10 @@
+sh if [ -s /run/z50-wifi/network.conf ]; then echo PROFILE; fi; ip -4 addr show dev wlan0|grep inet|wc -l; date -u
+0
+Fri Dec  4 08:19:20 UTC 2026
+user xwininfo -root -tree|grep -E "Z50 Keys|Wi-Fi|Z50 Web"; cat /proc/net/route |wc -l; test -s /etc/resolv.conf && echo DNSREADY; curl -q -sS -o /dev/null -w "%{http_code} TLS=%{ssl_verify_result} %{time_total}" --max-time 10 https://www.google.com/
+0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+        0x600001 "Z50 Web": ()  650x366+2+40  +44+58
+1
+curl: (6) Could not resolve host: www.google.com
+000 TLS=0 0.013453
+[exit status 6]

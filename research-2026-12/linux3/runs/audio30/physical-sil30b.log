@@ -1,0 +1,37 @@
+sh uname -r; cat /proc/uptime; test ! -e /run/sil30b && echo ok
+6.1.176
+3534.00 4873.37
+ok
+sh ps | grep -E "(/movie |/media |/retro |/snes|/sil30b|/tone30)" | grep -v grep || true
+
+peek 0x04281010 1
+04281010: 32000000
+peek 0x04281028 1
+04281028: 310041d0
+peek 0x04281038 1
+04281038: 00860b00
+sh sha256sum /run/sil30b
+e30af9fca576a769564c11e1d6f77c8228cad8da2467da82fcd5498136a69eb4  /run/sil30b
+sh chmod 700 /run/sil30b && /run/sil30b; echo rc=$?
+status=0 IF0
+310041d0 31004190 31004110 31004190 310041d0
+00000200 04800000 82000000 010d0000 00000000 00000000 00000000
+c3030000 45000200 0e880000 c2000000 00000dd0 16cd4bfd 00000dd0 191a9d39 00000200 45002200
+00000200 04800000 82000000 010d0000 00000000 00000000 00000000
+rc=0
+peek 0x04281010 1
+04281010: 32000000
+peek 0x04281028 1
+04281028: 310041d0
+peek 0x04281038 1
+04281038: 00860b00
+pins_changed []
+sh cat /proc/uptime; tail -3 /run/sintel30.log
+3538.64 4875.00
+shown=432 dropped=0
+outputs=432 total=19.017672523s shown=432 playing=18.541439941s
+DISPLAY flips=432 max_gap_ms=64 stalls150=0
+sh sha256sum /run/sil30b
+e30af9fca576a769564c11e1d6f77c8228cad8da2467da82fcd5498136a69eb4  /run/sil30b
+sh rm /run/sil30b && echo removed
+removed

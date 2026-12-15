@@ -1,0 +1,110 @@
+user if ! pidof movie && test "$(pidof media)" = 881; then xdotool key --window 8388609 Escape; sleep 1; xdotool mousemove 604 364 click 1; fi
+
+user id=$(xdotool search --onlyvisible --name "^Z50 Retro$" | head -1); if test -n "$id"; then echo $id; xdotool key --window "$id" Right Right Return; fi
+
+user sleep 5; pidof mednafen; xwininfo -root -tree | grep -Ei "Z50|mednafen"; ls -l /run/user/1000/cache/retro | head -7
+0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+ls: cannot access '/run/user/1000/cache/retro': No such file or directory
+user if test "$(pidof retro)" && ! pidof mednafen; then xdotool key --window 8388609 Right Right Return; fi; sleep 3; pidof mednafen; tail -c 460 /run/user/1000/retro.log
+tail: cannot open '/run/user/1000/retro.log' for reading: No such file or directory
+
+[exit status 1]
+user xwininfo -root -tree | head -16; pidof retro; pidof mednafen; ls /media/Card/ROMS/SNES; tail -c 600 /run/user/1000/retro.log
+xwininfo: Window id: 0x42 (the root window) (has no name)
+
+  Root window id: 0x42 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     10 children:
+     0x400562 (has no name): ()  720x54+0+426  +0+426
+     0x400a17 (has no name): ()  636x408+42+18  +42+18
+        1 child:
+        0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+     0x400573 (has no name): ()  118x68+542+334  +542+334
+     0x40057d (has no name): ()  143x68+364+334  +364+334
+     0x400587 (has no name): ()  110x68+186+334  +186+334
+     0x400591 (has no name): ()  143x68+8+334  +8+334
+     0x600003 (has no name): ()  10x10+0+0  +0+0
+     0x600002 (has no name): ()  1x1+-1+-1  +-1+-1
+1007
+Super_Mario_World_Europe_Rev_1.sfc
+tail: cannot open '/run/user/1000/retro.log' for reading: No such file or directory
+
+[exit status 1]
+user if test "$(pidof retro)" = 1007 && ! pidof mednafen; then xdotool mousemove 550 83 click 1 sleep 0.6 mousemove 345 375 click 1; fi; sleep 4; tail -c 440 /run/user/1000/retro.log; pidof mednafen; xwininfo -root -tree | grep -Ei "mednafen|Mario|Retro"
+tail: cannot open '/run/user/1000/retro.log' for reading: No such file or directory
+        0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+user xdotool getmouselocation; pidof mednafen; ps -o pid,stat,wchan,comm -C retro -C mednafen; command -v xwd; command -v import; tail -c 600 /run/user/1000/retro.log; ls /run/user/1000/cache/retro 2>/dev/null; ls -l /opt/z50/play.sh
+x:441 y:379 screen:0 window:4195709
+  PID STAT WCHAN  COMMAND
+ 1007 S    do_sys retro
+tail: cannot open '/run/user/1000/retro.log' for reading: No such file or directory
+-rw-r--r-- 1 root root 2983 Dec  4 08:06 /opt/z50/play.sh
+user xwininfo -root -tree | head -14; xwininfo -id 8388609 | grep -E "Map State|Absolute|Width|Height"; xdotool getwindowfocus getwindowname; ls -l /run/user/1000 | head -10; cat /proc/1007/status | head -6
+xwininfo: Window id: 0x42 (the root window) (has no name)
+
+  Root window id: 0x42 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     11 children:
+     0x400acf (has no name): ()  80x21+441+400  +441+400
+     0x400562 (has no name): ()  720x54+0+426  +0+426
+     0x400573 (has no name): ()  118x68+542+334  +542+334
+     0x40057d (has no name): ()  143x68+364+334  +364+334
+     0x400587 (has no name): ()  110x68+186+334  +186+334
+     0x400591 (has no name): ()  143x68+8+334  +8+334
+     0x400a17 (has no name): ()  636x408+42+18  +42+18
+        1 child:
+  Absolute upper-left X:  44
+  Absolute upper-left Y:  58
+  Width: 632
+  Height: 366
+  Map State: IsUnMapped
+
+total 1372
+-rw-r--r-- 1 desktop desktop 1385632 Dec  4 08:06 Xvfb_screen0
+drwx------ 3 desktop desktop      60 Dec  4 08:06 cache
+-rw------- 1 desktop desktop    4084 Dec  4 08:06 damage
+drwx------ 3 desktop desktop      60 Dec  4 08:06 dbus-1
+-rw------- 1 desktop desktop       0 Dec  4 08:06 input-ready
+prw------- 1 desktop desktop       0 Dec  4 08:06 pointer
+-rw------- 1 desktop desktop       0 Dec  4 08:18 retro-active
+-rw-r--r-- 1 desktop desktop     104 Dec  4 08:17 v24-media3.log
+-rw-r--r-- 1 desktop desktop     108 Dec  4 08:10 v24-movie.log
+Name:	retro
+Umask:	0022
+State:	S (sleeping)
+Tgid:	1007
+Ngid:	0
+Pid:	1007
+user if test "$(pidof retro)" = 1007 && ! pidof mednafen; then xdotool windowactivate 8388609; sleep 1; xwininfo -id 8388609 | grep "Map State"; xdotool mousemove --window 8388609 520 27 click 1 sleep 0.6 mousemove --window 8388609 310 319 click 1; fi; sleep 4; tail -c 550 /run/user/1000/retro.log; pidof mednafen; xwininfo -root -tree | grep -Ei "mednafen|Mario|Retro"
+Map State: IsViewable
+pack.gz: OK
+        0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+user tail -c 760 /run/user/1000/retro.log; pidof mednafen; xwininfo -root -tree | grep -Ei "mednafen|Mario|Retro"; ps -o pid,stat,%cpu,comm -C mednafen
+v_1.snes_faust.cfg"...
+    Failed: Error opening file "/home/desktop/.local/share/z50-retro/pgconfig/Super_Mario_World_Europe_Rev_1.snes_faust.cfg": No such file or directory
+
+   SpecEx: 0
+   SpecExSoundToo: 1
+   Renderer: Single-threaded
+   PAL: 1
+   PAL PPU Bit: 1
+   FrameBeginVBlank: 1
+   CAspect: 1
+   HFilter: 0
+   SLS,SLE: [0,238]
+   FPS: 50.006981
+
+  Loading cheats from "/home/desktop/.local/share/z50-retro/cheats/snes_faust.cht"...
+   Error opening file "/home/desktop/.local/share/z50-retro/cheats/snes_faust.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 531 x 359)
+  Fullscreen: No
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=0, Y=0, W=531, H=359
+1161
+        0xa00006 "Super Mario World Europe Rev 1": ("mednafen" "mednafen")  531x359+2+40  +96+65
+        0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+  PID STAT %CPU COMMAND
+ 1161 Sl   44.4 mednafen

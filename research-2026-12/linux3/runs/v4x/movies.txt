@@ -1,0 +1,50 @@
+880.47 1174.15
+processor	: 0
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 96.00
+Features	: half thumb fastmult edsp tls idiva idivt lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 1
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 96.00
+Features	: half thumb fastmult edsp tls idiva idivt lpae 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+Hardware	: Generic DT based system
+Revision	: 0000
+Serial		: 0000000000000000
+[    0.000000] arch_timer: z50: clocksource reads CNTPCT (counter shared by all cores)
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0xb11fd3bfb, max_idle_ns: 440795203732 ns
+[    0.481749] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.530857] clocksource: Switched to clocksource arch_sys_counter
+[   89.578068] z50-init: stage=movie.stats MATRIX flat16
+[   98.071344] z50-init: stage=movie.stats shown=84 dropped=276
+[  102.868958] z50-init: stage=movie.stats shown=63 dropped=177
+[  102.874565] z50-init: stage=movie.stats outputs=600 total=13.2978068s shown=147 playing=12.194431885s
+[  102.902314] z50-init: stage=movie.stop complete
+[  120.501943] z50-init: stage=movie.stats MATRIX flat16
+[  128.365547] z50-init: stage=movie.stats shown=89 dropped=271
+[  133.278065] z50-init: stage=movie.stats shown=63 dropped=177
+[  133.302098] z50-init: stage=movie.stats outputs=600 total=12.778446363s shown=152 playing=12.222221759s
+[  133.321217] z50-init: stage=movie.stop complete
+PID   USER     COMMAND
+    1 0        /init
+    2 0        [kthreadd]
+    3 0        [rcu_gp]
+    4 0        [rcu_par_gp]
+    5 0        [slub_flushwq]
+    6 0        [netns]
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libavcodec.so.59
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libavcodec.so.59.37.100
+cat: can't open '/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq': No such file or directory
+
+[exit status 1]

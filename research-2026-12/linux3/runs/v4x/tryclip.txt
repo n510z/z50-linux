@@ -1,0 +1,8 @@
+6764002aad00b403c0113f2c20000003002000000601e30654 68ce0bcb
+verified 12
+saved /run/motion.264 514145 bytes sha256 ca62e439a4a3b00b85aaeccde3733acff32d711d2178fe1a7ce5dbd6c3347b45
+z50play4k: /run/motion.264 (514145 bytes) 1920x1088 show=false filt=1 fps=0.0 loops=1
+stream: 12 pictures, 1 copies per decoder session, 1 session(s)
+decode: frame 1 step: connection timed out
+DONE: steps=0 outputs=0 wall=1509.45ms avg_dec=0.00ms (0.00 fps decoded)
+ 28:         20          0 GIC-0 110 Level     z50-h264

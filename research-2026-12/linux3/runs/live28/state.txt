@@ -1,0 +1,27 @@
+433.73 164.35
+stage=retro.lcd elapsed_ms=5011 scans=106 changed=106 direct=106 max_gap_ms=88
+168 0xbeb01a78 0x2 0x28 0x1 0x481d8 0xbeb01588 0xbeb01548 0xb6d4dcfc
+-rw-r--r--    1 0        0                0 Dec  4 08:06 /proc/578/root/dev/z50pad
+
+/proc/578/fd:
+total 0
+lr-x------    1 1000     1000            64 Dec  4 08:11 0 -> /dev/null
+lrwx------    1 1000     1000            64 Dec  4 08:11 1 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 2 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 3 -> socket:[2123]
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+do_sys_poll578 (retro) S 577 577 577 0 -1 4194560 365 0 0 0 293 662 0 0 20 0 1 0 10990 8744960 1300 4294967295 137336 163552 3199212816 0 0 0
+180224
+180224
+button change 02 -> 00
+button change 00 -> 01
+button change 01 -> 00
+button change 00 -> 01
+button change 01 -> 00
+/usr/bin/xdotool
+/usr/lib/python3.11/ctypes/__init__.py
+0000000   4  53  52  39  23  36  38  25  36   0
+0000012
+-rwxr-xr-x 1 root root 34544 Dec  4 08:06 /opt/z50/retro
+SNES ms=5010 frames=229 displayed=105 target=50 direct=105 busy=0 late=107
+SNES ms=5037 frames=226 displayed=105 target=50 direct=105 busy=0 late=70

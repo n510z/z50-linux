@@ -1,0 +1,94 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,'../v3d')
+from lab import ent, qemu
+import subprocess,sys,gzip
+kind=sys.argv[1]
+test=kind.startswith('tests')
+import zlib,struct
+kernel=Path("release/ZIMAGE").read_bytes()
+head=struct.pack(">7I4B32s",0x27051956,0,0,len(kernel),0x40008000,0x40008000,zlib.crc32(kernel),5,2,2,0,b"Z50")
+Path("uImage").write_bytes(head[:4]+struct.pack(">I",zlib.crc32(head))+head[8:]+kernel)
+args=[qemu.with_name('qemu-system-arm.exe'),'-L','.', '-M','virt,highmem=off','-cpu','cortex-a7,neon=off,vfp-d32=off,vfp=off','-smp','2','-m','1450','-kernel','uImage','-initrd',kind+'.gz','-append','console=ttyAMA0 loglevel=3 rdinit=/check panic=1 z50.testcpus=2','-display','none','-nic','none','-serial','stdio','-monitor','none','-no-reboot']
+init='''#!/bin/busybox sh
+set -e
+B=/bin/busybox
+$B mount -t devtmpfs devtmpfs /dev
+$B mount -t proc proc /proc
+$B mount -t sysfs sysfs /sys
+$B mkdir -p /tmp /run/z50-log/Z50LINUX
+$B ip link set lo up
+'''
+extra=b''
+if test:
+ extra+=ent('tests.arm',Path('tests.arm').read_bytes(),0o100755)
+ init+='''cd /lib
+/tests.arm -test.v && echo ARM-PASS || echo ARM-FAIL
+$B poweroff -f
+'''
+else:
+ folder='../v3d/release'
+ for i,f in enumerate(['DESK93.SFS','MEDIA93.SFS'] if kind=='v3c' else ['DESK3D.SFS','MEDIA3D.SFS']):
+  args+=['-drive',f'if=none,id=d{i},format=raw,readonly=on,file={folder}/{f}','-device',f'virtio-blk-device,drive=d{i}']
+  init+=f'''for d in /sys/block/vd*; do
+    if [ "$($B cat $d/size)" = "{(Path(folder)/f).stat().st_size//512}" ]; then
+        $B dd if=/dev/$($B basename "$d") of=/run/z50-log/{f} bs=1M
+    fi
+done
+'''
+ extra+=ent('home.img',Path('../v3d/HOME95.IMG' if kind!='bad' else '../v3d/original/Z50LINUX/HOME95.IMG').read_bytes())
+ init+='''$B mv /home.img /run/z50-log/Z50LINUX/HOME95.IMG
+(
+   root=/run/z50-x/root
+   rt=$root/run/user/1000
+   until [ -e "$rt/input-ready" ] && [ -e "$rt/wm-ready" ]; do $B sleep 1; done
+   $B sleep 3
+   echo 'move 5 6' > "$rt/pointer"
+   echo 'button 1 1' > "$rt/pointer"
+   echo 'move 217 159' > "$rt/pointer"
+   echo 'button 1 0' > "$rt/pointer"
+   $B sleep 1
+   DISPLAY=:0 $B chroot "$root" /usr/bin/xdotool getmouselocation
+   $B grep 'home/desktop\\|1000/cache' /proc/mounts || true
+   $B od -An -N4 -tu4 "$rt/damage"
+   export DISPLAY=:0 HOME=/home/desktop XDG_RUNTIME_DIR=/run/user/1000
+   for app in settings files; do
+       $B chroot "$root" /usr/bin/setpriv --reuid=1000 --regid=1000 --clear-groups /opt/z50/quick $app --probe || exit 1
+   done
+   $B od -An -N4 -tu4 "$rt/damage"
+   $B ps | $B grep /opt/z50/input
+   x() { $B chroot "$root" /usr/bin/xdotool "$@"; }
+   for pair in "588 settings" "359 files"; do
+       set -- $pair
+       echo "click $1 365" > "$rt/pointer"
+       $B sleep 4
+       w=$(x search --onlyvisible --name "^Quick " | $B head -n1)
+       [ -n "$w" ] || { echo NO-WINDOW-$2; $B poweroff -f; exit 1; }
+       x getwindowname "$w"
+       eval "$(x getwindowgeometry --shell "$w")"
+       echo "panel $2 $w $X $Y"
+       if [ "$2" = settings ]; then
+           echo "click $((X+540)) $((Y+80))" > "$rt/pointer"
+           $B sleep 1
+           test "$($B cat "$rt/pointer-speed")" = 2 && echo SPEED-PASS
+       else
+           echo "click $((X+240)) $((Y+22))" > "$rt/pointer"
+           $B sleep 1
+           x key F5
+       fi
+       x key Escape
+       $B sleep 1
+       if x search --onlyvisible --name '^Quick '; then echo CLOSE-FAIL; else echo CLOSE-PASS; fi
+   done
+   echo X11-CHECK-END
+   $B poweroff -f
+) &
+exec /init
+'''
+extra+=ent('check',init.encode(),0o100755)+ent('TRAILER!!!',b'',0)
+Path(kind+'.gz').write_bytes(Path('original/INITRD.GZ' if kind=='v3c' else 'release/INITRD.GZ').read_bytes()+gzip.compress(extra,1))
+with open(kind+'.log','wb') as log:
+ try:
+  subprocess.run(args,stdout=log,stderr=subprocess.STDOUT,timeout=260)
+ except subprocess.TimeoutExpired: print("Timed out")
+print(Path(kind+'.log').read_text(errors='replace')[-1900:])

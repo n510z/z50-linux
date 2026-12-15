@@ -1,0 +1,5 @@
+user if xwininfo -id 0xa00002|grep -q '"Browser"' && grep -qa querycheck.py /proc/1293/cmdline; then xdotool windowactivate 0xa00002 key alt+F4; fi; sleep 2; if xwininfo -id 0x600002|grep -q 'Google Search - NetSurf'; then xdotool windowactivate 0x600002 key alt+F4; fi; sleep 3; ps -eo pid,stat,comm|grep -E 'WebKit|netsurf|python' || echo CLOSED
+1066 S<l  netsurf-gtk
+ 1293 S<sl python3
+ 1316 S<Ll WebKitNetworkPr
+ 1320 R<Ll WebKitWebProces

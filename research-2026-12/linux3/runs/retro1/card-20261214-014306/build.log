@@ -1,0 +1,230 @@
+Linux4 • Nikon Z50 • D:\proshivka\linux4\logs\20261214-014306.log
+Проверено 50/274
+Проверено 100/274
+Проверено 150/274
+Проверено 200/274
+Проверено 250/274
+CHECK-PASS. Проверены файлы, разметка, инструменты и расчёт времени.
+Приложения и загрузчик. Используется готовое ядро v4z, без WSL.
+Подготовка Go и Zig
+
+Заголовки C
+Прошло 00:00:22 | до конца этапа ~ 00:00:00 | до конца сборки с тестами ~ 00:03:20
+Этап завершён за 00:00:02
+
+Панель плеера
+Этап завершён за 00:00:00
+
+movie
+Прошло 00:00:25 | до конца этапа ~ 00:00:18 | до конца сборки с тестами ~ 00:03:15
+Прошло 00:00:35 | до конца этапа ~ 00:00:08 | до конца сборки с тестами ~ 00:03:05
+Прошло 00:00:45 | до конца этапа ~ уточняется
+Прошло 00:00:55 | до конца этапа ~ уточняется
+Этап завершён за 00:00:31
+
+tests.arm
+Прошло 00:00:56 | до конца этапа ~ 00:00:28 | до конца сборки с тестами ~ 00:02:55
+Прошло 00:01:07 | до конца этапа ~ 00:00:18 | до конца сборки с тестами ~ 00:02:45
+Прошло 00:01:17 | до конца этапа ~ 00:00:08 | до конца сборки с тестами ~ 00:02:35
+Этап завершён за 00:00:30
+
+init
+Прошло 00:01:27 | до конца этапа ~ 00:00:08 | до конца сборки с тестами ~ 00:02:25
+Этап завершён за 00:00:03
+
+Retro ARM
+RETRO-ARM-PASS
+Прошло 00:01:30 | до конца этапа ~ уточняется
+Этап завершён за 00:00:00
+
+Упаковка
+Прошло 00:01:31 | до конца этапа ~ 00:00:00 | до конца сборки с тестами ~ 00:02:15
+{'ZIMAGE': 'd556cf0d63f144ff68926ea403afcbcfef91041cc28d7de88cdfe459f755a894', 'INITRD.GZ': 'daa7b40c78aaa0c289b761355f60c4820054e30ddaafba698e6b281e345a8e8f', 'SAPP.BIN': 'fd65a80cd3ae0fbb682432255576a364f39353b586fdfeed427a2f362c31fec0', 'LNXSTG.BIN': '404b6529d000b2b340da89cc67e8f6a7bf7ed0531bcc29890a8fee9f8cf9bb45', 'Z50.DTB': '23d47e67c755e9a9087bd9c82a7425d00f408a20018ff6133e7fa0f9903905fa'} f9c696ce8430005d2866449e7b38d43d1bdd98de7a39d51f36f23c5744fb5553
+Этап завершён за 00:00:02
+
+Загрузчик
+Прошло 00:01:33 | до конца этапа ~ 00:00:07 | до конца сборки с тестами ~ 00:02:13
+{'ZIMAGE': 'd556cf0d63f144ff68926ea403afcbcfef91041cc28d7de88cdfe459f755a894', 'INITRD.GZ': 'daa7b40c78aaa0c289b761355f60c4820054e30ddaafba698e6b281e345a8e8f', 'SAPP.BIN': 'fd65a80cd3ae0fbb682432255576a364f39353b586fdfeed427a2f362c31fec0', 'LNXSTG.BIN': '404b6529d000b2b340da89cc67e8f6a7bf7ed0531bcc29890a8fee9f8cf9bb45', 'Z50.DTB': '23d47e67c755e9a9087bd9c82a7425d00f408a20018ff6133e7fa0f9903905fa'}
+WORD-CRC-ROM-SIZE-PASS
+MUTABLE-PASS
+HOOK-PASS
+SHIFTED-COPY-PASS
+direct 0x224 0x80008000 0x0 0x0 0xd099004c
+split 0x224 0x80008000 0x0 0x0 0xd099004c
+direct 0x231 0xe0058000 0xd232fb36 0x80058000 0xd7978eeb
+FALLBACK-PASS
+normal rc=0 calls=9 last=1
+short rc=10 calls=1 last=508
+long rc=11 calls=9 last=1
+changed rc=12 calls=9 last=1
+POST 1 checkpoint 0x225 PASS
+POST 2 checkpoint 0x225 PASS
+POST 3 checkpoint 0x225 PASS
+Прошло 00:01:44 | до конца этапа ~ уточняется
+POST 4 checkpoint 0x230 PASS
+BOOT-Z-PASS
+Этап завершён за 00:00:17
+
+Перенос INITRD
+Прошло 00:01:51 | до конца этапа ~ 00:00:01 | до конца сборки с тестами ~ 00:02:05
+404b6529d000b2b340da89cc67e8f6a7bf7ed0531bcc29890a8fee9f8cf9bb45 daa7b40c78aaa0c289b761355f60c4820054e30ddaafba698e6b281e345a8e8f
+same 0x224
+shift 0x224
+bad 0x22f
+INITRD-X-PASS
+Этап завершён за 00:00:03
+
+Тесты ARM и X11
+start tests-z
+Прошло 00:01:54 | до конца этапа ~ 00:01:47 | до конца сборки с тестами ~ 00:02:03
+Прошло 00:02:04 | до конца этапа ~ 00:01:37 | до конца сборки с тестами ~ 00:01:53
+roAndPicksMinimum
+--- PASS: TestEarliestTimeIgnoresZeroAndPicksMinimum (0.00s)
+=== RUN   TestFrameWaitEndsOneIntervalAfterRead
+--- PASS: TestFrameWaitEndsOneIntervalAfterRead (0.00s)
+=== RUN   TestTouchPauseAdaptsAfterContactChange
+--- PASS: TestTouchPauseAdaptsAfterContactChange (0.00s)
+=== RUN   TestV4TimingAndSpeed
+--- PASS: TestV4TimingAndSpeed (0.05s)
+=== RUN   TestHomeErrorFlag
+--- PASS: TestHomeErrorFlag (0.04s)
+=== RUN   TestCameraDragFlushAndDisconnect
+--- PASS: TestCameraDragFlushAndDisconnect (0.01s)
+=== RUN   TestSplashOnCameraBuffer
+1970/01/01 00:00:09 stage=display.shield initial=true
+1970/01/01 00:00:09 stage=display.splash-present
+--- PASS: TestSplashOnCameraBuffer (0.42s)
+=== RUN   TestHoldAt60Hz
+recovery_linux_test.go:127: hold: 60 ticks, 54 continuous steps, 479 px + initial 6
+--- PASS: TestHoldAt60Hz (0.00s)
+=== RUN   TestPBKDF2KnownAnswer
+--- PASS: TestPBKDF2KnownAnswer (0.01s)
+=== RUN   TestUHSSamples
+--- PASS: TestUHSSamples (0.22s)
+=== RUN   TestVideoPlaneAperture
+--- PASS: TestVideoPlaneAperture (0.39s)
+=== RUN   TestWiFiHTTPCheck
+--- PASS: TestWiFiHTTPCheck (0.29s)
+=== RUN   TestWiFiPackage
+1970/01/01 00:00:13 stage=wifi.tools elapsed=1.4018584s
+wifi_tools_linux_test.go:49: iw version 5.19
+wifi_tools_linux_test.go:49: wpa_cli v2.10
+Copyright (c) 2004-2022, Jouni Malinen <j@w1.fi> and contributors
+wifi_tools_linux_test.go:49: wpa_supplicant v2.10
+Copyright (c) 2003-2022, Jouni Malinen <j@w1.fi> and contributors
+wifi_tools_linux_test.go:51: WIFI-PACKAGE-PASS
+--- PASS: TestWiFiPackage (4.13s)
+=== RUN   TestDesktopBlockVerification
+--- PASS: TestDesktopBlockVerification (0.98s)
+=== RUN   TestIWSSIDRoundTrip
+--- PASS: TestIWSSIDRoundTrip (0.00s)
+=== RUN   TestXDesktopNativeRowsAndPointer
+--- PASS: TestXDesktopNativeRowsAndPointer (0.85s)
+PASS
+ARM-PASS
+[   16.866147] reboot: Power down
+PASS tests-z
+start nosd-z
+Прошло 00:02:15 | до конца этапа ~ 00:01:27 | до конца сборки с тестами ~ 00:01:43
+Прошло 00:02:25 | до конца этапа ~ 00:01:17 | до конца сборки с тестами ~ 00:01:33
+Прошло 00:02:35 | до конца этапа ~ 00:01:06 | до конца сборки с тестами ~ 00:01:22
+1970/01/01 00:00:01 stage=init.enter
+1970/01/01 00:00:01 stage=filesystems.ready
+1970/01/01 00:00:01 stage=init.version v4z
+1970/01/01 00:00:01 stage=modules.begin
+1970/01/01 00:00:01 open /modules/order: no such file or directory
+1970/01/01 00:00:01 stage=modules.done
+1970/01/01 00:00:01 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:01 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 46 / 1428 MiB used
+1970/01/01 00:00:01 open /dev/fb0: no such file or directory
+1970/01/01 00:00:01 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:01 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:01 stage=selftest.pass cpus=2 high_pages=0
+1970/01/01 00:00:11 stage=sd.device-timeout dev=/dev/mmcblk0p1 error=stat /dev/mmcblk0p1: no such file or directory
+1970/01/01 00:00:11 stage=mem MemAvailable=1413788 Committed_AS=18352
+1970/01/01 00:00:11 stage=desktop.failed error=desktop layer absent: /run/z50-log/DESK3D.SFS
+NO-SD-END
+[   26.058211] reboot: Power down
+PASS nosd-z
+start click-z
+Прошло 00:02:45 | до конца этапа ~ 00:00:56 | до конца сборки с тестами ~ 00:01:12
+Прошло 00:02:55 | до конца этапа ~ 00:00:46 | до конца сборки с тестами ~ 00:01:02
+Прошло 00:03:06 | до конца этапа ~ 00:00:36 | до конца сборки с тестами ~ 00:00:52
+Прошло 00:03:16 | до конца этапа ~ 00:00:26 | до конца сборки с тестами ~ 00:00:42
+Прошло 00:03:26 | до конца этапа ~ 00:00:16 | до конца сборки с тестами ~ 00:00:32
+Прошло 00:03:36 | до конца этапа ~ 00:00:06 | до конца сборки с тестами ~ 00:00:22
+Прошло 00:03:46 | до конца этапа ~ уточняется
+age=v4.session uptime=8.11
+stage=v4.xvfb uptime=9.10
+2026/12/04 08:06:37 stage=desktop.x-input-open elapsed=4.930835888s
+stage=v4.input uptime=9.199
+2026/12/04 08:06:43 stage=desktop.x11-ready elapsed=10.322008096s
+stage=v4.wm-input-ready uptime=14.72
+x:217 y:159 screen:0 window:66
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+35
+stage=v4.settings-ready uptime=20.505
+stage=v4.files-ready uptime=21.492
+visible=0
+dbus-daemon[180]: [session uid=1000 pid=180] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=197 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[180]: [session uid=1000 pid=180] Successfully activated service 'org.xfce.Xfconf'
+103
+198 1000     /opt/z50/input
+258 0        /bin/busybox grep /opt/z50/input
+(xfsettingsd:197): libupower-glib-[1;33mWARNING[0m **: [34m08:06:50.817[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+(xfsettingsd:197): xfsettingsd-[1;33mWARNING[0m **: [34m08:06:50.934[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+x:588 y:365 screen:0 window:4194382
+stage=v4.settings-ready uptime=27.301
+Quick Settings
+panel settings 6291457 46 98
+x:584 y:138 screen:0 window:6291457
+-rw-------    1 1000     1000             1 Dec  4 08:07 /run/z50-x/root/run/user/1000/pointer-speed
+precise=0
+SPEED-PASS
+CLOSE-PASS
+x:359 y:365 screen:0 window:4194392
+stage=v4.files-ready uptime=43.432
+Quick Files
+panel files 6291457 46 98
+CLOSE-PASS
+stage=v4.reader-ready uptime=52.275
+READER-PASS
+stage=v4.keys-ready uptime=53.649
+6291457
+KEYS-PASS
+X11-CHECK-END
+[   63.332422] reboot: Power down
+PASS click-z
+Этап завершён за 00:01:54
+
+Ранний экран и Retro
+Прошло 00:03:49 | до конца этапа ~ 00:00:02 | до конца сборки с тестами ~ 00:00:14
+SAPP 30992 read and checksum PASS
+SAPP 30992 checksum rejection PASS
+normal events [113, 114, 115, 116] writes 1089 delay_ms 2484.5
+retry events [] writes 0 delay_ms 0.0
+gate events [113, 124] writes 0 delay_ms 0.0
+spi events [113, 114, 115, 124] writes 172 delay_ms 224.5
+island events [113, 114, 115, 124] writes 1062 delay_ms 2241.0
+frame events [113, 114, 115, 124] writes 1087 delay_ms 2484.5
+force events [113, 114, 115, 116] writes 1091 delay_ms 2484.5
+stuck events [113, 114, 115, 116, 125] writes 1090 delay_ms 2483.5
+normal rc=0 calls=9 last=1
+short rc=10 calls=1 last=508
+long rc=11 calls=9 last=1
+changed rc=12 calls=9 last=1
+EARLY-2-PASS
+RETRO-EXPORT-PASS
+Этап завершён за 00:00:01
+
+Проверка раннего INITRD
+3fa5ee180d9e0936921897925daad838f0912e96071f845cf27334bc73246660 daa7b40c78aaa0c289b761355f60c4820054e30ddaafba698e6b281e345a8e8f
+Прошло 00:03:51 | до конца этапа ~ 00:00:11 | до конца сборки с тестами ~ 00:00:11
+same 0x224
+shift 0x224
+bad 0x22f
+EARLY2-INITRD-PASS
+Этап завершён за 00:00:02
+ГОТОВО за 00:03:53 • D:\proshivka\linux4\output\20261214-014306

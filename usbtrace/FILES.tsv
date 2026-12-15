@@ -1,0 +1,50 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+CURRENT-USBTRACE3.txt	1794	2026-12-05			FWREF
+CURRENT-USBTRACE4.txt	2521	2026-12-05			FWREF
+README-USBTRACE3.md	6457	2026-12-06	USBTRACE3 — the stock "clock → RAM_PD memory bit" order (EG1630XW + SNAKE.NKA)		USERPATH FWREF
+README-USBTRACE3.ru.md	8962	2026-12-06	USBTRACE3 — стоковый порядок «клок → бит памяти RAM_PD» (EG1630XW + SNAKE.NKA)		USERPATH FWREF
+README-USBTRACE4.md	5704	2026-12-06	USBTRACE4 — the moment the USB-controller memory comes alive in the stock (EG1630XX + SNAKE.NKA)		USERPATH FWREF
+README-USBTRACE4.ru.md	7929	2026-12-06	USBTRACE4 — момент, когда у стока оживает память USB-контроллера (EG1630XX + SNAKE.NKA)		USERPATH FWREF
+README.md	6597	2026-12-06	USBTRACE2 — a journal of the stock USB bring-up (EG1630XV + SNAKE.NKA)		USERPATH FWREF
+README.ru.md	9375	2026-12-06	USBTRACE2 — журнал штатного включения USB (EG1630XV + SNAKE.NKA)		USERPATH FWREF
+build_collector.py	1323	2026-11-22	USBTRACE2 collector -> out/SNAKE.NKA (runs from the Apps line of the S138+ loader in video mode).	build_nka	USERPATH
+build_collector3.py	1452	2026-11-22	USBTRACE3 collector -> out/v3/SNAKE.NKA (runs from the Apps line of the S138+ loader in video mode).	build_nka	USERPATH
+build_collector4.py	1795	2026-12-05	USBTRACE4 collector -> out/v4/SNAKE.NKA (runs from the Apps line of the S138+ loader in video mode).	build_nka	
+build_usbtrace.py	11271	2026-11-22	USBTRACE2 = exact S148 EG1630WI + a passive journal of the stock USB power-up (EG1630XV.BIN).	build_log155, build_log156	USERPATH FWREF
+build_usbtrace3.py	7303	2026-11-22	USBTRACE3 = exact S148 EG1630WI + USBTRACE2 hooks + RAM power-down hook 0x101d95d2 (EG1630XW.BIN).		FWREF
+build_usbtrace4.py	8757	2026-12-05	USBTRACE4 = exact S148 EG1630WI + USBTRACE3 hooks + a live GEVNTADR write test (EG1630XX.BIN).		FWREF
+collector.c	2559	2026-11-22	USBTRACE2 collector (SNAKE.NKA): saves the RAM journal of the USBTRACE2 firmware (EG1630XV) to A:\USBTRC2.BIN.		
+collector3.c	3392	2026-11-22	USBTRACE3 collector (SNAKE.NKA): saves the RAM journal of the USBTRACE3 firmware (EG1630XW) to the first free		
+collector4.c	3592	2026-12-05	USBTRACE4 collector (SNAKE.NKA): saves the RAM journal of the USBTRACE4 firmware (EG1630XX) to the first free		
+qemu_usbtrace3_probe.py	3747	2026-11-22	USBTRACE3 in native QEMU: boot EG1630XW (QEMU-readable address table) to the init-task checkpoint, let it run,	guest_evidence, session_z50	USERPATH FWREF
+qemu_usbtrace4_probe.py	3771	2026-11-23	USBTRACE4 in native QEMU: boot EG1630XX (QEMU-readable address table) to the init-task checkpoint, let it run,	guest_evidence, session_z50	USERPATH FWREF
+qemu_usbtrace_probe.py	3836	2026-11-22	USBTRACE2 in native QEMU: boot EG1630XV to the init-task checkpoint, let it run, read the RAM ring over the	guest_evidence, session_z50	USERPATH FWREF
+read_usbtrace.py	5993	2026-11-22	Decode A:\\USBTRC2.BIN (USBTRACE2 ring, usbtrace2.c) -> <file>.json and <file>.txt.		
+read_usbtrace3.py	8087	2026-11-22	Decode A:\\USBTR3x.BIN (USBTRACE3 ring, usbtrace3.c) -> <file>.json and <file>.txt.		
+read_usbtrace4.py	10021	2026-12-05	Decode A:\\USBTR4x.BIN (USBTRACE4 ring, usbtrace4.c) -> <file>.json and <file>.txt.		
+test_collector.py	3278	2026-12-05	USBTRACE2 collector (out/SNAKE.NKA) as compiled ARM code on the S140 application fixture (Unicorn).	test_usbclk, unicorn	FWREF
+test_collector3.py	3802	2026-11-22	USBTRACE3 collector (out/v3/SNAKE.NKA) as compiled ARM code on the S140 application fixture (Unicorn).	test_usbclk, unicorn	USERPATH FWREF
+test_collector4.py	3970	2026-11-23	USBTRACE4 collector (out/v4/SNAKE.NKA) as compiled ARM code on the S140 application fixture (Unicorn).	test_usbclk, unicorn	USERPATH FWREF
+test_usbtrace.py	10367	2026-11-22	USBTRACE2 (EG1630XV) in Unicorn: every hooked window, original WI bytes vs patched image, and the journal.	unicorn	FWREF
+test_usbtrace3.py	14044	2026-11-22	USBTRACE3 (EG1630XW) in Unicorn: every hooked window, original WI bytes vs patched image, and the journal.	unicorn	FWREF
+test_usbtrace4.py	17288	2026-11-23	USBTRACE4 (EG1630XX) in Unicorn: every hooked window, original WI bytes vs patched image, and the journal.	unicorn	FWREF
+usbtrace2.c	6820	2026-11-22	USBTRACE2: journal of the stock USB power-up for the Linux USB work (doc mv10/docs/41-USB-HANDOFF-RU.md).		
+usbtrace3.c	9740	2026-11-22	USBTRACE3: USBTRACE2 + every RAM power-down request (0x101d95d2, register 0x04281058/0x0428105C) in its own		
+usbtrace4.c	14867	2026-11-23	USBTRACE4: USBTRACE3 + a live test of the DWC3 event-buffer address register (GEVNTADR 0x2AA0C400) on every hook		
+runs/lcd-probe-20261123/i2c_probe.py	2699	2026-11-23	I2C ch2 (Cadence, 0x2c01a000) writes in a QEMU stock boot (boot_health --lens-ack --calibration-nor	boot_health, session_z50, z50_input	USERPATH
+tools/callers_ut.py	1400	2026-11-22	Thumb BL/BLX/B.W callers and literal pointers for the USBTRACE1 hook functions (WI image).		USERPATH FWREF
+tools/cmp_stock_pages.py	1403	2026-11-23	Stock S70L page dumps (USB up) vs Linux r43 'z50: pg:' lines: every word that differs.		USERPATH
+tools/dev_ids.py	1299	2026-11-22	Device ids passed to 0x101bbfb4 / 0x101bbf9e (r0), with the calling site; filter by id or region.	capstone	USERPATH FWREF
+tools/dis_ut.py	760	2026-11-22		capstone	USERPATH FWREF
+tools/egcallers.py	1302	2026-11-23	Thumb BL/BLX/B.W callers + literal pointers of targets in EG1630WI.BIN. Usage: egcallers.py addr ...		USERPATH FWREF
+tools/egdis.py	874	2026-11-23	Thumb disassembly of EG1630WI.BIN (base 0x10020000). Usage: dis.py lo:hi [lo:hi ...]	capstone	USERPATH FWREF
+tools/egwords.py	507	2026-11-23	Dump u32 words of EG1630WI.BIN. Usage: egwords.py addr[:count] ...		USERPATH FWREF
+tools/irq_regs.py	1584	2026-11-22	List calls of 0x101aeea6 (register IRQ handler?) with r0 = number and r1 = handler, WI image.	capstone	USERPATH FWREF
+tools/lit_users.py	1282	2026-11-23	Code that loads a literal in [lo, hi] (Thumb ldr rX,[pc,#]) in the WI image; prints site, register, value and	capstone	USERPATH FWREF
+tools/z50-cmds.ps1	3341	2026-11-23	Runs several Z50 Linux console commands over one COM open (WinAPI, like z50-raw-com.ps1) and logs the output.		
+v1/build_collector.py	1881	2026-11-22	include <stdint.h> include "z50_text.h		USERPATH
+v1/build_usbtrace.py	5170	2026-11-22	Preserve actual literal load, not just the current literal value.	build_z50, capstone, keystone	USERPATH FWREF
+v1/collector.c	1249	2026-11-22	USBTRACE1 collector. No live MMIO probing or firmware modification. */ include <stdint.h>		
+v1/read_usbtrace.py	2067	2026-11-22	Decode committed USBTRACE1 records. Firmware hooks are sampled points, not a full bus trace.		
+v1/test_collector.py	1290	2026-11-22		test_usbclk, unicorn	USERPATH FWREF
+v1/test_usbtrace.py	3841	2026-11-22	Execute each patched window and original ARM bytes; compare native effects.	unicorn	

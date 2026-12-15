@@ -1,0 +1,17 @@
+stage=retro.lcd elapsed_ms=5012 scans=123 changed=0 direct=123 max_gap_ms=97
+loops=115851 rx=7466 invalid=503 timeouts=0 reprobes=485 slow2ms=40
+1225.95 517.16
+SNES ms=5005 frames=249 displayed=125 target=50 direct=125 busy=0 late=1
+SNES ms=5005 frames=249 displayed=124 target=50 direct=124 busy=0 late=5
+SNES ms=5043 frames=251 displayed=126 target=50 direct=126 busy=0 late=2
+SNES ms=5012 frames=248 displayed=124 target=50 direct=124 busy=0 late=16
+0000000   4  53  52  39  23  36  38  25  36   0
+0000012
+lr-x------    1 1000     1000            64 Dec  4 08:19 /proc/578/fd/5 -> /dev/z50pad
+ 26:    1172775    1197434 GIC-0  27 Level     arch_timer
+ 29:    1050651          0 GIC-0 190 Level     2c090020.bt-uart
+IPI3:     190662     271110  Function call interrupts
+ 31:      11174          0 GIC-0 230 Level     mmc0
+ 32:       8267          0 GIC-0 236 Level     dwc3
+ 33:       8135          0 GIC-0 233 Level     mmc1
+snes25

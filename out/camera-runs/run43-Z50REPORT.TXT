@@ -1,0 +1,84 @@
+Отчёт о запуске Linux на Z50
+
+Загрузчик: последняя отметка 0x93 — Служба ранних меток для ядра установлена и проверена записью на карту; прыжок в ядро Linux.
+  SCTLR=0x00c50878 CNTFRQ=48000000 Гц CPSR=0x60000153 CBAR=0x04300000 счётчик=0xe11a0b52
+  r27 включение EG: 0x04281028 0x310041de -> 0x310041d0, ожидание 0x12c8 тиков, 0x04281030 0x3f001303; клоки 0x04280084 = 0x00000000; 0x04281044 = 0x00000000; мейлбокс ответил на команды (биты 0,1,3) 0x0; 0x0426A000 = 0xf
+  r32 промежуточные клоки/сбросы (до последующих шагов): 0x04281038 0x00000000 -> 0x00000000, 0x0428103c 0x00000000 -> 0x0f070000, 0x04281040 0x00000800 -> 0xcc900900, 0x04281044 0x00200000 -> 0xa039a000, 0x04281048 0x00000000 -> 0x00000000, 0x0428104c 0x00000000 -> 0x20080a0b
+  r34 мейлбокс 0x04287000: ответ на команды (бит n = команда n) 0xb; +0..+1C до: 0 0 0 3f 0 3f 3f 0; после: 3000 0 0 34 0 34 34 0 (сток 3110 0 1 3c 0 3c 3c 0)
+  r35 домен 8: 0x04281030 0x3f001303 -> 0x09032c00 (сток 0x09032c00); 0x0426A000 0xf -> 0xf (сток 0x1f)
+
+Ранние метки ядра (служба загрузчика): записей 14, последняя 0x35, ошибок записи на карту 0
+  #1   0x0f загрузчик: служба установлена, прыжок в ZIMAGE; значение 0xa2000000, SCTLR 0x00c50878
+  #2   0x11 распаковщик: первая инструкция (MMU выключен); значение 0x00006040, SCTLR 0x00c50878 +2.4 мс
+  #3   0x12 распаковщик: кэш включён, начинается распаковка; значение 0x00006040, SCTLR 0x00c5187d +7814.4 мс
+  #4   0x13 распаковщик: ядро распаковано; значение 0x00006040, SCTLR 0x00c5187d +199.6 мс
+  #5   0x14 распаковщик: прыжок в распакованное ядро; значение 0x00006040, SCTLR 0x00c51878 +2.0 мс
+  #6   0x21 ядро head.S: stext, режим SVC; значение 0x00006040, SCTLR 0x00c51878 +1.0 мс
+  #7   0x22 ядро head.S: тип процессора найден; значение 0x00006040, SCTLR 0x00c51878 +331.0 мс
+  #8   0x23 ядро head.S: таблицы страниц построены, включается MMU; значение 0x00006040, SCTLR 0x00c51878 +1.2 мс
+  #9   0x24 ядро head.S: MMU включён (__mmap_switched); значение 0x00006040, SCTLR 0x10c5387d +1.0 мс
+  #10  0x31 ядро C: start_kernel; значение 0x00000000, SCTLR 0x10c5387d +1.8 мс
+  #11  0x32 ядро C: setup_arch начат, журнал ядра на карту включается; значение 0x00000000, SCTLR 0x10c5387d +1.1 мс
+  #12  0x33 ядро C: setup_processor пройден; значение 0x410fc075, SCTLR 0x10c5387d +11.0 мс
+  #13  0x34 ядро C: DTB разобран (setup_machine_fdt); значение 0xa8000000, SCTLR 0x10c5387d +2.5 мс
+  #14  0x35 ядро C: fixmap/early_ioremap готовы, дальше разбор командной строки; значение 0x00000000, SCTLR 0x10c5387d +0.9 мс
+
+Ядро Linux: последняя отметка этапа — ядро запускает /init; в журнале 50191 символов, ошибок записи на карту 0, оборотов кольца 0.
+  [    0.000000] stage=kernel.enter
+  [    0.000000] stage=z50.led-3
+  [    0.000000] stage=kernel.arch-ready
+  [    0.000000] stage=z50.led-4
+  [    0.000000] stage=kernel.irq-init-returned
+  [    0.000000] stage=z50.led-5
+  [    0.003080] stage=kernel.time-init-returned
+  [    0.004050] stage=z50.led-6
+  [    4.501497] stage=kernel.exec-init
+  [    4.502917] stage=z50.led-7
+  [   14.730080] z50-init: stage=init.led-done
+  [   14.732982] z50-init: stage=modules.begin
+  [   14.735229] z50-init: open /modules/order: no such file or directory
+  [   14.736905] z50-init: stage=modules.done
+  [   14.738780] z50-init: journal: serial only (z50.logdev unset)
+  [   14.749547] z50-init: Z50 Linux GUI started. Online CPUs 0-1. RAM 21 / 1007 MiB used
+  [   14.824350] z50-init: stage=display.open width=720 height=480
+  [   15.492566] z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+  [   15.568764] z50-init: stage=display.first-frame
+  [   15.597596] z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+  [   15.599096] z50-init: stage=selftest.pass cpus=2 high_pages=0
+  [   57.795695] z50-init: stage=usb.console /dev/ttyGS0
+USB: во всех сохранённых снимках GEVNTADR=0. Буфер событий не настроен; наличие ttyGS0 не подтверждает соединение с ПК. Причина нулевого адреса ещё не установлена.
+  [   51.981823] z50: usb: r40 addrtest r42 after cable wrote 0xa0001000 read 0x0 SIZ 0x80000000
+  [   51.982104] z50: usb: r40 addrtest r42 after cable wrote 0xc95c8c00 read 0x0 SIZ 0x80000000
+  [   51.982252] z50: usb: r40 addrtest r42 after cable wrote 0x1000 read 0x0 SIZ 0x80000000
+  [   51.982380] z50: usb: r40 addrtest restored ADR 0x0:0x0 SIZ 0x0
+  [   52.701823] z50: usb: r40 addrtest r29 before CSFTRST wrote 0xa0001000 read 0x0 SIZ 0x80000000
+  [   52.702101] z50: usb: r40 addrtest r29 before CSFTRST wrote 0xc95c8c00 read 0x0 SIZ 0x80000000
+  [   52.702270] z50: usb: r40 addrtest r29 before CSFTRST wrote 0x1000 read 0x0 SIZ 0x80000000
+  [   52.702415] z50: usb: r40 addrtest restored ADR 0x0:0x0 SIZ 0x0
+  [   53.421849] z50: usb: r40 addrtest r29 after CSFTRST wrote 0xa0001000 read 0x0 SIZ 0x80000000
+  [   53.422132] z50: usb: r40 addrtest r29 after CSFTRST wrote 0xc95c8c00 read 0x0 SIZ 0x80000000
+  [   53.422291] z50: usb: r40 addrtest r29 after CSFTRST wrote 0x1000 read 0x0 SIZ 0x80000000
+  [   53.422426] z50: usb: r40 addrtest restored ADR 0x0:0x0 SIZ 0x0
+  [   54.141877] z50: usb: r40 addrtest r29 after ALL_FIFO_FLUSH wrote 0xa0001000 read 0x0 SIZ 0x80000000
+  [   54.142158] z50: usb: r40 addrtest r29 after ALL_FIFO_FLUSH wrote 0xc95c8c00 read 0x0 SIZ 0x80000000
+  [   54.142317] z50: usb: r40 addrtest r29 after ALL_FIFO_FLUSH wrote 0x1000 read 0x0 SIZ 0x80000000
+  [   54.142454] z50: usb: r40 addrtest restored ADR 0x0:0x0 SIZ 0x0
+  [   54.142574] z50: usb: r40 addrtest r29 EG global config wrote 0xa0001000 read 0x0 SIZ 0x80000000
+  [   54.142715] z50: usb: r40 addrtest r29 EG global config wrote 0xc95c8c00 read 0x0 SIZ 0x80000000
+  [   54.142854] z50: usb: r40 addrtest r29 EG global config wrote 0x1000 read 0x0 SIZ 0x80000000
+  [   54.142995] z50: usb: r40 addrtest restored ADR 0x0:0x0 SIZ 0x0
+  [   54.145866] z50: usb: r25 sysctl 04281000: 00000300 00000000 00000000 00000000 00000000 00000000 00000000 07030101
+  [   54.146055] z50: usb: r25 sysctl 04281020: 00010101 00000000 310041d0 01630000 09032c00 20000000 00860b00 0f0f0000
+  [   54.146237] z50: usb: r25 sysctl 04281040: dd9b090f b03db08a 00000080 30bbbbbb 00000000 00000000 61c80000 00000001
+  [   54.146408] z50: usb: r25 sysctl 04281060: 00000008 00000000 00080009 00000000 00000000 00000000 00000000 00000000
+  [   56.302443] z50: usb: r40 addrtest r40 before driver wrote 0xa0001000 read 0x0 SIZ 0x80000000
+  [   56.302712] z50: usb: r40 addrtest r40 before driver wrote 0xc95c8c00 read 0x0 SIZ 0x80000000
+  [   56.302863] z50: usb: r40 addrtest r40 before driver wrote 0x1000 read 0x0 SIZ 0x80000000
+  [   56.302994] z50: usb: r40 addrtest restored ADR 0x0:0x0 SIZ 0x0
+Последние строки журнала (здесь ядро было последним, когда писало):
+  [  178.701843] z50: alive 170s
+  [  181.901879] z50: usb: t+115s: DSTS 0xc7550 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x0 phy 0x40 irq 29 count 0 kicks 0
+  [  186.941870] z50: usb: t+120s: DSTS 0xc7550 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x0 phy 0x40 irq 29 count 0 kicks 0
+  [  188.951832] z50: alive 180s
+  [  191.981829] z50: usb: t+125s: DSTS 0x108ea9 DCTL 0x80f00000 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x0 phy 0x50 irq 29 count 0 kicks 0
+Полный журнал ядра: KERNLOG.TXT

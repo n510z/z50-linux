@@ -1,0 +1,43 @@
+AVC 3840x2160 frames=2298 period=33.366666ms
+TOTAL 76676 0
+segment 0:30 bytes=20790109
+POS 0
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24317us
+POS 200
+POS 400
+POS 600
+POS 800
+POS 967
+  drain 30: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=0us
+shown=27 dropped=3
+segment 30:135 bytes=56257602
+POS 1000
+  frame 31: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23833us
+POS 1201
+POS 1401
+POS 1601
+POS 1801
+POS 2001
+  frame 61: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23901us
+POS 2202
+POS 2402
+POS 2602
+POS 2802
+POS 3002
+  frame 91: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=24494us
+POS 3203
+POS 3403
+POS 3603
+POS 3803
+POS 4003
+  frame 121: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23796us
+POS 4204
+POS 4404
+POS 4471
+  drain 135: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=0us
+shown=100 dropped=5
+segment 135:240 bytes=55721392
+shown=0 dropped=0
+DISPLAY flips=127 max_gap_ms=1513 stalls150=1
+TIMEOUT
+Z50_H264_IOC_START: connection timed out

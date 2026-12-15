@@ -1,0 +1,12 @@
+sh /run/movie -movie -show -lcdw 480 -frames 90 -file /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV
+AVC 3840x2160 frames=501 period=33.366666ms
+segment 0:90 bytes=52747659
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23832us
+  frame 31: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23987us
+  frame 61: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=24233us
+  drain 90: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=0us
+shown=88 dropped=2
+outputs=90 total=5.146641933s
+sh cat /proc/interrupts | grep h264; cat /proc/loadavg
+28:        525          0 GIC-0 110 Level     z50-h264
+3.72 4.60 3.34 2/108 1000

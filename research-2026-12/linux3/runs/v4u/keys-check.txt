@@ -1,0 +1,12 @@
+user if [ "$(xdotool getactivewindow getwindowname)" = "Z50 Video" ]; then xdotool key Escape; fi; setsid xev -name KeysCheck -event keyboard >/run/user/1000/keycheck.log 2>&1 </dev/null &
+
+user sleep 2; w=$(xdotool search --onlyvisible --name "^KeysCheck$"|head -n1); if test -n "$w"; then xdotool windowactivate "$w"; setsid /opt/z50/keys >/run/user/1000/keys2.log 2>&1 </dev/null & fi
+
+user sleep 1; w=$(xdotool search --onlyvisible --name "^Z50 Keys$"|head -n1); if [ -n "$w" ] && [ "$(xdotool getactivewindow getwindowname)" = "KeysCheck" ]; then xdotool mousemove 629 408 click 1 mousemove 41 457 click 1 mousemove 34 313 click 1 mousemove 639 455 click 1; sleep 1; grep keysym /run/user/1000/keycheck.log |head -10; xdotool search --onlyvisible --name "^Z50 Keys$" || echo closed; xdotool getactivewindow windowclose; fi
+state 0x0, keycode 60 (keysym 0x2e, period), same_screen YES,
+    state 0x0, keycode 60 (keysym 0x2e, period), same_screen YES,
+    state 0x0, keycode 50 (keysym 0xffe1, Shift_L), same_screen YES,
+    state 0x1, keycode 10 (keysym 0x21, exclam), same_screen YES,
+    state 0x1, keycode 10 (keysym 0x21, exclam), same_screen YES,
+    state 0x1, keycode 50 (keysym 0xffe1, Shift_L), same_screen YES,
+closed

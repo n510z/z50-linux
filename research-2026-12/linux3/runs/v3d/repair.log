@@ -1,0 +1,64 @@
++ modprobe virtio_blk
++ ls /dev/vda /dev/vdb
+[1;35m/dev/vda[m  [1;35m/dev/vdb[m
++ apk verify /pkg/e2fsprogs-1.47.4-r0.apk /pkg/e2fsprogs-libs-1.47.4-r0.apk /pkg/libblkid-2.42.3-r1.apk /pkg/libbz2-1.0.8-r6.apk /pkg/libcom_err-1.47.4-r0.apk /pkg/libeconf-0.8.3-r0.apk /pkg/libintl-1.0-r0.apk /pkg/libuuid-2.42.3-r1.apk /pkg/lz4-libs-1.10.0-r1.apk /pkg/lzo-2.10-r5.apk /pkg/musl-1.2.6-r3.apk /pkg/squashfs-tools-4.7.5-r0.apk /pkg/xz-libs-5.8.5-r0.apk /pkg/zlib-1.4-r0.apk /pkg/zstd-libs-1.6.0-r1.apk
+/pkg/e2fsprogs-1.47.4-r0.apk: OK
+/pkg/e2fsprogs-libs-1.47.4-r0.apk: OK
+/pkg/libblkid-2.42.3-r1.apk: OK
+/pkg/libbz2-1.0.8-r6.apk: OK
+/pkg/libcom_err-1.47.4-r0.apk: OK
+/pkg/libeconf-0.8.3-r0.apk: OK
+/pkg/libintl-1.0-r0.apk: OK
+/pkg/libuuid-2.42.3-r1.apk: OK
+/pkg/lz4-libs-1.10.0-r1.apk: OK
+/pkg/lzo-2.10-r5.apk: OK
+/pkg/musl-1.2.6-r3.apk: OK
+/pkg/squashfs-tools-4.7.5-r0.apk: OK
+/pkg/xz-libs-5.8.5-r0.apk: OK
+/pkg/zlib-1.4-r0.apk: OK
+/pkg/zstd-libs-1.6.0-r1.apk: OK
++ mkdir /lab
++ tar -xzf /pkg/e2fsprogs-1.47.4-r0.apk -C /lab
++ tar -xzf /pkg/e2fsprogs-libs-1.47.4-r0.apk -C /lab
++ tar -xzf /pkg/libblkid-2.42.3-r1.apk -C /lab
++ tar -xzf /pkg/libbz2-1.0.8-r6.apk -C /lab
++ tar -xzf /pkg/libcom_err-1.47.4-r0.apk -C /lab
++ tar -xzf /pkg/libeconf-0.8.3-r0.apk -C /lab
++ tar -xzf /pkg/libintl-1.0-r0.apk -C /lab
++ tar -xzf /pkg/libuuid-2.42.3-r1.apk -C /lab
++ tar -xzf /pkg/lz4-libs-1.10.0-r1.apk -C /lab
++ tar -xzf /pkg/lzo-2.10-r5.apk -C /lab
++ tar -xzf /pkg/musl-1.2.6-r3.apk -C /lab
++ tar -xzf /pkg/squashfs-tools-4.7.5-r0.apk -C /lab
++ tar -xzf /pkg/xz-libs-5.8.5-r0.apk -C /lab
++ tar -xzf /pkg/zlib-1.4-r0.apk -C /lab
++ tar -xzf /pkg/zstd-libs-1.6.0-r1.apk -C /lab
++ export 'PATH=/lab/usr/sbin:/lab/sbin:/lab/usr/bin:/lab/bin:/bin:/sbin:/usr/bin:/usr/sbin'
++ export 'LD_LIBRARY_PATH=/lab/usr/lib:/lab/lib'
++ e2fsck -fp /dev/vda
+/dev/vda: 66/8192 files (6.1% non-contiguous), 3910/32768 blocks
++ test 1 '=' 1
++ e2fsck -fn /dev/vda
+e2fsck 1.47.4 (6-Mar-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/vda: 66/8192 files (6.1% non-contiguous), 3910/32768 blocks
++ e2fsck -fp /dev/vdb
+/dev/vdb: 21/2048 files (0.0% non-contiguous), 570/8192 blocks
++ test 1 '=' 1
++ e2fsck -fn /dev/vdb
+e2fsck 1.47.4 (6-Mar-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/vdb: 21/2048 files (0.0% non-contiguous), 570/8192 blocks
++ echo LAB-PASS
+LAB-PASS
++ sync
++ poweroff -f
+[    8.843792] reboot: Power down

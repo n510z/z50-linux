@@ -1,0 +1,28 @@
+=== RUN   TestPower26Stages
+--- PASS: TestPower26Stages (0.00s)
+=== RUN   TestPower26FailClosed
+--- PASS: TestPower26FailClosed (0.00s)
+=== RUN   TestPower27NoChargeMode
+--- PASS: TestPower27NoChargeMode (0.00s)
+=== RUN   TestPower26Card
+--- PASS: TestPower26Card (0.00s)
+=== RUN   TestCameraButtonReports
+--- PASS: TestCameraButtonReports (0.00s)
+=== RUN   TestCameraVersionExchange
+--- PASS: TestCameraVersionExchange (0.00s)
+=== RUN   TestCameraReceiveAck
+--- PASS: TestCameraReceiveAck (0.00s)
+=== RUN   TestPowerLeverTransitions
+--- PASS: TestPowerLeverTransitions (0.00s)
+=== RUN   TestHealthRequest
+--- PASS: TestHealthRequest (0.00s)
+=== RUN   TestHealthNotice
+--- PASS: TestHealthNotice (0.00s)
+=== RUN   TestRadioPrepareStockPacket
+--- PASS: TestRadioPrepareStockPacket (0.00s)
+=== RUN   TestRadioRequests
+--- PASS: TestRadioRequests (0.00s)
+=== RUN   TestGameChord
+--- PASS: TestGameChord (0.00s)
+PASS
+ok  	command-line-arguments	0.459s

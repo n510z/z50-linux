@@ -1,0 +1,34 @@
+panel 0x38 firmware register=91
+tap 1
+ 28:       3891          0 GIC-0 110 Level     z50-h264
+AVC 1920x1080 frames=432 period=41.666666ms
+TOTAL 17999 11999
+segment 288:336 bytes=1842672
+POS 11999
+  frame 1: bank=0 1920x1088 y=0xb1000000 c=0xb11fe000 dec=6177us
+POS 12249
+POS 12499
+POS 12749
+POS 12999
+POS 13249
+  frame 31: bank=4 1920x1088 y=0xb3f76000 c=0xb4174000 dec=6317us
+POS 13499
+POS 13749
+POS 13958
+  drain 48: bank=8 1920x1088 y=0xb9000000 c=0xb91fe000 dec=0us
+outputs=48 total=917.084416ms shown=0 playing=0s
+ 28:       4036          0 GIC-0 110 Level     z50-h264
+frame-ready
+bank 0 best 327 MAE YUV [22.25  7.34  5.95] err>16 21.77
+bank 1 best 328 MAE YUV [22.32  6.38  5.47] err>16 19.03
+bank 2 best 329 MAE YUV [22.05  5.7   5.2 ] err>16 19.57
+bank 3 best 330 MAE YUV [20.75  5.29  5.2 ] err>16 16.05
+bank 4 best 331 MAE YUV [22.17  4.25  4.69] err>16 14.27
+bank 5 best 332 MAE YUV [22.4   4.21  4.69] err>16 15.18
+bank 6 best 333 MAE YUV [28.28  5.02  4.7 ] err>16 17.89
+bank 7 best 334 MAE YUV [29.64  5.51  5.52] err>16 20.19
+bank 8 best 335 MAE YUV [29.56  5.64  5.54] err>16 21.38
+bank 9 best 323 MAE YUV [23.64  7.7   6.3 ] err>16 21.4
+bank 10 best 324 MAE YUV [24.41  7.72  6.44] err>16 22.81
+bank 11 best 325 MAE YUV [26.6   8.14  6.53] err>16 23.35
+bank 12 best 326 MAE YUV [23.32  7.53  6.16] err>16 21.16

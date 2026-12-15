@@ -1,0 +1,9 @@
+runs/v4/reader 7076
+saved /run/v4t.xz 7076 bytes sha256 515a078e1b1b21b0be6e0a9b1795f46a1c3884ac859ca9f565235c8477b516c9
+installed /run/z50-x/root/opt/z50/reader
+initrd-src/browser.py 3748
+saved /run/v4t.xz 3748 bytes sha256 f3b9a9b4de25359f8604b67974bf0bf4a6e9b411045975c50b195e3bcaacb228
+installed /run/z50-x/root/opt/z50/browser.py
+initrd-src/jwmrc 952
+saved /run/v4t.xz 952 bytes sha256 28e0cf5bd9c06d8a1daf1219389782f6cd56642ef64ebe65f14d6335135d0f52
+installed /run/z50-x/root/opt/z50/jwmrc.new

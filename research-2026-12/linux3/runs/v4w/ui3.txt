@@ -1,0 +1,16 @@
+user cat /run/user/1000/ui-check.log; ps -eo pid,etime,pcpu,comm|grep -E 'media|movie'; if test "$(xdotool getwindowfocus getwindowname)" = 'Z50 Video'; then xdotool key Escape;fi; sleep 1; if test "$(xdotool getwindowfocus getwindowname)" = 'Quick Files'; then xdotool key Escape;fi
+stage=v4.files-ready uptime=392.695
+stage=v4.media-ready uptime=472.510
+stage=v4.first-pos uptime=474.169
+  521       00:26  2.5 media
+  524       00:25 26.6 movie
+sh cat /proc/interrupts |grep h264; dmesg|grep -E 'stage=movie|h264.*(out|close)' |tail -10
+28:       2255          0 GIC-0 110 Level     z50-h264
+[  114.151183] z50-init: stage=movie.stop error=FORMAT
+[  138.336242] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=187 result=0
+[  142.966652] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=189 result=0
+[  143.043217] z50-init: stage=movie.stop complete
+[  269.526574] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=49 result=0
+[  273.926532] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=107 result=0
+[  475.661560] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=76 result=0
+[  499.420688] z50-init: stage=movie.stop error=FAILED

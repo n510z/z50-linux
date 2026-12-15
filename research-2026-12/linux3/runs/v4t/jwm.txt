@@ -1,0 +1,39 @@
+sh cd /run/z50-x/root/opt/z50 && cp jwmrc jwmrc.v4s && cp jwmrc.test jwmrc
+
+user jwm -restart; echo jwm=$?
+jwm=0
+sh cat /proc/loadavg; ps | grep -E "jwm|vlc|Webkit|exmcu" | cut -c1-70; cat /proc/interrupts | grep h264; cat /run/filmrelay.log
+3.33 3.59 3.33 3/112 1102
+  196 0        /proc/self/exe exmcu-rx
+  295 1000     jwm -f /opt/z50/jwmrc
+ 1101 0        /bin/busybox sh -c cat /proc/loadavg; ps | grep -E "jwm
+ 1103 0        {ps} /bin/busybox sh -c cat /proc/loadavg; ps | grep -E
+ 1104 0        grep -E jwm|vlc|Webkit|exmcu
+ 1105 0        {cut} /bin/busybox sh -c cat /proc/loadavg; ps | grep -
+ 28:        525          0 GIC-0 110 Level     z50-h264
+user ls -l /usr/lib/arm-linux-gnueabi/libxml2.so.2; cat /opt/z50/browser.py | tail -18; grep -n "load_uri\|Browser(\|def __init__" /opt/z50/browser.py
+lrwxrwxrwx 1 root root 17 Jun  7 15:53 /usr/lib/arm-linux-gnueabi/libxml2.so.2 -> libxml2.so.2.9.14
+            window.start_engine()
+        return False
+    GLib.timeout_add_seconds(3, warm_engine)
+    Gtk.main()
+
+
+if __name__ == "__main__":
+    import sys
+    if "--resident" in sys.argv:
+        resident_browser()
+        sys.exit(0)
+    if "--wifi" in sys.argv:
+        window = wifi()
+    else:
+        window = Browser(deferred=True)
+        window.show_all()
+        window.maximize()
+    Gtk.main()
+32:class Browser(Gtk.Window):
+33:    def __init__(self, deferred=False, resident=False):
+102:            self.view.load_uri(self.pending_uri)
+123:            self.view.load_uri(value)
+227:        new = Browser(deferred=True, resident=True)
+278:        window = Browser(deferred=True)

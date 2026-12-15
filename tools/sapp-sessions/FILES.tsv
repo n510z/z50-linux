@@ -1,0 +1,228 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+run_kernel_unicorn.py	9518	2026-11-21	Run the real Z50 zImage + DTB + initramfs in Unicorn exactly as SAPP linux-r2 leaves the CPU.	klog_v2, unicorn, z50_service	
+test_ddr_windows.py	10179	2026-11-27	Exercise the SRAM handoff with disappearing loader RAM and relocated DDR contents.	build_sapp_linux, unicorn	
+test_r27_powerup.py	3168	2026-11-22		build_sapp_linux, unicorn	USERPATH
+test_r28_domain.py	2600	2026-11-22	Regression: domain probe must preserve board GPIO/clock state and reach Linux.	build_sapp_linux	FWREF
+test_r40_stocknopd.py	2390	2026-11-22	Regression: r40 loader = r36 without the RAM_PD step and without loader DWC3 access, reaching Linux.	build_sapp_linux, unicorn	FWREF
+test_r41_stocknopd.py	2498	2026-11-22	Regression: r41 loader = r40 loader (r36 without the RAM_PD step, no loader DWC3 access), reaching Linux.	build_sapp_linux, unicorn	FWREF
+test_r42_stocknopd.py	2506	2026-11-23	Regression: r42 loader = r40 loader (r36 without the RAM_PD step, no loader DWC3 access), reaching Linux.	build_sapp_linux, unicorn	FWREF
+test_r43_stocknopd.py	2520	2026-11-23	Regression: r43 loader = r40 loader (r36 without the RAM_PD step, no loader DWC3 access), reaching Linux.	build_sapp_linux, unicorn	FWREF
+test_r44_stocknopd.py	2559	2026-11-23	Regression: r44 loader = r40 loader (r36 without the RAM_PD step, no loader DWC3 access), reaching Linux.	build_sapp_linux, unicorn	FWREF
+test_r45_stocknopd.py	2565	2026-11-23		build_sapp_linux, unicorn	FWREF
+test_r46_stocknopd.py	2567	2026-11-23		build_sapp_linux, unicorn	FWREF
+test_r47_stocknopd.py	2569	2026-11-23		build_sapp_linux, unicorn	FWREF
+test_r48_stocknopd.py	2571	2026-11-23		build_sapp_linux, unicorn	FWREF
+test_sapp_linux.py	21250	2026-11-27	Unicorn run of SAPP linux-r3: bootstrap + LNXSTG.BIN with mocked ROM card/FAT calls and SDHCI PIO.	build_sapp_linux, unicorn, z50_service	FWREF
+session-2026-11-22/build_usbclk.py	677	2026-11-22	Build USBCLK.NKA with the project's NKA builder (emulator/tools/build_nka.py), app source in mv10/apps/usbclk.	build_nka	USERPATH
+session-2026-11-22/fix_reader_r31.py	602	2026-11-22			USERPATH
+session-2026-11-22/make_r27.py	2980	2026-11-22	linux-r27 release: the r26 kernel + initramfs, DTB bootargs + z50_stages.pgdump=1, loader with the EG power-up.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r29c.py	2676	2026-11-22	linux-r29c: r29 kernel/initramfs/loader mode, DTB bootargs + z50_stages.rampd=0 (skip the RAM_PD clear).	build_sapp_linux	USERPATH
+session-2026-11-22/make_r30.py	896	2026-11-22	linux-r30: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'domain67'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r31.py	888	2026-11-22	linux-r31: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'clocks'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r32.py	909	2026-11-22	linux-r32: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'clkrst'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r33.py	917	2026-11-22	linux-r33: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'clkstock'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r34.py	913	2026-11-22	linux-r34: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'clkmbox'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r35.py	909	2026-11-22	linux-r35: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'usbdom'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r36.py	917	2026-11-22	linux-r36: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'stockall'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r37.py	925	2026-11-22	linux-r37: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'stockprobe'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r38.py	925	2026-11-22	linux-r38: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'stockprobe'.	build_sapp_linux	USERPATH
+session-2026-11-22/make_r39.py	921	2026-11-22	linux-r39: r29c kernel/DTB (rampd=0, pgdump=1) + loader mode 'stocknopd'.	build_sapp_linux	USERPATH
+session-2026-11-22/patch_r27_fields.py	2040	2026-11-22	linux-r27: keep the power-up readbacks in report words 16..23 (+64..+92); checkpoint_soft owns +24..+36.		USERPATH
+session-2026-11-22/patch_r27_loader.py	8033	2026-11-22	Apply the linux-r27 change to linux/sapp/build_sapp_linux.py (EG 0x10053884 power-up in the loader).		USERPATH
+session-2026-11-22/patch_r27_reader.py	1484	2026-11-22	read_z50_card.py: print the linux-r27 power-up readbacks (BOOTLOG report words 16..23).		USERPATH
+session-2026-11-22/patch_r30_loader.py	4429	2026-11-22	linux-r30: loader mode 'domain67' = r28 domain probe + power domain bits 6/7 of 0x04281028 (EG table entry 3).		USERPATH
+session-2026-11-22/patch_r31_loader.py	4526	2026-11-22	linux-r31: loader mode 'clocks' = r30 'domain67' + EG boot clock enables 0x04280078-88 (never ran on camera).		USERPATH
+session-2026-11-22/patch_r32_loader.py	4750	2026-11-22	linux-r32: loader mode 'clkrst' = r28 'domain' + boot-only clock/reset enables of 0x04281038-4C.		USERPATH
+session-2026-11-22/patch_r33_loader.py	4610	2026-11-22	linux-r33: loader mode 'clkstock' = r32 'clkrst' + the remaining stock bits of 0x04281038-4C.		USERPATH
+session-2026-11-22/patch_r34_loader.py	4841	2026-11-22	linux-r34: loader mode 'clkmbox' = r32 'clkrst' + EG boot mailbox commands 0, 1, 3 at 0x04287000.		USERPATH
+session-2026-11-22/patch_r35_loader.py	5050	2026-11-22	linux-r35: loader mode 'usbdom' = r34 'clkmbox' + power domain 8 (0x04281030) as EG FUN_1024d00c(0).		USERPATH
+session-2026-11-22/patch_r36_layout.py	2031	2026-11-22	linux-r36 layout fix: keystone encodes an out-of-range adr.w silently; with the r36 block in the middle the		USERPATH
+session-2026-11-22/patch_r36_layout2.py	660	2026-11-22			USERPATH
+session-2026-11-22/patch_r36_loader.py	7347	2026-11-22	linux-r36: loader mode 'stockall' = r35 'usbdom' + the rest of the stock USB-up state (USBCLK 2 snapshot).		USERPATH
+session-2026-11-22/patch_r37_loader.py	7452	2026-11-22	linux-r37: loader mode 'stockprobe' = r36 without the RAM_PD step + a DWC3 write probe before and after.		USERPATH
+session-2026-11-22/patch_r38.py	2428	2026-11-22	)		USERPATH
+session-2026-11-22/patch_r39.py	4922	2026-11-22		build_sapp_linux, unicorn	USERPATH FWREF
+session-2026-11-22/patch_test3.py	3138	2026-11-22			
+session-2026-11-22/patch_usbclk3.py	7759	2026-11-22	USBCLK 3: log kept in RAM and saved when the card is free; bit test measures WRITES to GTXTHRCFG.		
+session-2026-11-22/test_r27_powerup.py	3077	2026-11-22		build_sapp_linux, test_sapp_linux, unicorn	USERPATH
+session-2026-11-22/test_r30_domain67.py	2017	2026-11-22	Regression: r30 loader powers 0x04281028 bits 6/7 after the r28 domain and still reaches Linux.	build_sapp_linux	FWREF
+session-2026-11-22/test_r31_clocks.py	2379	2026-11-22	Regression: r31 loader writes the EG boot clock enables after both domains and still reaches Linux.	build_sapp_linux	FWREF
+session-2026-11-22/test_r32_clkrst.py	2192	2026-11-22	Regression: r32 loader sets the boot-only IP clock/reset bits after the r28 domain and still reaches Linux.	build_sapp_linux	FWREF
+session-2026-11-22/test_r33_clkstock.py	2549	2026-11-22	Regression: r33 loader brings 0x04281038-4C to the stock values after the r28 domain and still reaches Linux.	build_sapp_linux	FWREF
+session-2026-11-22/test_r34_clkmbox.py	2513	2026-11-22	Regression: r34 loader = r32 clock/reset words + EG boot mailbox commands 0, 1, 3, bounded, reaching Linux.	build_sapp_linux	FWREF
+session-2026-11-22/test_r35_usbdom.py	2260	2026-11-22	Regression: r35 loader = r34 + EG FUN_1024d00c(0) on power domain 8 (0x04281030), reaching Linux.	build_sapp_linux	FWREF
+session-2026-11-22/test_r36_stockall.py	3229	2026-11-22		build_sapp_linux	FWREF
+session-2026-11-22/test_r37_stockprobe.py	2844	2026-11-22	Regression: r37 loader = r36 without RAM_PD + DWC3 write probes P1/P2, reaching Linux.	build_sapp_linux, unicorn	FWREF
+session-2026-11-22/test_r38_stockprobe.py	3293	2026-11-22	Regression: r38 loader = r36 without RAM_PD + DWC3 write probes P1/P2 behind the bus gate, reaching Linux.	build_sapp_linux, unicorn	FWREF
+session-2026-11-22/test_r39_stocknopd.py	2445	2026-11-22	Regression: r39 loader = r36 without the RAM_PD step and without loader DWC3 access, reaching Linux.	build_sapp_linux, unicorn	FWREF
+session-2026-11-22/test_usbclk.py	9006	2026-11-22	USBCLK 3 (SNAKE.NKA) as compiled ARM code in Unicorn on the S140 application fixture (test_apps_s140.Machine):	build_nka, test_apps_s140, unicorn	USERPATH
+session-2026-11-22/usbclk.c	16421	2026-11-22	USBCLK 3: what the stock Nikon Z50 firmware changes when its USB comes up, and which clock/reset bit the		
+session-2026-11-22-r40/r40.sh	720	2026-11-22			
+session-2026-11-22-r40/test_r40_addr.c	2266	2026-11-22	include <stdint.h> include <stdbool.h>		
+session-2026-11-22-r40/test_usbclk4.py	816	2026-11-22	Compiled USBCLK4 tested against the existing mocked firmware services. Not a camera test.	test_usbclk	
+session-2026-11-22-r40/test_usbclk4_buffer.c	654	2026-11-22	include <stdint.h> include <assert.h>		
+session-2026-11-22-r40/usbclk.c	8291	2026-11-22	USBCLK 4: read-only stock snapshot/trace, not a clock bit test. GTXTHRCFG is unimplemented on this part. BMU/window values do not prove		
+session-2026-11-22-r41/edit_r41.py	3657	2026-11-22	r41: z50-stages.c = r40 + RAM_PD bit 6 only (USBTRACE3 camera run 2). Exact replacements, each must match once.		USERPATH
+session-2026-11-22-r41/fix_bundle_dtb.py	1470	2026-11-22	r41 bundle: use the r40 DTB (bootargs ... z50_stages.pgdump=1 z50_stages.rampd=0, the r29c/r39/r40 DTB) so that		USERPATH
+session-2026-11-22-r41/gen_test_r41.py	3410	2026-11-22	Generate test_r41_rampd6.c: the real z50_usb_rampd6 / z50_usb_rampd from the r41 z50-stages.c on mocked MMIO.		
+session-2026-11-22-r41/r41.sh	720	2026-11-22			
+session-2026-11-22-r41/test_r41_rampd6.c	4061	2026-11-22	include <stdint.h> include <stdio.h>		
+session-2026-11-23-r42/edit_r42.py	2702	2026-11-23	r42: z50-stages.c = r41 + wait for the USB cable (PHY status 0x2aa31108 bit 4) before CSFTRST, the event		USERPATH
+session-2026-11-23-r42/fix_bundle_dtb_r42.py	1567	2026-11-23	r41 bundle: use the r40 DTB (bootargs ... z50_stages.pgdump=1 z50_stages.rampd=0, the r29c/r39/r40 DTB) so that		USERPATH
+session-2026-11-23-r42/gen_test_r42.py	2727	2026-11-23	include <stdio.h> include <string.h>		
+session-2026-11-23-r42/r42.sh	720	2026-11-23			
+session-2026-11-23-r42/test_r42_cable.c	3092	2026-11-23	include <stdint.h> include <stdio.h>		
+session-2026-11-23-r43/dwc3-z50-r43.py	718	2026-11-23	r43: drivers/usb/dwc3/core.c - after the z50 event buffer loop, store evt->dma/length for the z50 monitor		
+session-2026-11-23-r43/edit_r43.py	3023	2026-11-23	r43: z50-stages.c = r42 with cable_wait 0 + rewrite of the dwc3 event buffer address while the link runs.		USERPATH
+session-2026-11-23-r43/fix_bundle_dtb_r43.py	1605	2026-11-23	r41 bundle: use the r40 DTB (bootargs ... z50_stages.pgdump=1 z50_stages.rampd=0, the r29c/r39/r40 DTB) so that		USERPATH
+session-2026-11-23-r43/gen_test_r43.py	3577	2026-11-23	Generate test_r43_rewrite.c: the real r43 monitor-loop body (z50-stages.c) on a mocked DWC3/PHY.		
+session-2026-11-23-r43/r43.sh	838	2026-11-23			
+session-2026-11-23-r43/test_r43_rewrite.c	4100	2026-11-23	include <stdint.h> include <stdio.h>		
+session-2026-11-23-r44/fix_bundle_dtb_r44.py	1865	2026-11-23	r44 bundle (as r41..r43): use the r40 DTB (bootargs ... z50_stages.pgdump=1 z50_stages.rampd=0, the r29c/r39/r40 DTB) so that		USERPATH
+session-2026-11-23-r44/gen_test_r44.py	7711	2026-11-23	Generate test_r44_matrix.c: the real r44 matrix (z50_usb_r44 and helpers), z50_usb_ramtest and z50_usb_dumpw from		
+session-2026-11-23-r44/r44.sh	838	2026-11-23			
+session-2026-11-23-r44/test_r44_matrix.c	15322	2026-11-23	include <stdint.h> include <stdio.h>		
+session-2026-11-23-r45/fix_bundle_dtb_r45.py	1675	2026-11-23	r45 bundle (as r41..r44): use the r40 DTB (bootargs ... z50_stages.pgdump=1 z50_stages.rampd=0) so that only the		USERPATH
+session-2026-11-23-r45/r45.sh	838	2026-11-23			
+session-2026-11-23-r45/z50-stages.c	77836	2026-11-23	Nikon Z50 bring-up: boot stage marks on the card LED and a kernel console on the SD card. The camera has no reachable UART. Two channels exist before a real SD driver:		
+session-2026-11-23-r46/dwc3-z50-r46.py	2156	2026-11-23	r46: drivers/usb/dwc3/gadget.c - card-log trace of the data path after r45 made the controller enumerate:		
+session-2026-11-23-r46/fix_bundle_dtb_r46.py	1767	2026-11-23			USERPATH
+session-2026-11-23-r46/r46.sh	958	2026-11-23			
+session-2026-11-23-r46/z50-stages.c	78352	2026-11-23	Nikon Z50 bring-up: boot stage marks on the card LED and a kernel console on the SD card. The camera has no reachable UART. Two channels exist before a real SD driver:		
+session-2026-11-23-r46/z50-usb-console-test.ps1	2355	2026-11-23	Z50 Linux USB console check (g_serial VID 0525 PID A4A7, /dev/ttyGS0 on the camera, prompt "z50> ").		
+session-2026-11-23-r47/fix_bundle_dtb_r47.py	1941	2026-11-23			USERPATH
+session-2026-11-23-r47/r47.sh	1066	2026-11-23			
+session-2026-11-23-r47/usb-z50-r47.py	2324	2026-11-23	r47: (1) drivers/usb/gadget/function/f_acm.c - answer CDC SEND_BREAK with a status ACK. Upstream leaves value at		
+session-2026-11-23-r48/dwc3-z50-r48.py	2583	2026-11-23	r48: drivers/usb/dwc3/gadget.c - the Z50 DWC3 executes End Transfer (DEPCMD CmdAct clears, status 0) but never		
+session-2026-11-23-r48/fix_bundle_dtb_r48.py	2075	2026-11-23			USERPATH
+session-2026-11-23-r48/r48.sh	1186	2026-11-23			
+work-k/apply.py	3366	2026-11-20	Apply the Z50 LED stage marks to a Linux 6.1.176 tree that already has kernel-stages.patch.		
+work-k/apply_z50_stage_led.py	6957	2026-11-21	Apply the Z50 LED stage marks to a Linux 6.1.176 tree that already has kernel-stages.patch.		
+work-k/asm-z50-stage.h	2407	2026-11-21	Nikon Z50 bring-up marks for the decompressor and the kernel entry. z50_mark_phys: LED pulses with the MMU and caches off (physical addresses).		
+work-k/bsl.py	18692	2026-11-20	SAPP linux-r1: load zImage + DTB + initramfs from the card and enter Linux on CPU0.	build_sapp_filelog, sapp_pio_log	FWREF
+work-k/build_sapp_linux.py	21541	2026-11-21	SAPP linux-r3: load zImage + DTB + initramfs from the card and enter Linux on CPU0.	build_sapp_filelog, sapp_pio_log, z50_service	FWREF
+work-k/build_usb_debug_s70l.py	4595	2026-11-21	S70L: S70R + FEE2 word reads allowed in the blocks needed for the Linux (SAPP) bring-up.	build_usb_debug_s69, build_z50, capstone, video_profiles_lab	USERPATH FWREF
+work-k/callers.py	1160	2026-11-21	Thumb-2 BL/BLX callers of given targets in eg.bin (file offset = addr - 0x10020000).		
+work-k/chk.py	520	2026-11-21			USERPATH
+work-k/clk-milbeaut.c	17544	2026-11-21	Copyright (C) 2018 Socionext Inc. Copyright (C) 2016 Linaro Ltd.		
+work-k/debugshell_linux.go	4201	2026-11-21	USB debug console (linux-r8): once the DWC3 gadget is up, g_serial creates /dev/ttyGS0 and the PC		
+work-k/dt.py	542	2026-11-21		capstone	
+work-k/edit_apply.py	5169	2026-11-21	, '''python3 apply_z50_stage_led.py LINUX_TREE          (copies kernel/src/* and applies r1 + r2 edits)		USERPATH
+work-k/edit_bench.py	3414	2026-11-21	Run the real Z50 zImage + DTB + initramfs in Unicorn exactly as SAPP linux-r2 leaves the CPU.''')	z50_service	USERPATH
+work-k/edit_bench6.py	1108	2026-11-21			USERPATH
+work-k/edit_bench6b.py	426	2026-11-21			USERPATH
+work-k/edit_bench6c.py	1159	2026-11-21	NSACR write (linux-r6 VFP unlock): on the camera an UNDEF goes to the kernel's undef hook, which skips it; Unicorn stops instead, so skip it the same way and go on		USERPATH
+work-k/edit_bench6d.py	506	2026-11-21			USERPATH
+work-k/edit_bsl.py	6218	2026-11-20	,'''ERR_OPEN, ERR_READ, ERR_LONG, ERR_CRC, ERR_DDR = 9, 10, 11, 12, 13 Kernel card log (kernel/src/arch/arm/mach-milbeaut/z50-stages.c): KERNLOG.BIN, KLOG_SECTORS sectors		FWREF
+work-k/edit_loader.py	4965	2026-11-21	7 PIO write, 9 file open, 10 read error/short, 11 file too long, 12 CRC32, 13 DDR window check.		
+work-k/edit_r10.py	6973	2026-11-21	linux-r10: the real USB power-up of stock EG 2.60 (FUN_1033175e, called from boot via FUN_1030b8aa):		USERPATH
+work-k/edit_r11.py	2718	2026-11-21	linux-r11: before the USB attempt, dump (abort-safe) the blocks the S70L stock-firmware dump reads,		USERPATH
+work-k/edit_r12.py	1703	2026-11-21	linux-r12: USB = stock FUN_103303c2 ([0x28000000]=0xF incl. bit 3, [0x2B000004]=0x3C) FOLLOWED BY the		USERPATH
+work-k/edit_r13.py	5575	2026-11-21	linux-r13: r12 (USB) + LCD bring-up attempt.		USERPATH
+work-k/edit_r14.py	5368	2026-11-21	linux-r14 (camera run 13):		USERPATH
+work-k/edit_r15.py	4639	2026-11-21	linux-r15 (camera run 14: the PC said "USB device not recognized" - the gadget pulled D+ up but did		USERPATH
+work-k/edit_r15b.py	2651	2026-11-21	linux-r15 (LCD part, camera run 14): under SAPP every display page reads +0 = 1 (stock 0): the blocks		USERPATH
+work-k/edit_r16.py	5526	2026-11-21	linux-r16 (camera run 15): the host sends SOFs for 15 s (DSTS frame number runs, HS, link ON) and then		USERPATH
+work-k/edit_r17.py	4681	2026-11-21	linux-r17 (camera run 16): GEVNTADR read 0:0 while GEVNTSIZ held 0x1000 - the event buffer address		USERPATH
+work-k/edit_r18.py	2938	2026-11-21	linux-r18 (camera run 17): GEVNTADR does not take writes at all (test write 0xa0001000 reads 0),		USERPATH
+work-k/edit_r19.py	4043	2026-11-21	linux-r19 (camera run 18): the PLL 0x04264020 change to the EG value took (reads 0x153b0803, no hang)		USERPATH
+work-k/edit_r20.py	3020	2026-11-21	linux-r20 (camera run 19 + stock S70L read): on stock the DWC3 DMA-address registers hold values		USERPATH
+work-k/edit_r21.py	2470	2026-11-21	linux-r21 (camera run 20): the DWC3 RAM window 0x2aa10000 is dead under SAPP (reads 0, a write does		USERPATH
+work-k/edit_r22.py	4069	2026-11-21	linux-r22 (camera run 21 + stock S70L read of the same pages): 0x042xxxxx registers that differ		USERPATH
+work-k/edit_r23.py	2699	2026-11-21	linux-r23 (camera run 22): setting the differing 0x042xxxxx registers to stock values one by one		USERPATH
+work-k/edit_r24.py	1777	2026-11-21	linux-r24 (camera run 23 + stock full-page read): whole-page diff of 23 USB / system pages shows no		USERPATH
+work-k/edit_r25.py	3480	2026-11-22	linux-r25 (doc 35 of mv10 + our own dumps): RAM_PD of the SoC SRAM domains is at 0x04281058/0x0428105C		USERPATH
+work-k/edit_r26.py	4046	2026-11-22	linux-r26 (camera run 25): RAM_PD 0x04281058/5C cleared (reads 0 after) but the DWC3 RAM stays dead.		USERPATH
+work-k/edit_r5.py	6227	2026-11-21	linux-r5 source edits: global (physical) counter for timekeeping + per-CPU counter diagnostics.		USERPATH
+work-k/edit_r6.py	7183	2026-11-21	linux-r6 source edits: VFP unlock probe (NSACR/CPACR) + DWC3 USB gadget serial console.		USERPATH
+work-k/edit_r7.py	9516	2026-11-21	linux-r7: SD (sdhci-milbeaut) with a card-log hand-over from PIO to the block layer, and		USERPATH
+work-k/edit_r8.py	4386	2026-11-21	linux-r8: USB power-on as stock EG 2.60 does it (FUN_10528b7c(2) -> FUN_103303c2:		USERPATH
+work-k/edit_r9.py	2003	2026-11-21	linux-r9: camera run 8 - [0x28000000] reads back 0 (write-only), so the PIO card console's		USERPATH
+work-k/edit_reader.py	2727	2026-11-21	, '''KERNLOG.BIN - 512 sectors written by the Linux kernel itself (z50-stages.c, card console): sector 0		USERPATH
+work-k/edit_stages.py	4457	2026-11-21	Registers are mapped through permanent fixmap slots, which paging_init keeps (early_fixmap_shutdown), so everything works from parse_early_param() onwards.		
+work-k/edit_t.py	4280	2026-11-20	,r"""    dtb[100] = 0x55		
+work-k/edit_test.py	4275	2026-11-21	, '''        self.sdsc = sdsc		USERPATH
+work-k/emu_eg.py	3341	2026-11-21	Run the stock EG 2.60 reset path (0x1002bc88) in Unicorn, MMU off, log MMIO accesses in order.	unicorn	USERPATH
+work-k/emu_eg2.py	3265	2026-11-21	Run the stock EG 2.60 reset path (0x1002bc88) in Unicorn, MMU off, log MMIO accesses in order.	unicorn	USERPATH
+work-k/emu_eg3.py	4651	2026-11-21	EG 2.60 reset path (0x1002bc88) in Unicorn, MMU off, further than emu_eg.py: unsupported cp15/system	capstone, unicorn	USERPATH
+work-k/emu_loader.py	3277	2026-11-21	Run the Nikon DSC BootLoader (dump 0x10000000, linked at 0) in Unicorn; log every MMIO access in order.	unicorn	USERPATH
+work-k/fix.py	691	2026-11-20			
+work-k/fix2.py	594	2026-11-20			
+work-k/fix_nl.py	433	2026-11-21			USERPATH
+work-k/fix_r3_readme.py	964	2026-11-21			USERPATH
+work-k/fix_r5anchor.py	823	2026-11-21			USERPATH
+work-k/fix_release.py	629	2026-11-21			USERPATH
+work-k/format-card-fat32.ps1	4343	2026-11-21	Turn an SD card (for example the 64 GB exFAT "NIKON Z 50") into a FAT32 card for SAPP, then install linux-r1.		USERPATH
+work-k/hb.py	727	2026-11-22		capstone	USERPATH
+work-k/kit10.sh	1231	2026-11-21			USERPATH
+work-k/kit11.sh	1238	2026-11-21			USERPATH
+work-k/kit12.sh	1230	2026-11-21			USERPATH
+work-k/kit13.sh	1234	2026-11-21			USERPATH
+work-k/kit14.sh	1243	2026-11-21			USERPATH
+work-k/kit15.sh	1235	2026-11-21			USERPATH
+work-k/kit16.sh	1233	2026-11-21			USERPATH
+work-k/kit17.sh	1239	2026-11-21			USERPATH
+work-k/kit18.sh	1230	2026-11-21			USERPATH
+work-k/kit19.sh	1230	2026-11-21			USERPATH
+work-k/kit20.sh	1230	2026-11-21			USERPATH
+work-k/kit21.sh	1230	2026-11-21			USERPATH
+work-k/kit22.sh	1230	2026-11-21			USERPATH
+work-k/kit23.sh	1230	2026-11-21			USERPATH
+work-k/kit24.sh	1230	2026-11-21			USERPATH
+work-k/kit25.sh	1230	2026-11-22			USERPATH
+work-k/kit26.sh	1230	2026-11-22			USERPATH
+work-k/kit9.sh	1206	2026-11-21			USERPATH
+work-k/lit.py	792	2026-11-21	Literal words in [lo,hi) in eg.bin with the owning function.		
+work-k/litusers.py	949	2026-11-21	Thumb/ARM pc-relative ldr users of literal words in [lo,hi), with following code.		
+work-k/milbeaut-hdmac.c	14324	2026-11-21	Copyright (C) 2019 Linaro Ltd. Copyright (C) 2019 Socionext Inc.		
+work-k/milbeaut-xdmac.c	10095	2026-11-21	Copyright (C) 2019 Linaro Ltd. Copyright (C) 2019 Socionext Inc.		
+work-k/mk7b.py	613	2026-11-21			
+work-k/mmio_by_module.py	1387	2026-11-21	Which MMIO blocks (literal pool words) each firmware module references. EG file offset = addr - 0x10020000.		
+work-k/movt_scan.py	1047	2026-11-21	Thumb-2 MOVT Rd,#hi hits in eg.bin with the preceding MOVW and the following loads/stores.		
+work-k/movw_base.py	1127	2026-11-21	Thumb-2 mov.w Rd,#BASE (modified immediate) hits in eg.bin + the str/ldr offsets that follow.		
+work-k/platsmp.c	3203	2026-11-21	Copyright: (C) 2018 Socionext Inc. Copyright: (C) 2015 Linaro Ltd.		
+work-k/prepare-card.ps1	4047	2026-11-21	SAPP linux-r1: install the Linux boot kit on the SD card (FAT32 or exFAT as the camera formats it, MBR).		FWREF
+work-k/read_z50_card.py	7729	2026-11-21	Read the Z50 Linux boot journals from the card root and print a report (Python standard library only).	klog_v2, z50_service	
+work-k/release.py	8150	2026-11-21	Package a camera kernel with a measured placement map. Integers may be hex strings.		
+work-k/run_kernel_unicorn.py	7748	2026-11-21	Run the real Z50 zImage + DTB + initramfs in Unicorn exactly as SAPP linux-r2 leaves the CPU.	klog_v2, unicorn, z50_service	
+work-k/sdhci_f_sdh30.h	1007	2026-11-21	Copyright (C) 2013 - 2015 Fujitsu Semiconductor, Ltd Vincent Yang <vincent.yang@tw.fujitsu.com>		
+work-k/subtree_mmio.py	2648	2026-11-21	Transitive MMIO writes (mmio_flow.jsonl) in the call subtree of given EG functions (BL/BLX graph from eg.bin).		USERPATH
+work-k/t.py	16927	2026-11-20	Unicorn run of SAPP linux-r1: bootstrap + LNXSTG.BIN with mocked ROM card/FAT calls and SDHCI PIO.	unicorn	
+work-k/t2.py	18071	2026-11-21	Unicorn run of SAPP linux-r1: bootstrap + LNXSTG.BIN with mocked ROM card/FAT calls and SDHCI PIO.	unicorn	FWREF
+work-k/test_sapp_linux.py	19773	2026-11-21	Unicorn run of SAPP linux-r3: bootstrap + LNXSTG.BIN with mocked ROM card/FAT calls and SDHCI PIO.	unicorn, z50_service	FWREF
+work-k/timer-milbeaut.c	5220	2026-11-21	Copyright (C) 2018 Socionext Inc. /		
+work-k/z50-stage.h	404	2026-11-20	ifndef _LINUX_Z50_STAGE_H define _LINUX_Z50_STAGE_H		
+work-k/z50-stages.c	13213	2026-11-21	Nikon Z50 bring-up: boot stage marks on the card LED and a kernel console on the SD card. The camera has no reachable UART. Two channels exist before a real SD driver:		
+work-k/z50_console.py	1622	2026-11-21	Z50 Linux USB console client (g_serial CDC ACM, /dev/ttyGS0 on the camera).	serial	
+work-k/z50_linux_dump.py	4553	2026-11-21	Read-only register dump from a Z50 running S70L (stock firmware, USB working), for the Linux bring-up.	z50_debug, z50_ptp	USERPATH
+work-k/z50_usb_dump2.py	783	2026-11-21	Read-only: DWC3 event-buffer / FIFO / endpoint registers from a Z50 running S70L (stock USB working).		
+work-share/dwc3-z50.py	3044	2026-11-21	z50: the Milbeaut DWC3 of the Nikon Z50 has NUM_EPS 5 with NUM_IN_EPS 3. Numbering the physical endpoints out/in alternately leaves a single non-control IN endpoint, too		
+work-share/peek.sh	156	2026-11-23			
+work-share/r10.sh	1380	2026-11-21			
+work-share/r11.sh	1364	2026-11-21			
+work-share/r12.sh	1361	2026-11-21			
+work-share/r13.sh	1341	2026-11-21			
+work-share/r14.sh	1471	2026-11-21			
+work-share/r15.sh	1452	2026-11-21			
+work-share/r16.sh	1460	2026-11-21			
+work-share/r17.sh	1464	2026-11-21			
+work-share/r18.sh	1453	2026-11-21			
+work-share/r19.sh	1464	2026-11-21			
+work-share/r20.sh	1452	2026-11-21			
+work-share/r21.sh	1453	2026-11-21			
+work-share/r22.sh	1463	2026-11-21			
+work-share/r23.sh	1452	2026-11-21			
+work-share/r24.sh	1454	2026-11-21			
+work-share/r25.sh	1450	2026-11-22			
+work-share/r26.sh	1459	2026-11-22			
+work-share/r29.sh	720	2026-11-22			
+work-share/r29_mmio_test.c	4637	2026-11-22	include <assert.h> include <stdint.h>		
+work-share/r5.sh	1189	2026-11-21			
+work-share/r6.sh	1359	2026-11-21			
+work-share/r6b.sh	1061	2026-11-21			
+work-share/r7.sh	1357	2026-11-21			
+work-share/r76.sh	974	2026-11-29			
+work-share/r8.sh	1377	2026-11-21			
+work-share/r9.sh	1363	2026-11-21			
+work-share/release.py	8154	2026-11-21	Package a camera kernel with a measured placement map. Integers may be hex strings.		
+work-k/milbeaut-m10v-evb.dts	564	2026-11-21	// SPDX-License-Identifier: GPL-2.0 /* Socionext Milbeaut M10V Evaluation Board */ 		

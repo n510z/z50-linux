@@ -1,0 +1,124 @@
+start tests-t
+ctiveExchangeKeepsFastRate (0.00s)
+=== RUN   TestPollPauseSilenceUsesIdleRate
+--- PASS: TestPollPauseSilenceUsesIdleRate (0.00s)
+=== RUN   TestPollPauseDistantTimerStillIdles
+--- PASS: TestPollPauseDistantTimerStillIdles (0.00s)
+=== RUN   TestPollPauseNearTimerNotOverslept
+--- PASS: TestPollPauseNearTimerNotOverslept (0.00s)
+=== RUN   TestPollPauseDueTimerPollsFast
+--- PASS: TestPollPauseDueTimerPollsFast (0.00s)
+=== RUN   TestPollPauseBoundaryAtIdleDelay
+--- PASS: TestPollPauseBoundaryAtIdleDelay (0.00s)
+=== RUN   TestEarliestTimeIgnoresZeroAndPicksMinimum
+--- PASS: TestEarliestTimeIgnoresZeroAndPicksMinimum (0.00s)
+=== RUN   TestFrameWaitEndsOneIntervalAfterRead
+--- PASS: TestFrameWaitEndsOneIntervalAfterRead (0.00s)
+=== RUN   TestTouchPauseAdaptsAfterContactChange
+--- PASS: TestTouchPauseAdaptsAfterContactChange (0.00s)
+=== RUN   TestV4TimingAndSpeed
+--- PASS: TestV4TimingAndSpeed (0.05s)
+=== RUN   TestHomeErrorFlag
+--- PASS: TestHomeErrorFlag (0.03s)
+=== RUN   TestCameraDragFlushAndDisconnect
+--- PASS: TestCameraDragFlushAndDisconnect (0.03s)
+=== RUN   TestSplashOnCameraBuffer
+1970/01/01 00:00:10 stage=display.splash-present
+--- PASS: TestSplashOnCameraBuffer (0.21s)
+=== RUN   TestHoldAt60Hz
+    recovery_linux_test.go:120: hold: 60 ticks, 54 continuous steps, 479 px + initial 6
+--- PASS: TestHoldAt60Hz (0.03s)
+=== RUN   TestPBKDF2KnownAnswer
+--- PASS: TestPBKDF2KnownAnswer (0.01s)
+=== RUN   TestUHSSamples
+--- PASS: TestUHSSamples (0.28s)
+=== RUN   TestVideoPlaneAperture
+--- PASS: TestVideoPlaneAperture (0.22s)
+=== RUN   TestWiFiHTTPCheck
+--- PASS: TestWiFiHTTPCheck (0.45s)
+=== RUN   TestDesktopBlockVerification
+--- PASS: TestDesktopBlockVerification (0.89s)
+=== RUN   TestIWSSIDRoundTrip
+--- PASS: TestIWSSIDRoundTrip (0.00s)
+=== RUN   TestXDesktopNativeRowsAndPointer
+--- PASS: TestXDesktopNativeRowsAndPointer (1.46s)
+PASS
+ARM-PASS
+[   14.371012] reboot: Power down
+
+PASS tests-t
+start nosd-t
+1970/01/01 00:00:03 stage=init.enter
+1970/01/01 00:00:03 stage=filesystems.ready
+1970/01/01 00:00:03 stage=init.version v4t
+1970/01/01 00:00:03 stage=modules.begin
+1970/01/01 00:00:03 open /modules/order: no such file or directory
+1970/01/01 00:00:03 stage=modules.done
+1970/01/01 00:00:03 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:03 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 62 / 1428 MiB used
+1970/01/01 00:00:03 open /dev/fb0: no such file or directory
+1970/01/01 00:00:03 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:03 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:03 stage=selftest.pass cpus=2 high_pages=0
+1970/01/01 00:00:13 stage=sd.device-timeout dev=/dev/mmcblk0p1 error=stat /dev/mmcblk0p1: no such file or directory
+1970/01/01 00:00:13 stage=mem MemAvailable=1397312 Committed_AS=34712
+1970/01/01 00:00:13 stage=desktop.failed error=desktop layer absent: /run/z50-log/DESK3D.SFS
+NO-SD-END
+[   27.956040] reboot: Power down
+
+PASS nosd-t
+start click-t
+**
+ERROR:../../../block.c:1725:bdrv_open_driver: assertion failed: (is_power_of_2(bs->bl.request_alignment))
+Bail out! ERROR:../../../block.c:1725:bdrv_open_driver: assertion failed: (is_power_of_2(bs->bl.request_alignment))
+
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4t\smoke.py", line 50, in <module>
+    assert 'stage=init.version v4t' in log and 'panic:' not in log
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+start click-t
+4 stage=desktop.mount-ready elapsed=1.900876192s
+stage=v4.session uptime=11.84
+stage=v4.xvfb uptime=13.53
+2026/12/04 08:06:38 stage=desktop.x-input-open elapsed=5.592565488s
+stage=v4.input uptime=13.696
+2026/12/04 08:06:48 stage=desktop.x11-ready elapsed=15.3946392s
+stage=v4.wm-input-ready uptime=23.45
+x:217 y:159 screen:0 window:66
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         37
+dbus-daemon[159]: [session uid=1000 pid=159] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=179 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[159]: [session uid=1000 pid=159] Successfully activated service 'org.xfce.Xfconf'
+stage=v4.settings-ready uptime=29.451
+
+(xfsettingsd:179): libupower-glib-[1;33mWARNING[0m **: [34m08:06:54.538[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:179): xfsettingsd-[1;33mWARNING[0m **: [34m08:06:54.603[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+stage=v4.files-ready uptime=30.319
+visible=0
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+        130
+  180 1000     /opt/z50/input
+  251 0        /bin/busybox grep /opt/z50/input
+x:588 y:365 screen:0 window:4194374
+stage=v4.settings-ready uptime=35.258
+Quick Settings
+panel settings 8388609 46 98
+x:584 y:138 screen:0 window:8388609
+-rw-------    1 1000     1000             1 Dec  4 08:07 /run/z50-x/root/run/user/1000/pointer-speed
+precise=0
+SPEED-PASS
+CLOSE-PASS
+x:359 y:365 screen:0 window:4194384
+stage=v4.files-ready uptime=50.539
+Quick Files
+panel files 8388609 46 98
+CLOSE-PASS
+stage=v4.reader-ready uptime=59.021
+READER-PASS
+X11-CHECK-END
+[   59.191401] reboot: Power down
+
+PASS click-t

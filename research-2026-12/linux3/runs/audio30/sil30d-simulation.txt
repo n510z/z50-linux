@@ -1,0 +1,14 @@
+SIMULATED map 1 writes of silence 0
+SIMULATED clock 9 writes of silence 0
+SIMULATED selector 9 writes of silence 0
+SIMULATED gate 9 writes of silence 0
+SIMULATED interrupt1 9 writes of silence 0
+SIMULATED interrupt2 9 writes of silence 0
+SIMULATED late 9 writes of silence 0
+SIMULATED busy 2 writes of silence 0
+SIMULATED reject 3 writes of silence 0
+SIMULATED timer 4 writes of silence 1
+SIMULATED stopped 4 writes of silence 1
+SIMULATED delay 0 writes of silence 4096
+SIMULATED blocked 4 writes of silence 1
+SIMULATED ok 0 writes of silence 4096

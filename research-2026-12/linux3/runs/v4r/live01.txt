@@ -1,0 +1,69 @@
+sh uptime; cat /proc/cmdline; cat /proc/sys/kernel/random/boot_id; dmesg | grep -Ei "stage=|mmc0|sdhci|sd: |sdxc|tuning|crc error|I/O error|exfat|EXT4|/init as" | tail -80
+00:03:13 up 3 min,  0 users,  load average: 3.73, 2.16, 0.88
+rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1 z50.uhstest=1
+ab6d26dd-36d4-4f08-b966-959fb8ba973c
+[    0.000000] stage=kernel.enter
+[    0.000000] stage=z50.led-3
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] stage=z50.led-4
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] stage=z50.led-5
+[    0.000126] stage=kernel.time-init-returned
+[    0.000150] stage=z50.led-6
+[    0.965984] sdhci: Secure Digital Host Controller Interface driver
+[    0.966033] sdhci: Copyright(c) Pierre Ossman
+[    0.966269] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.015609] z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+[    2.016772] z50: sd: CLKSEL 0x0428100c <- 0x110000 (now 0x10000)
+[    2.016846] z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 200000000 Hz
+[    2.019667] z50: sd: creating the sdhci-milbeaut device: 0
+[    2.064442] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.162386] mmc0: error -110 whilst initialising SD card
+[    2.748884] stage=kernel.exec-init
+[    2.748908] stage=z50.led-7
+[    3.248975] Run /init as init process
+[    3.342416] z50-init: stage=init.led-done
+[    3.343286] z50-init: stage=init.version v4
+[    3.347005] z50-init: stage=modules.begin
+[    3.348528] z50-init: stage=modules.done
+[    3.350710] z50-init: stage=bluetooth.core socket=ready controllers=0
+[    4.191762] z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+[    4.342360] z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+[    4.342736] z50-init: stage=selftest.pass cpus=2 high_pages=0
+[    7.674474] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[    7.847517] z50-init: stage=display.open width=720 height=480
+[    7.848358] z50-init: stage=display.splash-decode
+[    8.269085] z50-init: stage=display.splash-present
+[    8.399568] z50-init: stage=display.mode-begin mode=yyuv
+[    9.516007] z50-init: stage=display.first-frame desktop-splash
+[    9.517336] z50-init: stage=input.exmcu-start
+[    9.524547] z50-init: stage=mem MemAvailable=1629016 Committed_AS=43324
+[   33.850726] z50-init: stage=uhs.sample-failed error=no such file or directory
+[   55.472403] z50-init: stage=usb.console /dev/ttyGS0
+[   69.527716] z50-init: stage=mem MemAvailable=1625960 Committed_AS=56832
+[  103.144402] z50-init: stage=desktop.failed error=desktop layer absent: /run/z50-log/DESK3D.SFS
+[  103.311511] z50-init: stage=display.first-frame
+[  129.532524] z50-init: stage=mem MemAvailable=1622936 Committed_AS=60992
+[  189.535756] z50-init: stage=mem MemAvailable=1621676 Committed_AS=60992
+sh ls -l /dev/mmc*; cat /proc/mounts | grep -E " /run/z50-log | /run/z50-x/root/home/desktop | /run/z50-x/root "; ls -la /run/z50-x/root/run/user/1000; cat /run/exmcu.stats; ps | grep -E "Xvfb|jwm|z50/input|session|xfsetting"
+ls: /dev/mmc*: No such file or directory
+ls: /run/z50-x/root/run/user/1000: No such file or directory
+loops=16656 rx=1060 invalid=39 timeouts=0 reprobes=21 slow2ms=4
+  119 0        /bin/busybox sh -c ls -l /dev/mmc*; cat /proc/mounts | grep -E " /run/z50-log | /run/z50-x/root/home/desktop | /run/z50-x/root "; ls -la /run/z50-x/root/run/user/1000; cat /run/exmcu.stats; ps | grep -E "Xvfb|jwm|z50/input|session|xfsetting"
+  125 0        {ps} /bin/busybox sh -c ls -l /dev/mmc*; cat /proc/mounts | grep -E " /run/z50-log | /run/z50-x/root/home/desktop | /run/z50-x/root "; ls -la /run/z50-x/root/run/user/1000; cat /run/exmcu.stats; ps | grep -E "Xvfb|jwm|z50/input|session|xfsetting"
+  126 0        grep -E Xvfb|jwm|z50/input|session|xfsetting
+sh ls -l /run/z50-log/*3D.SFS; ls -ld /run/uhs-check; dmesg | tail -12
+ls: /run/z50-log/*3D.SFS: No such file or directory
+drwx------    2 0        0               40 Jan  1 00:00 /run/uhs-check
+[  143.999567] z50: usb: t+80s: DSTS 0x3d518 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82545000 phy 0x40 irq 32 count 115 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  144.287653] z50: alive 140s
+[  154.239559] z50: usb: t+90s: DSTS 0x3d4f8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82545000 phy 0x40 irq 32 count 115 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  154.527638] z50: alive 150s
+[  164.479814] z50: usb: t+100s: DSTS 0x3d4e8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82545000 phy 0x40 irq 32 count 115 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  164.771540] z50: alive 160s
+[  174.719579] z50: usb: t+110s: DSTS 0x3d4b8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82545000 phy 0x40 irq 32 count 115 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  175.007780] z50: alive 170s
+[  184.962750] z50: usb: t+120s: DSTS 0x3d568 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82545000 phy 0x40 irq 32 count 115 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  185.247587] z50: alive 180s
+[  189.535756] z50-init: stage=mem MemAvailable=1621676 Committed_AS=60992
+[  194.175772] z50: usb: t+129s: DSTS 0x82d490 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82545000 phy 0x40 irq 32 count 292 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007

@@ -1,0 +1,18 @@
+SEEK=0
+3490584
+SEEK=4505
+3490584
+SEEK=75000
+3490584
+DONE
+[    0.000000] Kernel command line: rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+[    2.137910] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    2.151710]  mmcblk0: p1
+[    2.272035] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.563720] z50: card log: mmcblk0 open, KERNLOG sectors now written through the block layer
+[  223.287839] z50-init: stage=movie.stop complete
+[  245.389780] z50-init: stage=movie.stop complete
+[  262.533864] z50-init: stage=movie.stop error=TIMEOUT
+[  276.602612] z50-init: stage=movie.stop error=TIMEOUT
+634.22 798.02
+panel 0x38 firmware register=91

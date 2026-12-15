@@ -1,0 +1,208 @@
+254.74 137.10
+stage=retro.lcd elapsed_ms=5025 scans=103 changed=103 direct=103 max_gap_ms=121
+cpu  21151 208 11744 13710 272 0 18 0 0 0
+cpu0 10282 206 6048 6793 141 0 10 0 0 0
+cpu1 10869 1 5696 6916 130 0 7 0 0 0
+1 (init) 6045 3024 1 10993 0
+167 (exe) 2685 2032 0 1036 0
+240 (Xvfb) 374 316 0 4096 47
+357 (z50usbpoll) 0 1665 0 0 0
+433 (snes25) 6235 688 0 2734 5
+399 (retro) 129 338 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	1922
+nonvoluntary_ctxt_switches:	61737
+SNES ms=5022 frames=232 displayed=111 target=50 direct=111 busy=0 late=44
+260.32 138.32
+stage=retro.lcd elapsed_ms=5016 scans=106 changed=94 direct=106 max_gap_ms=110
+cpu  21760 208 12065 13832 272 0 18 0 0 0
+cpu0 10561 206 6202 6875 141 0 10 0 0 0
+cpu1 11198 1 5863 6956 130 0 7 0 0 0
+1 (init) 6215 3139 1 10994 0
+167 (exe) 2745 2076 1 1051 0
+240 (Xvfb) 387 324 0 4096 47
+357 (z50usbpoll) 0 1711 1 0 0
+433 (snes25) 6527 722 1 2734 5
+399 (retro) 135 350 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	1958
+nonvoluntary_ctxt_switches:	65886
+SNES ms=5000 frames=210 displayed=106 target=50 direct=106 busy=0 late=34
+265.87 139.75
+stage=retro.lcd elapsed_ms=5025 scans=108 changed=108 direct=108 max_gap_ms=132
+cpu  22342 208 12383 13975 272 0 18 0 0 0
+cpu0 10842 206 6348 6960 141 0 10 0 0 0
+cpu1 11500 1 6035 7014 130 0 7 0 0 0
+1 (init) 6378 3243 1 10995 0
+167 (exe) 2808 2134 1 1068 0
+240 (Xvfb) 400 333 0 4096 47
+357 (z50usbpoll) 0 1758 0 0 0
+433 (snes25) 6836 747 1 2734 5
+399 (retro) 138 366 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	1989
+nonvoluntary_ctxt_switches:	68941
+SNES ms=5009 frames=213 displayed=105 target=50 direct=105 busy=0 late=35
+271.68 141.01
+stage=retro.lcd elapsed_ms=5062 scans=93 changed=93 direct=93 max_gap_ms=135
+cpu  22974 208 12739 14102 272 0 18 0 0 0
+cpu0 11250 206 6490 6981 141 0 10 0 0 0
+cpu1 11724 1 6248 7120 130 0 7 0 0 0
+1 (init) 6562 3369 1 10998 0
+167 (exe) 2872 2178 0 1083 0
+240 (Xvfb) 411 342 1 4096 47
+357 (z50usbpoll) 0 1805 0 0 0
+433 (snes25) 7147 782 0 2734 5
+399 (retro) 143 382 0 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2005
+nonvoluntary_ctxt_switches:	72831
+SNES ms=5010 frames=193 displayed=94 target=50 direct=94 busy=0 late=52
+277.45 142.93
+stage=retro.lcd elapsed_ms=5021 scans=91 changed=91 direct=91 max_gap_ms=152
+cpu  23548 208 13062 14293 272 0 18 0 0 0
+cpu0 11578 206 6628 7064 141 0 10 0 0 0
+cpu1 11970 1 6433 7229 130 0 7 0 0 0
+1 (init) 6691 3460 1 10998 0
+167 (exe) 2935 2225 1 1099 0
+240 (Xvfb) 418 347 1 4096 47
+357 (z50usbpoll) 0 1852 0 0 0
+433 (snes25) 7433 810 1 2734 5
+399 (retro) 147 395 0 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2068
+nonvoluntary_ctxt_switches:	75860
+SNES ms=5017 frames=196 displayed=93 target=50 direct=93 busy=0 late=80
+283.01 145.90
+stage=retro.lcd elapsed_ms=5015 scans=118 changed=7 direct=118 max_gap_ms=96
+cpu  23971 208 13336 14590 272 0 18 0 0 0
+cpu0 11802 206 6760 7202 141 0 10 0 0 0
+cpu1 12169 1 6576 7388 130 0 7 0 0 0
+1 (init) 6786 3531 1 11005 0
+167 (exe) 3002 2270 0 1116 0
+240 (Xvfb) 423 352 1 4096 47
+357 (z50usbpoll) 0 1907 0 0 0
+433 (snes25) 7665 843 0 2734 5
+399 (retro) 152 409 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2220
+nonvoluntary_ctxt_switches:	79197
+SNES ms=5028 frames=235 displayed=115 target=50 direct=115 busy=0 late=23
+288.58 147.06
+stage=retro.lcd elapsed_ms=5021 scans=105 changed=39 direct=105 max_gap_ms=113
+cpu  24578 208 13668 14706 272 0 18 0 0 0
+cpu0 12067 206 6932 7277 141 0 10 0 0 0
+cpu1 12511 1 6736 7428 130 0 7 0 0 0
+1 (init) 6978 3641 1 11025 0
+167 (exe) 3066 2320 0 1130 0
+240 (Xvfb) 432 360 0 4096 47
+357 (z50usbpoll) 0 1955 0 0 0
+433 (snes25) 7958 875 0 2734 5
+399 (retro) 157 423 0 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2243
+nonvoluntary_ctxt_switches:	82254
+SNES ms=5000 frames=219 displayed=109 target=50 direct=109 busy=0 late=22
+294.14 148.29
+stage=retro.lcd elapsed_ms=5050 scans=96 changed=96 direct=96 max_gap_ms=198
+cpu  25172 208 14009 14829 272 0 18 0 0 0
+cpu0 12390 206 7088 7333 141 0 10 0 0 0
+cpu1 12782 1 6920 7496 130 0 7 0 0 0
+1 (init) 7125 3754 1 11026 0
+167 (exe) 3125 2369 0 1145 0
+240 (Xvfb) 442 368 0 4096 47
+357 (z50usbpoll) 0 2000 0 0 0
+433 (snes25) 8266 903 1 2734 5
+399 (retro) 161 437 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2263
+nonvoluntary_ctxt_switches:	84949
+SNES ms=5024 frames=202 displayed=95 target=50 direct=95 busy=0 late=72
+299.63 150.49
+stage=retro.lcd elapsed_ms=5011 scans=90 changed=90 direct=90 max_gap_ms=117
+cpu  25683 208 14290 15049 272 0 18 0 0 0
+cpu0 12694 206 7229 7406 141 0 10 0 0 0
+cpu1 12989 1 7061 7642 130 0 8 0 0 0
+1 (init) 7244 3823 1 11040 0
+167 (exe) 3187 2411 0 1158 0
+240 (Xvfb) 448 373 1 4096 47
+357 (z50usbpoll) 0 2047 0 0 0
+433 (snes25) 8539 939 1 2734 5
+399 (retro) 163 453 0 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2341
+nonvoluntary_ctxt_switches:	88094
+SNES ms=5015 frames=238 displayed=116 target=50 direct=116 busy=0 late=32
+305.04 153.70
+stage=retro.lcd elapsed_ms=5016 scans=119 changed=6 direct=119 max_gap_ms=91
+cpu  26102 208 14546 15370 272 0 18 0 0 0
+cpu0 12912 206 7362 7554 141 0 10 0 0 0
+cpu1 13190 1 7183 7815 130 0 8 0 0 0
+1 (init) 7315 3878 1 11041 0
+167 (exe) 3251 2458 0 1170 0
+240 (Xvfb) 452 378 0 4096 47
+357 (z50usbpoll) 0 2096 1 0 0
+433 (snes25) 8765 968 1 2734 5
+399 (retro) 168 466 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2507
+nonvoluntary_ctxt_switches:	90639
+SNES ms=5019 frames=252 displayed=126 target=50 direct=126 busy=0 late=11
+310.50 156.90
+stage=retro.lcd elapsed_ms=5028 scans=123 changed=0 direct=123 max_gap_ms=74
+cpu  26518 208 14816 15690 272 0 18 0 0 0
+cpu0 13126 206 7506 7697 141 0 10 0 0 0
+cpu1 13392 1 7309 7993 130 0 8 0 0 0
+1 (init) 7393 3933 1 11061 0
+167 (exe) 3311 2505 1 1186 0
+240 (Xvfb) 455 383 0 4096 47
+357 (z50usbpoll) 0 2147 1 0 0
+433 (snes25) 8987 1001 1 2734 5
+399 (retro) 172 479 0 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2675
+nonvoluntary_ctxt_switches:	93470
+SNES ms=5007 frames=243 displayed=121 target=50 direct=121 busy=0 late=11
+315.93 160.17
+stage=retro.lcd elapsed_ms=5024 scans=121 changed=0 direct=121 max_gap_ms=74
+cpu  26900 208 15114 16018 272 0 18 0 0 0
+cpu0 13306 206 7673 7859 141 0 10 0 0 0
+cpu1 13593 1 7440 8159 130 0 8 0 0 0
+1 (init) 7461 3989 1 11062 0
+167 (exe) 3373 2550 1 1200 0
+240 (Xvfb) 459 388 0 4096 47
+357 (z50usbpoll) 0 2200 0 0 0
+433 (snes25) 9207 1041 1 2734 5
+399 (retro) 175 494 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	2838
+nonvoluntary_ctxt_switches:	96571
+SNES ms=5029 frames=246 displayed=121 target=50 direct=121 busy=0 late=18
+321.49 163.36
+stage=retro.lcd elapsed_ms=5026 scans=122 changed=0 direct=122 max_gap_ms=90
+cpu  27257 208 15482 16336 272 0 18 0 0 0
+cpu0 13454 206 7918 8005 141 0 10 0 0 0
+cpu1 13803 1 7563 8331 130 0 8 0 0 0
+1 (init) 7536 4058 1 11077 0
+167 (exe) 3431 2598 1 1215 0
+240 (Xvfb) 463 392 1 4096 47
+357 (z50usbpoll) 0 2248 0 0 0
+433 (snes25) 9420 1080 0 2734 5
+399 (retro) 180 507 1 413 1
+cat: can't open '/proc/433/schedstat': No such file or directory
+Cpus_allowed_list:	0-1
+voluntary_ctxt_switches:	3001
+nonvoluntary_ctxt_switches:	99391
+SNES ms=5020 frames=246 displayed=122 target=50 direct=122 busy=0 late=9

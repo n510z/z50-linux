@@ -1,0 +1,5 @@
+gic_dist_writeb: Bad offset 300
+gic_dist_writeb: Bad offset 301
+gic_dist_writeb: Bad offset 302
+gic_dist_writeb: Bad offset 303
+gic_cpu_read: Bad offset 10

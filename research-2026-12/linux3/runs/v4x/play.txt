@@ -1,0 +1,22 @@
+a38068a7-09fa-4e11-8654-a2855b206ff5
+[    3.421458] z50-init: stage=loader.timers entry_ms=5655 io_phase_ms=32136 remap_ms=35732 total_ms=73524
+[   42.178301] z50-init: stage=display.x11-frame
+
+[exit status 1]
+
+[  167.215131] z50-init: stage=movie.stats shown=0 dropped=0
+[  167.222998] z50-init: stage=movie.stop error=FAILED
+on YC a1a6c6a79726a2375c51 4e080233ed31c478a67a bars 7a04f9ab38d725343b8f
+YC a1a6c6a79726a2375c51 4e080233ed31c478a67a bars 7a04f9ab38d725343b8f
+frame-ready
+off YC a1a6c6a79726a2375c51 4e080233ed31c478a67a bars 7a04f9ab38d725343b8f
+YC a1a6c6a79726a2375c51 4e080233ed31c478a67a bars 7a04f9ab38d725343b8f
+frame-ready
+PLAY
+[  167.215131] z50-init: stage=movie.stats shown=0 dropped=0
+[  167.222998] z50-init: stage=movie.stop error=FAILED
+[  171.050325] z50-init: stage=movie.stats shown=0 dropped=0
+[  171.072751] z50-init: stage=movie.stop error=FAILED
+[  177.640017] z50-init: stage=movie.stats shown=0 dropped=0
+[  177.648093] z50-init: stage=movie.stop error=FAILED
+

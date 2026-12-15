@@ -1,0 +1,27 @@
+The type of the file system is exFAT.
+Access is denied.
+
+Volume Serial Number is 4E2A-78A5
+Windows is verifying files and folders...
+0 percent completed.                  
+Volume label is NIKON Z 50 .
+5 percent completed..                 
+11 percent completed...                
+16 percent completed....               
+100 percent completed.....              
+50 percent completed......             
+File and folder verification is complete.
+
+Windows has scanned the file system and found no problems.
+No further action is required.
+
+    62334976 KB total disk space.
+    11597952 KB in 1773 files.
+       25856 KB in 202 indexes.
+           0 KB in bad sectors.
+         256 KB in use by the system.
+    50710912 KB available on disk.
+
+      131072 bytes in each allocation unit.
+      486992 total allocation units on disk.
+      396179 allocation units available on disk.

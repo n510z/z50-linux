@@ -1,0 +1,2 @@
+user python3 -B -c 'import os; f=open("/media/Card/DCIM/100NZ_50/DSC_0002.MOV","rb"); h=f.read(2000000); f.seek(-2000000,2); b=h+f.read(); print([(k,b.find(k),b.count(k)) for k in (b"moov",b"trak",b"vide",b"jpeg",b"mjpg",b"avc1",b"avcC",b"stss",b"soun",b"mp4a")])'
+[(b'moov', 28, 1), (b'trak', 144, 2), (b'vide', 332, 1), (b'jpeg', -1, 0), (b'mjpg', -1, 0), (b'avc1', 441, 1), (b'avcC', 545, 1), (b'stss', 2969, 1), (b'soun', 3273, 1), (b'mp4a', -1, 0)]

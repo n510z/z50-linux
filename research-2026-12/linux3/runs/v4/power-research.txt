@@ -1,0 +1,9 @@
+https://github.com/search?q=poweroff+repo%3AWonderLantern%2Fz30-qemu+is%3Apublic&type=code
+Public files on this page 0 incomplete False
+https://github.com/search?q=exmcu+repo%3Anightglasses%2Fz7ii-qemu+is%3Apublic&type=code
+Public files on this page 1 incomplete False
+https://github.com/nightglasses/z7ii-qemu/blob/baa8aa78e7d36dcec20c7c08b8c6b092840eafce/docs/runtime/guidispatch.md
+  - the MAS<->EX link is the "ExMcu" module (`0x10206180` dispatcher, `0x1020624E` init, comm state machine `0x1020B7E8`, frame assembly `0x1020BDB6`);
+  and carries **no command-id byte** and no `0x6A` size; - the ExMcu payload descriptor (`0xB1D1A878`, length at `+0x3A`, pointer at `+0x40`) is written only by the comm init and the debug CLI;
+https://github.com/search?q=2c0a0100+repo%3AWonderLantern%2Fz30-qemu+is%3Apublic&type=code
+Public files on this page 0 incomplete False

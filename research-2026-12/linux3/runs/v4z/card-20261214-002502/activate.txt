@@ -1,0 +1,16 @@
+CARD BACKUP PASS
+STAGED
+ACTIVE APPS4Z.BIN
+ACTIVE SAPP.BIN
+ACTIVE INITRD.GZ
+ACTIVE ZIMAGE
+ACTIVE Z50.DTB
+ACTIVE LNXSTG.BIN
+CARD VERIFIED
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4z\card-20261214-002502\install.py", line 133, in <module>
+    if __name__=='__main__':{'prepare':prepare,'activate':activate}[sys.argv[1]]()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\linux3\runs\v4z\card-20261214-002502\install.py", line 130, in activate
+    os.replace(tmp,local/n)
+PermissionError: [WinError 5] Отказано в доступе: '\\\\vmware-host\\Shared Folders\\proshivka\\linux3\\boot\\board-linux3.dts.v4z-stage' -> '\\\\vmware-host\\Shared Folders\\proshivka\\linux3\\boot\\board-linux3.dts'

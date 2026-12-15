@@ -1,0 +1,6 @@
+front.c 0 
+retro.c 1 \\vmware-host\Shared Folders\proshivka\linux4\userspace\quick\retro.c:343:22: error: use of undeclared identifier 'xerr'
+  343 |     XSetErrorHandler(xerr);
+      |                      ^
+1 error generated.
+

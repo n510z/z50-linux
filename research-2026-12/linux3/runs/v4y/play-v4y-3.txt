@@ -1,0 +1,3 @@
+STARTED
+desktop    452   449 28 08:10 ?        00:00:00 /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+root       454     1 63 08:10 ?        00:00:01 /etc/z50-desktop/movie -movie -show -overlay -seek 0 -file /run/z50-log/DCIM/100NZ_50/DSC_0003.MOV

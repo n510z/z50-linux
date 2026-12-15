@@ -1,0 +1,18 @@
+0-1
+1 Threads:	16 Cpus_allowed_list:	1 
+155 Threads:	5 Cpus_allowed_list:	0-1 
+242 Threads:	1 Cpus_allowed_list:	0-1 
+266 Threads:	1 Cpus_allowed_list:	0-1 
+578 Threads:	1 Cpus_allowed_list:	0-1 
+587 Threads:	1 Cpus_allowed_list:	0-1 
+2204.45 827.84
+cpu  217973 214 109800 82784 305 0 46 0 0 0
+cpu0 111708 167 54047 39788 130 0 18 0 0 0
+cpu1 106265 47 55753 42996 175 0 28 0 0 0
+stage=retro.lcd elapsed_ms=5036 scans=115 changed=74 direct=115 max_gap_ms=108
+2208.64 829.14
+cpu  218423 214 110007 82914 305 0 46 0 0 0
+cpu0 111902 167 54156 39872 130 0 18 0 0 0
+cpu1 106521 47 55850 43042 175 0 28 0 0 0
+stage=retro.lcd elapsed_ms=5046 scans=101 changed=65 direct=101 max_gap_ms=145
+snes25

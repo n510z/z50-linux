@@ -1,0 +1,50 @@
+sh ps |grep -E 'movie|media'|grep -v grep; dmesg |grep -E 'h264|gevg|timeout'|tail -10; cat /proc/uptime
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: initialized node gevg-dma-pool, compatible id shared-dma-pool
+[    0.896891] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.897072] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.898411] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    0.900124] z50-gevg 20180000.graphics: assigned reserved memory node gevg-dma-pool
+[    0.913787] z50-gevg 20180000.graphics: z50-gevg linux3 ready: /dev/z50-gevg + NV12->LCD blitter
+[  138.336242] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=187 result=0
+[  142.966652] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=189 result=0
+265.96 314.89
+sh if ! pidof movie >/dev/null; then /etc/z50-desktop/movie -movie -frames 120 -show -overlay -file /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV 2>&1; fi; cat /proc/interrupts|grep h264
+AVC 3840x2160 frames=501 period=33.366666ms
+TOTAL 16716 0
+segment 0:30 bytes=20092517
+POS 0
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=25633us
+POS 200
+POS 400
+POS 600
+POS 800
+POS 967
+  drain 30: bank=3 3840x2160 y=0xb3398800 c=0xb3b81800 dec=0us
+shown=27 dropped=3
+segment 30:120 bytes=48773046
+POS 1000
+  frame 31: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23774us
+POS 1201
+POS 1401
+POS 1601
+POS 1801
+POS 2001
+  frame 61: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=27757us
+POS 2202
+POS 2402
+POS 2602
+POS 2802
+POS 3002
+  frame 91: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=24167us
+POS 3203
+POS 3403
+POS 3603
+POS 3803
+POS 3970
+  drain 120: bank=11 3840x2160 y=0xbb398800 c=0xbbb81800 dec=0us
+shown=90 dropped=0
+outputs=120 total=7.19128016s shown=117 playing=5.488184099s
+ 28:       2164          0 GIC-0 110 Level     z50-h264
+user curl -q -sS -o /dev/null -w '%{http_code} TLS=%{ssl_verify_result} %{time_total}' --max-time 10 https://www.google.com/
+200 TLS=0 4.024140

@@ -1,0 +1,10 @@
+user if [ "$(xdotool getactivewindow getwindowname)" = 'Google - NetSurf' ]; then cat /proc/uptime; xdotool mousemove 287 337; sleep .4; xdotool click 1; sleep .6; xdotool type --delay 100 Linux; xdotool key Return; echo SEARCH; fi
+1567.39 1879.79
+SEARCH
+sh cat /proc/uptime; tail -4 /run/nettest.log|cut -c1-75; date -u
+1569.70 1881.86
+    at [anon] (content/handlers/javascript/duktape/duktape.c:63535) interna
+    at a (https://www.google.com/xjs/_/js/k=xjs.hp.en.WaVF7Du6bTE.es5.O/am=
+    at [anon] (https://www.google.com/xjs/_/js/k=xjs.hp.en.WaVF7Du6bTE.es5.
+    at eval (https://www.google.com/xjs/_/js/k=xjs.hp.en.WaVF7Du6bTE.es5.O/
+Sun Dec 13 08:43:45 UTC 2026

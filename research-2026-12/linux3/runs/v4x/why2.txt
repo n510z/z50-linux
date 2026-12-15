@@ -1,0 +1,6 @@
+AVC 1920x1080 frames=432 period=41.666666ms
+TOTAL 17999 0
+segment 0:12 bytes=354812
+FAILED
+frame 1 step: input/output error
+ 28:         17          0 GIC-0 110 Level     z50-h264

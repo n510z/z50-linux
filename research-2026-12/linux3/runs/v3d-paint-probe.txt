@@ -1,0 +1,14 @@
+python 1.224 1.079
+settings_pixmap 1.436 1.261
+files_pixmap 1.452 1.268
+x11_closed 1.463 1.274
+gtk_loaded 2.257 1.958
+gtk_init 2.635 2.234
+gtk_realize 4.644 4.063
+python 1.201 1.072
+settings_pixmap 1.418 1.256
+files_pixmap 1.435 1.263
+x11_closed 1.444 1.268
+gtk_loaded 2.155 1.925
+gtk_init 2.515 2.187
+gtk_realize 4.427 3.995

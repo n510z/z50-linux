@@ -1,0 +1,39 @@
+TEST-START
+stage=desktop.home-temporary
+-rw-r--r-- 1 root root  0 Jan  1 00:00 /dev/z50pad
+
+/media/Card/RETRO:
+total 6200
+-rwxr-xr-x 1 root root 6346147 Jan  1 00:00 PLAYER.TGZ
+
+/media/Card/ROMS/NES/:
+total 28
+-rwxr-xr-x 1 root root 24592 Jan  1 00:00 dummy.nes
+    <Program label="Retro · NES / Sega / SNES">/opt/z50/retro</Program>
+stage=v4.retro.ready uptime=39.480
+/bin/tar
+/bin/sha256sum
+/bin/dd
+LAUNCHER-PASS
+geom 632 366 at 46 98
+PAD-DEVICE 8608
+SYNTHETIC-EXIT
+stage=v4.retro.ready uptime=39.480
+stage=v4.retro.pad uptime=41.515
+stage=v4.retro.start uptime=47.105
+stage=v4.retro.return uptime=92.856
+  Loading custom palette from "/home/desktop/.local/share/z50-retro/palettes/nes.pal"...
+   Error: Error opening file "/home/desktop/.local/share/z50-retro/palettes/nes.pal": No such file or directory
+
+  Loading cheats from "/home/desktop/.local/share/z50-retro/cheats/nes.cht"...
+   Error opening file "/home/desktop/.local/share/z50-retro/cheats/nes.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 384 x 336)
+  Fullscreen: No
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=0, Y=0, W=384, H=336
+NO-ENGINE
+TEST-END
+[  105.014039] reboot: Power down

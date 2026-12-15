@@ -1,0 +1,87 @@
+348.35 181.17
+stage=retro.lcd elapsed_ms=5025 scans=126 changed=0 direct=126 max_gap_ms=59
+cpu  29177 208 16639 18117 272 0 20 0 0 0
+cpu0 14367 206 8506 8920 141 0 12 0 0 0
+cpu1 14810 1 8132 9197 130 0 8 0 0 0
+1 (init) 7918 4317 1 11078 0
+167 (exe) 3710 2827 0 1329 0
+240 (Xvfb) 482 413 1 4096 47
+357 (z50usbpoll) 0 2486 0 0 0
+433 (snes25) 10503 1245 1 2734 5
+399 (retro) 203 571 0 413 1
+voluntary_ctxt_switches:	3876
+nonvoluntary_ctxt_switches:	113675
+SNES ms=5009 frames=251 displayed=125 target=50 direct=125 busy=0 late=0
+ 29:     236521          0 GIC-0 190 Level     2c090020.bt-uart
+ 30:        439          0 GIC-0 191 Level     2c090020.bt-uart
+ 31:      10183          0 GIC-0 230 Level     mmc0
+ 32:       5048          0 GIC-0 233 Level     mmc1
+pswpin 0
+pswpout 0
+pgmajfault 675
+353.80 184.37
+stage=retro.lcd elapsed_ms=5011 scans=123 changed=0 direct=123 max_gap_ms=70
+cpu  29586 208 16901 18437 272 0 20 0 0 0
+cpu0 14561 206 8634 9083 141 0 12 0 0 0
+cpu1 15025 1 8266 9353 130 0 8 0 0 0
+1 (init) 7995 4374 1 11078 0
+167 (exe) 3768 2875 1 1344 0
+240 (Xvfb) 484 419 0 4096 47
+357 (z50usbpoll) 0 2537 0 0 0
+433 (snes25) 10734 1273 1 2734 5
+399 (retro) 207 584 1 413 1
+voluntary_ctxt_switches:	4037
+nonvoluntary_ctxt_switches:	116518
+SNES ms=5002 frames=246 displayed=123 target=50 direct=123 busy=0 late=6
+
+[timeout 10s]
+359.14 187.67
+processor	: 0
+Features	: half thumb fastmult edsp tls idiva idivt lpae 
+CPU part	: 0xc07
+processor	: 1
+Features	: half thumb fastmult edsp tls idiva idivt lpae 
+CPU part	: 0xc07
+MemAvailable:    1545112 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+SNES ms=5015 frames=246 displayed=123 target=50 direct=123 busy=0 late=8
+SNES ms=5021 frames=246 displayed=122 target=50 direct=122 busy=0 late=14
+SNES ms=5014 frames=239 displayed=120 target=50 direct=120 busy=0 late=11
+SNES ms=5031 frames=248 displayed=121 target=50 direct=121 busy=0 late=29
+SNES ms=5000 frames=229 displayed=109 target=50 direct=109 busy=0 late=42
+SNES ms=5006 frames=250 displayed=120 target=50 direct=120 busy=0 late=35
+SNES ms=5002 frames=234 displayed=114 target=50 direct=114 busy=0 late=22
+SNES ms=5007 frames=248 displayed=123 target=50 direct=123 busy=0 late=10
+SNES ms=5022 frames=249 displayed=123 target=50 direct=123 busy=0 late=11
+SNES ms=5009 frames=251 displayed=125 target=50 direct=125 busy=0 late=6
+SNES ms=5017 frames=249 displayed=124 target=50 direct=124 busy=0 late=5
+SNES ms=5011 frames=250 displayed=125 target=50 direct=125 busy=0 late=2
+SNES ms=5014 frames=242 displayed=120 target=50 direct=120 busy=0 late=24
+SNES ms=5018 frames=241 displayed=119 target=50 direct=119 busy=0 late=40
+SNES ms=5008 frames=231 displayed=110 target=50 direct=110 busy=0 late=45
+SNES ms=5011 frames=247 displayed=118 target=50 direct=118 busy=0 late=32
+SNES ms=5012 frames=238 displayed=117 target=50 direct=117 busy=0 late=27
+SNES ms=5011 frames=201 displayed=103 target=50 direct=103 busy=0 late=33
+SNES ms=5021 frames=228 displayed=102 target=50 direct=102 busy=0 late=97
+SNES ms=5022 frames=232 displayed=111 target=50 direct=111 busy=0 late=44
+SNES ms=5000 frames=210 displayed=106 target=50 direct=106 busy=0 late=34
+SNES ms=5009 frames=213 displayed=105 target=50 direct=105 busy=0 late=35
+SNES ms=5010 frames=193 displayed=94 target=50 direct=94 busy=0 late=52
+SNES ms=5017 frames=196 displayed=93 target=50 direct=93 busy=0 late=80
+SNES ms=5028 frames=235 displayed=115 target=50 direct=115 busy=0 late=23
+SNES ms=5000 frames=219 displayed=109 target=50 direct=109 busy=0 late=22
+SNES ms=5024 frames=202 displayed=95 target=50 direct=95 busy=0 late=72
+SNES ms=5002 frames=193 displayed=93 target=50 direct=93 busy=0 late=63
+SNES ms=5015 frames=238 displayed=116 target=50 direct=116 busy=0 late=32
+SNES ms=5019 frames=252 displayed=126 target=50 direct=126 busy=0 late=11
+SNES ms=5007 frames=243 displayed=121 target=50 direct=121 busy=0 late=11
+SNES ms=5029 frames=246 displayed=121 target=50 direct=121 busy=0 late=18
+SNES ms=5020 frames=246 displayed=122 target=50 direct=122 busy=0 late=9
+SNES ms=5001 frames=246 displayed=122 target=50 direct=122 busy=0 late=6
+SNES ms=5004 frames=245 displayed=123 target=50 direct=123 busy=0 late=3
+SNES ms=5002 frames=250 displayed=125 target=50 direct=125 busy=0 late=0
+SNES ms=5028 frames=249 displayed=125 target=50 direct=125 busy=0 late=4
+SNES ms=5009 frames=251 displayed=125 target=50 direct=125 busy=0 late=0
+SNES ms=5002 frames=246 displayed=123 target=50 direct=123 busy=0 late=6
+SNES ms=5035 frames=251 displayed=126 target=50 direct=126 busy=0 late=2

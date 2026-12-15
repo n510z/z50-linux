@@ -1,0 +1,25 @@
+VM ready
+    1 root     root         39474 Dec  4 10:25 r93-build.log
+-rw-r--r--    1 root     root          1526 Dec  4 07:24 r93-kernel.sh
+-rw-r--r--    1 root     root         55075 Dec  4 07:24 r93-prev.config
+-rw-r--r--    1 root     root           458 Dec  4 07:15 r93-start.sh
+-rw-r--r--    1 root     root          1786 Dec  4 11:41 r94-kernel.sh
+-rw-r--r--    1 root     root         56949 Dec  4 11:44 r94-prev.config
+-rw-r--r--    1 root     root             2 Dec  4 11:50 r94.exit
+-rw-r--r--    1 root     root          3440 Dec  4 11:50 r94.log
+-rw-r--r--    1 root     root           572 Nov 20 21:47 rebuild.log
+-rw-r--r--    1 root     root           561 Nov 20 19:36 rebuild.sh
+-rw-r--r--    1 root     root           568 Nov 20 21:52 rebuild2.log
+-rw-r--r--    1 root     root           561 Nov 20 21:48 rebuild2.sh
+drwxr-xr-x    4 197610   197121        4096 Nov 22 01:10 rel
+-rw-r--r--    1 root     root        260261 Nov 20 16:54 sha256sums.asc
+drwx------    4 root     root          4096 Nov 30 05:04 wifi-config-VavURM
+-rw-r--r--    1 root     root         82400 Nov 22 01:10 z50-stage-led.patch
+drwxr-xr-x    3 197610   197121        4096 Nov 20 17:17 z50k
+drwxr-xr-x    3 root     root          4096 Nov 21 00:02 z50r2
+drwxr-xr-x    3 root     root          4096 Nov 21 00:19 z50r3
+
+Executing busybox-1.37.0-r32.trigger
+OK: 512.5 MiB in 95 packages
+
+VM READY

@@ -1,0 +1,8 @@
+sh ps | grep -E "(/movie |/media |/retro |/snes|/music3|/tone3|/lock3|/id3|/song31)" | grep -v grep || true 
+sh sha256sum /run/song31.raw fc0a6151973442c5a0a0d60b483031c8f36be13a15bbfefe34c93c2d5a4bcb48  /run/song31.raw
+sh tail -1 /run/song31c.log rc=0
+sh rm /run/song31.raw /run/song31c.log && sync && echo synced synced
+sh grep " mmcblk0 " /proc/diskstats; cat /proc/uptime 179       0 mmcblk0 3916 0 151864 15095 404 13 324 834 0 216 16089 0 0 0 0 120 159
+2737.05 3685.87
+sh grep " mmcblk0 " /proc/diskstats; cat /proc/uptime 179       0 mmcblk0 3916 0 151864 15095 404 13 324 834 0 216 16089 0 0 0 0 120 159
+2740.14 3690.20

@@ -1,0 +1,77 @@
+cpu  11211 222 7779 20124 286 0 14 0 0 0
+cpu0 5387 33 3846 10346 117 0 6 0 0 0
+cpu1 5824 188 3933 9777 168 0 8 0 0 0
+216.66 201.24
+loops=18901 rx=1235 invalid=60 timeouts=0 reprobes=46 slow2ms=5
+stage=v4.snes.start uptime=197.669
+SNES ms=5020 frames=223 displayed=100 target=50
+SNES ms=5011 frames=161 displayed=53 target=50
+SNES ms=5027 frames=245 displayed=78 target=50
+z50-init: stage=retro.lcd elapsed_ms=5185 scans=56 changed=12
+z50-init: stage=retro.lcd elapsed_ms=5057 scans=53 changed=35
+z50-init: stage=retro.lcd elapsed_ms=5046 scans=77 changed=76
+4789 1 (init) 3504 1285 -5 1
+3829 157 (exe) 2233 1596 -5 0
+2550 266 (jwm) 1965 585 0 1
+1417 371 (z50usbpoll) 0 1417 0 1
+1213 514 (snes25) 1066 147 0 0
+1100 168 (exe) 659 441 0 0
+784 268 (xfsettingsd) 613 171 0 1
+535 243 (Xvfb) 277 258 -2 0
+303 357 (python3) 212 91 6 1
+184 12 (rcu_preempt) 14 170 0 1
+171 63 (kworker/u4:2-flush-179:0) 0 171 0 0
+147 510 (retro) 63 84 0 0
+110 241 (dbus-daemon) 23 87 0 1
+
+cpu  12074 222 8143 20365 286 0 14 0 0 0
+cpu0 5798 33 4030 10477 117 0 6 0 0 0
+cpu1 6276 188 4113 9887 169 0 8 0 0 0
+224.51 203.65
+loops=19779 rx=1297 invalid=62 timeouts=0 reprobes=46 slow2ms=5
+SNES ms=5011 frames=161 displayed=53 target=50
+SNES ms=5027 frames=245 displayed=78 target=50
+SNES ms=5027 frames=211 displayed=72 target=50
+SNES ms=5005 frames=211 displayed=59 target=50
+z50-init: stage=retro.lcd elapsed_ms=5046 scans=77 changed=76
+z50-init: stage=retro.lcd elapsed_ms=5019 scans=70 changed=61
+z50-init: stage=retro.lcd elapsed_ms=5003 scans=58 changed=58
+5060 1 (init) 3698 1362 -5 1
+3982 157 (exe) 2320 1662 -5 1
+2568 266 (jwm) 1980 588 0 0
+1733 514 (snes25) 1544 189 0 0
+1488 371 (z50usbpoll) 0 1488 0 1
+1140 168 (exe) 683 457 0 0
+784 268 (xfsettingsd) 613 171 0 1
+588 243 (Xvfb) 297 291 -2 0
+303 357 (python3) 212 91 6 1
+193 12 (rcu_preempt) 14 179 0 0
+171 63 (kworker/u4:2-events_unbound) 0 171 0 0
+167 510 (retro) 68 99 0 1
+110 241 (dbus-daemon) 23 87 0 1
+
+cpu  12931 222 8530 20601 286 0 14 0 0 0
+cpu0 6243 33 4224 10582 117 0 6 0 0 0
+cpu1 6687 188 4306 10018 169 0 8 0 0 0
+232.44 206.01
+loops=20728 rx=1358 invalid=67 timeouts=0 reprobes=49 slow2ms=5
+SNES ms=5027 frames=245 displayed=78 target=50
+SNES ms=5027 frames=211 displayed=72 target=50
+SNES ms=5005 frames=211 displayed=59 target=50
+SNES ms=5003 frames=187 displayed=52 target=50
+z50-init: stage=retro.lcd elapsed_ms=5019 scans=70 changed=61
+z50-init: stage=retro.lcd elapsed_ms=5003 scans=58 changed=58
+z50-init: stage=retro.lcd elapsed_ms=5059 scans=51 changed=49
+5343 1 (init) 3892 1451 -5 1
+4137 157 (exe) 2404 1733 -5 1
+2587 266 (jwm) 1994 593 0 1
+2266 514 (snes25) 2038 228 0 0
+1559 371 (z50usbpoll) 0 1559 0 0
+1180 168 (exe) 705 475 0 1
+784 268 (xfsettingsd) 613 171 0 1
+641 243 (Xvfb) 317 324 -2 1
+303 357 (python3) 212 91 6 1
+203 12 (rcu_preempt) 14 189 0 0
+189 510 (retro) 74 115 0 1
+171 63 (kworker/u4:2-flush-179:0) 0 171 0 0
+110 241 (dbus-daemon) 23 87 0 1

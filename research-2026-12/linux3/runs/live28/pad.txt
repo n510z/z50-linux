@@ -1,0 +1,30 @@
+I: Bus=0005 Vendor=2dc8 Product=6006 Version=0100
+N: Name="8BitDo Pro 2"
+B: KEY=ffff0000 0 0 0 0 0 0 0 0 0
+B: ABS=30627
+loops=30905 rx=1945 invalid=117 timeouts=0 reprobes=122 slow2ms=10
+total 0
+crw-r-----    1 0        1000       13,  64 Dec  4 08:08 event0
+crw-------    1 0        0          13,   0 Dec  4 08:08 js0
+devtmpfs /run/z50-x/root/dev/z50pad devtmpfs rw,relatime,size=852004k,nr_inodes=156191,mode=755 0 0
+pid=1
+lr-x------    1 0        0               64 Dec  4 08:11 23 -> /dev/input/event0
+lrwx------    1 0        0               64 Dec  4 08:11 4 -> anon_inode:[eventpoll]
+lrwx------    1 0        0               64 Dec  4 08:11 5 -> anon_inode:[eventfd]
+pid=578
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+pid=587
+328.43 132.56
+stage=retro.lcd elapsed_ms=5009 scans=111 changed=111 direct=111 max_gap_ms=87
+1 (init) 7807 4229 -5 1
+155 (exe) 3710 2751 -5 0
+242 (Xvfb) 477 449 -2 1
+266 (input) 42 66 -5 0
+578 (retro) 208 459 0 1
+587 (snes25) 11320 1112 0 1
+crw-r----- 1 root    desktop 13, 64 Dec  4 08:08 /dev/z50pad
+-rw------- 1 desktop desktop      0 Dec  4 08:08 /run/user/1000/retro-active
+Z50 SNES
+SNES ms=5013 frames=233 displayed=113 target=50 direct=113 busy=0 late=61
+SNES ms=5016 frames=233 displayed=109 target=50 direct=109 busy=0 late=93
+SNES ms=5132 frames=218 displayed=104 target=50 direct=104 busy=0 late=61

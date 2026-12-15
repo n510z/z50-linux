@@ -1,0 +1,88 @@
+AVC 3840x2160 frames=2298 period=33.366666ms
+TOTAL 76676 0
+segment 0:105 bytes=61241206
+POS 0
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23802us
+POS 200
+POS 400
+POS 600
+POS 800
+POS 1000
+  frame 31: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=23740us
+POS 1201
+POS 1401
+POS 1601
+POS 1801
+POS 2001
+  frame 61: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=24597us
+POS 2202
+POS 2402
+POS 2602
+POS 2802
+POS 3002
+  frame 91: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=23791us
+POS 3203
+POS 3403
+POS 3470
+  drain 105: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=0us
+shown=37 dropped=68
+segment 105:210 bytes=55835992
+POS 3503
+POS 3703
+POS 3903
+  frame 121: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=25197us
+POS 4104
+POS 4304
+POS 4504
+POS 4704
+POS 4904
+  frame 151: bank=6 3840x2160 y=0xb5731000 c=0xb5f1a000 dec=24346us
+POS 5105
+POS 5305
+POS 5505
+POS 5705
+POS 5905
+  frame 181: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=49477us
+POS 6106
+POS 6306
+POS 6506
+POS 6706
+POS 6906
+POS 6973
+  drain 210: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=0us
+shown=37 dropped=68
+segment 210:330 bytes=60068764
+POS 7006
+  frame 211: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=24049us
+POS 7207
+POS 7407
+POS 7607
+POS 7807
+POS 8007
+  frame 241: bank=4 3840x2160 y=0xb3f76000 c=0xb475f000 dec=24130us
+POS 8208
+POS 8408
+POS 8608
+POS 8808
+POS 9008
+  frame 271: bank=8 3840x2160 y=0xb9000000 c=0xb97e9000 dec=23837us
+POS 9209
+POS 9409
+POS 9609
+POS 9809
+POS 10009
+  frame 301: bank=12 3840x2160 y=0xbbf76000 c=0xbc75f000 dec=24106us
+POS 10210
+POS 10410
+POS 10610
+POS 10810
+POS 10977
+  drain 330: bank=2 3840x2160 y=0xb27bb000 c=0xb2fa4000 dec=0us
+shown=52 dropped=68
+outputs=330 total=15.190302173s shown=126 playing=12.252150405s
+DISPLAY flips=125 max_gap_ms=543 stalls150=27
+ 28:        993          0 GIC-0 110 Level     z50-h264
+[   77.534636] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=70 result=0
+[   81.626583] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=198 result=0
+[   85.906076] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=53 result=0
+panel 0x38 firmware register=91

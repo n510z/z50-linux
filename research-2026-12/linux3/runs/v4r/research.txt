@@ -1,0 +1,11 @@
+https://github.com/search?q=crc32_le+repo%3Atorvalds%2Flinux+path%3Alib%2Fcrc32.c+is%3Apublic&type=code
+Public files on this page 0 incomplete False
+https://github.com/search?q=SAPP.BIN+repo%3AWonderLantern%2Fz30-qemu+is%3Apublic&type=code
+Public files on this page 0 incomplete False
+https://github.com/search?q=UC_MODE_THUMB+repo%3Aunicorn-engine%2Funicorn+language%3APython+is%3Apublic&type=code
+Public files on this page 2 incomplete False
+https://github.com/unicorn-engine/unicorn/blob/7c5db94191defc1e04a4f66f4eb1220903cba837/bindings/python/unicorn/unicorn_const.py
+  UC_MODE_BIG_ENDIAN = 1073741824 UC_MODE_ARM = 0 UC_MODE_THUMB = 16 UC_MODE_MCLASS = 32 UC_MODE_V8 = 64 UC_MODE_ARMBE8 = 1024
+https://github.com/unicorn-engine/unicorn/blob/7c5db94191defc1e04a4f66f4eb1220903cba837/tests/regress/callback-pc.py
+  # initialize emulator in ARM's Thumb mode mu = Uc(UC_ARCH_ARM, UC_MODE_THUMB)
+  # initialize emulator in ARM's Thumb mode mu = Uc(UC_ARCH_ARM, UC_MODE_THUMB)

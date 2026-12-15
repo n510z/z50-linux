@@ -1,0 +1,73 @@
+TEST-START
+stage=desktop.home-temporary
+RUN-NES
+WINDOW
+Window 6291462
+  Position: 168,72 (screen: 0)
+  Geometry: 384x336
+ENGINE-EXIT-0
+   ROM CRC32:  0x6b6143f3
+   ROM MD5:  0xf62113368c1a853929721574b5ccf117
+   Mapper:  0
+   Mirroring: Horizontal
+
+  Loading custom palette from "/tmp/med/palettes/nes.pal"...
+   Error: Error opening file "/tmp/med/palettes/nes.pal": No such file or directory
+
+  Loading cheats from "/tmp/med/cheats/nes.cht"...
+   Error opening file "/tmp/med/cheats/nes.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 384 x 336)
+  Fullscreen: No
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=0, Y=0, W=384, H=336
+RUN-SEGA
+WINDOW
+Window 6291462
+  Position: 141,72 (screen: 0)
+  Geometry: 438x336
+ENGINE-EXIT-0
+   Supported I/O devices:
+   Supported regions:
+    Japan/Domestic NTSC
+
+   Active Region: Domestic NTSC
+   Active Region Reported: Domestic NTSC
+   Active Multitap(s): No multitap(s).
+
+  Loading cheats from "/tmp/med/cheats/md.cht"...
+   Error opening file "/tmp/med/cheats/md.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 438 x 336)
+  Fullscreen: No
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=0, Y=0, W=438, H=336
+RUN-SNES
+WINDOW
+Window 6291462
+  Position: 141,72 (screen: 0)
+  Geometry: 438x336
+ENGINE-EXIT-0
+   PAL: 0
+   PAL PPU Bit: 0
+   FrameBeginVBlank: 1
+   CAspect: 1
+   HFilter: 0
+   SLS,SLE: [0,223]
+   FPS: 60.099823
+
+  Loading cheats from "/tmp/med/cheats/snes_faust.cht"...
+   Error opening file "/tmp/med/cheats/snes_faust.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 438 x 336)
+  Fullscreen: No
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=0, Y=0, W=438, H=336
+TEST-END
+[   35.407351] reboot: Power down

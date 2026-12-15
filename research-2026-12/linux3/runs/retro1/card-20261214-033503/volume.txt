@@ -1,0 +1,10 @@
+
+DriveLetter       : E
+FileSystemLabel   : NIKON Z 50 
+FileSystem        : exFAT
+HealthStatus      : Warning
+OperationalStatus : Full Repair Needed
+Size              : 63831015424
+SizeRemaining     : 52021166080
+
+

@@ -1,0 +1,145 @@
+r102-1 ok mode direct duration 172.95
+r102-2 ok mode direct duration 174.19
+r103-1 ok mode direct duration 138.3
+r103-2 ok mode direct duration 136.31
+card-1 ok mode card duration 133.31
+
+### Загрузка (elapsed, с)
+| метрика | r102-1 | r102-2 | r103-1 | r103-2 | card-1 |
+|---|---|---|---|---|---|
+| desktop.mount-ready | 9.69 | 10.04 | 1.28 | 1.13 | 2.24 |
+| desktop.image-verified | 3.00 | 3.08 | 5.10 | 5.14 | 6.13 |
+| desktop.media-ready | 4.72 | 5.02 | — | — | — |
+| desktop.x11-ready | 26.58 | 26.75 | 20.62 | 19.95 | 19.21 |
+| input-ready (uptime гостя) | 29.28 | 29.39 | 23.30 | 22.76 | 20.59 |
+
+### Фоновый прогрев и перетаскивание
+| метрика | r102-1 | r102-2 | r103-1 | r103-2 | card-1 |
+|---|---|---|---|---|---|
+| prewarm работает на старте стенда | нет | нет | да | да | да |
+| drag: window_followed | да | да | да | да | да |
+| drag: positions_seen_while_held | 15 | 15 | 15 | 15 | 15 |
+| drag: prewarm_running | нет | нет | да | да | да |
+| drag (20 мс): move_to_move медиана, мс | 8.90 | 30.80 | 10.20 | 28.90 | 11.50 |
+| drag (20 мс): move_to_move макс, мс | 32.30 | 32.20 | 33.60 | 37.90 | 26.50 |
+| drag_early (5 мс): медиана, мс | 12.40 | 12.30 | 20.80 | 13.90 | 17.70 |
+| drag_early (5 мс): макс, мс | 19.20 | 34.50 | 43.10 | 46.70 | 49.00 |
+| drag_steady (повтор, 5 мс): window_followed | да | да | да | да | да |
+| drag_steady (повтор, positions_seen | 15 | 15 | 15 | 15 | 15 |
+| drag_steady (повтор, 5 мс): медиана, мс | 12.90 | 9.30 | 15.50 | 15.80 | 13.00 |
+| drag_steady (повтор, 5 мс): макс, мс | 16.80 | 13.50 | 28.10 | 18.40 | 27.40 |
+| drag: поколений damage за 15 ходов | 42 | 45 | 209 | 207 | 209 |
+| drag: прямоугольников в кольце | — (старый счётчик) | — (старый счётчик) | 202 | 202 | 204 |
+
+### Фоновый прогрев: pid / наработано процессорного времени, с (в моменты стенда)
+| метрика | r102-1 | r102-2 | r103-1 | r103-2 | card-1 |
+|---|---|---|---|---|---|
+| старт стенда | — | — | 163 / 0.49 | 162 / 0.49 | 172 / 0.36 |
+| перед drag | — | — | 163 / 0.67 | 162 / 0.69 | 172 / 0.58 |
+| перед drag_steady | — | — | 163 / 0.68 | 162 / 0.71 | 172 / 0.6 |
+| перед кликами | — | — | 163 / 0.7 | 162 / 0.72 | 172 / 0.61 |
+| перед браузером | — | — | 163 / 0.75 | 162 / 0.77 | 172 / 0.65 |
+| после браузера | — | — | 163 / 0.8 | 162 / 0.79 | 172 / 0.68 |
+| перед простоем | — | — | 163 / 0.8 | 162 / 0.81 | 172 / 0.69 |
+| в простое | — | — | — | — | — |
+
+### Клик, окна, простой
+| метрика | r102-1 | r102-2 | r103-1 | r103-2 | card-1 |
+|---|---|---|---|---|---|
+| click hits (toggled) | 10 | 10 | 10 | 10 | 10 |
+| click median_toggled_ms | 115.60 | 117.70 | 50.70 | 52.60 | 47.90 |
+| click median_first_ms | 59.10 | 55.70 | 40.50 | 39.80 | 33.40 |
+| click median_done_ms | 384.30 | 397.90 | 369.40 | 382.60 | 370.40 |
+| click prewarm_running | нет | нет | да | да | да |
+| settings_resident | нет | нет | да | да | да |
+| settings_tap_s | — | — | 0.23 | 0.25 | 0.24 |
+| settings_cold_s | 2.29 | 2.40 | 1.93 | 1.90 | 1.85 |
+| settings_focus_s | 0.31 | 0.29 | 0.26 | 0.23 | 0.26 |
+| browser_cold_s | 3.88 | 3.86 | 4.01 | 3.98 | 3.76 |
+| browser_cold_bench_s | 82.70 | 83.60 | 44.80 | 45.20 | 43.30 |
+| browser_cold_prewarm_running | нет | нет | да | да | да |
+| idle_cpu total % | 6.09 | 5.54 | 6.34 | 6.09 | 5.89 |
+| idle desktop-init % | 3.59 | 3.54 | 3.79 | 3.74 | — |
+| idle jwm % | 1.20 | 0.95 | 1.05 | 1.00 | 0.95 |
+| idle prewarm_running | нет | нет | нет | нет | нет |
+| простой: damage-записей за 10 с (размер) | — | — | 30 [[54, 52]] | 30 [[54, 52]] | 30 [[54, 52]] |
+| prewarm_finish_s (до конца прогрева) | — | — | 1.10 | 1.60 | 1.60 |
+| mem_available_kb | 1115692 | 1114344 | 1231032 | 1235924 | 1324452 |
+| zombies | 1 | 1 | 0 | 0 | 0 |
+
+### Плеер (программный декод, клип 360p по кругу)
+| метрика | r102-1 | r102-2 | r103-1 | r103-2 | card-1 |
+|---|---|---|---|---|---|
+| first_frame_s | 3.13 | 3.13 | 3.37 | 2.99 | 3.04 |
+| decoded / displayed / lost | 76/12/0 | 76/12/0 | 76/12/0 | 76/12/0 | 76/12/0 |
+| wall_s | 15.75 | 16.22 | 16.54 | 15.77 | 15.88 |
+| damage_per_s при воспроизведении | 33 | 30 | 33 | 34 | 33 |
+| клик под видео: hits | 5 | 5 | 5 | 5 | 5 |
+| клик под видео: median_toggled_ms | 108.80 | 103.60 | 59.60 | 55.00 | 40.90 |
+| клик под видео: median_first_ms | 38.50 | 39.10 | 16.30 | 16.30 | 16.30 |
+| gst_decode wall_s | 1.36 | 1.27 | 1.30 | 1.39 | 1.38 |
+
+ r102-1
+  drag: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 55.6 s, prewarm False, sizes []
+  drag_early: start [14, 55] -> held [44, 40], after [44, 40], step [2, -1], bench 58.6 s, prewarm False, sizes []
+  drag_steady: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 61.5 s, prewarm False, sizes []
+  click toggled: [115.2, 117.4, 115.5, 114.9, 99.2, 100.2, 116.8, 115.9, 117.2, 115.6] first: [79.0, 62.4, 59.8, 60.6, 33.6, 42.6, 41.0, 59.1, 58.1, 38.7]
+  under video toggled: [100.1, 123.7, 121.1, 108.8, 100.3] first: [38.8, 61.7, 16.3, 32.1, 38.5]
+  prewarm journal: 
+  prewarm marks: {"bench_start": null, "before_drag": null, "before_steady_drag": null, "before_click": null, "before_browser": null, "after_browser": null, "before_idle": null, "idle": null}
+  hot set: None MiB in 0 files; empty patterns: None
+  python at start: [[166, 'python3 /opt/z50/input.py --damage'], [167, 'python3 /opt/z50/input.py'], [173, 'python3 /opt/z50/smoke.py']]
+  python at idle: [[166, 'python3 /opt/z50/input.py --damage'], [167, 'python3 /opt/z50/input.py'], [173, 'python3 /opt/z50/smoke.py']]
+  idle top = desktop-init 3.59, jwm 1.2, Xvfb 0.5, python3 0.4, python3 0.35, rcu_sched 0.05, python3 0.0, xfce4-settings- 0.0
+
+ r102-2
+  drag: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 56.1 s, prewarm False, sizes []
+  drag_early: start [14, 55] -> held [44, 40], after [44, 40], step [2, -1], bench 59.1 s, prewarm False, sizes []
+  drag_steady: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 62.0 s, prewarm False, sizes []
+  click toggled: [116.6, 117.7, 118.4, 115.6, 128.3, 115.9, 115.2, 117.9, 117.1, 117.8] first: [57.1, 63.8, 64.2, 54.4, 50.6, 48.0, 50.0, 65.3, 54.9, 55.7]
+  under video toggled: [123.1, 89.8, 103.6, 87.2, 116.2] first: [72.0, 49.8, 1.5, 39.1, 13.6]
+  prewarm journal: 
+  prewarm marks: {"bench_start": null, "before_drag": null, "before_steady_drag": null, "before_click": null, "before_browser": null, "after_browser": null, "before_idle": null, "idle": null}
+  hot set: None MiB in 0 files; empty patterns: None
+  python at start: [[166, 'python3 /opt/z50/input.py --damage'], [167, 'python3 /opt/z50/input.py'], [173, 'python3 /opt/z50/smoke.py']]
+  python at idle: [[166, 'python3 /opt/z50/input.py --damage'], [167, 'python3 /opt/z50/input.py'], [173, 'python3 /opt/z50/smoke.py']]
+  idle top = desktop-init 3.54, jwm 0.95, python3 0.35, Xvfb 0.35, python3 0.3, rcu_sched 0.05, python3 0.0, xfce4-settings- 0.0
+
+ r103-1
+  drag: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 17.0 s, prewarm True, sizes [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]
+  drag_early: start [14, 55] -> held [44, 40], after [44, 40], step [2, -1], bench 20.0 s, prewarm True, sizes [[1, 1], [1, 66], [1, 379], [1, 416], [2, 1], [2, 3], [2, 21], [2, 24]]
+  drag_steady: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 23.0 s, prewarm True, sizes [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]
+  click toggled: [50.7, 48.0, 52.1, 42.9, 38.1, 52.9, 56.4, 51.0, 41.2, 47.3] first: [80.8, 25.3, 22.9, 41.5, 36.0, 78.1, 40.5, 26.5, 62.0, 32.0]
+  under video toggled: [53.8, 70.2, 59.6, 75.8, 57.9] first: [15.8, 39.5, 18.7, 4.6, 16.3]
+  prewarm journal: prewarm: 32 MiB at 8 s (held 2 s), so far | prewarm: 64 MiB at 44 s (held 34 s), so far | prewarm: 96 MiB at 50 s (held 35 s), so far | prewarm: 128 MiB at 54 s (held 35 s), so far | prewarm: 150 MiB at 57 s (held 35 s), budget reached
+  prewarm marks: {"bench_start": {"pid": 163, "cpu_s": 0.49}, "before_drag": {"pid": 163, "cpu_s": 0.67}, "before_steady_drag": {"pid": 163, "cpu_s": 0.68}, "before_click": {"pid": 163, "cpu_s": 0.7}, "before_browser": {"pid": 163, "cpu_s": 0.75}, "after_browser": {"pid": 163, "cpu_s": 0.8}, "before_idle": {"pid": 163, "cpu_s": 0.8}, "idle": null}
+  hot set: 235.1 MiB in 1175 files; empty patterns: []
+  python at start: [[161, 'python3 /opt/z50/input.py'], [163, 'python3 -I /opt/z50/prewarm.py'], [165, 'python3 /opt/z50/smoke.py']]
+  python at idle: [[161, 'python3 /opt/z50/input.py'], [165, 'python3 /opt/z50/smoke.py']]
+  idle top = desktop-init 3.79, jwm 1.05, python3 0.65, Xvfb 0.4, python3 0.35, kworker/0:1-events 0.05, rcu_sched 0.05, python3 0.0
+
+ r103-2
+  drag: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 17.5 s, prewarm True, sizes [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]
+  drag_early: start [14, 55] -> held [44, 40], after [44, 40], step [2, -1], bench 20.6 s, prewarm True, sizes [[1, 1], [1, 66], [2, 1], [2, 3], [2, 21], [2, 24], [2, 33], [2, 34]]
+  drag_steady: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 23.5 s, prewarm True, sizes [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]
+  click toggled: [52.6, 52.6, 53.4, 51.8, 52.5, 71.3, 40.3, 52.7, 60.5, 49.5] first: [78.9, 35.4, 39.8, 48.9, 33.3, 30.9, 22.9, 42.8, 42.6, 36.3]
+  under video toggled: [68.7, 55.0, 90.4, 49.6, 53.2] first: [16.3, 17.6, 15.9, 1.9, 32.9]
+  prewarm journal: prewarm: 32 MiB at 7 s (held 2 s), so far | prewarm: 64 MiB at 46 s (held 36 s), so far | prewarm: 96 MiB at 50 s (held 36 s), so far | prewarm: 128 MiB at 54 s (held 36 s), so far | prewarm: 150 MiB at 57 s (held 36 s), budget reached
+  prewarm marks: {"bench_start": {"pid": 162, "cpu_s": 0.49}, "before_drag": {"pid": 162, "cpu_s": 0.69}, "before_steady_drag": {"pid": 162, "cpu_s": 0.71}, "before_click": {"pid": 162, "cpu_s": 0.72}, "before_browser": {"pid": 162, "cpu_s": 0.77}, "after_browser": {"pid": 162, "cpu_s": 0.79}, "before_idle": {"pid": 162, "cpu_s": 0.81}, "idle": null}
+  hot set: 235.1 MiB in 1175 files; empty patterns: []
+  python at start: [[160, 'python3 /opt/z50/input.py'], [162, 'python3 -I /opt/z50/prewarm.py'], [164, 'python3 /opt/z50/smoke.py']]
+  python at idle: [[160, 'python3 /opt/z50/input.py'], [164, 'python3 /opt/z50/smoke.py']]
+  idle top = desktop-init 3.74, jwm 1.0, python3 0.6, Xvfb 0.35, python3 0.3, kworker/0:1-events 0.05, rcu_sched 0.05, python3 0.0
+
+ card-1
+  drag: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 16.2 s, prewarm True, sizes [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]
+  drag_early: start [14, 55] -> held [44, 40], after [44, 40], step [2, -1], bench 19.3 s, prewarm True, sizes [[1, 1], [1, 66], [1, 384], [1, 420], [2, 1], [2, 3], [2, 21], [2, 24]]
+  drag_steady: start [44, 40] -> held [14, 55], after [14, 55], step [-2, 1], bench 22.2 s, prewarm True, sizes [[1, 1], [2, 28], [2, 33], [2, 34], [2, 408], [2, 409], [2, 410], [2, 411]]
+  click toggled: [44.2, 48.4, 39.4, 48.6, 60.2, 72.0, 42.0, 46.2, 47.9, 46.5] first: [64.0, 34.7, 48.2, 34.5, 33.4, 32.1, 24.1, 31.9, 24.7, 22.0]
+  under video toggled: [49.9, 37.4, 50.3, 40.9, 40.3] first: [1.5, 20.2, 1.5, 16.3, 33.2]
+  prewarm journal: prewarm: 32 MiB at 7 s (held 2 s), so far | prewarm: 64 MiB at 44 s (held 35 s), so far | prewarm: 96 MiB at 48 s (held 35 s), so far | prewarm: 128 MiB at 53 s (held 35 s), so far | prewarm: 150 MiB at 56 s (held 35 s), budget reached
+  prewarm marks: {"bench_start": {"pid": 172, "cpu_s": 0.36}, "before_drag": {"pid": 172, "cpu_s": 0.58}, "before_steady_drag": {"pid": 172, "cpu_s": 0.6}, "before_click": {"pid": 172, "cpu_s": 0.61}, "before_browser": {"pid": 172, "cpu_s": 0.65}, "after_browser": {"pid": 172, "cpu_s": 0.68}, "before_idle": {"pid": 172, "cpu_s": 0.69}, "idle": null}
+  hot set: 235.1 MiB in 1175 files; empty patterns: []
+  python at start: [[170, 'python3 /opt/z50/input.py'], [172, 'python3 -I /opt/z50/prewarm.py'], [174, 'python3 /opt/z50/smoke.py']]
+  python at idle: [[170, 'python3 /opt/z50/input.py'], [174, 'python3 /opt/z50/smoke.py']]
+  idle top = init 3.59, jwm 0.95, python3 0.65, Xvfb 0.35, python3 0.3, rcu_sched 0.05, python3 0.0, xfce4-settings- 0.0

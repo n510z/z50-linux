@@ -1,0 +1,25 @@
+user ls /usr/lib/arm-linux-gnueabi/libav* /usr/lib/arm-linux-gnueabi/libswscale*; xdotool search --onlyvisible --name '^Z50 Video$'; if [ "$(xdotool getactivewindow getwindowname)" = "Z50 Video" ]; then xdotool key Escape; fi; setsid /opt/z50/keys >/run/user/1000/keys.log 2>&1 </dev/null &
+/usr/lib/arm-linux-gnueabi/libavahi-client.so.3
+/usr/lib/arm-linux-gnueabi/libavahi-client.so.3.2.9
+/usr/lib/arm-linux-gnueabi/libavahi-common.so.3
+/usr/lib/arm-linux-gnueabi/libavahi-common.so.3.5.4
+/usr/lib/arm-linux-gnueabi/libavc1394.so.0
+/usr/lib/arm-linux-gnueabi/libavc1394.so.0.3.0
+/usr/lib/arm-linux-gnueabi/libavcodec.so.59
+/usr/lib/arm-linux-gnueabi/libavcodec.so.59.37.100
+/usr/lib/arm-linux-gnueabi/libavfilter.so.8
+/usr/lib/arm-linux-gnueabi/libavfilter.so.8.44.100
+/usr/lib/arm-linux-gnueabi/libavformat.so.59
+/usr/lib/arm-linux-gnueabi/libavformat.so.59.27.100
+/usr/lib/arm-linux-gnueabi/libavif.so.15
+/usr/lib/arm-linux-gnueabi/libavif.so.15.0.1
+/usr/lib/arm-linux-gnueabi/libavutil.so.57
+/usr/lib/arm-linux-gnueabi/libavutil.so.57.28.100
+/usr/lib/arm-linux-gnueabi/libswscale.so.6
+/usr/lib/arm-linux-gnueabi/libswscale.so.6.7.100
+8388609
+user sleep 1; xdotool search --onlyvisible --name '^Z50 Keys$' getwindowgeometry; cat /run/user/1000/keys.log
+Window 8388609
+  Position: 0,240 (screen: 0)
+  Geometry: 720x240
+stage=v4.keys-ready uptime=1157.461

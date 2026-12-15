@@ -1,0 +1,55 @@
+MOV=2
+=== RUN   TestBankSamples
+--- PASS: TestBankSamples (0.00s)
+=== RUN   TestContinuousAnnexB
+--- PASS: TestContinuousAnnexB (0.01s)
+=== RUN   TestFeedABI
+--- PASS: TestFeedABI (0.00s)
+=== RUN   TestFeedCancel
+--- PASS: TestFeedCancel (0.00s)
+=== RUN   TestCameraFeed
+stock 0 6abf828640985224252ade5ac070348c10c396785526ebe6984d122845da90db
+stock 1 58241798aad32c228fd393a8fc426073f4de93550bf40855aedfd92a24ef1dfc
+CODEC retired=1 frame=117 consumed=67399700 uploaded=134217728
+stock 2 412f4c003d7ab023a4244ef4a011b87602af25c34714c30aee0382ae0a6c8ca7
+CODEC retired=2 frame=245 consumed=134605056 uploaded=135266304
+stock 3 d988e9e74c247ef080a191e6a3a47194e50f71d77476c796b915d6082e943e52
+CODEC retired=3 frame=376 consumed=201617250 uploaded=202375168
+SIM 0..501 bytes=264457164 samples=4 preload=1.729507748s total=3.342905434s
+SIM 0..115 bytes=66345901 samples=1 preload=860.778625ms total=860.837437ms
+CODEC retired=1 frame=129 consumed=67202278 uploaded=77620937
+SIM 150..300 bytes=77620681 samples=2 preload=990.332499ms total=991.174416ms
+--- PASS: TestCameraFeed (5.26s)
+PASS
+MOV=3
+=== RUN   TestBankSamples
+--- PASS: TestBankSamples (0.00s)
+=== RUN   TestContinuousAnnexB
+--- PASS: TestContinuousAnnexB (0.01s)
+=== RUN   TestFeedABI
+--- PASS: TestFeedABI (0.00s)
+=== RUN   TestFeedCancel
+--- PASS: TestFeedCancel (0.00s)
+=== RUN   TestCameraFeed
+CODEC retired=1 frame=116 consumed=67310385 uploaded=134217728
+CODEC retired=2 frame=243 consumed=134751780 uploaded=136314880
+CODEC retired=3 frame=379 consumed=201620157 uploaded=202375168
+CODEC retired=4 frame=515 consumed=268561765 uploaded=269484032
+CODEC retired=5 frame=650 consumed=335590224 uploaded=336592896
+CODEC retired=6 frame=784 consumed=402680574 uploaded=403701760
+CODEC retired=7 frame=918 consumed=470162071 uploaded=470810624
+CODEC retired=8 frame=1051 consumed=536878245 uploaded=537919488
+CODEC retired=9 frame=1186 consumed=604659621 uploaded=606076928
+CODEC retired=10 frame=1320 consumed=671609672 uploaded=673185792
+CODEC retired=11 frame=1453 consumed=738327703 uploaded=739246080
+CODEC retired=12 frame=1587 consumed=805576899 uploaded=806354944
+CODEC retired=13 frame=1720 consumed=872465995 uploaded=873463808
+CODEC retired=14 frame=1854 consumed=939720258 uploaded=940572672
+CODEC retired=15 frame=1988 consumed=1007105796 uploaded=1007681536
+CODEC retired=16 frame=2118 consumed=1073919273 uploaded=1074790400
+CODEC retired=17 frame=2251 consumed=1141314913 uploaded=1141899264
+SIM 0..2298 bytes=1164658969 samples=18 preload=1.678356061s total=13.241795571s
+--- PASS: TestCameraFeed (13.29s)
+PASS
+DONE
+ 28:       1309          0 GIC-0 110 Level     z50-h264

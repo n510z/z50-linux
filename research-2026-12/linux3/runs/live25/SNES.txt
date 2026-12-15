@@ -1,0 +1,100 @@
+READY
+game=1079
+1079
+/run/user/1000/test25/test-home/pgconfig/Super_Mario_World_Europe_Rev_1.snes_faust.cfg": No such file or directory
+
+   SpecEx: 0
+   SpecExSoundToo: 1
+   Renderer: Multi-threaded
+   PAL: 1
+   PAL PPU Bit: 1
+   FrameBeginVBlank: 1
+   PPUThreadAffinity: 0x0
+   CAspect: 0
+   HFilter: 0
+   SLS,SLE: [0,238]
+   FPS: 50.006981
+
+  Loading cheats from "/run/user/1000/test25/test-home/cheats/snes_faust.cht"...
+   Error opening file "/run/user/1000/test25/test-home/cheats/snes_faust.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=232, Y=120, W=256, H=239
+Super Mario World Europe Rev 1
+_NET_WM_PID(CARDINAL) = 1079
+        0xc00006 "Super Mario World Europe Rev 1": ("mednafen" "mednafen")  720x480+0+0  +0+0
+1254.70 1577.20
+cpu  34754 214 30046 157720 1027 0 30 0 0 0
+1079 (mednafen) 1237 475
+241 (Xvfb) 1240 703
+198 (exe) 3695 2450
+194 (exe) 12695 8895
+78 (exe) 98 122
+1 (init) 8544 4755
+1079 (mednafen) 419 292
+1098 (PPU 16 349
+1099 (MDFN 16 491
+1260.41 1577.64
+cpu  35465 214 30410 157764 1027 0 30 0 0 0
+1079 (mednafen) 1659 633
+241 (Xvfb) 1267 713
+198 (exe) 3712 2461
+194 (exe) 12760 8945
+78 (exe) 98 122
+1 (init) 8719 4799
+1079 (mednafen) 509 373
+1098 (PPU 16 487
+1099 (MDFN 16 678
+1297.52 1581.12
+       3723
+cpu  40460 214 32319 158113 1027 0 31 0 0 0
+1079 (mednafen) 4528 1430
+1 (init) 10023 5116
+241 (Xvfb) 1429 773
+1304.21 1581.59
+       3786
+cpu  41370 214 32665 158159 1027 0 31 0 0 0
+1079 (mednafen) 5013 1559
+1 (init) 10258 5174
+241 (Xvfb) 1457 782
+game=1193
+g": No such file or directory
+
+   SpecEx: 0
+   SpecExSoundToo: 1
+   Renderer: Single-threaded
+   PAL: 1
+   PAL PPU Bit: 1
+   FrameBeginVBlank: 1
+   CAspect: 0
+   HFilter: 0
+   SLS,SLE: [0,238]
+   FPS: 50.006981
+
+  Loading cheats from "/run/user/1000/test25/test-home/cheats/snes_faust.cht"...
+   Error opening file "/run/user/1000/test25/test-home/cheats/snes_faust.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=232, Y=120, W=256, H=239
+1338.57 1588.90
+       4384
+cpu  45476 214 34398 158890 1027 0 31 0 0 0
+awk: cmd. line:1: Is a directory
+awk: 1079/stat: No such file or directory
+1 (init) 11210 5453
+241 (Xvfb) 1634 878
+1344.68 1589.86
+       4467
+cpu  46274 214 34676 158987 1027 0 31 0 0 0
+1193 (mednafen) 1232 267
+1 (init) 11381 5497
+241 (Xvfb) 1667 889
+1359.84 1593.93

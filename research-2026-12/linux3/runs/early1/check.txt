@@ -1,0 +1,15 @@
+SAPP 30992 read and checksum PASS
+SAPP 30992 checksum rejection PASS
+normal events [113, 114, 115, 116] writes 1089 delay_ms 2484.5
+retry events [] writes 0 delay_ms 0.0
+gate events [113, 124] writes 0 delay_ms 0.0
+spi events [113, 114, 115, 124] writes 172 delay_ms 224.5
+island events [113, 114, 115, 124] writes 1062 delay_ms 2241.0
+frame events [113, 114, 115, 124] writes 1087 delay_ms 2484.5
+force events [113, 114, 115, 116] writes 1091 delay_ms 2484.5
+stuck events [113, 114, 115, 116, 125] writes 1090 delay_ms 2483.5
+normal rc=0 calls=9 last=1
+short rc=10 calls=1 last=508
+long rc=11 calls=9 last=1
+changed rc=12 calls=9 last=1
+EARLY-1-PASS

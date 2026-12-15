@@ -1,0 +1,43 @@
+peek 0xdfc00000 4
+dfc00000: 7c851717 7c851717 7c851717 7c851717
+z50> 
+peek 0xdfc26000 4
+dfc26000: 7c851717 7c851717 7c851717 7c851717
+z50> 
+peek 0xdfd80000
+dfd80000: ffffffff
+z50> 
+peek 0x201464c0
+201464c0: dfd80000
+z50> 
+peek 0x20145214
+20145214: 00110000
+z50> 
+peek 0x20145410
+20145410: 00000000
+z50> 
+tap 100 100
+page 0
+z50> 
+<12>[   14.889073] z50-init: camera display initialization pending; see /run/lcd.log
+<12>[  119.147838] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+<12>[  119.292022] z50-init: stage=display.open width=720 height=480
+<12>[  119.620560] z50-init: stage=display.first-frame
+poke 0x20146100 2
+20146100 <- 00000002, reads 00000002
+z50> 
+poke 0x20146200 0x30001
+20146200 <- 00030001, reads 00030001
+z50> 
+poke 0x20146880 255
+20146880 <- 000000ff, reads 000000ff
+z50> 
+poke 0x20146100 1
+20146100 <- 00000001, reads 00000001
+z50> 
+poke 0x20145410 0
+20145410 <- 00000000, reads 00000000
+z50> 
+peek 0x20146100
+20146100: 00000003
+z50> 

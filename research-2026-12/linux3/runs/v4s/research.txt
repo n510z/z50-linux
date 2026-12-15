@@ -1,0 +1,34 @@
+https://github.com/search?q=mmc_sd_init_card+repo%3Atorvalds%2Flinux+path%3Adrivers%2Fmmc%2Fcore%2Fsd.c+is%3Apublic&type=code
+Public files on this page 0 incomplete False
+https://github.com/search?q=SDHCI_QUIRK2_NO_1_8_V+repo%3Atorvalds%2Flinux+path%3Adrivers%2Fmmc%2Fhost%2Fsdhci-pltfm.c+is%3Apublic&type=code
+Public files on this page 0 incomplete False
+https://github.com/search?q=StartupBackground+repo%3Ajoewing%2Fjwm+is%3Apublic&type=code
+Public files on this page 2 incomplete False
+https://github.com/joewing/jwm/blob/ba12b4ffc2ff28808b1c7402dedd45b12687e21c/src/background.h
+  /*@{*/ void InitializeBackgrounds(void); void StartupBackgrounds(void); void ShutdownBackgrounds(void); void DestroyBackgrounds(void); /*@}*/
+https://github.com/joewing/jwm/blob/ba12b4ffc2ff28808b1c7402dedd45b12687e21c/src/main.c
+  StartupColors(); StartupFonts(); StartupIcons(); StartupBackgrounds(); StartupCursors(); StartupPager();
+https://github.com/search?q=XftFontOpenName+repo%3Ajoewing%2Fjwm+is%3Apublic&type=code
+Public files on this page 2 incomplete False
+https://github.com/joewing/jwm/blob/ba12b4ffc2ff28808b1c7402dedd45b12687e21c/src/jxlib.h
+  /* XFT */ #define JXftFontOpenName( a, b, c ) JFUNC3(XftFontOpenName, a, b, c) #define JXftFontOpenXlfd( a, b, c ) JFUNC3(XftFontOpenXlfd, a, b, c)
+https://github.com/joewing/jwm/blob/ba12b4ffc2ff28808b1c7402dedd45b12687e21c/configure.ac
+  fi if test "$enable_xft" != "no" ; then AC_CHECK_LIB(Xft, XftFontOpenName, [ LDFLAGS="$LDFLAGS $XFT_LDFLAGS $FT2_LDFLAGS" CFLAGS="$CFLAGS $XFT_CFLAGS $FT2_CFLAGS" enable_xft="yes"
+https://github.com/search?q=StartupTray+repo%3Ajoewing%2Fjwm+is%3Apublic&type=code
+Public files on this page 2 incomplete False
+https://github.com/joewing/jwm/blob/ba12b4ffc2ff28808b1c7402dedd45b12687e21c/src/tray.h
+  } TrayType; void InitializeTray(void); void StartupTray(void); void ShutdownTray(void); void DestroyTray(void);
+https://github.com/joewing/jwm/blob/ba12b4ffc2ff28808b1c7402dedd45b12687e21c/src/tray.c
+  } /** Startup trays. */ void StartupTray(void) { XSetWindowAttributes attr; unsigned long attrMask;
+https://github.com/search?q=mmc_sd_init_card+repo%3Atorvalds%2Flinux+is%3Apublic&type=code
+Public files on this page 1 incomplete False
+https://github.com/torvalds/linux/blob/09a36f3815fa2b8b490d085bd52abe1817fe9b25/drivers/mmc/core/sd.c
+  * In the case of a resume, "oldcard" will contain the card * we're trying to reinitialise. */ static int mmc_sd_init_card(struct mmc_host *host, u32 ocr, struct mmc_card *oldcard) { struct mmc_card *card;
+https://github.com/search?q=SDHCI_QUIRK2_NO_1_8_V+repo%3Atorvalds%2Flinux+is%3Apublic&type=code
+Public files on this page 3 incomplete False
+https://github.com/torvalds/linux/blob/09a36f3815fa2b8b490d085bd52abe1817fe9b25/drivers/mmc/host/sdhci-npcm.c
+  static const struct sdhci_pltfm_data npcm7xx_sdhci_pdata = { .quirks = SDHCI_QUIRK_DELAY_AFTER_POWER, .quirks2 = SDHCI_QUIRK2_STOP_WITH_TC | SDHCI_QUIRK2_NO_1_8_V, }; static const struct sdhci_pltfm_data npcm8xx_sdhci_pd
+https://github.com/torvalds/linux/blob/09a36f3815fa2b8b490d085bd52abe1817fe9b25/drivers/mmc/host/sdhci-pltfm.c
+  host->quirks |= SDHCI_QUIRK_BROKEN_CARD_DETECTION; if (device_property_present(dev, "no-1-8-v")) host->quirks2 |= SDHCI_QUIRK2_NO_1_8_V; sdhci_get_compatibility(pdev);
+https://github.com/torvalds/linux/blob/09a36f3815fa2b8b490d085bd52abe1817fe9b25/drivers/mmc/host/sdhci-pic32.c
+  static const struct sdhci_pltfm_data sdhci_pic32_pdata = { .ops = &pic32_sdhci_ops, .quirks = SDHCI_QUIRK_NO_HISPD_BIT, .quirks2 = SDHCI_QUIRK2_NO_1_8_V, }; static void pic32_sdhci_shared_bus(struct platform_device *pdev

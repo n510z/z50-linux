@@ -1,0 +1,57 @@
+rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+1
+200000000
+1000
+[    0.000000] stage=z50.led-3
+[    0.000000] stage=z50.led-4
+[    0.000000] stage=z50.led-5
+[    0.000154] stage=z50.led-6
+[    4.663016] sdhci: Secure Digital Host Controller Interface driver
+[    4.663063] sdhci: Copyright(c) Pierre Ossman
+[    4.663546] sdhci-pltfm: SDHCI platform and OF driver helper
+[    5.719570] z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+[    5.720727] z50: sd: CLKSEL 0x0428100c <- 0x110000 (now 0x10000)
+[    5.720804] z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 200000000 Hz
+[    5.723764] z50: sd: creating the sdhci-milbeaut device: 0
+[    5.768415] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    5.807691] mmc0: new high speed SDXC card at address aaaa
+[    5.810433] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    6.436915] stage=z50.led-7
+[  115.209272] sdhci-milbeaut 2a200000.mmc: Z50 SDIO fixed 1.8 V signaling
+[  115.275888] mmc1: SDHCI controller on f_sdh30 [2a200000.mmc] using ADMA
+0428100c: 01010000
+2a100220: 010c3200
+2a100028: 00000f16 00080007
+98 (exe) S 1 0 0 0 -1 4194304 2527 0 0 0 37460 23972 0 0 20 0 5 0 1359 553156608 2094 4294967295 65536 3505132 3199831792 0 0 0 0 0 2143420159 0 0 0 17 1 0 0 0 0 0 6684672 8176744 10334208 3199832003 3199832027 3199832027 3199832045 0
+cpu  61238 0 39741 306838 232 0 26 0 0 0
+98 (exe) S 1 0 0 0 -1 4194304 2531 0 0 0 37531 24017 0 0 20 0 5 0 1359 553156608 2098 4294967295 65536 3505132 3199831792 0 0 0 0 0 2143420159 0 0 0 17 1 0 0 0 0 0 6684672 8176744 10334208 3199832003 3199832027 3199832027 3199832045 0
+cpu  61335 0 39806 307410 232 0 26 0 0 0
+128
+ARM926.BIN
+BTSTORE.IMG
+HOME95.IMG
+LOG.ENABLE
+NKATEST
+POWER.LOG
+README.txt
+boot-01b29a96-cdb8-4d4c-ace2-d49276f4d8ef.log
+boot-0328a4d1-ae8d-40f9-8426-fcfceca771a3.log
+boot-05a90642-3321-4171-b5cf-1900c5cc2c72.log
+boot-0799c7f6-5e63-447b-8e8b-b0c2ae7788a7.log
+boot-08bef6de-1455-4155-935e-dc463b6908ea.log
+boot-0968f13c-5bd9-4425-bd69-fd9acc67c58f.log
+boot-0a707e61-8ca2-4ca7-9778-c775b9479aed.log
+boot-0ccca616-23fd-46c4-9fb0-880169116adb.log
+boot-0cf610f6-f139-48fa-a2fb-aecc1f4f994c.log
+boot-0d69857f-ce03-41cf-8312-44d12d5d735d.log
+boot-1189be31-8d2f-46df-a575-28168538689e.log
+boot-12580935-8903-4339-bd07-78aab258768b.log
+boot-14f59763-e8ea-4479-9a77-c15ae6213b7a.log
+boot-167a37ad-7598-4dde-a26c-7dc7542e053f.log
+boot-16d01816-848f-4b0a-aabd-db0eecbeb4d6.log
+boot-1cc74490-ac7c-4291-836c-dc4dbc75834d.log
+boot-1e57c27d-bf45-49ec-b266-3aac1365f89e.log
+boot-24e2fcf7-5c72-484d-923e-ab83e1ab6819.log
+cat: can't open '/sys/class/power_supply/*/capacity': No such file or directory
+
+[exit status 1]

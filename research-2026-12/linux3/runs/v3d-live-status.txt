@@ -1,0 +1,90 @@
+=== sh uname -a; cat /proc/uptime /proc/sys/kernel/random/boot_id; ls /sys/class/net /sys/class/bluetooth; ls /run | grep -E "bt|wifi|radio|blue|exmcu"; grep -E "MemAvailable|Cached" /proc/meminfo ===
+Linux (none) 6.1.176 #1 SMP PREEMPT 2026-12-10T00:00:00Z armv7l GNU/Linux
+290.84 285.53
+0968f13c-5bd9-4425-bd69-fd9acc67c58f
+/sys/class/bluetooth:
+
+/sys/class/net:
+lo
+sit0
+wlan0
+bt-power.state
+exmcu.log
+exmcu.ready
+wifi-power.on
+z50-wifi
+MemAvailable:    1557908 kB
+Cached:           297008 kB
+SwapCached:            0 kB
+=== sh grep -E "stage=(desktop|init.version|display|bluetooth|selftest.pass|usb.console)" /run/z50-log/Z50LINUX/boot-$(cat /proc/sys/kernel/random/boot_id).log | head -30; cat /sys/kernel/debug/mmc0/ios; cat /sys/block/mmcblk0/queue/read_ahead_kb ===
+z50-init: stage=init.version v3d
+z50-init: stage=bluetooth.core socket=ready controllers=0
+z50-init: stage=selftest.pass cpus=2 high_pages=0
+z50-init: stage=display.open width=720 height=480
+z50-init: stage=display.splash-decode
+z50-init: stage=display.splash-present
+z50-init: stage=display.mode-begin mode=yyuv
+z50-init: stage=display.first-frame desktop-splash
+z50-init: stage=desktop.base-open elapsed=9.510771ms assembled=false
+z50-init: stage=desktop.mount-begin
+z50-init: stage=desktop.home-persistent
+z50-init: stage=desktop.mount-ready elapsed=4.561052829s
+z50-init: stage=desktop.x11-ready elapsed=38.225102151s
+z50-init: stage=display.x11-frame
+z50-init: stage=usb.console /dev/ttyGS0
+cat: can't open '/sys/kernel/debug/mmc0/ios': No such file or directory
+128
+=== sh for p in /proc/[0-9]*/comm; do cat $p; done | grep -E "blue|wpa|wifi|thunar|Thunar|xf|gvfs|dbus|jwm|pcman|Xvfb" ===
+dbus-run-sessio
+dbus-daemon
+Xvfb
+jwm
+xfsettingsd
+xfconfd
+thunar
+=== sh cat /run/bt-power.state; cat /sys/class/net/wlan0/operstate; /usr/sbin/iw dev wlan0 link | grep -E "^Not connected|signal:|tx bitrate:"; ip -4 addr show wlan0 | grep -c "inet "; ls /sys/bus/mmc/devices; cat /sys/block/mmcblk0/device/{type,name} 2>/dev/null; cat /sys/block/mmcblk0/device/name ===
+on ready P9.0=1
+down
+Not connected.
+0
+mmc0:aaaa
+mmc1:0001
+SR64G
+=== sh /usr/sbin/iw dev wlan0 scan 2>&1 | awk '/^BSS /{n++} /command failed/{print} END {print "WiFi BSS:",n+0}' ===
+WiFi BSS: 22
+=== sh grep -E "^(Name|VmRSS|Threads|State)" /proc/$(pidof thunar)/status; grep -iE "settings|files|thunar|xdotool" /run/z50-x/root/opt/z50/launch.sh; cat /proc/loadavg; cat /sys/block/mmcblk0/stat ===
+Name:	thunar
+State:	S (sleeping)
+VmRSS:	   31224 kB
+Threads:	3
+        settings|web) printf 'open %s 0\n' "$1" > "$XDG_RUNTIME_DIR/pointer"; exit 0 ;;
+    settings) title=Settings; set -- xfce4-settings-manager ;;
+    # Dialogs behind the jwm Settings submenu: the list is instant, the
+    # the image is a stand check (ls /usr/bin/xfce4-*settings*); a missing
+    settings-display) title=Display; set -- xfce4-display-settings ;;
+    settings-keyboard) title=Keyboard; set -- xfce4-keyboard-settings ;;
+    settings-mouse) title=Mouse; set -- xfce4-mouse-settings ;;
+    files) title=Files
+           set -- thunar "$dir" ;;
+    # Avoid starting xdotool, tail and sleep each second of a cold launch.
+    if [ "$title" = Files ]; then
+        xdotool search --name ' - Thunar$' | tail -n 1
+        xdotool search --name "^$title$" | tail -n 1
+    xdotool windowactivate "$window"
+# Wait for the first window, including a forwarded Thunar request. Children
+        [ "$title" = Files ] || break
+4.80 3.62 1.68 1/91 710
+    3903        0   225573    10023      275       12      246      629        0        4    10735        0        0        0        0       67       82
+=== sh dmesg | grep -Ei "stage=desktop.x11-ready|stage=display.first-frame|mmc0:|mmc1:|brcmfmac|ext4-fs error" | sed -E "s/([a-fA-F0-9]{2}:){5}[a-fA-F0-9]{2}/redacted/g" | tail -22 ===
+[    5.768415] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    5.807691] mmc0: new high speed SDXC card at address aaaa
+[    5.810433] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[   17.717043] z50-init: stage=display.first-frame desktop-splash
+[   55.973583] z50-init: stage=desktop.x11-ready elapsed=38.225102151s
+[  115.275888] mmc1: SDHCI controller on f_sdh30 [2a200000.mmc] using ADMA
+[  115.476797] mmc1: new high speed SDIO card at address 0001
+[  115.588934] brcmfmac: brcmf_fw_alloc_request: using brcm/brcmfmac43455-sdio for chip BCM4345/6
+[  115.592218] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.nikon,z50.bin failed with error -2
+[  115.610462] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.clm_blob failed with error -2
+[  115.806539] brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+[  115.809946] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Jan 18 2022 01:16:31 version 7.45.244 (408afbc CY) FWID 01-b633c7e7

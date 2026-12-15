@@ -1,0 +1,13 @@
+POS 16499
+POS 16749
+POS 16999
+POS 17249
+POS 17499
+  frame 421: bank=4 1920x1088 y=0xb3f76000 c=0xb4174000 dec=6127us
+POS 17749
+POS 17958
+  drain 432: bank=2 1920x1088 y=0xb27bb000 c=0xb29b9000 dec=0us
+shown=432 dropped=0
+outputs=432 total=19.017672523s shown=432 playing=18.541439941s
+DISPLAY flips=432 max_gap_ms=64 stalls150=0
+3136.33 4305.68

@@ -1,0 +1,93 @@
+sh ls -l /dev/mem /run/z50-x/root/dev/mem; ls /run/z50-log/ | grep -Ei "mp4|mov|mkv|webm"; ls -l /run/z50-log/Z50LINUX/ | grep -Ei "play|vlc|log.enable"; cat /proc/loadavg; which renice; which taskset; ls -l /run/z50-x/root/run/user/1000/*log
+ls: /run/z50-x/root/dev/mem: No such file or directory
+crw-------    1 0        0           1,   1 Jan  1  1970 /dev/mem
+VLC-TEST.MP4
+
+[timeout 10s]
+user ls -l /usr/bin/ff* /usr/bin/wget /usr/bin/curl /usr/lib/arm-linux-gnueabi/lib{avformat,webkit,xml2,curl}*; ls /usr/lib/arm-linux-gnueabi | grep -Ei "lib(webkit|avformat|curl|soup|xml2|avcodec|gtk-3|gobject|ssl)"; grep -nE "vlc|h264|play|gst|ffmpeg" /opt/z50/lcd_video.py; grep -nE "resident|destroy|quit|uri|load|def close" /opt/z50/browser.py
+ls: cannot access '/usr/bin/ff*': No such file or directory
+ls: cannot access '/usr/bin/wget': No such file or directory
+ls: cannot access '/usr/lib/arm-linux-gnueabi/lib{avformat,webkit,xml2,curl}*': No such file or directory
+-rwxr-xr-x 1 root root 235036 May  8  2026 /usr/bin/curl
+libavcodec.so.59
+libavcodec.so.59.37.100
+libavformat.so.59
+libavformat.so.59.27.100
+libcurl-gnutls.so.3
+libcurl-gnutls.so.4
+libcurl-gnutls.so.4.8.0
+libcurl.so.4
+libcurl.so.4.8.0
+libgobject-2.0.so.0
+libgobject-2.0.so.0.7400.6
+libgtk-3-0
+libgtk-3.so.0
+libgtk-3.so.0.2406.32
+libsoup-2.4.so.1
+libsoup-2.4.so.1.11.2
+libsoup-3.0.so.0
+libsoup-3.0.so.0.6.0
+libssl.so.3
+libssl3.so
+libwebkit2gtk-4.1.so.0
+libwebkit2gtk-4.1.so.0.19.9
+libxml2.so.2
+libxml2.so.2.9.14
+25:    gst = c.CDLL("libgstreamer-1.0.so.0")
+26:    app = c.CDLL("libgstapp-1.0.so.0")
+35:    bind(gst, "gst_init", None, ptr, ptr)(None, None)
+36:    parse = bind(gst, "gst_parse_launch", ptr, c.c_char_p, ptr)
+37:    element = bind(gst, "gst_bin_get_by_name", ptr, ptr, c.c_char_p)
+38:    set_state = bind(gst, "gst_element_set_state", c.c_int, ptr, c.c_int)
+39:    pull = bind(app, "gst_app_sink_try_pull_sample", ptr, ptr, c.c_uint64)
+40:    eos = bind(app, "gst_app_sink_is_eos", c.c_int, ptr)
+41:    buffer = bind(gst, "gst_sample_get_buffer", ptr, ptr)
+42:    size = bind(gst, "gst_buffer_get_size", c.c_size_t, ptr)
+43:    extract = bind(gst, "gst_buffer_extract", c.c_size_t, ptr, c.c_size_t, ptr, c.c_size_t)
+44:    unref = bind(gst, "gst_object_unref", None, ptr)
+45:    unsample = bind(gst, "gst_sample_unref", None, ptr)
+50:    chain = source_type + b" name=file ! qtdemux ! video/x-h264 ! h264parse ! "
+53:        chain += (b"video/x-h264,stream-format=byte-stream,alignment=au "
+56:        chain += (b"avdec_h264 max-threads=2 ! videoscale method=0 add-borders=true ! videoconvert "
+67:    bus = bind(gst, "gst_element_get_bus", ptr, ptr)(pipeline)
+68:    pop_error = bind(gst, "gst_bus_timed_pop_filtered", ptr, ptr, c.c_uint64, c.c_uint)
+79:                    bind(gst, "gst_message_unref", None, ptr)(msg)
+122:def player(path):
+188:        player(sys.argv[1] if len(sys.argv) > 1 else None)
+33:    def __init__(self, deferred=False, resident=False):
+37:        self.pending_uri = None
+51:        self.reload = button(bar, "↻", lambda: self.view.reload())
+57:        if not resident:
+58:            self.connect("destroy", Gtk.main_quit)
+59:        for control in (self.back, self.forward, self.reload):
+64:            self.connect("destroy", self.cancel_engine)
+91:        self.view.connect("notify::uri", self.uri_changed)
+92:        self.view.connect("load-failed", self.failed)
+93:        self.view.connect("load-failed-with-tls-errors", self.tls_failed)
+94:        self.view.connect("web-process-terminated", lambda _, why: self.status.set_text("Page process stopped. Reload to retry."))
+95:        self.view.connect("load-changed", self.loaded)
+97:        for control in (self.back, self.forward, self.reload):
+99:        if self.pending_uri is None:
+100:            self.view.load_html(HOME, "about:blank")
+102:            self.view.load_uri(self.pending_uri)
+103:            self.pending_uri = None
+121:            self.pending_uri = value
+123:            self.view.load_uri(value)
+125:    def uri_changed(self, *_):
+126:        uri = self.view.get_uri() or ""
+127:        self.address.set_text("" if uri == "about:blank" else uri)
+129:    def loaded(self, view, stage):
+132:            self.load_error = False
+134:        elif stage == WebKit2.LoadEvent.FINISHED and not self.load_error:
+137:    def failed(self, view, stage, uri, error):
+138:        self.load_error = True
+143:        self.load_error = True
+199:                    reply = json.loads(conn.makefile("rb").readline(32768))
+209:    window.connect("destroy", Gtk.main_quit)
+215:def resident_browser():
+217:    # process is importing GTK. Closing a window destroys its page and audio.
+222:    def closed(*_):
+227:        new = Browser(deferred=True, resident=True)
+228:        new.connect("destroy", closed)
+272:    if "--resident" in sys.argv:
+273:        resident_browser()

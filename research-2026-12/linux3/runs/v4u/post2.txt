@@ -1,0 +1,21 @@
+sh cat /run/z50-x/root/run/user/1000/panels.log; cat /proc/interrupts|grep h264; dmesg |grep h264|tail -10; if ! pidof movie >/dev/null; then /etc/z50-desktop/movie -movie -show -overlay -frames 12 -file /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV 2>&1; fi
+stage=v4.media-ready uptime=1103.926
+ 28:       5226          0 GIC-0 110 Level     z50-h264
+[    0.907934] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[   71.976305] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=63 result=0
+[   87.636591] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=95 result=0
+[  722.522177] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=57 result=0
+[  853.847417] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=81 result=0
+[  941.188513] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=417 result=0
+[  947.068448] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=66 result=0
+[  951.969445] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=52 result=0
+[  957.062243] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=242 result=0
+[  961.839575] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=51 result=0
+AVC 3840x2160 frames=501 period=33.366666ms
+TOTAL 16716 0
+segment 0:12 bytes=9462608
+shown=0 dropped=0
+TIMEOUT
+Z50_H264_IOC_START: connection timed out
+
+[exit status 1]

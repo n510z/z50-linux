@@ -1,0 +1,6 @@
+Z50.DTB 2 descriptor bytes changed
+SAPP.BIN 4 descriptor bytes changed
+LNXSTG.BIN 16 descriptor bytes changed
+OLD PLAYERS UNCHANGED. MD ARM 1087072 bytes
+ONLY MOUNT.SH CHANGED WITHIN INITRD
+VERIFY-SEGA-PASS

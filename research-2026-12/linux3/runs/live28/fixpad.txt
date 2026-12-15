@@ -1,0 +1,36 @@
+nsenter: can't execute '/bin/busybox': No such file or directory
+-rw-r--r--    1 0        0                0 Dec  4 08:06 /proc/578/root/dev/z50pad
+
+/proc/578/fd:
+total 0
+lr-x------    1 1000     1000            64 Dec  4 08:11 0 -> /dev/null
+lrwx------    1 1000     1000            64 Dec  4 08:11 1 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 2 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 3 -> socket:[2123]
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+stage=retro.lcd elapsed_ms=5012 scans=106 changed=106 direct=106 max_gap_ms=112
+mv: can't rename '/proc/578/root/dev/z50pad28': Device or resource busy
+-rw-r--r--    1 0        0                0 Dec  4 08:06 /proc/578/root/dev/z50pad
+
+/proc/578/fd:
+total 0
+lr-x------    1 1000     1000            64 Dec  4 08:11 0 -> /dev/null
+lrwx------    1 1000     1000            64 Dec  4 08:11 1 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 2 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 3 -> socket:[2123]
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+stage=retro.lcd elapsed_ms=5029 scans=103 changed=103 direct=103 max_gap_ms=124
+-rw-r--r-- 1 root root         0 Dec  4 08:06 /dev/z50pad
+crw-r----- 1 root desktop 13, 64 Dec  4 08:15 /dev/z50pad28
+crw-r-----    1 0        1000       13,  64 Dec  4 08:15 /proc/578/root/dev/z50pad
+crw-r-----    1 0        1000       13,  64 Dec  4 08:15 /proc/578/root/dev/z50pad28
+
+/proc/578/fd:
+total 0
+lr-x------    1 1000     1000            64 Dec  4 08:11 0 -> /dev/null
+lrwx------    1 1000     1000            64 Dec  4 08:11 1 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 2 -> /dev/console
+lrwx------    1 1000     1000            64 Dec  4 08:11 3 -> socket:[2123]
+lrwx------    1 1000     1000            64 Dec  4 08:11 4 -> /run/user/1000/retro-mode
+lr-x------    1 1000     1000            64 Dec  4 08:15 5 -> /dev/z50pad
+stage=retro.lcd elapsed_ms=5015 scans=110 changed=110 direct=110 max_gap_ms=96

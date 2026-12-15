@@ -1,0 +1,43 @@
+sh dmesg | grep -Ei "mmc|sd: |voltage|tuning|timeout|clk|regulator" | head -45; ls -l /sys/class/mmc_host; ls /sys/bus/platform/devices/2a100000.mmc/; cat /proc/mounts | head -12; cat /proc/partitions
+[    0.000000] Kernel command line: rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1 z50.uhstest=1
+[    0.904271] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.905598] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    1.024132] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    1.040880] clk: Disabling unused clocks
+[    2.015609] z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+[    2.016772] z50: sd: CLKSEL 0x0428100c <- 0x110000 (now 0x10000)
+[    2.016846] z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 200000000 Hz
+[    2.019667] z50: sd: creating the sdhci-milbeaut device: 0
+[    2.064442] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.162386] mmc0: error -110 whilst initialising SD card
+[   33.849882] /dev/mmcblk0p1: Can't open blockdev
+[   63.455655] z50: card log: mmcblk0 never appeared, the log after the hand-over stays in RAM
+total 0
+lrwxrwxrwx    1 0        0                0 Jan  1 00:03 mmc0 -> ../../devices/platform/2a100000.mmc/mmc_host/mmc0
+driver
+driver_override
+mmc_host
+modalias
+of_node
+subsystem
+uevent
+rootfs / rootfs rw,size=848764k,nr_inodes=154571 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=848764k,nr_inodes=154571,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+major minor  #blocks  name
+peek 0x2a10003c 2
+2a10003c: 00000000 21ea328c
+peek 0x2a100114 1
+2a100114: 00030f0f
+peek 0x2a100220 1
+2a100220: 010c3200
+sh p=$(ps | awk '/[e]xe exmcu-rx/{print $1;exit}'); echo pid=$p; cat /proc/uptime; head -1 /proc/stat; cat /proc/$p/stat; sleep 4; cat /proc/uptime; head -1 /proc/stat; cat /proc/$p/stat; cat /run/exmcu.stats; sync
+pid=99
+213.82 328.44
+cpu  3434 0 2797 32845 0 0 0 0 0 0
+99 (exe) S 1 0 0 0 -1 4194304 936 0 0 0 2005 1368 0 0 20 0 5 0 907 552804352 2055 4294967295 65536 3513300 3200454384 0 0 0 0 0 2143420159 0 0 0 17 0 0 0 0 0 0 6750208 8242280 10039296 3200454595 3200454619 3200454619 3200454637 0
+217.92 334.58
+cpu  3508 0 2851 33459 0 0 0 0 0 0
+99 (exe) S 1 0 0 0 -1 4194304 952 0 0 0 2047 1394 0 0 20 0 5 0 907 552804352 2070 4294967295 65536 3513300 3200454384 0 0 0 0 0 2143420159 0 0 0 17 0 0 0 0 0 0 6750208 8242280 10039296 3200454595 3200454619 3200454619 3200454637 0
+loops=19454 rx=1242 invalid=45 timeouts=0 reprobes=27 slow2ms=4

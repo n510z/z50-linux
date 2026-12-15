@@ -1,0 +1,73 @@
+{
+  "comment": "DSP-interest regions for capture classification. All DSP/TCM/IPCU windows are CANDIDATES from sibling silicon (same Milbeaut M10V generation), never probed on Z50. CRG fields verified in SC2000 RTOS SDK (_chiptop.h, top.h). Nikon's own power/clock page 0x0428xxxx is included because on Z50 the real controller lives there (h264 driver gates 0x04280078/0x04280080, resource lines 0x04281000).",
+  "regions": [
+    {"name": "dsp_mmio_0x41000000", "class": "dsp", "base": "0x41000000", "size": "0x800000",
+     "confidence": "candidate",
+     "provenance": "Ricoh GR IV (same M10V silicon): DSP MMIO window 8 MiB; mv10/docs/31-AF-NEURAL-RESEARCH-RU.md via report 2026-12-06 part 0.3.2"},
+    {"name": "dsp_block_0x1d000000", "class": "dsp", "base": "0x1D000000", "size": "0x1000000",
+     "confidence": "candidate",
+     "provenance": "GoPro GP2 (karine/m20v dtsi): XM6/DSP peripheral block base; drivers/snidsp JMLDSPM20VH register map"},
+    {"name": "dsp_dtcm_0x1c000000", "class": "dsp_tcm", "base": "0x1C000000", "size": "0x80000",
+     "confidence": "candidate",
+     "provenance": "GoPro GP2: DSP DTCM 512 KiB at 0x1c000000"},
+    {"name": "dsp_ptcm_0x1c200000", "class": "dsp_tcm", "base": "0x1C200000", "size": "0x10000",
+     "confidence": "candidate",
+     "provenance": "GoPro GP2: DSP PTCM 64 KiB at 0x1c200000"},
+    {"name": "dsp_tcm_window_0x1c000000", "class": "dsp_tcm", "base": "0x1C000000", "size": "0x300000",
+     "confidence": "candidate-wide",
+     "provenance": "Wide TCM neighborhood 0x1C000000-0x1C2FFFFF (task definition; catches IPCU page too)"},
+    {"name": "ipcu_0x1c251000", "class": "ipcu", "base": "0x1C251000", "size": "0x1000",
+     "confidence": "candidate",
+     "provenance": "GoPro GP2: IPCU mailbox A at 0x1c251000 (DSP transport)"},
+    {"name": "ipcu_0x1c252000", "class": "ipcu", "base": "0x1C252000", "size": "0x1000",
+     "confidence": "candidate",
+     "provenance": "GoPro GP2: IPCU mailbox B at 0x1c252000 (DSP transport)"},
+    {"name": "crg_clksel8", "class": "crg", "base": "0x1D02101C", "size": "0x4",
+     "decode": {"DSPCLK": [0, 3]},
+     "confidence": "sdk-verified",
+     "provenance": "SC2000 RTOS MILB_Header/include/Top/_chiptop.h:155-165 (union io_chiptop_clksel8, DSPCLK bits 2:0; 100/200/266/400 MHz via fj_top_set_clock_select_dsp, top.c:1690-1707)"},
+    {"name": "crg_clkstop1", "class": "crg", "base": "0x1D021054", "size": "0x4",
+     "decode": {"DSPCK": [0, 2], "DSPAX": [2, 2]},
+     "confidence": "sdk-verified",
+     "provenance": "SC2000 RTOS _chiptop.h:403-424 (CLKSTOP1 @1D02_1054h; DSPCK bits 1:0 core clock gate, DSPAX bits 3:2 bus clock gate; top.c:46-60)"},
+    {"name": "crg_crrrs", "class": "crg", "base": "0x1D021090", "size": "0x4",
+     "decode": {"DSPSR": [5, 1]},
+     "confidence": "sdk-verified",
+     "provenance": "SC2000 RTOS _chiptop.h:425-447 (CRRRS @1D02_1090h; DSPSR bit 5, 1=asserted reset; top.c:2055-2077 fj_top_assert/negate_reset_dsp)"},
+    {"name": "crg_top_page_0x1d021000", "class": "crg", "base": "0x1D021000", "size": "0x1000",
+     "confidence": "candidate",
+     "provenance": "SC2000 EVB chiptop register page (CLKSEL*/CLKSTOP*/PLLCNT* at 0x1D02_1000+); on Z50 the real controller is at 0x0428xxxx instead"},
+    {"name": "nikon_power_0x04280000", "class": "nikon_power", "base": "0x04280000", "size": "0x20000",
+     "confidence": "z50-verified-page",
+     "provenance": "Z50 power/clock/reset controller page: setup regs modeled at 0x04280000 (nikon-z50-display.c z50_setup_access), h264 gates 0x04280078/0x04280080, resource lines 0x04281000, early config 0x04281020-2c, clock 0x04287000-7010 (model), boot gate 0x0428201c/bit9. DSP domain bits here, if any, are UNKNOWN - this page is where they would be."},
+    {"name": "gicd_0x2c001000", "class": "gicd", "base": "0x2C001000", "size": "0x1000",
+     "confidence": "emulator-verified",
+     "provenance": "Emulator GIC: A15MPCORE_PRIV at 0x2c000000 (nikon-z50-display.c z50_common_init) => GICD at +0x1000; num-irq=256"},
+    {"name": "gicc_0x2c002000", "class": "gicc", "base": "0x2C002000", "size": "0x2000",
+     "confidence": "emulator-verified",
+     "provenance": "Emulator GIC CPU interface at 0x2c000000+0x2000. Reads of IAR (+0x0c) have side effects - analyzer flags them, snapshotter avoids them"}
+  ],
+  "irq_interest": {
+    "comment": "From mv10/evidence/irq-name-table-z50-z6-z30.txt: DSP_0/1/2 = SPI 195-197 (GIC INTID 227-229), TL4_0/1 = SPI 215-216 (INTID 247-248). GICD register word index = INTID/32 = 7; bit = INTID%32.",
+    "intids": {
+      "227": "DSP_0", "228": "DSP_1", "229": "DSP_2", "247": "TL4_0", "248": "TL4_1"
+    },
+    "gicd_isenabler7_offset": "0x11c",
+    "gicd_isenabler7_bits": {"DSP_0": 3, "DSP_1": 4, "DSP_2": 5, "TL4_0": 15, "TL4_1": 16}
+  },
+  "emulator": {
+    "mmio_line_prefix": "Z50_MMIO",
+    "unmodeled_line_prefix": "Z50_LAB_UNMODELED",
+    "debug_unmapped_prefix": "Z50_DEBUG_UNMAPPED",
+    "gic_trace_glob": "gic_*",
+    "gdb_safe_gicd_reads": {
+      "gicd_ctlr": "0x2c001000",
+      "gicd_isenabler": ["0x2c001100", 32],
+      "gicd_ispendr": ["0x2c001200", 32],
+      "gicd_itargetsr": ["0x2c001800", 64],
+      "gicd_icfgr": ["0x2c001c00", 64],
+      "gicc_ctlr": "0x2c002000",
+      "gicc_pmr": "0x2c002004"
+    }
+  }
+}

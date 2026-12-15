@@ -1,0 +1,17 @@
+5afd19b4e494e977c5f3f64a7e00152f61c8e5924e30b0e5a2254cb399e9267b  /run/z50-log/DCIM/SINTEL1080.MP4
+MemTotal:        1708644 kB
+MemFree:         1455784 kB
+MemAvailable:    1575620 kB
+Buffers:            1824 kB
+Filesystem                Size      Used Available Use% Mounted on
+df: /run: can't find mount point
+2851.00 4002.85
+:0
+total 0
+drwxr-xr-x 2 root root    120 Dec  4 08:07 .
+drwxr-xr-x 6 root root    120 Dec  4 08:06 ..
+srw-rw---- 1 root desktop   0 Dec  4 08:07 movie
+srw-rw---- 1 root desktop   0 Dec  4 08:07 snes27
+srw-rw---- 1 root desktop   0 Dec  4 08:06 socket
+srw-rw---- 1 root desktop   0 Dec  4 08:07 video
+dbus-G9HHMRrk4J

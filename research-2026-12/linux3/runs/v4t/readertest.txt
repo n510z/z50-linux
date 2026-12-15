@@ -1,0 +1,14 @@
+user read a b </proc/uptime; echo time=$a; /opt/z50/reader --probe; echo result=$?; jwm -p -f /opt/z50/jwmrc.new; echo jwm=$?
+time=1806.03
+stage=v4.reader-ready uptime=1806.930
+READER-PASS
+result=0
+jwm=0
+sh cat /proc/interrupts | grep h264; cat /proc/loadavg; ps | grep -E "browser.py|/run/movie " | cut -c1-67
+28:       2521          0 GIC-0 110 Level     z50-h264
+3.63 3.84 3.58 1/114 1413
+  430 1000     python3 /opt/z50/browser.py --resident
+ 1410 0        /bin/busybox sh -c cat /proc/interrupts | grep h264;
+ 1414 0        {ps} /bin/busybox sh -c cat /proc/interrupts | grep 
+ 1415 0        grep -E browser.py|/run/movie 
+ 1416 0        {cut} /bin/busybox sh -c cat /proc/interrupts | grep

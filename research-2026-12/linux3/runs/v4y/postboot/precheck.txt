@@ -1,0 +1,10 @@
+cce68867-cb01-4acf-a4db-3f4cce83471e
+  177 0        /proc/self/exe panel-touch
+  452 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+ 28:        901          0 GIC-0 110 Level     z50-h264
+-rwxr-xr-x    1 0        0            25224 Dec  4 08:06 /run/z50-x/root/opt/z50/media
+Filesystem                Size      Used Available Use% Mounted on
+overlay                  32.0M     10.6M     21.4M  33% /run/z50-x/root
+[  276.513427] z50-init: stage=movie.stats shown=0 dropped=0
+[  276.525656] z50-init: stage=movie.stats DISPLAY flips=0 max_gap_ms=0 stalls150=0
+[  276.602612] z50-init: stage=movie.stop error=TIMEOUT

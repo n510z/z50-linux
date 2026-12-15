@@ -1,0 +1,34 @@
+2229.36 836.06
+1 40 121 -5 1 Cpus_allowed_list:	1
+355 57 41 -5 0 Cpus_allowed_list:	0-1
+381 6196 3017 -5 0 Cpus_allowed_list:	0-1
+395 9 5 -5 0 Cpus_allowed_list:	0-1
+422 1247 640 -5 1 Cpus_allowed_list:	0-1
+574 7607 3707 -5 0 Cpus_allowed_list:	0-1
+68 6514 16014 -5 1 Cpus_allowed_list:	0-1
+70 6 4 -5 0 Cpus_allowed_list:	0-1
+71 2 1 -5 1 Cpus_allowed_list:	0-1
+79 0 0 -5 1 Cpus_allowed_list:	0-1
+82 6436 2857 -5 0 Cpus_allowed_list:	0-1
+86 460 71 -5 0 Cpus_allowed_list:	0-1
+867 1873 913 -5 1 Cpus_allowed_list:	0-1
+90 147 22 -5 0 Cpus_allowed_list:	0-1
+92 6650 2933 -5 1 Cpus_allowed_list:	0-1
+93 7883 3560 -5 1 Cpus_allowed_list:	0-1
+2234.65 837.11
+1 40 121 -5 1 Cpus_allowed_list:	1
+355 57 41 -5 0 Cpus_allowed_list:	0-1
+381 6196 3017 -5 0 Cpus_allowed_list:	0-1
+395 9 5 -5 0 Cpus_allowed_list:	0-1
+422 1247 640 -5 1 Cpus_allowed_list:	0-1
+574 7640 3728 -5 1 Cpus_allowed_list:	0-1
+68 6532 16054 -5 0 Cpus_allowed_list:	0-1
+70 6 4 -5 0 Cpus_allowed_list:	0-1
+71 2 1 -5 1 Cpus_allowed_list:	0-1
+79 0 0 -5 1 Cpus_allowed_list:	0-1
+82 6464 2870 -5 1 Cpus_allowed_list:	0-1
+86 460 71 -5 0 Cpus_allowed_list:	0-1
+867 1873 913 -5 1 Cpus_allowed_list:	0-1
+90 147 22 -5 0 Cpus_allowed_list:	0-1
+92 6650 2933 -5 1 Cpus_allowed_list:	0-1
+93 7909 3572 -5 0 Cpus_allowed_list:	0-1

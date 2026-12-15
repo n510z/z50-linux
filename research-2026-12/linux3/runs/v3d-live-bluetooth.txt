@@ -1,0 +1,8 @@
+power marker off; uart closed at 0 baud, flow false; controller none
+bt ok; state on ready P9.0=1
+power marker on; uart open at 115200 baud, flow true; controller hci0
+Bluetooth: ON  hci0  ?
+No discoverable Classic devices.
+Select Bluetooth to scan again.
+bt ok; state on ready P9.0=1
+power marker off; uart closed at 115200 baud, flow true; controller none

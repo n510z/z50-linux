@@ -1,0 +1,18 @@
+sh uname -r; cat /proc/uptime; stat -f -c %T /run; ls /run/*30* /run/*31*; ps | grep -E "(/movie |/media |/retro |/snes|/music30f|/tone30)" | grep -v grep || true
+6.1.176
+1575.35 2214.68
+tmpfs
+ls: /run/*30*: No such file or directory
+ls: /run/*31*: No such file or directory
+peek 0x04281010 1
+04281010: 32000000
+peek 0x04281028 1
+04281028: 310041d0
+peek 0x04281038 1
+04281038: 00860b00
+peek 0x04282014 1
+04282014: 00000241
+peek 0x04282114 1
+04282114: 00000037
+peek 0x04282214 1
+04282214: 00000036

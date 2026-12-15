@@ -1,0 +1,20 @@
+{'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': 'ee438a3afaec51d7dd77103b73827c71f549e293ad1fd8a074eb52316c2c31c0', 'SAPP.BIN': 'b195fa247fedb34ae681255a2f5a5c0ad17df18e2b8a62c2a5a9472e2832ce59', 'LNXSTG.BIN': 'b917f7da23b96c9412cd8ff777cc416f913dfb84aaac39a48c7141413aa02f22', 'Z50.DTB': '28eea20d819fc5aa19519da9e754ddbd689f0d6bbb199a333054a991152356cd'}
+WORD-CRC-ROM-SIZE-PASS
+MUTABLE-PASS
+HOOK-PASS
+SHIFTED-COPY-PASS
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\tools\test_v4x.py", line 109, in <module>
+    test((V/'LNXSTG.BIN').read_bytes(),*( (out/f).read_bytes() for f in ('LNXSTG.BIN','SAPP.BIN','ZIMAGE','Z50.DTB')))
+  File "Z:\proshivka\linux3\tools\test_v4x.py", line 99, in test
+    for split in (False,True):assert old.relocate(stage,k,split)[0]==0x224
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\proshivka\linux3\tools\test_v4_stage.py", line 38, in relocate
+    code=run(m,0x180a)
+         ^^^^^^^^^^^^^
+  File "Z:\proshivka\linux3\tools\test_v4_stage.py", line 23, in run
+    m.emu_start(BASE+entry+1,BASE+0x1e6c,timeout=30000000)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\site-packages\unicorn\unicorn_py3\unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Invalid memory write (UC_ERR_WRITE_UNMAPPED)

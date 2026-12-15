@@ -1,0 +1,87 @@
+{
+  "label": "final-r103-2",
+  "mode": "direct",
+  "duration_s": 481.26,
+  "ok": false,
+  "boot": {
+    "markers": {
+      "base-open": {
+        "wall_s": 11.76,
+        "elapsed_s": 0.003
+      },
+      "mount-ready": {
+        "wall_s": 13.81,
+        "elapsed_s": 2.022
+      },
+      "image-verified": {
+        "wall_s": 23.95,
+        "elapsed_s": 11.659
+      },
+      "x11-ready": {
+        "wall_s": 96.51,
+        "elapsed_s": 84.296
+      }
+    },
+    "qemu_wall_to_bench_s": 96.51
+  },
+  "bench": null,
+  "meta": {
+    "kernel": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b"
+    },
+    "initrd_source": {
+      "path": "C:\\tmp\\z50-linux2-work\\LC\\kit-r103-ui-7\\INITRD.GZ",
+      "bytes": 11101659,
+      "sha256": "4f669e68fdf63f923a8b6c2376c3acebb67d738c9b72bb37b72f87d2e43907c1"
+    },
+    "squashfs": {
+      "path": "C:\\tmp\\z50-linux2-work\\LC\\kit-r103-ui-7\\DESK93.SFS",
+      "bytes": 215404544,
+      "sha256": "84b57676d3575027e2ba3a18fcbf232053308df5596a7e60c765ef37fa486a50"
+    },
+    "media_metadata_stripped": false,
+    "media_parts_injected": true,
+    "host_timeout_s": 480,
+    "qemu_args": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\z50-go-sdk\\qemu\\qemu-system-arm.exe",
+      "-M",
+      "virt,highmem=off",
+      "-cpu",
+      "cortex-a7,neon=off,vfp-d32=off,vfp=off",
+      "-m",
+      "1450",
+      "-smp",
+      "2",
+      "-kernel",
+      "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "-initrd",
+      "C:\\tmp\\z50-linux2-work\\LC\\runs\\final-kit7\\r103-2\\initrd.gz",
+      "-append",
+      "console=ttyAMA0 rdinit=/web-probe panic=3 z50.desktop_test=1",
+      "-netdev",
+      "user,id=net",
+      "-device",
+      "virtio-net-device,netdev=net",
+      "-drive",
+      "if=none,id=disk,format=raw,readonly=on,file=C:\\tmp\\z50-linux2-work\\LC\\kit-r103-ui-7\\DESK93.SFS",
+      "-device",
+      "virtio-blk-device,drive=disk",
+      "-display",
+      "none",
+      "-serial",
+      "stdio",
+      "-monitor",
+      "none",
+      "-no-reboot"
+    ]
+  },
+  "screenshots": [
+    "1-desktop-ready.png",
+    "2-settings-open.png",
+    "3-during-drag.png",
+    "4-after-drag.png"
+  ],
+  "serial_tail": "b0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma7c0dfb0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma7c0dfb0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma7c0dfb0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma7c0dfb0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[h264 @ 0xa7c0da90] co located POCs unavailable\r\n[h264 @ 0xa7c69610] mmco: unref short failure\r\n[h264 @ 0xa7c69610] co located POCs unavailable\r\n2026/12/07 00:22:25 stage=mem MemAvailable=1209060 Committed_AS=370156\r\nFailed to open VDPAU backend libvdpau_nvidia.so: cannot open shared object file: No such file or directory\r\n[h264 @ 0xa0e2f3b0] co located POCs unavailable\r\n[h264 @ 0xa0ed4630] co located POCs unavailable\r\n[h264 @ 0xa0e2f3b0] mmco: unref short failure\r\n[h264 @ 0xa0ecd2a0] co located POCs unavailable\r\n[h264 @ 0xa0ed4630] mmco: unref short failure\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n[\u001b[32;1ma0ecc4f0\u001b[0m] avcodec decoder error: \u001b[31;1mmore than 5 seconds of late video -> dropping frame (computer too slow ?)\u001b[0m\r\n2026/12/07 00:22:35 stage=mem MemAvailable=1206704 Committed_AS=370396\r\n[h264 @ 0xa0ed4630] co located POCs unavailable\r\n[h264 @ 0xa0e2f3b0] mmco: unref short failure\r\n[h264 @ 0xa0e2f3b0] co located POCs unavailable\r\n2026/12/07 00:22:45 stage=mem MemAvailable=1218852 Committed_AS=310256\r\n2026/12/07 00:22:55 stage=mem MemAvailable=1203972 Committed_AS=390136\r\n2026/12/07 00:23:05 stage=mem MemAvailable=1214920 Committed_AS=331124\r\n2026/12/07 00:23:15 stage=mem MemAvailable=1210972 Committed_AS=335488\r\n2026/12/07 00:23:25 stage=mem MemAvailable=1206776 Committed_AS=375988\r\n2026/12/07 00:23:35 stage=mem MemAvailable=1204028 Committed_AS=382200\r\n2026/12/07 00:23:45 stage=mem MemAvailable=1199504 Committed_AS=384652\r\n"
+}

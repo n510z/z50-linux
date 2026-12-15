@@ -1,0 +1,72 @@
+1970/01/01 00:00:08 stage=init.enter
+1970/01/01 00:00:08 stage=filesystems.ready
+1970/01/01 00:00:08 stage=init.version v4y
+1970/01/01 00:00:08 stage=modules.begin
+1970/01/01 00:00:08 open /modules/order: no such file or directory
+1970/01/01 00:00:08 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:08 stage=modules.done
+1970/01/01 00:00:08 stage=desktop.base-open elapsed=31.190096ms assembled=false
+2026/12/04 08:06:33 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:08 stage=mem MemAvailable=938372 Committed_AS=496628
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 511 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:33 stage=apps.tools elapsed=613.285696ms
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:33 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:37 /run/surf-copy.tgz: OK
+stage=desktop.browser-ready
+stage=desktop.home-persistent
+2026/12/04 08:06:37 stage=desktop.mount-ready elapsed=4.529575296s
+stage=v4.session uptime=15.20
+stage=v4.xvfb uptime=17.24
+2026/12/04 08:06:42 stage=desktop.x-input-open elapsed=9.064486496s
+stage=v4.input uptime=17.538
+2026/12/04 08:06:53 stage=desktop.x11-ready elapsed=20.8319504s
+stage=v4.wm-input-ready uptime=29.10
+x:217 y:159 screen:0 window:66
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         54
+dbus-daemon[176]: [session uid=1000 pid=176] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=200 comm="xfsettingsd --disable-wm-check")
+stage=v4.settings-ready uptime=34.766
+dbus-daemon[176]: [session uid=1000 pid=176] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:200): libupower-glib-[1;33mWARNING[0m **: [34m08:06:59.879[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:200): xfsettingsd-[1;33mWARNING[0m **: [34m08:07:00.151[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+stage=v4.files-ready uptime=36.303
+visible=0
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+        158
+  201 1000     /opt/z50/input
+  278 0        /bin/busybox grep /opt/z50/input
+x:588 y:365 screen:0 window:4194382
+stage=v4.settings-ready uptime=41.598
+Quick Settings
+panel settings 8388609 46 98
+x:584 y:138 screen:0 window:8388609
+-rw-------    1 1000     1000             1 Dec  4 08:07 /run/z50-x/root/run/user/1000/pointer-speed
+precise=0
+SPEED-PASS
+CLOSE-PASS
+x:359 y:365 screen:0 window:4194392
+stage=v4.files-ready uptime=56.830
+Quick Files
+panel files 8388609 46 98
+CLOSE-PASS
+stage=v4.reader-ready uptime=65.268
+READER-PASS
+stage=v4.keys-ready uptime=66.544
+2026/12/04 08:07:33 stage=mem MemAvailable=893220 Committed_AS=591408
+8388609
+KEYS-PASS
+MATRIX flat16
+AVC 1920x1080 frames=600 period=16.683333ms
+TOTAL 10009 0
+segment 0:4 bytes=326710
+203fef4934c30d5dd63ff351c54cd24077a4e11dc4a31578f3e4a4ea75347fc5  /run/color.raw
+2327056
+X11-CHECK-END
+[   79.447755] reboot: Power down

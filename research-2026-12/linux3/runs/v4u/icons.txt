@@ -1,0 +1,7 @@
+user ls /usr/share/icons/Adwaita/48x48/*/{folder,web-browser,preferences-system}.png 2>/dev/null || find /usr/share/icons/Adwaita/48x48 -name folder.png -o -name web-browser.png -o -name preferences-system.png; ls /usr/share/fonts/truetype; ls /var/cache/fontconfig | wc -l; cat /run/user/1000/keys.log
+/usr/share/icons/Adwaita/48x48/legacy/preferences-system.png
+/usr/share/icons/Adwaita/48x48/legacy/web-browser.png
+/usr/share/icons/Adwaita/48x48/places/folder.png
+dejavu
+10
+stage=v4.keys-ready uptime=1157.461

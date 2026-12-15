@@ -1,0 +1,43 @@
+sh test -f /run/z50-wifi/network.conf && echo TEMP; ls -a /run/z50-log |grep -iE 'wifi|wpa|net|conf|^.*\.img$'
+[exit status 1]
+sh /bin/busybox --list|grep -E 'tar|sha|xz|unzip'; ls /lib; ls /run/z50-x/root/var/lib/z50-private; ls /run/z50-x/root/etc/NetworkManager/system-connections 2>/dev/null|wc -l
+bunzip2
+gunzip
+sha1sum
+sha256sum
+sha3sum
+sha512sum
+start-stop-daemon
+tar
+unshare
+unxz
+unzip
+xz
+xzcat
+firmware
+ld-linux.so.3
+libatomic.so.1
+libc.so.6
+libcap.so.2
+libcrypto.so.3
+libdbus-1.so.3
+libgcrypt.so.20
+libgpg-error.so.0
+liblz4.so.1
+liblzma.so.5
+libm.so.6
+libnl-3.so.200
+libnl-genl-3.so.200
+libnl-route-3.so.200
+libpcsclite.so.1
+libreadline.so.8
+libssl.so.3
+libsystemd.so.0
+libtinfo.so.6
+libzstd.so.1
+bluetooth
+0
+sh ls -la /run/z50-x/root/home/desktop |grep -iE 'wifi|net|config'; ls -al /run/z50-x/root/home/desktop/.config |grep -iE 'wifi|network|z50'; ls /run/z50-log/*/network.conf 2>/dev/null|wc -l
+drwx------    5 1000     1000          1024 Dec  4 08:17 .config
+drwxr-xr-x    2 1000     1000          1024 Dec  4 08:06 .fontconfig
+0

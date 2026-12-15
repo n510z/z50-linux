@@ -1,0 +1,48 @@
+mnt:[4026531841]
+84 25 0:5 /input/event0 /run/z50-x/root/dev/z50pad rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode=755
+mnt:[4026532075]
+mnt:[4026532075]
+mnt:[4026532075]
+mknod
+nsenter
+unshare
+drwxr-xr-x    4 0        0              320 Dec  4 08:06 /proc/578/root/dev
+8BitDo Pro 2
+13:64
+total 0
+srw-rw----    1 0        1000             0 Dec  4 08:07 movie
+srw-rw----    1 0        1000             0 Dec  4 08:07 snes27
+srw-rw----    1 0        1000             0 Dec  4 08:06 socket
+srw-rw----    1 0        1000             0 Dec  4 08:07 video
+61 58 0:22 / /dev/pts rw,relatime - devpts devpts rw,gid=5,mode=620,ptmxmode=666
+62 58 0:5 /null /dev/null rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode=755
+63 58 0:5 /zero /dev/zero rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode=755
+64 58 0:5 /full /dev/full rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode=755
+65 58 0:5 /random /dev/random rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode=755
+66 58 0:5 /urandom /dev/urandom rw,relatime - devtmpfs devtmpfs rw,size=852004k,nr_inodes=156191,mode=755
+BusyBox v1.35.0 (Debian 1:1.35.0-4+deb12u1+b1) multi-call binary.
+
+Usage: nsenter [OPTIONS] [PROG ARGS]
+
+	-t PID		Target process to get namespaces from
+	-m[FILE]	Enter mount namespace
+	-u[FILE]	Enter UTS namespace (hostname etc)
+	-i[FILE]	Enter System V IPC namespace
+	-n[FILE]	Enter network namespace
+	-p[FILE]	Enter pid namespace
+	-U[FILE]	Enter user namespace
+	-S UID		Set uid in entered namespace
+	-G GID		Set gid in entered namespace
+	--preserve-credentials	Don't touch uids or gids
+	-r[DIR]		Set root directory
+	-w[DIR]		Set working directory
+	-F		Don't fork before exec'ing PROG
+58 50 0:17 / / rw,relatime - overlay overlay rw,lowerdir=/run/z50-x/apps:/run/z50-x/lower,upperdir=/run/z50-x/upper,workdir=/run/z50-x/work
+59 58 0:21 / /proc rw,nosuid,nodev,noexec,relatime - proc proc rw
+60 58 0:15 / /sys ro,nosuid,nodev,noexec,relatime - sysfs sysfs rw
+/proc/235 dbus-run-sessio /
+/proc/240 dbus-daemon /
+/proc/241 sh /
+/proc/242 Xvfb /
+/proc/264 jwm /
+/proc/265 sh /

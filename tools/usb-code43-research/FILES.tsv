@@ -1,0 +1,59 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+fix-2026-11-21/clkmap/dis.py	2444	2026-11-22	Disassemble EG firmware (Thumb) with literal-pool annotation.	capstone	USERPATH
+fix-2026-11-21/clkmap/lit_scan.py	1182	2026-11-22	Scan EG image: (1) all 4-byte literals 0x04281058/0x0428105C/0x04280078-region and 0x2AAx/0x2Bx		USERPATH
+fix-2026-11-21/clkmap/scan_callers.py	5460	2026-11-22	Find all BL/BLX callers of EG clock/power helpers and recover the desc argument (r0).	capstone	USERPATH
+fix-2026-11-21/clkmap/scan_callers2.py	5227	2026-11-22	v2: recover r0/r1/r2 literal args at each helper call site (register copies tracked).	capstone	USERPATH
+fix-2026-11-21/clkmap/scan_clkrst.py	1309	2026-11-22	Callers of EG gpio_power_bits (0x101D9250, alias word 1) / gpio_power_bits2 (0x101D9288, alias word 0).		USERPATH
+fix-2026-11-21/dwc3/binmap.py	2049	2026-11-22	Dump full-page bin files from debug-s70l into word maps (stock firmware, USB working).		USERPATH
+fix-2026-11-21/dwc3/parse_dumps.py	1473	2026-11-22	Parse S70L stock dumps: build a map of live registers in USB windows.		USERPATH
+fix-2026-11-21/dwc3/scan_dumps.py	5406	2026-11-22	Scan S70L stock dumps (usb-dump2/3, pg-dump6, s70l-dump) for nonzero words.		USERPATH
+fix-2026-11-21/dwc3/scan_live.py	2002	2026-11-22			USERPATH
+fix-2026-11-21/dwc3/sysregs.py	364	2026-11-22	Print nonzero words of a raw dump file. Usage: python -I sysregs.py FILE [FILE...]		
+fix-2026-11-21/eg-re/bl_scan.py	1881	2026-11-21	Scan EG code for BL/BLX instructions targeting a list of functions.	capstone	USERPATH
+fix-2026-11-21/eg-re/egdis2.py	1278	2026-11-21	Disassemble EG1630 regions (VA = file offset + 0x10020000). Read-only tool.	capstone	USERPATH
+fix-2026-11-21/eg-re/lean_sweep.py	2991	2026-11-21	Lean sweep: code region only (file offsets 0..0x600000), Thumb + ARM.	capstone	USERPATH
+fix-2026-11-21/eg-re/resolve_arm.py	2603	2026-11-21	Resolve ARM pc-relative pools in EG image and annotate STR/LDR pairs.	capstone	USERPATH
+fix-2026-11-21/eg-re/sweep_literals.py	6432	2026-11-21	Literal-pool + movw/movt sweep for MMIO constants in target ranges.	capstone	USERPATH
+fix-2026-11-21/eg-re/sweep_v2.py	4281	2026-11-21	v2 sweep: literal pools + mov/mov.w/movt/movw immediates in target ranges.	capstone	USERPATH
+fix-2026-11-21/eg-re/trace_refs.py	5261	2026-11-21	Forward trace from a ref address: track registers loaded with MMIO bases,	capstone	USERPATH
+fix-2026-11-21/input-power/check_abi.py	4058	2026-11-22	Read-only ELF check of initramfs /init: e_flags + .ARM.attributes (VFP args tag).		USERPATH
+fix-2026-11-21/input-power/unpack_initramfs.py	1740	2026-11-22	Read-only unpack of initramfs.cpio.gz + ELF ABI check. Does not modify source.		USERPATH
+fix-2026-11-21/lcd/parse_lcd_dump.py	890	2026-11-21	Read-only analysis: decode lcd_2014xxxx.bin pages from dump-1 into per-dword lines. Usage: python -I parse_lcd_dump.py <dumpdir> <outfile>		
+fix-2026-11-21/links/drill_linuxbsp.py	963	2026-11-22	kernel root		
+fix-2026-11-21/links/search_github.py	1118	2026-11-22			
+fix-2026-11-21/links/triage_group_a.py	1789	2026-11-22	try README		
+fix-2026-11-21/links/triage_m10v_mono_tree.py	2022	2026-11-22	Get default branch and tree of m10v_mono		
+fix-2026-11-21/round2/interconnect/decode_clkstop.py	2350	2026-11-22	decode stubby CLKSTOPC/CLKSTOPS values against mb86s27-clk.h names names: (bank, bit) -> symbol		
+fix-2026-11-21/round2/interconnect/dis_gpv.py	659	2026-11-22	Disassemble regions around GPV references. Read-only.	capstone	USERPATH
+fix-2026-11-21/round2/interconnect/pool_dump.py	504	2026-11-22	Dump literal pool region and find ldr references to specific pool entries.		USERPATH
+fix-2026-11-21/round2/interconnect/refs_1b11.py	1607	2026-11-22	Find code that references literal words holding 0x1B110000/0x1B110040/0x19000000: scan thumb code for 'ldr rX, [pc, #imm]' whose resolved pool address contains	capstone	USERPATH
+fix-2026-11-21/round2/interconnect/scan_eg_gpv.py	1340	2026-11-22	Scan EG firmware (base 0x10020000) for literal references into candidate interconnect/GPV/NIC regions: 0x19000000-0x1903FFFF, 0x1B100000-0x1B11FFFF,		USERPATH
+fix-2026-11-21/round2/interconnect/scan_stock_dumps.py	1024	2026-11-22	scan stock dumps: list nonzero 32-bit words per page with offsets		USERPATH
+fix-2026-11-21/round2/planb/calib_eg.py	1498	2026-11-22	Calibrate: how do known DWC3 MMIO literals appear in EG? (LE vs BE, near literals)		USERPATH
+fix-2026-11-21/round2/planb/dbgfs_main.c	25334	2026-11-22	debugfs.c - DesignWare USB3 DRD Controller DebugFS file Copyright (C) 2010-2011 Texas Instruments Incorporated - https://www.ti.com		
+fix-2026-11-21/round2/planb/disas.py	1158	2026-11-22	Thumb-2 disassembly helper for EG firmware regions (capstone).	capstone	USERPATH
+fix-2026-11-21/round2/planb/eg_strings.py	1335	2026-11-22	ASCII string search in EG: USB-related tokens, with VA and context.		USERPATH
+fix-2026-11-21/round2/planb/find_loaders.py	1646	2026-11-22	Find all Thumb-2 LDR-literal loads targeting given pool words, across whole EG.	capstone	USERPATH
+fix-2026-11-21/round2/planb/scan_eg_mmio.py	1536	2026-11-22	Scan EG firmware binary for 32-bit literals matching MMIO ranges of interest. Read-only analysis. python -I usage intended.		USERPATH
+fix-2026-11-21/round2/planb/scan_eg_movw.py	3098	2026-11-22	Full scan: aligned 32-bit LE literals in MMIO ranges (noise-filtered) + Thumb-2 MOVW/MOVT immediate pairs targeting MMIO high halves.		USERPATH
+fix-2026-11-21/round2/planb/xref_usb30.py	1246	2026-11-22	Find xrefs (literal pool pointers) to USB30 debug strings and dump referencing code context.		USERPATH
+fix-2026-11-21/round2/trace/arm926_sweep.py	1376	2026-11-22	ARM926 image (inside EG @0x119EC030-0x11C32EF0): literal pool sweep for MMIO constants		
+fix-2026-11-21/round2/trace/disasm.py	1792	2026-11-22	Disassemble a range from EG/HWBOOT/EX images with literal-pool annotation. usage: python -I disasm.py <eg/hwboot/ex> <va_hex> <count_instr> [arm/thumb]	capstone	
+fix-2026-11-21/round2/trace/domtable.py	767	2026-11-22			
+fix-2026-11-21/round2/trace/domtable2.py	1268	2026-11-22	bridge/interconnect candidates		
+fix-2026-11-21/round2/trace/dump0426.py	931	2026-11-22			USERPATH
+fix-2026-11-21/round2/trace/dump0426b.py	662	2026-11-22			USERPATH
+fix-2026-11-21/round2/trace/emu_53074.py	2440	2026-11-22	Unicorn: emulate EG clock-init functions 0x100539bc and 0x10053884 with MMIO logging.	unicorn	
+fix-2026-11-21/round2/trace/sweep_literals.py	4592	2026-11-22	Sweep literal pools + MOVW/MOVT pairs for 0x0426xxxx / 0x0428xxxx / USB-range constants Read-only. Output -> sweep_literals_report.txt		USERPATH
+fix-2026-11-21/round2/trace/xref_literal.py	2800	2026-11-22	Find all literal-load xrefs to a VA (or range) in an image. ARM(A32) + Thumb(T1/T2) LDR-literal.		
+fix-2026-11-21/round2/trace/xrefs2.py	4159	2026-11-22	Combined: (1) literal VALUE scan with xrefs for a set of target values inside EG code region		
+zve10-2026-11-23/mxic/sweep_mxic.py	4324	2026-11-23	MXIC/GPV sweep: ищем в EG (base 0x10020000) и HWBOOT-4 (base 0x10000000)		USERPATH
+zve10-2026-11-23/nic400/blscan.py	1029	2026-11-23	BL/B.W scan for arbitrary targets across FULL WI image. Usage: python blscan.py target1 [target2...]		USERPATH FWREF
+zve10-2026-11-23/nic400/callees.py	800	2026-11-23	List all BL/B targets from a code range.		USERPATH FWREF
+zve10-2026-11-23/nic400/coderef.py	1763	2026-11-23	Linear capstone sweep over code range; collect every site whose computed value falls in [lo,hi].	capstone	USERPATH FWREF
+zve10-2026-11-23/nic400/devmap.py	1824	2026-11-23	Aggregate ALL device id registrations and gets via 0x101bbfb4/0x101bbf9e.	capstone	USERPATH FWREF
+zve10-2026-11-23/nic400/emu_nic.py	1976	2026-11-23	Unicorn emulation of FUN_103314b4 (NIC-400 apply) with recording MMIO stubs.	unicorn	USERPATH FWREF
+zve10-2026-11-23/nic400/pin_callers.py	619	2026-11-23	For each BL site to 0x101d91da, reconstruct r1 (index) and r2 (value) from preceding code.	capstone	USERPATH FWREF
+zve10-2026-11-23/nic400/ptrscan.py	549	2026-11-23	Scan image for 32-bit words equal to given values (or value/1). Also report file offsets -> VA.		USERPATH FWREF
+zve10-2026-11-23/nic400/ramscan.py	504	2026-11-23	Scan whole image for raw dwords in [lo,hi] (RAM pointers). Usage: ramscan.py lo hi		USERPATH FWREF
+zve10-2026-11-23/nic400/sweep28.py	1721	2026-11-23	Find ALL code references (ldr pools + movw/movt) into 0x28000000-0x280FFFFF across the whole EG image.	capstone	USERPATH FWREF

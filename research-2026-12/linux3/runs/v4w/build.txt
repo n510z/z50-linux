@@ -1,0 +1,37 @@
+APPS4W.BIN 3298956 c4017925df02c599e3f7f55242f8fb3cea448ae9adf1e5cc48dcb702a7323f96
+WIFI4V.BIN 13803476 e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd
+v4w {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a', 'SAPP.BIN': '8e981ab54101f84b545813a6534f9547dad3a4a994ed33fe60bf23d4834b48e7', 'LNXSTG.BIN': '7720bfa4e996fdd96940522d19e43e49d4cbc2d08cac1bf870c71d1f30acf028', 'Z50.DTB': '02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f'}
+correctly rejected kernel chunk CRC 94
+direct 0x231 0xe05e8000 0x2ca6fe4d 0x805e8000 0xd7978eeb
+matched BOOTLOG.BIN code, alias, expected CRC and target. Last alias contains synthetic zeros.
+correctly rejected DTB relocation at 0x1a3e
+Z:\proshivka\linux3\runs\v4\release {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a', 'SAPP.BIN': '8e981ab54101f84b545813a6534f9547dad3a4a994ed33fe60bf23d4834b48e7', 'LNXSTG.BIN': '7720bfa4e996fdd96940522d19e43e49d4cbc2d08cac1bf870c71d1f30acf028', 'Z50.DTB': '02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f'}
+HS-PASS
+PREKERNEL-CRC-LOG-PASS
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG.BIN
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+PREKERNEL-CRC-LOG-PASS
+correctly rejected file CRC
+correctly rejected relocated kernel CRC
+correctly rejected kernel chunk CRC 94
+correctly rejected kernel chunk CRC 128
+DTB OK LNXSTG_BASE.BIN
+STAGE-PASS
+{'on': 9568, 'off': 9620, 'crc': 9692, 'copy': 10808, 'post': 8304, 'done': 8340, 'read': 9680}
+{'on': 8328, 'off': 8380, 'crc': 8452, 'copy': 9568, 'post': 8304, 'done': 8340, 'read': 8440}
+{'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a', 'SAPP.BIN': 'e3daf4d0d4ad0ac4d1a78c9b737651277299179cf524f5985d886d88824b05e4', 'LNXSTG.BIN': 'b6dd37c5cdf97fea60871fb6a13e1d59b47400f18b218004b716fa1e372f8d09', 'Z50.DTB': '02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f'}
+{'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a', 'SAPP.BIN': 'e3daf4d0d4ad0ac4d1a78c9b737651277299179cf524f5985d886d88824b05e4', 'LNXSTG.BIN': 'b6dd37c5cdf97fea60871fb6a13e1d59b47400f18b218004b716fa1e372f8d09', 'Z50.DTB': '02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f'}
+WORD-CRC-ROM-SIZE-PASS
+HOOK-PASS
+SHIFTED-COPY-PASS
+direct 0x224 0x80008000 0x0 0x0 0x261b140e
+split 0x224 0x80008000 0x0 0x0 0x261b140e
+direct 0x231 0xe0058000 0x445107cd 0x80058000 0xd7978eeb
+FALLBACK-PASS
+BOOT-W-PASS
+Candidate in Z:\proshivka\linux3\runs\v4w\release. No card writes.

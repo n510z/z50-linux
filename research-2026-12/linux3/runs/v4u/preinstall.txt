@@ -1,0 +1,17 @@
+sh cat /proc/uptime; cat /sys/block/mmcblk0/device/name; df -h /run/z50-log; cat /proc/interrupts|grep h264; dmesg|grep -Ei "mmc0|exfat|I/O error"|tail -11; ls /run/z50-log/linux-backup-linux3-v4t
+1644.63 2329.82
+SR64G
+Filesystem                Size      Used Available Use% Mounted on
+/dev/mmcblk0p1           59.4G      7.8G     51.7G  13% /run/z50-log
+ 28:       5226          0 GIC-0 110 Level     z50-h264
+[    2.068135] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.107447] mmc0: new high speed SDXC card at address aaaa
+[    2.110180] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    3.507717] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+ls: /run/z50-log/linux-backup-linux3-v4t: No such file or directory
+
+[exit status 1]
+user cat /run/user/1000/preview.log; xdotool getactivewindow getwindowname
+stage=v4.media-ready uptime=1357.492
+stage=v4.preview-frame uptime=1366.353
+Z50 Video

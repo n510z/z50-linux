@@ -1,0 +1,156 @@
+1970/01/01 00:00:07 stage=init.enter
+1970/01/01 00:00:07 stage=filesystems.ready
+1970/01/01 00:00:07 stage=init.version v4z
+1970/01/01 00:00:07 stage=modules.begin
+1970/01/01 00:00:07 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:07 open /modules/order: no such file or directory
+1970/01/01 00:00:07 stage=modules.done
+1970/01/01 00:00:07 stage=desktop.base-open elapsed=3.187792ms assembled=false
+1970/01/01 00:00:07 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:07 stage=mem MemAvailable=947420 Committed_AS=486752
+1970/01/01 00:00:07 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 502 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:33 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:33 stage=apps.tools elapsed=967.528896ms
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:36 /run/surf-copy.tgz: OK
+stage=desktop.browser-ready
+stage=desktop.home-persistent
+2026/12/04 08:06:36 stage=desktop.mount-ready elapsed=3.768395488s
+stage=v4.session uptime=14.13
+stage=v4.xvfb uptime=16.64
+2026/12/04 08:06:41 stage=desktop.x-input-open elapsed=8.948443888s
+stage=v4.input uptime=17.265
+2026/12/04 08:06:55 stage=desktop.x11-ready elapsed=22.345138688s
+stage=v4.wm-input-ready uptime=30.26
+/run/z50-x/root/media/Card/:
+total 0
+drwxr-xr-x    2 0        0               60 Jan  1  1970 RETRO
+drwxr-xr-x    4 0        0              100 Jan  1  1970 ROMS
+
+/run/z50-x/root/run/z50-control/:
+total 0
+srw-rw----    1 0        1000             0 Dec  4 08:06 socket
+BEGIN-MOV
+dbus-daemon[187]: [session uid=1000 pid=187] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=212 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[187]: [session uid=1000 pid=187] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:212): libupower-glib-[1;33mWARNING[0m **: [34m08:07:00.665[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:212): xfsettingsd-[1;33mWARNING[0m **: [34m08:07:00.815[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+Z50 Video
+READY
+MOV-REQUEST b'0 /media/Card/ROMS/probe.mov\n'
+MOV PCM samples=64000 active=63840
+stage=v4.pcm.speaker31 uptime=32.420
+stage=v4.media-ready uptime=32.463
+stage=v4.first-pos uptime=32.466
+BEGIN-NES
+Z50 NES
+MODE=4
+pack.gz: OK
+stage=v4.pcm.speaker31 uptime=43.352
+NES FCEUmm mix=48000 queue=3840
+stage=v4.nes.start uptime=43.352
+NES ms=5012 frames=302 displayed=281 target=60 direct=281 busy=0 late=0
+NES timing core_max_us=12539 gap_us=62761 presses=1 same=21
+NES PCM queued=0 dropped=0
+NES ms=5008 frames=301 displayed=282 target=60 direct=282 busy=0 late=0
+NES timing core_max_us=12334 gap_us=34407 presses=1 same=19
+NES PCM queued=0 dropped=0
+NES ms=5007 frames=301 displayed=274 target=60 direct=274 busy=0 late=4
+NES timing core_max_us=29688 gap_us=48740 presses=0 same=16
+NES PCM queued=0 dropped=0
+READY
+NES LCD packets=1 changed=1
+NES LCD packets=100 changed=100
+NES LCD packets=200 changed=200
+NES LCD packets=300 changed=300
+NES LCD packets=400 changed=400
+NES LCD packets=500 changed=500
+NES LCD packets=600 changed=600
+NES LCD packets=700 changed=700
+NES LCD packets=800 changed=800
+NES LCD packets=900 changed=900
+NES PCM samples=260623 active=259823
+BEGIN-SNES
+2026/12/04 08:07:33 stage=mem MemAvailable=859656 Committed_AS=660004
+Z50 SNES
+MODE=4
+stage=v4.pcm.speaker31 uptime=63.162
+SNES 33B2 mix=16020 queue=1280
+stage=v4.snes.start uptime=63.162
+SNES ms=5002 frames=251 displayed=30 target=50 direct=30 busy=0 late=0
+SNES timing core_max_us=20824 gap_us=186832 presses=0 same=218
+SNES PCM queued=0 dropped=0
+SNES ms=5019 frames=251 displayed=30 target=50 direct=30 busy=0 late=0
+SNES timing core_max_us=9196 gap_us=182578 presses=2 same=221
+SNES PCM queued=0 dropped=0
+SNES ms=5018 frames=251 displayed=30 target=50 direct=30 busy=0 late=0
+SNES timing core_max_us=11373 gap_us=181332 presses=0 same=221
+SNES PCM queued=0 dropped=0
+READY
+SNES LCD packets=1 changed=1
+SNES LCD packets=100 changed=1
+SNES PCM samples=277902 active=277868
+BEGIN-CLASSIC
+probe
+MODE=1
+Starting Mednafen 1.29.0
+ Build information:
+   Compiled with gcc 12.2.0
+   Compiled against zlib 1.2.11, running with zlib 1.2.13(flags=0x00000055)
+   Compiled against SDL 2.24.1(https://github.com/libsdl-org/SDL.git@a1d1946dcba6509f0679f507b57e7b228d32e6f8), running with SDL 2.26.5(SDL-release-2.26.5-0-gac13ca9ab (Debian 2.26.5+dfsg-1))
+   Running with libFLAC 1.4.2
+ Base directory: /home/desktop/.local/share/z50-retro
+ Emulation modules: apple2 nes snes gb gba pce lynx md pcfx ngp psx ssfplay vb wswan sms gg sasplay snes_faust pce_fast demo cdplay
+ Opening lockfile...
+ Loading settings from "/home/desktop/.local/share/z50-retro/mednafen.cfg"...
+  Loaded 0 valid settings and 0 unknown settings.
+ Initializing joysticks...
+ Loading "/media/Card/ROMS/NES/probe.nes"...
+  Applying IPS file "/media/Card/ROMS/NES/probe.nes.ips"...
+   Failed: Error opening file "/media/Card/ROMS/NES/probe.nes.ips": No such file or directory
+  Using module: nes(Nintendo Entertainment System/Famicom)
+   Loading override settings from "/home/desktop/.local/share/z50-retro/nes.cfg"...
+    Failed: Error opening file "/home/desktop/.local/share/z50-retro/nes.cfg": No such file or directory
+   Loading override settings from "/home/desktop/.local/share/z50-retro/pgconfig/probe.nes.cfg"...
+    Failed: Error opening file "/home/desktop/.local/share/z50-retro/pgconfig/probe.nes.cfg": No such file or directory
+
+   PRG ROM:    1 x 16KiB
+   CHR ROM:    1 x  8KiB
+   ROM CRC32:  0x3e380f67
+   ROM MD5:  0xa2a964b2ff094236fc85d42dcea4241e
+   Mapper:  0
+   Mirroring: Horizontal
+
+  Loading custom palette from "/home/desktop/.local/share/z50-retro/palettes/nes.pal"...
+   Error: Error opening file "/home/desktop/.local/share/z50-retro/palettes/nes.pal": No such file or directory
+
+  Loading cheats from "/home/desktop/.local/share/z50-retro/cheats/nes.cht"...
+   Error opening file "/home/desktop/.local/share/z50-retro/cheats/nes.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=84, Y=0, W=549, H=480
+READY
+stage=v4.retro.ready uptime=40.498
+stage=v4.retro.start uptime=41.870
+stage=v4.retro.focus uptime=43.445
+stage=v4.retro.return uptime=59.681
+stage=v4.retro.start uptime=62.935
+stage=v4.retro.focus uptime=63.276
+stage=v4.retro.return uptime=80.727
+stage=v4.retro.start uptime=84.610
+stage=v4.retro.focus uptime=86.721
+stage=v4.retro.focus uptime=87.103
+stage=v4.retro.focus uptime=87.299
+stage=v4.retro.return uptime=91.102
+RETRO-END
+[   93.028410] reboot: Power down

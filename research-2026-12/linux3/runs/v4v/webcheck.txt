@@ -1,0 +1,13 @@
+sh cat /run/webcheck.log|tail -14; cat /proc/meminfo |head -3
+6.68s GTK
+9.56s window
+MemTotal:        1708644 kB
+MemFree:         1179836 kB
+MemAvailable:    1553716 kB
+user ps -eo pid,stat,etime,comm |grep -E 'WebKit|bwrap|python'; xwininfo -root -tree|grep -E 'Browser|Wi-Fi|Z50 Keys'; cat /proc/loadavg
+495 Sl         05:39 python3
+  831 R<sl       00:13 python3
+     0xc00191 "browser.py": ("browser.py" "Browser.py")  574x356+52+70  +52+70
+        0xe00002 "Browser": ("check_web.py" "Check_web.py")  716x384+2+40  +2+40
+        0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+3.89 4.14 3.12 3/103 850

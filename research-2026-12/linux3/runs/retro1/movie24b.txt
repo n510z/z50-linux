@@ -1,0 +1,59 @@
+sh cat /proc/uptime; grep h264 /proc/interrupts; dmesg | grep -Ei "movie|h264|bank" | tail -9
+639.73 762.70
+ 28:       1978          0 GIC-0 110 Level     z50-h264
+[  630.483215] z50-init: stage=movie.stats CODEC retired=2 frame=243 consumed=134751780 uploaded=201326592
+[  635.294055] z50-h264 24070000.video-codec: bank event=0x200 frame=379 released=3 rc=0
+[  635.437811] z50-init: stage=movie.stats CODEC retired=3 frame=379 consumed=201620157 uploaded=268435456
+[  636.781860] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=59 result=0
+[  636.933577] z50-init: stage=movie.stats shown=332 dropped=81
+[  636.942464] z50-init: stage=movie.stats outputs=413 total=18.647942461s shown=332 playing=18.452874024s
+[  636.953676] z50-init: stage=movie.stats DISPLAY flips=332 max_gap_ms=126 stalls150=0
+[  636.964989] z50-init: stage=movie.stop complete
+[  636.978928] z50-init: stage=movie.reply error=write unix /run/z50-x/root/run/z50-control/movie->@: write: broken pipe
+user tail -c 260 /run/user/1000/v24-media3.log
+stage=v4.media-ready uptime=617.537
+stage=v4.first-pos uptime=621.154
+user xwininfo -root -tree | grep -E "Z50|Quick"; pidof media; pidof retro; ps -o pid,stat,comm -C movie
+0x800001 "Z50 Video": ()  720x480+0+0  +0+0
+881
+  PID STAT COMMAND
+  903 S<l  movie
+sh dmesg | grep -E "movie|h264" | tail -16
+[  625.539962] z50-init: stage=movie.stats CODEC retired=1 frame=116 consumed=67310385 uploaded=134217728
+[  630.326135] z50-h264 24070000.video-codec: bank event=0x400 frame=243 released=2 rc=0
+[  630.483215] z50-init: stage=movie.stats CODEC retired=2 frame=243 consumed=134751780 uploaded=201326592
+[  635.294055] z50-h264 24070000.video-codec: bank event=0x200 frame=379 released=3 rc=0
+[  635.437811] z50-init: stage=movie.stats CODEC retired=3 frame=379 consumed=201620157 uploaded=268435456
+[  636.781860] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=59 result=0
+[  636.933577] z50-init: stage=movie.stats shown=332 dropped=81
+[  636.942464] z50-init: stage=movie.stats outputs=413 total=18.647942461s shown=332 playing=18.452874024s
+[  636.953676] z50-init: stage=movie.stats DISPLAY flips=332 max_gap_ms=126 stalls150=0
+[  636.964989] z50-init: stage=movie.stop complete
+[  636.978928] z50-init: stage=movie.reply error=write unix /run/z50-x/root/run/z50-control/movie->@: write: broken pipe
+[  649.096105] z50-init: stage=movie.stats CODEC continuous primed=134217728
+[  653.554834] z50-h264 24070000.video-codec: bank event=0x200 frame=134 released=1 rc=0
+[  653.574678] z50-init: stage=movie.stats CODEC retired=1 frame=134 consumed=67496282 uploaded=134217728
+[  658.556360] z50-h264 24070000.video-codec: bank event=0x400 frame=267 released=2 rc=0
+[  658.632004] z50-init: stage=movie.stats CODEC retired=2 frame=267 consumed=134244367 uploaded=201326592
+user pidof movie; pidof media; pidof retro; xwininfo -root -tree | grep -Ei "Z50|mednafen"; tail -c 440 /run/user/1000/v24-media3.log
+881
+        0x800001 "Z50 Video": ()  720x480+0+0  +0+0
+stage=v4.media-ready uptime=617.537
+stage=v4.first-pos uptime=621.154
+stage=v4.first-pos uptime=648.647
+sh cat /proc/meminfo | head -5; dmesg | grep "stage=movie" | tail -8; cat /sys/block/mmcblk0/queue/read_ahead_kb; cat /sys/kernel/debug/mmc0/ios | head -7
+MemTotal:        1708644 kB
+MemFree:          893476 kB
+MemAvailable:    1563836 kB
+Buffers:           10436 kB
+Cached:           748832 kB
+[  649.096105] z50-init: stage=movie.stats CODEC continuous primed=134217728
+[  653.574678] z50-init: stage=movie.stats CODEC retired=1 frame=134 consumed=67496282 uploaded=134217728
+[  658.632004] z50-init: stage=movie.stats CODEC retired=2 frame=267 consumed=134244367 uploaded=201326592
+[  663.415236] z50-init: stage=movie.stats CODEC retired=3 frame=394 consumed=201501305 uploaded=249561088
+[  668.254346] z50-init: stage=movie.stats shown=401 dropped=112
+[  668.269014] z50-init: stage=movie.stats outputs=513 total=31.104074199s shown=401 playing=30.813070742s
+[  668.281761] z50-init: stage=movie.stats DISPLAY flips=401 max_gap_ms=769 stalls150=3
+[  668.340072] z50-init: stage=movie.stop complete
+128
+cat: can't open '/sys/kernel/debug/mmc0/ios': No such file or directory

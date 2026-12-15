@@ -1,0 +1,29 @@
+..\emulator\docs\AGENTS.md:135:FRAMES. 4K fine; 1080p records DSC_0035.MOV 1920x1080 29.97p with audio.
+..\emulator\docs\AGENTS.md:764:0x2016xxxx, likely audio/codec) are generic copies, not the scaler. C (Unicorn 3840 vs 3328) and B (Z30/Z6/Z7
+..\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md:153:| 0x2c020000 / 0x2c030000 / 0x2c080000 | XDMAC/HDMAC и прочие драйверы: только инициализация | З | Каналы HDMAC (GIC 142–157). Ау
+..\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md:162:| Аудио, CEVA, PCIe | — | — | Для Z50 не критично | qemu-expeed expeed6_audio.c |
+..\emulator\docs\emulator-README-RU.md:597:  `57e834fa…`), звук затвора в тихом режиме; файлы `SHUTTER.WAV`,
+..\emulator\docs\emulator-README-RU.md:691:- Вывод: статически окно считывания не найдено. Дальше — динамика: в эмуляторе
+..\emulator\docs\README-RU.md:282:| [WonderLantern-z6](https://github.com/WonderLantern/WonderLantern-z6) | Z6 C3.80: звук и длинные выдержки, отдельные бинарные ядра; готовых исходнико
+..\emulator\docs\README-RU.md:304:| Звук затвора | Не перенесён. Нужны адреса аудиосервисов, событий съёмки, очередей, файловых операций и интерфейса Z50 |
+..\emulator\docs\research\APPS-PLATFORM-RU.md:12:Дополнение 2026-11-13 (S142): в эмуляторе NES появились список игр с карты, настройки, звук
+..\emulator\docs\research\APPS-PLATFORM-RU.md:14:экране) и `z50_audio.h` (звук). На камере из этого **ничего не проверено**.
+..\emulator\docs\research\AUDIO-STACK-RU.md:1:# Звук в Nikon Z50 C2.60: что найдено (2026-11-12, дополнено 2026-11-13)
+..\emulator\docs\research\AUDIO-STACK-RU.md:5:Цель: вывести свой звук (PCM) на динамик камеры из приложения NKA (эмулятор NES).
+..\emulator\docs\research\GITHUB-NIKON-20261104-P1-5-RU.md:10:| `youyli03/z5mod` (Z5 C1.50, MIT) | Загрузчик модулей с SD (`Z5APP.BIN`), C SDK, хуки затвора, звук | **Идея:** диагностик
+..\emulator\docs\research\GITHUB-NIKON-UPDATES-20261104-RU.md:227:- **wonder-lantern-z30** (MIT, кроме файлов звука, 03.11): профили битрейта в меню с сохранением
+..\emulator\docs\research\GITHUB-NIKON-SEARCH-P1-7-RU.md:11:SETUP «Shutter sound», звук WAV с карты (8 кГц моно 16 бит, ≤ 1,08 с), конфиг на карте
+..\emulator\docs\research\OPEN-GATE-RU.md:470:| Путь | Прошивка | Реальное время | Звук | Разрешение 3:2 | Главное ограничение |
+..\emulator\docs\research\OPEN-GATE-RU.md:474:| C. HDMI в режиме фото → внешний рекордер | не нужна | да | под вопросом | ≈ 1620×1080 внутри 1920×1080 | надписи на экране, наличие звука
+..\emulator\docs\research\PTP-DEBUGGER-RU.md:76:  5,00 с, звук sowt 48 кГц, **pasp 56:65** → S57 open-gate 4K24 активен. Камера стояла в 4K24,
+..\emulator\docs\research\S110-SESSION-RU.md:60:  записи 0x20, имя на +0x16) содержит AUDIO_IF_0 (0x10553376) / AUDIO_IF_1
+..\emulator\docs\research\S110-SESSION-RU.md:61:  (0x10553396); прямой линки «0x2016 = AUDIO_IF» нет — регистрация ISR в
+..\emulator\docs\research\S131-FULL-SENSOR-DISPLAY-EMULATION-AUDIT-RU.md:280:Приёмка полного режима: файл извлекается из виртуального FAT, декодируется независимым декодером, содержит д
+..\emulator\docs\research\slot-map-step28.md:56:0x10143c9c (store→op 12?; границы уточняются динамикой — статический декод
+..\emulator\docs\research\TKERNEL-S27-RU.md:17:3840×2160, 30000/1001 fps, H.264, звук PCM s16le. Декодированы все 96 кадров.
+
+..\emulator\emulator\__pycache__\z50_audio_dma.cpython-312.pyc
+..\emulator\emulator\z50_audio_dma.py
+..\emulator\tools\nka\z50_audio.h
+..\emulator\tools\z50_usb\s141_audio_state.py
+

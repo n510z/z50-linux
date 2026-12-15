@@ -1,0 +1,6 @@
+mmc0.error                    2.162 s
+/init                         3.249 s
+splash                        9.516 s
+desktop.failed              103.144 s
+display.first-frame         103.312 s
+mmc0.error -> desktop.failed  100.982 s

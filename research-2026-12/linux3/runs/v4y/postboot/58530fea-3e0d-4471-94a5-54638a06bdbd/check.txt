@@ -1,0 +1,7 @@
+cat: can't open '/proc/395/stat': No such file or directory
+58530fea-3e0d-4471-94a5-54638a06bdbd
+shown=52 dropped=68
+outputs=330 total=15.190302173s shown=126 playing=12.252150405s
+DISPLAY flips=125 max_gap_ms=543 stalls150=27
+ 28:        993          0 GIC-0 110 Level     z50-h264
+-rwxr-xr-x    1 0        0          2162872 Dec  4 08:06 /etc/z50-desktop/movie

@@ -1,0 +1,108 @@
+{
+  "active": 72,
+  "info": {
+    "bytes": 96096,
+    "slots": 4,
+    "initial": 0,
+    "loop": 1,
+    "threshold": 24024,
+    "chan": "0xc1805a18",
+    "target": "0x2c080104",
+    "halt": 0,
+    "kind": 1
+  },
+  "cadence": {
+    "changes": [
+      8,
+      6
+    ],
+    "full_wraps_overlapping": 6,
+    "period_median": 0.4940625000000003,
+    "period_min": 0.44149999999999956,
+    "period_max": 0.5253750000000004
+  },
+  "synthetic_routes": [
+    "0x100d8166",
+    "0x100d81ee",
+    "0x100d8166",
+    "0x100d81ee",
+    "0x100d8166",
+    "0x100d81ee",
+    "0x100d8166",
+    "0x100d81ee",
+    "0x100d8166",
+    "0x100d81ee"
+  ],
+  "synthetic_descriptors": [
+    {
+      "request": 3,
+      "slot": 0,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d8083"
+    },
+    {
+      "request": 4,
+      "slot": 1,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d81e1"
+    },
+    {
+      "request": 3,
+      "slot": 2,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d8083"
+    },
+    {
+      "request": 4,
+      "slot": 3,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d81e1"
+    },
+    {
+      "request": 3,
+      "slot": 0,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d8083"
+    },
+    {
+      "request": 4,
+      "slot": 1,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d81e1"
+    },
+    {
+      "request": 3,
+      "slot": 2,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d8083"
+    },
+    {
+      "request": 4,
+      "slot": 3,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d81e1"
+    },
+    {
+      "request": 3,
+      "slot": 0,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d8083"
+    },
+    {
+      "request": 4,
+      "slot": 1,
+      "dest": "0x2c080104",
+      "words": 24024,
+      "callback": "0x100d81e1"
+    }
+  ]
+}

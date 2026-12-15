@@ -1,0 +1,14 @@
+frame-ready
+bank 0 best 52 type 3 mae 35.195 mean 116.2
+bank 1 best 52 type 3 mae 35.106 mean 116.3
+bank 2 best 52 type 3 mae 34.982 mean 116.3
+bank 3 best 22 type 3 mae 35.036 mean 116.3
+bank 4 best 52 type 3 mae 35.023 mean 116.4
+bank 5 best 52 type 3 mae 35.039 mean 116.4
+bank 6 best 52 type 3 mae 34.998 mean 116.5
+bank 7 best 52 type 3 mae 35.039 mean 116.5
+bank 8 best 52 type 3 mae 35.077 mean 116.5
+bank 9 best 89 type 2 mae 32.121 mean 118.0
+bank 10 best 87 type 3 mae 32.107 mean 118.1
+bank 11 best 88 type 3 mae 32.090 mean 118.1
+bank 12 best 52 type 3 mae 35.046 mean 116.3

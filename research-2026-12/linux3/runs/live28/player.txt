@@ -1,0 +1,9 @@
+1918.93 739.03
+stage=retro.lcd elapsed_ms=5027 scans=108 changed=108 direct=108 max_gap_ms=103
+SNES ms=5011 frames=230 displayed=111 target=50 direct=111 busy=0 late=67
+SNES ms=5008 frames=208 displayed=93 target=50 direct=93 busy=0 late=107
+SNES ms=5013 frames=216 displayed=102 target=50 direct=102 busy=0 late=88
+SNES ms=5004 frames=231 displayed=108 target=50 direct=108 busy=0 late=91
+SNES ms=5011 frames=220 displayed=104 target=50 direct=104 busy=0 late=89
+lr-x------    1 1000     1000            64 Dec  4 08:19 /proc/578/fd/5 -> /dev/z50pad
+pid 587's current affinity mask: 3

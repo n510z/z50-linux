@@ -1,0 +1,15 @@
+boot_id a1f250a2-1925-4814-8ceb-dcb912baf0fb
+
+z50> cat /sys/bus/platform/devices/24070000.video-codec/dma_probe
+pool=0xa9000000 size=0x14000000 tested_page=0xa9000000 irq=28 cpu_readback=ok layout_4k=verified
+
+z50> peek 0x04280078 5
+04280078: 00000000 ffffffff 01ffc1ff 11ffffc3
+04280088: 000000ee
+z50> ls /run/z50-log/H264TEST
+h264_feed.py
+h264_memory_check.py
+input-reference.json
+r102-boot-backup
+z50> ls /run/z50-log
+[листинг корня карты изъят при публикации: содержимое карты памяти не выкладывается; в исходнике 456 строк имен файлов и папок]

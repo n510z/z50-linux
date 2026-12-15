@@ -1,0 +1,5 @@
+
+Status Class FriendlyName USB
+------ ----- ------------ ---
+OK     WPD   Z 50         VID_04B0&PID_0444
+

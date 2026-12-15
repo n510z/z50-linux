@@ -1,0 +1,30 @@
+=== BOOT_ID ===
+5bcd1637-bfbc-4b87-87a5-3d4d22dfc9b6
+
+z50>
+=== DECODE_PY ===
+5738 /run/z50-x/root/tmp/mxic_apply.py
+
+z50>
+=== MXIC_DRY ===
+Traceback (most recent call last):
+  File "/tmp/mxic_apply.py", line 150, in <module>
+    main()
+  File "/tmp/mxic_apply.py", line 56, in main
+    fd = os.open("/dev/mem", os.O_RDWR | os.O_SYNC)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/mem'
+
+[exit status 1]
+z50>
+=== MXIC_APPLY_P0 ===
+Traceback (most recent call last):
+  File "/tmp/mxic_apply.py", line 150, in <module>
+    main()
+  File "/tmp/mxic_apply.py", line 56, in main
+    fd = os.open("/dev/mem", os.O_RDWR | os.O_SYNC)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/mem'
+
+[exit status 1]
+z50>

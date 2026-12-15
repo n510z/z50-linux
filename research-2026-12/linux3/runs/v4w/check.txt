@@ -1,0 +1,22 @@
+V4W-OFFLINE-PASS {'ZIMAGE': '075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9', 'INITRD.GZ': '18af5e50a9ee67d3ef6aa90c7b153972e5f0e2800fc2768755c365eeb5988a0a', 'SAPP.BIN': 'e3daf4d0d4ad0ac4d1a78c9b737651277299179cf524f5985d886d88824b05e4', 'LNXSTG.BIN': 'b6dd37c5cdf97fea60871fb6a13e1d59b47400f18b218004b716fa1e372f8d09', 'Z50.DTB': '02758d4c70edf7842bb6471517afb9188aa083a0f585433ef54260505d58c79f'} c4017925df02c599e3f7f55242f8fb3cea448ae9adf1e5cc48dcb702a7323f96
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\INITRD.GZ 1ce37d654f5aa42492cb631080b781432363e44bc902fa1cac46ad367e49478a
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\SAPP.BIN 05e6102330f48aba0711ec410d509af39f426bd62641348d689f53280c5e39ac
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\LNXSTG.BIN 5a8d78919768a3769de9c782bb82ac1aa903d6e384b18c221c9a1c8401acae73
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\Z50.DTB 969f3fdc8ba2f650cd257cb67c88b12eea1db76c68cc5b60681b7a707a42d334
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\SURF4V.TGZ 4fb8d52310db970c88fc7214c92de69ab1724ab37356c6188cb74c775c4ec475
+verified \\vmware-host\Shared Folders\proshivka\linux3\runs\v4w\card-before\WIFI4V.BIN e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd
+verified E:\ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified E:\INITRD.GZ 1ce37d654f5aa42492cb631080b781432363e44bc902fa1cac46ad367e49478a
+verified E:\SAPP.BIN 05e6102330f48aba0711ec410d509af39f426bd62641348d689f53280c5e39ac
+verified E:\LNXSTG.BIN 5a8d78919768a3769de9c782bb82ac1aa903d6e384b18c221c9a1c8401acae73
+verified E:\Z50.DTB 969f3fdc8ba2f650cd257cb67c88b12eea1db76c68cc5b60681b7a707a42d334
+verified E:\SURF4V.TGZ 4fb8d52310db970c88fc7214c92de69ab1724ab37356c6188cb74c775c4ec475
+verified E:\WIFI4V.BIN e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\ZIMAGE 075ee7a278a7b301e078b7930f2178da45fd35189a66f61a7fa9a69a6705e8c9
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\INITRD.GZ 1ce37d654f5aa42492cb631080b781432363e44bc902fa1cac46ad367e49478a
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\SAPP.BIN 05e6102330f48aba0711ec410d509af39f426bd62641348d689f53280c5e39ac
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\LNXSTG.BIN 5a8d78919768a3769de9c782bb82ac1aa903d6e384b18c221c9a1c8401acae73
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\Z50.DTB 969f3fdc8ba2f650cd257cb67c88b12eea1db76c68cc5b60681b7a707a42d334
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\SURF4V.TGZ 4fb8d52310db970c88fc7214c92de69ab1724ab37356c6188cb74c775c4ec475
+verified \\vmware-host\Shared Folders\proshivka\linux3\boot\WIFI4V.BIN e732c5fcb8c5bc5c5ad892e98b9f7271b3fe017abe216de5782ec33989949cdd

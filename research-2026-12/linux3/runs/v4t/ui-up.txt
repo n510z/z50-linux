@@ -1,0 +1,12 @@
+runs/v4/media 6064
+saved /run/v4t.xz 6064 bytes sha256 abb57f99fd2596ccc4ce5f4c8a5ef3e04a6012101bb0441f684a7f5158f5784a
+installed /run/z50-x/root/opt/z50/media
+initrd-src/vlc-lite 308
+saved /run/v4t.xz 308 bytes sha256 e1e55d8b57ba4c5f230c67da55bf48f5113fa002e0e8f046ff1fa9bf757bf4e2
+installed /run/z50-x/root/opt/z50/vlc-lite
+runs/v4/quick 9980
+saved /run/v4t.xz 9980 bytes sha256 8ae395b4c51552ca30dae0d57240e9d2bbdabd12f4c0e4e1c35556b63efb0858
+installed /run/z50-x/root/opt/z50/quick
+initrd-src/jwmrc 956
+saved /run/v4t.xz 956 bytes sha256 633fc64b4db93fba28bf6a0b5cf2d7ae6ed393003893f82f19cfa04e3a4ffbfd
+installed /run/z50-x/root/opt/z50/jwmrc.test

@@ -1,0 +1,13 @@
+SEEK=0
+3490584
+SEEK=4505
+3490584
+SEEK=75000
+619.03 786.09
+MemAvailable:    1522524 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+  496 1000     /bin/sh -c for t in 0 4505 75000; do echo SEEK=$t; /opt/z50/movie -color -file /media/Card/DCIM/100NZ_50/DSC_0003.MOV -seek "$t" -frames 3 | wc -c; done; echo DONE
+  530 1000     /opt/z50/movie -color -file /media/Card/DCIM/100NZ_50/DSC_0003.MOV -seek 75000 -frames 3
+  537 1000     /opt/z50/media --color-frames

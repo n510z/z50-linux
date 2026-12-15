@@ -1,0 +1,46 @@
+2824.62 3797.85
+rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+0968f13c-5bd9-4425-bd69-fd9acc67c58f
+z50: BT listener reply ok=true
+z50: BT listener reply done
+z50: BT prepare request done
+z50: BT register 0428212c: 0000000f -> 0000000f
+z50: BT register 0428202c: 000033b2 -> 000033ba
+z50: BT enable pin high done
+z50: BT register 04282120: 0000de60 -> 0000de60
+z50: BT register 04282020: 0000e11f -> 0000e11f
+z50: BT wake pin release done
+z50: BT register 04280088: 000000ee -> 000000aa
+z50: BT group selector done
+z50: BT power on request done
+z50: BT register 04282220: 0000011f -> 0000c11f
+z50: BT pin mux done
+z50: BT module line P9.0=1 listener=true
+z50: BT module line done
+z50: power lever ON -> OFF, starting sync
+z50: mode 3 sent, waiting for reply
+z50: MCU confirmed mode 3
+z50: P7.0 reg=0428221c before=00008005 after=00008004
+z50: P7.0 reg=0428231c before=00000601 after=00000600
+z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+z50: lever ON while SoC powered; Linux receiver active
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+cat: can't open '/proc/swaps': No such file or directory
+
+[exit status 1]
+98 0        /proc/self/exe exmcu-rx
+  200 1000     /usr/bin/dbus-run-session -- /bin/sh /opt/z50/session.sh
+  205 1000     dbus-daemon --nofork --print-address 4 --session
+  207 1000     Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -nolisten tcp -s 0 -noreset
+  286 1000     jwm -f /opt/z50/jwmrc
+  287 1000     python3 /opt/z50/input.py
+ 1192 0        /bin/busybox sh -c ps | grep -E "exmcu|desktop-session|Xvfb|bluetoothd|thunar|jwm|dbus|input.py"; dmesg | grep -Ei "power lever|ON while|mode 3|SoC still|final 0|shutdown|restart" | tail -18
+ 1193 0        {ps} /bin/busybox sh -c ps | grep -E "exmcu|desktop-session|Xvfb|bluetoothd|thunar|jwm|dbus|input.py"; dmesg | grep -Ei "power lever|ON while|mode 3|SoC still|final 0|shutdown|restart" | tail -18
+ 1194 0        grep -E exmcu|desktop-session|Xvfb|bluetoothd|thunar|jwm|dbus|input.py
+[   19.914526] z50: power lever initial=1
+[ 2787.140945] z50: power lever ON -> OFF, starting sync
+[ 2787.153388] z50: mode 3 sent, waiting for reply
+[ 2787.296946] z50: MCU confirmed mode 3
+[ 2789.437606] z50: SoC still running after OFF, notice=false txAttempt=false; listening for ON
+[ 2790.656846] z50: lever ON while SoC powered; Linux receiver active

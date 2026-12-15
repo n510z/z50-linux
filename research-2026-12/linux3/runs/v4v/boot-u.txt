@@ -1,0 +1,5 @@
+stage=0x224 frequency=48000000 counter-low=3733647778 target=0x81008000
+ZIMAGE     read 33.529s  CRC 11.144s
+Z50.DTB    read 0.357s  CRC 0.006s
+INITRD.GZ  read 47.918s  CRC 15.962s
+files span 108.918s (adjacent intervals <89.478s)

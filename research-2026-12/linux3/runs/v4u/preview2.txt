@@ -1,0 +1,11 @@
+user cat /run/user/1000/preview.log; xdotool getactivewindow getwindowname
+stage=v4.media-ready uptime=1357.492
+stage=v4.preview-frame uptime=1366.353
+Z50 Video
+sh ps|grep -E "movie|media"|head -5; cat /proc/loadavg
+581 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+  584 1000     movie -preview -file /media/Card/DCIM/100NZ_50/DSC_0002.MOV -seek 0
+  590 1000     /opt/z50/media --frames
+  602 0        /bin/busybox sh -c ps|grep -E "movie|media"|head -5; cat /proc/loadavg
+  603 0        {ps} /bin/busybox sh -c ps|grep -E "movie|media"|head -5; cat /proc/loadavg
+4.03 3.76 3.14 2/85 605

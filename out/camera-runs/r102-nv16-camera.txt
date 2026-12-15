@@ -1,0 +1,24 @@
+boot_id ede0ca49-d553-482f-bf6e-aa74dfa8d451
+
+z50> cat /run/z50-x/root/run/user/1000/r102-video-log
+LCD output accepted 12 frames in 21.39 s
+/opt/z50/r102-colours.mp4 ['blue', 'red']
+LCD output accepted 284 frames in 25.44 s
+/media/Card/Z50TEST/Me-at-the-zoo.mp4 []
+NV16-PASS
+exit=0
+
+z50> cat /run/lcd.log
+lcd-init attempt 1
+# r49: camera-proven r48b sequence, reserved framebuffer addresses.
+# replay-10-noise-start.txt
+# tg-a-island3.txt
+# tg-b-write.txt
+20145214: 00010000
+20146200: 00030001
+20146210: 02000301
+20146440: dfc00000
+201464c0: dfd80000
+20144210: dfe00000
+20144220: dfe80000
+lcd-init PASS: repeating frame flag, YYUV scanout in reserved DDR

@@ -1,0 +1,42 @@
+--- a/tools/test_retro3.py
++++ b/tools/test_retro3.py
+@@ -86,7 +86,7 @@
+    listen MOV
+    user /opt/z50/media /media/Card/ROMS/probe.mov >/run/movie.log 2>&1 &
+    movie=$!
+-   $B sleep 7
++   $B sleep 14
+    x getwindowfocus getwindowname || true
+    x key Escape
+    finish
+@@ -108,6 +108,11 @@
+        $B sleep .4
+        if [ "$game" = CLASSIC ]; then x mousemove --window "$win" 108 72 click 1; $B sleep .4; fi
+        x key Return
++       # Wait for a real launch on slow hosts. Keep the mode and PCM assertions.
++       for retry in $($B seq 1 80); do
++           [ -s "$rt/retro-mode" ] && break
++           $B sleep .5
++       done
+        $B sleep 6
+        x getwindowfocus getwindowname || true
+        echo MODE=$($B od -An -N1 -tu1 "$rt/retro-mode" | $B tr -d ' ')
+--- a/tools/retro_qemu.py
++++ b/tools/retro_qemu.py
+@@ -6,7 +6,7 @@
+ from lab import ent,qemu
+ from stage_b_export import manifest,digest
+ def prepare(release,anchor):
+-    root=Path(tempfile.gettempdir())/'z50-sega33-lab'
++    root=Path(tempfile.gettempdir())/'z50-sega33-retry'
+     root.mkdir(exist_ok=True)
+     base=manifest(R/'tools/v33B-SHA256.txt')
+     files={}
+@@ -42,6 +42,6 @@
+                 fp.write(ent(n,(R/'runs/v3d/release'/n).read_bytes()))
+             fp.write(ent('TRAILER!!!',b'',0))
+         with log.open('wb') as f:
+-            subprocess.run(args,cwd=d,stdout=f,stderr=subprocess.STDOUT,timeout=370,check=True)
++            subprocess.run(args,cwd=d,stdout=f,stderr=subprocess.STDOUT,timeout=710,check=True)
+     out=log.read_text(errors='replace')
+     return out

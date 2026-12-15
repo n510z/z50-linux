@@ -1,0 +1,26 @@
+﻿SIMULATED DMA badfile [] 0 words 
+SIMULATED DMA odd [] 0 words 
+SIMULATED DMA trunc [] 0 words 
+SIMULATED DMA badrate ['status=4 IF0'] 0 words 
+SIMULATED DMA earlyclose ['status=0 IF0'] 0 words 
+SIMULATED DMA starved ['status=0 IF0'] 512 words 00000000 00000000 00000000 00000000 00000000 80000000
+SIMULATED DMA cold ['status=0 IF0'] 9764 words 00000022 00000000 00000000 00000000 00000000 80000012
+SIMULATED DMA gate_fail ['status=9 IF0'] 0 words 
+SIMULATED DMA clock ['status=9 IF0'] 0 words 
+SIMULATED DMA if1busy ['status=2 IF0'] 0 words 
+SIMULATED DMA pins ['status=5 IF0'] 0 words 
+SIMULATED DMA busy ['status=5 IF0'] 0 words 
+SIMULATED DMA unknown ['status=5 IF0'] 0 words 
+SIMULATED DMA timeout ['status=7 IF0'] 0 words 
+SIMULATED DMA absent ['status=7 IF0'] 0 words 
+SIMULATED DMA already ['status=5 IF0'] 0 words 
+SIMULATED DMA hot ['status=5 IF0'] 0 words 
+SIMULATED DMA no_sensor ['status=5 IF0'] 0 words 
+SIMULATED DMA fault ['status=4 IF0'] 0 words 
+SIMULATED DMA lost ['status=7 IF0'] 0 words 
+SIMULATED DMA stale ['status=5 IF0'] 0 words 
+SIMULATED DMA nolock ['status=4 IF0'] 0 words 
+SIMULATED DMA thermal ['status=2 IF0'] 512 words 00000000 00000000 00000000 00000000 00000000 80000000
+SIMULATED DMA timer ['status=3 IF0'] 7709 words 0000001a 00000000 00000000 00000000 00000000 8000000e
+SIMULATED DMA present ['status=0 IF0'] 9764 words 00000022 00000000 00000000 00000000 00000000 80000012
+SIMULATED DMA slow ['status=0 IF0'] 9764 words 00000022 00000000 00000000 00000000 00000000 80000012

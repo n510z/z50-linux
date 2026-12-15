@@ -1,0 +1,22 @@
+user ls /usr/lib/arm-linux-gnueabi/lib{curl,duktape,css,gtk,webp}* 2>/dev/null; ldconfig -p |grep -E 'curl|duktape|webp|gtk-3|jpeg|rsvg|libgif'|head -20; which tar; df -h / /run/user/1000/cache; cat /etc/os-release|head -2
+/bin/sh: 1: ldconfig: not found
+/usr/bin/tar
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32M  4.9M   28M  16% /
+tmpfs            64M  2.9M   62M   5% /run/user/1000/cache
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+sh cat /run/webcheck.log|tail -3; date -u; ls /run/z50-x/root/usr/lib/arm-linux-gnueabi/libcurl*; cat /proc/meminfo|head -3; df -h /run/z50-log|tail -1
+** (WebKitWebProcess:2): WARNING **: 08:35:54.178: Can't connect to a11y bus: Could not connect: No such file or directory
+111.19s ('page', True, 'Google')
+113.67s {"google":true,"style":48,"search":true,"js":5}
+Sun Dec 13 08:38:00 UTC 2026
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libcurl-gnutls.so.3
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libcurl-gnutls.so.4
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libcurl-gnutls.so.4.8.0
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libcurl.so.4
+/run/z50-x/root/usr/lib/arm-linux-gnueabi/libcurl.so.4.8.0
+MemTotal:        1708644 kB
+MemFree:          844188 kB
+MemAvailable:    1405856 kB
+/dev/mmcblk0p1           59.4G      8.9G     50.6G  15% /run/z50-log

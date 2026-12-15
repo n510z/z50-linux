@@ -1,0 +1,47 @@
+1970/01/01 00:00:06 stage=init.enter
+1970/01/01 00:00:06 stage=filesystems.ready
+1970/01/01 00:00:06 stage=init.version v4u
+1970/01/01 00:00:06 stage=modules.begin
+1970/01/01 00:00:06 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:06 open /modules/order: no such file or directory
+1970/01/01 00:00:06 stage=modules.done
+1970/01/01 00:00:06 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:06 stage=desktop.base-open elapsed=5.1132ms assembled=false
+1970/01/01 00:00:06 stage=mem MemAvailable=958756 Committed_AS=476200
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:33 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 492 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:33 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:34 stage=desktop.home-persistent
+2026/12/04 08:06:34 stage=desktop.mount-ready elapsed=1.096412704s
+stage=v4.session uptime=8.69
+stage=v4.xvfb uptime=9.50
+2026/12/04 08:06:36 stage=desktop.x-input-open elapsed=3.473150704s
+stage=v4.input uptime=9.599
+2026/12/04 08:06:44 stage=desktop.x11-ready elapsed=11.126685504s
+stage=v4.wm-input-ready uptime=17.26
+x:217 y:159 screen:0 window:66
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+         32
+stage=v4.settings-ready uptime=21.777
+dbus-daemon[162]: [session uid=1000 pid=162] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=178 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[162]: [session uid=1000 pid=162] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:178): libupower-glib-[1;33mWARNING[0m **: [34m08:06:49.236[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:178): xfsettingsd-[1;33mWARNING[0m **: [34m08:06:49.286[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+content=224,68
+Window 6291457
+  Position: 46,98 (screen: 0)
+  Geometry: 650x366
+Window 6291457
+  Position: 10,98 (screen: 0)
+  Geometry: 650x366
+moved=188,68
+DRAG-PASS
+X11-CHECK-END
+[   28.062494] reboot: Power down

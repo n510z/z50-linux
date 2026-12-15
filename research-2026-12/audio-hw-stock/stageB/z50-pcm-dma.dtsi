@@ -1,0 +1,16 @@
+/* Append to board-linux3.dts (same style as the gevg node: &{/} { ... }).
+ * hdmac: DMACR + channels 0 and 1 of HDMAC1 only (0x00..0x2f).
+ * if0:   AUDIO IF ch0 registers 0x2c080100..0x2c08014b (AUODLR .. AUDMOSAMPLE).
+ * interrupts: Nikon IRQ 142/143 = SPI 110/111, candidates from the ROM model, not yet
+ *   seen firing under Linux. The driver also polls every 4 ms, so wrong numbers only
+ *   cost the IRQ; delete the line if the kernel reports a conflict at boot.
+ * nikon,reload = <1>: use Nikon's exact DMACB 0x29f80000 (RC/RS/RD) instead of the
+ *   mainline milbeaut-hdmac value 0x29180000. Try only if the default fails. */
+&{/} {
+    pcm-dma@2c030000 {
+        compatible = "nikon,z50-pcm-dma";
+        reg = <0x2c030000 0x30>, <0x2c080100 0x50>;
+        reg-names = "hdmac", "if0";
+        interrupts = <0 110 4>, <0 111 4>;
+    };
+};

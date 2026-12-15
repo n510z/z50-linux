@@ -1,0 +1,52 @@
+1d6e5241
+z50-init: stage=retro.lcd elapsed_ms=5041 scans=72 changed=64
+z50-init: stage=retro.lcd elapsed_ms=5036 scans=70 changed=62
+z50-init: stage=retro.lcd elapsed_ms=5004 scans=68 changed=66
+z50-init: stage=retro.lcd elapsed_ms=5013 scans=56 changed=56
+z50-init: stage=retro.lcd elapsed_ms=5032 scans=68 changed=62
+z50-init: stage=retro.lcd elapsed_ms=5060 scans=64 changed=55
+z50-init: stage=retro.lcd elapsed_ms=5041 scans=80 changed=55
+z50-init: stage=retro.lcd elapsed_ms=5008 scans=66 changed=66
+z50-init: stage=retro.lcd elapsed_ms=5051 scans=70 changed=66
+z50-init: stage=retro.lcd elapsed_ms=5010 scans=64 changed=63
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+z50-init: stage=off.store-closed dev=/dev/loop2
+z50-init: stage=off.card-barrier
+e00f035c
+z50-init: stage=desktop.x11-ready elapsed=40.630285356s
+z50-init: stage=off.store-closed dev=/dev/loop2
+z50-init: stage=off.card-barrier
+d781527f
+z50-init: stage=desktop.x11-ready elapsed=40.876999211s
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+MemTotal:        1708644 kB
+MemFree:         1455096 kB
+MemAvailable:    1559100 kB
+Buffers:            1560 kB
+Cached:           186668 kB
+SwapCached:            0 kB
+cpu  8082 222 5638 13843 279 0 14 0 0 0
+cpu0 3974 33 2673 7190 114 0 5 0 0 0
+cpu1 4108 188 2965 6652 165 0 8 0 0 0
+
+[exit status 1]
+ls: usr/share/locale/ru/LC_MESSAGES: No such file or directory
+C.utf8
+ls: usr/lib/arm-linux-gnueabi/alsa-lib: No such file or directory
+/run/z50-log/DCIM/100NZ_50/DSC_0001.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0002.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0003.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0004.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0006.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0007.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0008.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0009.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0010.MOV
+/run/z50-log/DCIM/100NZ_50/DSC_0011.MOV
+total 512
+-rwxr-xr-x    1 0        0           524288 Dec  4
+ls: /sys/devices/system/cpu/cpu0/cpufreq: No such file or directory
+
+[exit status 1]

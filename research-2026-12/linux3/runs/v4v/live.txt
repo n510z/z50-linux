@@ -1,0 +1,49 @@
+sh date -u; ip addr | grep -E 'inet |wlan'; ip route; cat /etc/resolv.conf; cat /proc/interrupts |grep h264
+Fri Dec  4 08:13:12 UTC 2026
+    inet 127.0.0.1/8 scope host lo
+cat: can't open '/etc/resolv.conf': No such file or directory
+ 28:          0          0 GIC-0 110 Level     z50-h264
+user date; cat /etc/resolv.conf; ls /opt/z50; ls -l /etc/ssl/certs/ca-certificates.crt; which curl wget; xwininfo -root -tree |head -30
+Fri Dec  4 08:13:12 UTC 2026
+cat: /etc/resolv.conf: No such file or directory
+bluetooth.py
+bluetoothd
+browser.py
+focus.py
+input
+input.py
+jwmrc
+keys
+launch.sh
+lcd_video.py
+media
+movie
+prewarm.py
+quick
+reader
+session.sh
+startup-pages.json
+vlc-lite
+wallpaper.jpg
+youtube.py
+yt-source.zip
+yt.sha256
+-rw-r--r-- 1 root root 216591 Dec  4 08:02 /etc/ssl/certs/ca-certificates.crt
+/usr/bin/curl
+
+xwininfo: Window id: 0x42 (the root window) (has no name)
+
+  Root window id: 0x42 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     9 children:
+     0x800003 (has no name): ()  10x10+0+0  +0+0
+     0x800002 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x800001 "xfsettingsd": ("xfsettingsd" "Xfsettingsd")  10x10+10+10  +10+10
+     0x40003c (has no name): ()  720x54+0+426  +0+426
+     0x40027e (has no name): ()  654x408+42+18  +42+18
+        1 child:
+        0x600001 "Z50 Web": ()  650x366+2+40  +44+58
+     0x400046 (has no name): ()  143x68+493+334  +493+334
+     0x400050 (has no name): ()  110x68+252+334  +252+334
+     0x40005a (has no name): ()  143x68+12+334  +12+334
+     0x400001 "JWM": ()  1x1+0+0  +0+0

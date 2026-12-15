@@ -1,0 +1,14 @@
+user ls -l /opt/z50/movie; Z50_PREVIEW=1 setsid /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV >/run/user/1000/preview.log 2>&1 </dev/null &
+-rwxr-xr-x 1 root root 2031800 Dec  4 08:28 /opt/z50/movie
+user sleep 6; cat /run/user/1000/preview.log; xdotool search --onlyvisible --name "^Z50 Video$" getwindowgeometry
+stage=v4.media-ready uptime=1357.492
+Window 8388609
+  Position: 0,0 (screen: 0)
+  Geometry: 720x480
+sh ps | grep -E "movie|media" |head -6
+581 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+  584 1000     movie -preview -file /media/Card/DCIM/100NZ_50/DSC_0002.MOV -seek 0
+  590 1000     /opt/z50/media --frames
+  594 0        /bin/busybox sh -c ps | grep -E "movie|media" |head -6
+  595 0        {ps} /bin/busybox sh -c ps | grep -E "movie|media" |head -6
+  596 0        grep -E movie|media

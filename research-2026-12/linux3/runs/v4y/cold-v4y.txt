@@ -1,0 +1,28 @@
+cce68867-cb01-4acf-a4db-3f4cce83471e
+188.86 197.10
+[    2.121236] z50-init: stage=init.version v4y
+[    2.128797] z50-init: stage=lcd.begin attempt=1
+[    2.272035] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    3.457558] z50-init: stage=loader.file name=ZIMAGE read_ms=16590 crc_ms=3300
+[    3.475962] z50-init: stage=loader.file name=Z50.DTB read_ms=129 crc_ms=2
+[    3.507815] z50-init: stage=loader.file name=INITRD.GZ read_ms=8716 crc_ms=1722
+[    3.542944] z50-init: stage=loader.timers entry_ms=5549 io_phase_ms=32009 remap_ms=24254 total_ms=61813
+[    3.549492] z50-init: stage=loader.files span_ms=30464 counter_low=1802857342
+[    4.860375] z50-init: stage=apps.tools elapsed=1.202409644s
+[    7.070239] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[    7.210150] z50-init: stage=display.open width=720 height=480
+[    7.287952] z50-init: stage=display.shield initial=true
+[    7.297542] z50-init: stage=display.splash-present
+[    7.422859] z50-init: stage=display.mode-begin mode=yyuv
+[    8.604081] z50-init: stage=display.first-frame desktop-splash
+[   42.133930] z50-init: stage=desktop.x11-ready elapsed=38.576908755s
+[   42.284494] z50-init: stage=display.first-frame
+[   42.620416] z50-init: stage=display.x11-frame
+  177 0        /proc/self/exe panel-touch
+-rwxr-xr-x    1 0        0         32611114 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0001.MOV
+-rwxr-xr-x    1 0        0        270419255 Jan  9  2019 /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV
+-rwxr-xr-x    1 0        0        1182133348 Jan 15  2019 /run/z50-log/DCIM/100NZ_50/DSC_0003.MOV
+-rwxr-xr-x    1 0        0         81652882 Jan 16  2019 /run/z50-log/DCIM/100NZ_50/DSC_0004.MOV
+-rwxr-xr-x    1 0        0         14708775 Dec  4 08:19 /run/z50-log/DCIM/SINTEL1080.MP4
+-rwxr-xr-x    1 0        0         14019321 Dec  4  2026 /run/z50-log/Z50CACHE/7afe3d70e1dcd8f6cfef6242c55022e906ac6485a937c5107decec08e44a9f92.mp4
+panel 0x38 firmware register=91

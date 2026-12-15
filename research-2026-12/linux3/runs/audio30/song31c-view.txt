@@ -1,0 +1,5 @@
+sh cat /run/song31c.log; cat /proc/uptime; ps | grep song31c | grep -v grep; for p in $(pidof song31c); do cat /proc/$p/stat; done
+2519.14 3431.04
+ 1436 0        /bin/busybox sh -c ( /run/song31c; echo rc=$? ) </dev/null >/run/song31c.log 2>&1 & echo $!
+ 1437 0        /run/song31c
+1437 (song31c) R 1436 0 0 0 -1 4194560 516 0 0 0 79 226 0 0 15 -5 1 0 250987 2191360 496 4294967295 131576 143660 3199196864 0 0 0 0 6 0 1 0 0 17 1 0 0 0 0 0 209196 209210 30736384 3199197087 3199197100 3199197100 3199197167 0

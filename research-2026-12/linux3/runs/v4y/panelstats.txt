@@ -1,0 +1,18 @@
+[  251.110581] z50-init: stage=movie.stop complete
+[  502.113071] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=164 result=0
+[  741.066031] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=46 result=0
+[  838.750174] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=4501 result=0
+[  838.791609] z50-init: stage=movie.stats shown=429 dropped=3
+[  838.805475] z50-init: stage=movie.stats outputs=432 total=19.186886461s shown=429 playing=18.64503167s
+[  838.847973] z50-init: stage=movie.stop complete
+[ 1190.626352] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=70 result=0
+[ 1190.645698] z50-init: stage=movie.stats shown=314 dropped=12
+[ 1190.667306] z50-init: stage=movie.stats outputs=326 total=14.765308298s shown=314 playing=14.175911445s
+[ 1190.686333] z50-init: stage=movie.stop complete
+tap 1
+tap 2
+tap 3
+tap 4
+tap 5
+tap 6
+  442 0        /init panel-touch

@@ -1,0 +1,30 @@
+user ps -eo pid,stat,etime,comm|grep -E 'python|WebKit|bwrap'; tail -8 /run/user/1000/google.log; xwininfo -root -tree|grep -E 'Browser|Google|Z50 Keys|Z50 Web|Wi-Fi'; ls /usr/lib/arm-linux-gnueabi/*webkit*; ls /usr/lib/arm-linux-gnueabi/libgtk-3*; which import; which xwd
+495 Sl         03:49 python3
+  727 Zs         00:49 python3
+  763 Z          00:18 WebKitNetworkPr
+bwrap: No permissions to create new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.
+
+** (browser.py:727): ERROR **: 08:33:22.771: readPIDFromPeer: Unexpected short read from PID socket. (This usually means the auxiliary process crashed immediately. Investigate that instead!)
+     0xc00191 "browser.py": ("browser.py" "Browser.py")  574x356+52+70  +52+70
+        0x600001 "Z50 Web": ()  650x366+2+40  +44+58
+        0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+/usr/lib/arm-linux-gnueabi/libwebkit2gtk-4.1.so.0
+/usr/lib/arm-linux-gnueabi/libwebkit2gtk-4.1.so.0.19.9
+
+/usr/lib/arm-linux-gnueabi/webkit2gtk-4.1:
+MiniBrowser
+WebKitGPUProcess
+WebKitNetworkProcess
+WebKitWebProcess
+injected-bundle
+/usr/lib/arm-linux-gnueabi/libgtk-3.so.0
+/usr/lib/arm-linux-gnueabi/libgtk-3.so.0.2406.32
+
+/usr/lib/arm-linux-gnueabi/libgtk-3-0:
+gtk-query-immodules-3.0
+
+[exit status 1]
+sh grep ' /run/z50-x/root/home/desktop ' /proc/mounts; test -s /run/z50-wifi/network.conf && echo PROFILE; ip -4 addr show dev wlan0|grep inet|wc -l
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+PROFILE
+1

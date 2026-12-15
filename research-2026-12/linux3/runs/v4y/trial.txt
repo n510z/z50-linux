@@ -1,0 +1,1 @@
+root       803     1 95 08:26 ?        00:00:02 /etc/z50-desktop/movie -movie -show -overlay -seek 0 -file /run/z50-log/DCIM/SINTEL1080.MP4

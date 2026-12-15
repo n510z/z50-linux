@@ -1,0 +1,13 @@
+sh /sbin/wpa_cli -p /run/z50-wifi -i wlan0 status | grep -E 'wpa_state|key_mgmt|cipher|^freq'; ip -4 addr show dev wlan0 |grep inet |wc -l; date -u; dmesg|grep -E 'brcm|wlan0'|tail -6
+Failed to connect to non-global ctrl_ifname: wlan0  error: No such file or directory
+1
+Fri Dec  4 08:20:54 UTC 2026
+[  635.704211] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Jan 18 2022 01:16:31 version 7.45.244 (408afbc CY) FWID 01-b633c7e7
+[  840.101315] ieee80211 phy0: brcmf_p2p_set_firmware: failed to update device address ret -52
+[  840.105780] ieee80211 phy0: brcmf_p2p_create_p2pdev: set p2p_disc error
+[  840.106350] ieee80211 phy0: brcmf_cfg80211_add_iface: add iface p2p-dev-wlan0 type 10 failed: err=-52
+[  845.685709] IPv6: ADDRCONF(NETDEV_CHANGE): wlan0: link becomes ready
+[  847.443434] ieee80211 phy0: brcmf_inetaddr_changed: fail to get arp ip table err:-52
+user test -s /etc/resolv.conf && echo DNS; curl -q -sS -o /dev/null -w '%{http_code} TLS=%{ssl_verify_result} %{time_total}' --max-time 10 https://www.google.com/
+DNS
+200 TLS=0 5.015259

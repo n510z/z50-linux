@@ -1,0 +1,14 @@
+{'frames': 501, 'bytes': 264457164, 'bank_signatures': ['6abf828640985224252ade5ac070348c10c396785526ebe6984d122845da90db', '58241798aad32c228fd393a8fc426073f4de93550bf40855aedfd92a24ef1dfc', '412f4c003d7ab023a4244ef4a011b87602af25c34714c30aee0382ae0a6c8ca7', 'd988e9e74c247ef080a191e6a3a47194e50f71d77476c796b915d6082e943e52']}
+stock-run10 DSC_0002.MOV 187 rows
+9260 ms, frames [] banks ['unknown-7566f', 'unknown-6475b'] PD 0x3e client 0xfb233f70
+9462 ms, frames [] banks [0, 'unknown-6475b'] PD 0x3e client 0xfb233f70
+12580 ms, frames [72] banks [0, 1] PD 0x3e client 0xfb233f70
+16920 ms, frames [201] banks [2, 1] PD 0x3e client 0xfb233f70
+21367 ms, frames [335] banks [2, 3] PD 0x3e client 0xfb233f70
+stock-run11 DSC_0002.MOV 192 rows
+12521 ms, frames [] banks ['unknown-fc760', 'unknown-29405'] PD 0x3e client 0xfb233f70
+12723 ms, frames [] banks ['unknown-9bb33', 'unknown-29405'] PD 0x3e client 0xfb233f70
+12925 ms, frames [2] banks [0, 'unknown-29405'] PD 0x3e client 0xfb233f70
+15853 ms, frames [72] banks [0, 1] PD 0x3e client 0xfb233f70
+20107 ms, frames [201] banks [2, 1] PD 0x3e client 0xfb233f70
+24666 ms, frames [337] banks [2, 3] PD 0x3e client 0xfb233f70

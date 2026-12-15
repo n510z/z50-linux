@@ -1,0 +1,17 @@
+1970/01/01 00:00:03 stage=init.enter
+1970/01/01 00:00:03 stage=filesystems.ready
+1970/01/01 00:00:03 stage=init.version v4t
+1970/01/01 00:00:03 stage=modules.begin
+1970/01/01 00:00:03 open /modules/order: no such file or directory
+1970/01/01 00:00:03 stage=modules.done
+1970/01/01 00:00:03 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:03 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 62 / 1428 MiB used
+1970/01/01 00:00:03 open /dev/fb0: no such file or directory
+1970/01/01 00:00:03 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:03 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+1970/01/01 00:00:03 stage=selftest.pass cpus=2 high_pages=0
+1970/01/01 00:00:13 stage=sd.device-timeout dev=/dev/mmcblk0p1 error=stat /dev/mmcblk0p1: no such file or directory
+1970/01/01 00:00:13 stage=mem MemAvailable=1397312 Committed_AS=34712
+1970/01/01 00:00:13 stage=desktop.failed error=desktop layer absent: /run/z50-log/DESK3D.SFS
+NO-SD-END
+[   27.956040] reboot: Power down

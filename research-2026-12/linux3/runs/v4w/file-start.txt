@@ -1,0 +1,18 @@
+user ls /media/Card/DCIM|head; ls /media/Card/DCIM/100NZ_50|head; setsid /opt/z50/quick files --movies </dev/null >/run/user/1000/ui-check.log 2>&1 &
+100NZ_50
+DSC_0001.MOV
+DSC_0002.MOV
+DSC_0003.MOV
+DSC_0004.MOV
+DSC_0005.JPG
+DSC_0006.MOV
+DSC_0007.MOV
+DSC_0008.MOV
+DSC_0009.MOV
+DSC_0010.MOV
+user sleep 2; xwininfo -root -tree|grep Quick; cat /run/user/1000/ui-check.log
+0x800001 "Quick Files": ()  650x366+2+40  +44+58
+stage=v4.files-ready uptime=392.695
+sh dd if=/dev/mem bs=4096 skip=916992 count=1 2>/run/v4w-dd-log|wc -c; cat /run/v4w-dd-log
+0
+dd: /dev/mem: Bad address

@@ -1,0 +1,8 @@
+ed3d5a5a-c669-4b19-891a-ac266e1d51f9
+2729.33 3387.50
+[    2.101795] z50-init: stage=init.version v4x
+[    3.412043] z50-init: stage=loader.timers entry_ms=5523 io_phase_ms=32007 remap_ms=24254 total_ms=61786
+[    4.816663] z50-init: stage=apps.tools elapsed=1.203407978s
+[    8.548681] z50-init: stage=display.first-frame desktop-splash
+[   42.336247] z50-init: stage=display.x11-frame
+[   62.692966] z50-init: stage=input.touch-exit error=exit status 1

@@ -1,0 +1,26 @@
+﻿SIMULATED PIO badfile [] 0 words 
+SIMULATED PIO odd [] 0 words 
+SIMULATED PIO trunc [] 0 words 
+SIMULATED PIO badrate ['status=4 IF0'] 0 words 
+SIMULATED PIO earlyclose ['status=0 IF0'] 0 words 
+SIMULATED PIO starved ['status=0 IF0'] 565 words 
+SIMULATED PIO cold ['status=0 IF0'] 9708 words 
+SIMULATED PIO gate_fail ['status=9 IF0'] 0 words 
+SIMULATED PIO clock ['status=9 IF0'] 0 words 
+SIMULATED PIO if1busy ['status=2 IF0'] 0 words 
+SIMULATED PIO pins ['status=5 IF0'] 0 words 
+SIMULATED PIO busy ['status=5 IF0'] 0 words 
+SIMULATED PIO unknown ['status=5 IF0'] 0 words 
+SIMULATED PIO timeout ['status=7 IF0'] 0 words 
+SIMULATED PIO absent ['status=7 IF0'] 0 words 
+SIMULATED PIO already ['status=5 IF0'] 0 words 
+SIMULATED PIO hot ['status=5 IF0'] 0 words 
+SIMULATED PIO no_sensor ['status=5 IF0'] 0 words 
+SIMULATED PIO fault ['status=4 IF0'] 0 words 
+SIMULATED PIO lost ['status=7 IF0'] 0 words 
+SIMULATED PIO stale ['status=5 IF0'] 0 words 
+SIMULATED PIO nolock ['status=4 IF0'] 0 words 
+SIMULATED PIO thermal ['status=2 IF0'] 4087 words 
+SIMULATED PIO timer ['status=3 IF0'] 893 words 
+SIMULATED PIO present ['status=0 IF0'] 9708 words 
+SIMULATED PIO slow ['status=0 IF0'] 9637 words 

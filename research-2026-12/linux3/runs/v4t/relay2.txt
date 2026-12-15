@@ -1,0 +1,19 @@
+sh readlink /proc/1074/exe; ps | grep -E "movie|filmrelay|z50/media" | cut -c1-68; cat /proc/loadavg
+/run/filmrelay
+ 1074 0        /run/filmrelay
+ 1172 0        /bin/busybox sh -c readlink /proc/1074/exe; ps | grep
+ 1174 0        {ps} /bin/busybox sh -c readlink /proc/1074/exe; ps |
+ 1175 0        grep -E movie|filmrelay|z50/media
+ 1176 0        {cut} /bin/busybox sh -c readlink /proc/1074/exe; ps 
+4.03 3.76 3.44 1/112 1176
+sh if [ "$(readlink /proc/1074/exe)" = /run/filmrelay ] && ! pidof movie >/dev/null; then kill -TERM 1074; sleep 1; if [ ! -e /proc/1074 ] ; then unlink /run/z50-x/root/run/z50-control/movie; setsid /run/filmrelay.t >/run/filmrelay2.log 2>&1 </dev/null & fi; fi
+
+sh cat /run/filmrelay2.log; ls -l /run/z50-x/root/run/z50-control/movie; ps | grep filmrelay | cut -c1-63; cat /proc/interrupts | grep h264
+cat: can't open '/run/filmrelay2.log': No such file or directory
+srw-rw----    1 0        1000             0 Dec  4 08:28 /run/z50-x/root/run/z50-control/movie
+ 1074 0        [filmrelay]
+ 1181 0        /bin/busybox sh -c cat /run/filmrelay2.log; ls -
+ 1184 0        {ps} /bin/busybox sh -c cat /run/filmrelay2.log;
+ 1185 0        grep filmrelay
+ 1186 0        {cut} /bin/busybox sh -c cat /run/filmrelay2.log
+ 28:        830          0 GIC-0 110 Level     z50-h264

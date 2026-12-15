@@ -1,0 +1,207 @@
+{
+  "label": "baseline-r102-run3",
+  "mode": "direct",
+  "duration_s": 96.92,
+  "ok": true,
+  "boot": {
+    "markers": {
+      "base-open": {
+        "wall_s": 6.45,
+        "elapsed_s": 0.004
+      },
+      "image-verified": {
+        "wall_s": 10.47,
+        "elapsed_s": 4.486
+      },
+      "media-ready": {
+        "wall_s": 13.48,
+        "elapsed_s": 6.99
+      },
+      "mount-ready": {
+        "wall_s": 19.53,
+        "elapsed_s": 12.61
+      },
+      "x11-ready": {
+        "wall_s": 43.64,
+        "elapsed_s": 37.322
+      }
+    },
+    "qemu_wall_to_bench_s": 43.64
+  },
+  "bench": {
+    "boot": {
+      "bench_start_s": 40.54,
+      "xvfb_display_s": 25.08,
+      "wm_ready_s": 38.84,
+      "input_ready_s": 41.02,
+      "damage_ready_s": 38.9,
+      "method": "guest uptime at script start plus runtime file mtimes; x11-ready itself is reported by the host from the serial log"
+    },
+    "settings_cold_s": 5.599,
+    "settings_cold_found": true,
+    "settings_cold_damage_generations": 20,
+    "drag": {
+      "moves": 60,
+      "duration_s": 13.136,
+      "damage_generations": 61,
+      "first_move_to_first_damage_ms": 80.6,
+      "last_move_to_last_damage_ms": 306.1,
+      "window_moved_px": [
+        0,
+        0
+      ],
+      "damage_followed_every_move": null
+    },
+    "click_to_damage_ms": {
+      "samples": [
+        234.3,
+        50.1,
+        31.2,
+        18.2,
+        40.6,
+        21.0,
+        30.6,
+        12.0,
+        33.6,
+        11.9
+      ],
+      "hits": 10,
+      "median_ms": 31.2
+    },
+    "settings_focus_s": 0.343,
+    "settings_focus_raised": true,
+    "settings_closed": true,
+    "browser_cold_s": 4.214,
+    "browser_cold_found": true,
+    "browser_cold_damage_generations": 15,
+    "browser_closed": true,
+    "idle_cpu": {
+      "sample_s": 20.07,
+      "hz": 100,
+      "top": [
+        {
+          "percent": 5.08,
+          "pid": 1,
+          "comm": "desktop-init"
+        },
+        {
+          "percent": 1.15,
+          "pid": 171,
+          "comm": "jwm"
+        },
+        {
+          "percent": 0.45,
+          "pid": 148,
+          "comm": "Xvfb"
+        },
+        {
+          "percent": 0.4,
+          "pid": 172,
+          "comm": "python3"
+        },
+        {
+          "percent": 0.35,
+          "pid": 179,
+          "comm": "python3"
+        },
+        {
+          "percent": 0.05,
+          "pid": 20,
+          "comm": "kworker/0:1-events"
+        },
+        {
+          "percent": 0.05,
+          "pid": 12,
+          "comm": "rcu_sched"
+        },
+        {
+          "percent": 0.0,
+          "pid": 263,
+          "comm": "python3"
+        },
+        {
+          "percent": 0.0,
+          "pid": 209,
+          "comm": "xfce4-settings-"
+        },
+        {
+          "percent": 0.0,
+          "pid": 185,
+          "comm": "xfconfd"
+        },
+        {
+          "percent": 0.0,
+          "pid": 174,
+          "comm": "xfsettingsd"
+        },
+        {
+          "percent": 0.0,
+          "pid": 173,
+          "comm": "python3"
+        }
+      ],
+      "total_percent": 7.53
+    },
+    "mem_available_kb": 1116712,
+    "player": {
+      "skipped": "no test clip (needs --video or a card fixture)"
+    }
+  },
+  "meta": {
+    "kernel": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b"
+    },
+    "initrd_source": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\build\\kit-pristine-r102\\INITRD.GZ",
+      "bytes": 11089460,
+      "sha256": "bbc0b8add7725fa2fcbd21a7521ab2db3d62f2d4e908328effabfea76ef59d04"
+    },
+    "squashfs": {
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\build\\kit-pristine-r102\\DESK93.SFS",
+      "bytes": 215404544,
+      "sha256": "84b57676d3575027e2ba3a18fcbf232053308df5596a7e60c765ef37fa486a50"
+    },
+    "media_metadata_stripped": false,
+    "media_parts_injected": true,
+    "host_timeout_s": 900,
+    "qemu_args": [
+      "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\z50-go-sdk\\qemu\\qemu-system-arm.exe",
+      "-M",
+      "virt,highmem=off",
+      "-cpu",
+      "cortex-a7,neon=off,vfp-d32=off,vfp=off",
+      "-m",
+      "1450",
+      "-smp",
+      "2",
+      "-kernel",
+      "C:\\tmp\\z50-linux2-work\\LT\\inputs\\zImage-r102",
+      "-initrd",
+      "C:\\tmp\\z50-linux2-work\\LT\\runs\\baseline-r102-run3\\initrd.gz",
+      "-append",
+      "console=ttyAMA0 rdinit=/web-probe panic=3 z50.desktop_test=1",
+      "-netdev",
+      "user,id=net",
+      "-device",
+      "virtio-net-device,netdev=net",
+      "-drive",
+      "if=none,id=disk,format=raw,readonly=on,file=C:\\tmp\\z50-linux2-work\\LT\\build\\kit-pristine-r102\\DESK93.SFS",
+      "-device",
+      "virtio-blk-device,drive=disk",
+      "-display",
+      "none",
+      "-serial",
+      "stdio",
+      "-monitor",
+      "none",
+      "-no-reboot"
+    ]
+  },
+  "screenshots": [
+    "1-desktop-ready.png",
+    "2-settings-open.png",
+    "3-during-drag.png"
+  ]
+}

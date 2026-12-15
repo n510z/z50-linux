@@ -1,0 +1,24 @@
+sh tail -12 /run/webcheck.log; cat /proc/meminfo|head -4; date -u
+6.68s GTK
+9.56s window
+MemTotal:        1708644 kB
+MemFree:         1108172 kB
+MemAvailable:    1511452 kB
+Buffers:           21308 kB
+Sun Dec 13 08:35:48 UTC 2026
+user ps -eo pid,stat,etime,pcpu,comm|grep -E 'WebKit|bwrap|python|jwm|input|Xvfb'; xwininfo -root -tree |grep -E 'Browser|Z50 Keys'; ls -l /usr/lib/arm-linux-gnueabi/libwebkit2gtk*.9; cat /proc/cpuinfo |grep -E 'model name|Features'|head -2
+221 S<         18:01  1.7 Xvfb
+  241 S          17:57  4.4 jwm
+  244 S<         17:57  0.3 input
+  495 Sl         06:11  5.4 python3
+  831 S<sl       00:45 64.9 python3
+  856 S<Ll       00:21 58.4 WebKitNetworkPr
+  858 S<         00:20  0.2 bwrap
+  859 S<         00:20  1.2 bwrap
+  860 R<Ll       00:19 60.2 WebKitWebProces
+     0xc00191 "browser.py": ("browser.py" "Browser.py")  574x356+52+70  +52+70
+        0xe00002 "Browser": ("check_web.py" "Check_web.py")  716x384+2+40  +2+40
+        0xc00002 "Wi-Fi": ("browser.py" "Browser.py")  590x295+2+40  +44+82
+-rw-r--r-- 1 root root 83566544 Jun 30 08:56 /usr/lib/arm-linux-gnueabi/libwebkit2gtk-4.1.so.0.19.9
+model name	: ARMv7 Processor rev 5 (v7l)
+Features	: half thumb fastmult edsp tls idiva idivt lpae

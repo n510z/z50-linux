@@ -1,0 +1,10 @@
+68ce1f3843fffc21fffe10ffff087fff843fffc21fffe10ffffffffffffffff087fffffffffffffffc 640479
+saved /run/pps-y.264 640479 bytes sha256 8f79ac03c04a2bb4cbe8a48c1458a7d9410556c0fa3035463bc5dde3472c5cf2
+z50play4k: /run/pps-y.264 (640479 bytes) 1920x1088 show=false filt=1 fps=0.0 loops=1
+stream: 12 pictures, 1 copies per decoder session, 1 session(s)
+  frame 1: bank=1 1920x1088 y=0xb1bdd800 c=0xb1ddb800 dec=6599us
+  drain 12: bank=9 1920x1088 y=0xb9bdd800 c=0xb9ddb800 dec=0us
+DONE: steps=12 outputs=12 wall=579.39ms avg_dec=6.45ms (20.71 fps decoded)
+camera 1fbe1d203f789e8518ddf4cdce577e30a81285b5df2610187fee06bab7489f1a
+incorrect 1fbe1d203f789e8518ddf4cdce577e30a81285b5df2610187fee06bab7489f1a
+expected 436e06b8580e3d1ac3af2618e09a021d5ade83974b4cb96093588c22b9e5139d

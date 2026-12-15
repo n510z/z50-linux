@@ -1,0 +1,16 @@
+panel 0x38 firmware register=91
+panel press x=319 y=366
+panel press x=106 y=358
+panel press x=148 y=207
+panel press x=541 y=405
+panel press x=392 y=240
+I2C0 timeout status=0x0 irq=0x1
+worker ended exit status 1
+prw-------    1 1000     1000             0 Dec  4 08:06 /run/z50-x/root/run/user/1000/pointer
+  329 1000     [python3]
+  424 0        /bin/busybox sh -c cat /run/touch.log; ls -l /run/z50-x/root
+  429 0        {ps} /bin/busybox sh -c cat /run/touch.log; ls -l /run/z50-x
+  430 0        grep -E panel-touch|python3|movie
+  431 0        {cut} /bin/busybox sh -c cat /run/touch.log; ls -l /run/z50-
+-rwxr-xr-x    1 0        0          1853924 Jan  1  1970 /bin/busybox
+380.02 466.77

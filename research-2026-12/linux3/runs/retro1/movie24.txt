@@ -1,0 +1,55 @@
+user if ! pidof movie; then /opt/z50/movie /media/Card/DCIM/100NZ_50/DSC_0003.MOV </dev/null >/run/user/1000/v24-movie.log 2>&1 & echo pid=$!; fi
+pid=512
+sh ps | grep -E "movie|z50play4k" | cut -c1-160; dmesg | grep -Ei "movie|h264" | tail -7
+512 1000     [movie]
+  513 0        /bin/busybox sh -c ps | grep -E "movie|z50play4k" | cut -c1-160; dmesg | grep -Ei "movie|h264" | tail -7
+  518 0        {ps} /bin/busybox sh -c ps | grep -E "movie|z50play4k" | cut -c1-160; dmesg | grep -Ei "movie|h264" | tail -7
+  519 0        grep -E movie|z50play4k
+  520 0        {cut} /bin/busybox sh -c ps | grep -E "movie|z50play4k" | cut -c1-160; dmesg | grep -Ei "movie|h264" | tail -7
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.907039] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.907219] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.908605] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+user tail -c 450 /run/user/1000/v24-movie.log; ps -o pid,comm,args -C jwm -C movie; command -v xwininfo; command -v xdotool
+read /run/z50-log/H264TEST/HC06TEST.264: open /run/z50-log/H264TEST/HC06TEST.264: no such file or directory
+  PID COMMAND         COMMAND
+  266 jwm             jwm -f /opt/z50/jwmrc
+/usr/bin/xwininfo
+/usr/bin/xdotool
+sh dmesg | grep -Ei "movie|h264|bank" | tail -10; grep -Ei "h264" /proc/interrupts; cat /proc/uptime
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.907039] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.907219] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.908605] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+ 28:          0          0 GIC-0 110 Level     z50-h264
+236.13 247.72
+user if ! pidof media; then /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0003.MOV </dev/null >/run/user/1000/v24-media3.log 2>&1 & echo pid=$!; fi
+pid=546
+sh cat /proc/uptime; grep h264 /proc/interrupts; dmesg | grep -Ei "movie|h264|bank" | tail -9
+252.83 271.45
+ 28:          0          0 GIC-0 110 Level     z50-h264
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.907039] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.907219] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.908605] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+sh cat /proc/uptime; grep h264 /proc/interrupts; dmesg | grep -Ei "movie|h264|bank" | tail -9
+274.65 283.44
+ 28:        732          0 GIC-0 110 Level     z50-h264
+[  270.363865] z50-h264 24070000.video-codec: bank event=0x200 frame=116 released=1 rc=0
+[  270.388416] z50-init: stage=movie.stats CODEC retired=1 frame=116 consumed=67310385 uploaded=134217728
+[  275.020410] z50-h264 24070000.video-codec: bank event=0x400 frame=243 released=2 rc=0
+[  275.128461] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=52 result=0
+[  275.184754] z50-init: stage=movie.stats CODEC retired=2 frame=243 consumed=134751780 uploaded=190840832
+[  275.195044] z50-init: stage=movie.stats CODEC op=STEP frame=244 completed=243 error=protocol error
+[  275.212704] z50-init: stage=movie.stats shown=191 dropped=51
+[  275.233368] z50-init: stage=movie.stats DISPLAY flips=191 max_gap_ms=154 stalls150=1
+[  275.262651] z50-init: stage=movie.stop error=FAILED
+user tail -c 500 /run/user/1000/v24-media3.log; xwininfo -root -tree | grep "Z50"; ls -l /opt/z50/jwmrc; ls /usr/share/icons/Adwaita/48x48/*/*gam*
+stage=v4.media-ready uptime=253.779
+stage=v4.first-pos uptime=265.953
+        0x800001 "Z50 Video": ()  720x480+0+0  +0+0
+-rw-r--r-- 1 root root 3345 Dec  4 08:06 /opt/z50/jwmrc
+/usr/share/icons/Adwaita/48x48/categories/applications-games-symbolic.symbolic.png
+/usr/share/icons/Adwaita/48x48/devices/input-gaming-symbolic.symbolic.png
+/usr/share/icons/Adwaita/48x48/devices/input-gaming.png
+/usr/share/icons/Adwaita/48x48/legacy/applications-games.png

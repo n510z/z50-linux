@@ -1,0 +1,114 @@
+=== BOOT_ID (cat /proc/sys/kernel/random/boot_id) ===
+8f72a499-e98d-4681-a398-cc2544f2c25d
+
+
+=== UNAME (sh uname -a) ===
+Linux (none) 6.1.176 #1 SMP 2026-11-22T00:00:00Z armv7l GNU/Linux
+
+
+=== UPTIME (cat /proc/uptime) ===
+147.18 30.25
+
+
+=== RAMFIX_PARAM (cat /sys/module/z50_stages/parameters/ramfix) ===
+0
+
+
+=== H264_SYSFS (sh ls -la /sys/bus/platform/devices/24070000.video-codec) ===
+lrwxrwxrwx    1 0        0                0 Jan  1 00:02 /sys/bus/platform/devices/24070000.video-codec -> ../../../devices/platform/24070000.video-codec
+
+
+=== PD1_AND_426A000 (peek 0x0428700c 1) ===
+0428700c: 0000003c
+
+=== STATUS_426A000 (peek 0x0426a000 1) ===
+0426a000: 0000000f
+
+=== CLK_04280074_88 (peek 0x04280074 6) ===
+04280074: 000000a4 00000000 ffffffff 01ffc1ff
+04280084: 11ffffc3 000000ee
+
+=== RAMPD_04281020_5C (peek 0x04281020 16) ===
+04281020: 00010101 00000000 310041d0 01630000
+04281030: 09032c00 20000000 00860b00 0e0f0000
+04281040: dd900900 b03db08a 00000080 30bbbbbb
+04281050: 00000000 00000000 61c80000 00000001
+
+=== MXIC_0030_0040 (peek 0x20010030 6) ===
+20010030: 00000000 00000000 ffffff01 000000ff
+20010040: 00000000 00000000
+
+=== MXIC_0060 (peek 0x20010060 2) ===
+20010060: 00000000 00000000
+
+=== MXIC_CH0_3000 (peek 0x20013000 24) ===
+20013000: 00000000 00000000 00000000 00000000
+20013010: 00000000 00000000 00000000 00000000
+20013020: 00000000 00000000 00000000 00000000
+20013030: 00000000 00000000 00000000 00000000
+20013040: 00000000 00000000 00000000 00000000
+20013050: 00000000 00000000 00000000 00000000
+
+=== MXIC_CH0_30BC (peek 0x200130bc 8) ===
+200130bc: 00000000 00000000 00000000 00000000
+200130cc: 00000000 00000000 00000000 00000000
+
+=== MXIC_CH1_3100 (peek 0x20013100 8) ===
+20013100: 00000000 00000000 00000000 00000000
+20013110: 00000000 00000000 00000000 00000000
+
+=== MXIC_5010_MASKS (peek 0x20015010 4) ===
+20015010: 00000000 00000000 00000000 00000000
+
+=== MXIC_2000_WIN (peek 0x20012000 4) ===
+20012000: 00000000 00000000 00000000 00000000
+
+=== MXIC_2040_WIN (peek 0x20012040 4) ===
+20012040: 00000000 00000000 00000000 00000000
+
+=== MXIC_2490_CAPS (peek 0x20012490 6) ===
+20012490: 00000000 00000000 00000000 00000000
+200124a0: 00000000 00000000
+
+=== MXIC_2648_CAP (peek 0x20012648 2) ===
+20012648: 00000000 00000000
+
+=== MXIC_2790_CAPS (peek 0x20012790 4) ===
+20012790: 00000000 00000000 00000000 00000000
+
+=== MXIC_6A00_PORTGRP (peek 0x20016a00 8) ===
+20016a00: 00000000 00000000 00000000 00000000
+20016a10: 00000000 00000000 00000000 00000000
+
+=== TOP_IDLE (sh top -bn1 | head -n 15) ===
+Mem: 545088K used, 1165288K free, 28484K shrd, 1180K buff, 462776K cached
+CPU:  43% usr  49% sys   0% nic   7% idle   0% io   0% irq   0% sirq
+Load average: 8.14 3.94 1.52 5/92 482
+  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND
+  266   197 1000     S    65280   4%  35% python3 /opt/z50/browser.py --resident
+   90     1 0        R     527m  31%  16% /proc/self/exe exmcu-rx
+    1     0 0        S     532m  32%   9% /init
+  481   480 0        R     2108   0%   9% top -bn1
+  284     2 0        RW       0   0%   5% [z50usbpoll]
+   91     1 0        S     527m  31%   2% /proc/self/exe panel-touch
+  263   197 1000     S    84736   5%   2% jwm -f /opt/z50/jwmrc
+   12     2 0        IW       0   0%   2% [rcu_sched]
+  287     2 0        SW       0   0%   2% [irq/32-dwc3]
+   88     1 0        S     527m  31%   0% /proc/self/exe usb-recovery
+  265   197 1000     S     229m  14%   0% xfsettingsd --disable-wm-check
+
+
+=== H264TEST_DIR (sh ls -la /run/z50-log/H264TEST) ===
+total 8064
+drwxr-xr-x    3 0        0           131072 Jan  1  1980 .
+drwxr-xr-x  153 0        0           131072 Jan  1  1980 ..
+-rwxr-xr-x    1 0        0            44910 Jan  1  1980 BENCHHD.264
+-rwxr-xr-x    1 0        0           183769 Jan  1  1980 BENCHUHD.264
+-rwxr-xr-x    1 0        0          6939446 Dec  6  2026 HC06TEST.264
+-rwxr-xr-x    1 0        0             2904 Dec  6  2026 HC06TEST.JSON
+-rwxr-xr-x    1 0        0             8416 Dec  5  2026 h264_feed.py
+-rwxr-xr-x    1 0        0             1456 Dec  5  2026 h264_memory_check.py
+-rwxr-xr-x    1 0        0              365 Dec  5  2026 input-reference.json
+drwxr-xr-x    2 0        0           131072 Dec  5  2026 r102-boot-backup
+
+

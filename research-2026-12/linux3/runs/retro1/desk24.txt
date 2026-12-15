@@ -1,0 +1,50 @@
+user if xdotool search --onlyvisible --name "^Z50 Video$" | grep -qx 8388609; then xdotool key --window 8388609 Escape; fi
+
+sh cd /run/z50-x/root/opt/z50 && cp jwmrc jwmrc.before24 && mv jwmrc.24 jwmrc && echo changed
+changed
+user jwm -restart; sleep 2; xwininfo -root -tree | grep -E "170x68|215x68|Z50 Video"
+[exit status 1]
+user xwininfo -root -tree | head -27; pidof jwm; grep Игры /opt/z50/jwmrc
+xwininfo: Window id: 0x42 (the root window) (has no name)
+
+  Root window id: 0x42 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     9 children:
+     0x400562 (has no name): ()  720x54+0+426  +0+426
+     0x400573 (has no name): ()  118x68+542+334  +542+334
+     0x40057d (has no name): ()  143x68+364+334  +364+334
+     0x400587 (has no name): ()  110x68+186+334  +186+334
+     0x400591 (has no name): ()  143x68+8+334  +8+334
+     0x600003 (has no name): ()  10x10+0+0  +0+0
+     0x600002 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x600001 "xfsettingsd": ("xfsettingsd" "Xfsettingsd")  10x10+10+10  +10+10
+     0x400001 "JWM": ()  1x1+0+0  +0+0
+
+266
+  <Tray y="334" height="68" layer="below" x="542" width="170"><TrayButton icon="/usr/share/icons/Adwaita/48x48/devices/input-gaming.png" label=" Игры ">exec:/opt/z50/retro</TrayButton></Tray>
+user xdotool mousemove 604 364 click 1; sleep 1; xwininfo -root -tree | grep -Ei "retro|игры"; pidof retro; cat /proc/asound/cards 2>/dev/null || echo no-alsa-card
+no-alsa-card
+user xwininfo -root -tree | head -18; pidof retro; xdotool getmouselocation; ls -l /opt/z50/retro
+xwininfo: Window id: 0x42 (the root window) (has no name)
+
+  Root window id: 0x42 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     10 children:
+     0x400562 (has no name): ()  720x54+0+426  +0+426
+     0x40061e (has no name): ()  636x408+42+18  +42+18
+        1 child:
+        0x800001 "Z50 Retro": ()  632x366+2+40  +44+58
+     0x400573 (has no name): ()  118x68+542+334  +542+334
+     0x40057d (has no name): ()  143x68+364+334  +364+334
+     0x400587 (has no name): ()  110x68+186+334  +186+334
+     0x400591 (has no name): ()  143x68+8+334  +8+334
+     0x600003 (has no name): ()  10x10+0+0  +0+0
+     0x600002 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x600001 "xfsettingsd": ("xfsettingsd" "Xfsettingsd")  10x10+10+10  +10+10
+     0x400001 "JWM": ()  1x1+0+0  +0+0
+679
+x:554 y:95 screen:0 window:8388609
+-rwxr-xr-x 1 root root 18972 Dec  4 08:06 /opt/z50/retro
+sh cat /proc/asound/cards 2>/dev/null || ls /dev/snd; cat /proc/uptime
+ls: /dev/snd: No such file or directory
+468.61 553.12

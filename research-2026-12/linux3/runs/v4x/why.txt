@@ -1,0 +1,20 @@
+[    0.000000] OF: reserved mem: initialized node h264-dma-pool, compatible id shared-dma-pool
+[    0.903500] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.903795] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.905117] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    5.024039] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[    5.108207] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[   51.798998] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.nikon,z50.bin failed with error -2
+[   51.816179] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.clm_blob failed with error -2
+[   53.489622] ieee80211 phy0: brcmf_p2p_create_p2pdev: set p2p_disc error
+[  167.182324] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=201 result=0
+[  167.215131] z50-init: stage=movie.stats shown=0 dropped=0
+[  167.222998] z50-init: stage=movie.stop error=FAILED
+[  171.041009] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=105 result=0
+[  171.050325] z50-init: stage=movie.stats shown=0 dropped=0
+[  171.072751] z50-init: stage=movie.stop error=FAILED
+[  177.608899] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=188 result=0
+[  177.640017] z50-init: stage=movie.stats shown=0 dropped=0
+[  177.648093] z50-init: stage=movie.stop error=FAILED
+ 28:         13          0 GIC-0 110 Level     z50-h264
+stage=v4.media-ready uptime=165.695

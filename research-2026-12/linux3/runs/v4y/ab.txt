@@ -1,0 +1,12 @@
+/run/mv-c446dc719 1344000 2162872 488 KiB/s
+saved /run/mv-c446dc719 2162872 bytes sha256 c446dc7193920183978f6a3d1dc67b85ece650cba761c15bbf539f8021cf9718
+base ['segment 0:30 bytes=20790109'] AVC 3840x2160 frames=2298 period=33.366666ms
+TOTAL 76676 0
+segment 0:30 bytes=20790109
+FAILED
+LCH layer not in expected state (LTRG=0x3 IFMT=0x4 LISIZE=0x10e01e0)
+Traceback (most recent call last):
+  File "Z:\proshivka\linux3\runs\v4y\ab.py", line 26, in <module>
+    assert 'DISPLAY' in s and 'outputs=' in s
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

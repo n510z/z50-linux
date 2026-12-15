@@ -1,0 +1,45 @@
+﻿
+=== IDENTIFY TOP PIDS ===
+1 b'/init '
+88 b'/proc/self/exe exmcu-rx '
+89 b'/proc/self/exe panel-touch '
+200 b'Xvfb :0 -displayfd 3 -screen 0 720x480x24 -fbdir /run/user/1000 -nocursor -nolisten tcp -s 0 -noreset '
+269 b'jwm -f /opt/z50/jwmrc '
+270 b'python3 /opt/z50/input.py '
+272 b'python3 /opt/z50/browser.py --resident '
+287 b''
+
+z50> z50> 
+
+=== 0x0428100c BEFORE ===
+0428100c: 00000000
+z50> z50> 
+
+=== SET 0x0428100c <- 0x00110000 (50 MHz HS) ===
+0428100c <- 00110000, reads 00110000
+z50> z50> 
+
+=== 0x0428100c AFTER 0x00110000 ===
+0428100c: 00010000
+z50> z50> 
+
+=== PERF SD @ 0x00110000 (#1) ===
+direct SD read: 16777216 bytes in 847.410874ms, 19334 KiB/s
+z50> z50> 
+
+=== PERF SD @ 0x00110000 (#2) ===
+direct SD read: 16777216 bytes in 804.82802ms, 20357 KiB/s
+z50> z50> 
+
+=== DMESG TAIL ===
+<12>[  738.363663] z50-init: stage=mem MemAvailable=1507936 Committed_AS=485336
+<5>[  742.421892] z50: alive 720s
+<12>[  748.373599] z50-init: stage=mem MemAvailable=1507936 Committed_AS=485336
+<12>[  758.409325] z50-init: stage=mem MemAvailable=1505300 Committed_AS=488764
+<12>[  768.436830] z50-init: stage=mem MemAvailable=1507864 Committed_AS=485336
+<12>[  778.447443] z50-init: stage=mem MemAvailable=1507864 Committed_AS=485336
+<12>[  788.458409] z50-init: stage=mem MemAvailable=1507864 Committed_AS=485336
+<12>[  798.467133] z50-init: stage=mem MemAvailable=1507864 Committed_AS=485336
+<5>[  803.861938] z50: alive 780s
+<12>[  808.481527] z50-init: stage=mem MemAvailable=1507612 Committed_AS=486360
+z50> z50> 

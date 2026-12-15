@@ -1,0 +1,88 @@
+5ea12d90-fca2-4ba0-969f-5e2bbf53380b
+191.57 198.85
+rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+[    0.000000] stage=kernel.enter
+[    0.000000] stage=z50.led-3
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] stage=z50.led-4
+[    0.000000] Kernel command line: rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] stage=z50.led-5
+[    0.000126] stage=kernel.time-init-returned
+[    0.000152] stage=z50.led-6
+[    0.958089] sdhci: Secure Digital Host Controller Interface driver
+[    0.958144] sdhci: Copyright(c) Pierre Ossman
+[    0.958402] sdhci-pltfm: SDHCI platform and OF driver helper
+[    1.772702] stage=kernel.exec-init
+[    1.772727] stage=z50.led-7
+[    1.987062] z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+[    1.991039] z50: sd: creating the sdhci-milbeaut device: 0
+[    2.035894] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.073627] mmc0: new high speed SDXC card at address aaaa
+[    2.076640] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    2.082238]  mmcblk0: p1
+[    2.274015] Run /init as init process
+[    2.370680] z50-init: stage=init.led-done
+[    2.372208] z50-init: stage=init.version v4v
+[    2.378299] z50-init: stage=lcd.begin attempt=1
+[    2.378591] z50-init: stage=modules.begin
+[    2.380565] z50-init: stage=modules.done
+[    2.387464] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.394564] z50-init: stage=bluetooth.core socket=ready controllers=0
+[    2.499352] z50: card log: mmcblk0 open, KERNLOG sectors now written through the block layer
+[    3.465810] z50-init: stage=sd.journal-attached
+[    3.537221] z50-init: stage=loader.file name=ZIMAGE read_ms=33529 crc_ms=11143
+[    3.575521] z50-init: stage=loader.file name=Z50.DTB read_ms=359 crc_ms=6
+[    3.593051] z50-init: stage=loader.file name=INITRD.GZ read_ms=23261 crc_ms=7689
+[    3.609789] z50-init: stage=loader.files span_ms=75993 counter_low=2153437219
+[    3.628670] z50-init: stage=sd.kernel-log-synced
+[    3.674929] z50-init: stage=desktop.base-open elapsed=4.554813ms assembled=false
+[    3.710549] z50-init: stage=mem MemAvailable=1623396 Committed_AS=55088
+[    3.743509] z50-init: stage=desktop.mount-begin
+[    4.216240] z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+[    4.348446] z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+[    4.356861] z50-init: stage=selftest.pass cpus=2 high_pages=0
+[    7.373156] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[    7.507192] z50-init: stage=display.open width=720 height=480
+[    7.546503] z50-init: stage=display.splash-present
+[    7.638585] z50-init: stage=display.mode-begin mode=yyuv
+[    8.793367] z50-init: stage=display.first-frame desktop-splash
+[    8.811870] z50-init: stage=input.exmcu-start
+[    8.956266] z50-init: stage=display.shield
+[   11.579329] stage=desktop.browser-ready
+[   11.579329] stage=desktop.home-persistent
+[   11.585818] z50-init: stage=desktop.mount-ready elapsed=7.944332638s
+[   17.589101] z50-init: stage=desktop.x-input-open elapsed=13.941628382s
+[   41.124696] z50-init: stage=desktop.x11-ready elapsed=37.453542547s
+[   41.324665] z50-init: stage=display.first-frame
+[   41.623681] z50-init: stage=display.x11-frame
+[   49.944375] z50-init: stage=wifi.tools elapsed=4.942149704s
+[   51.000591] sdhci-milbeaut 2a200000.mmc: Z50 SDIO fixed 1.8 V signaling
+[   51.051209] mmc1: SDHCI controller on f_sdh30 [2a200000.mmc] using ADMA
+[   55.633621] z50-init: stage=usb.console /dev/ttyGS0
+[   63.722394] z50-init: stage=mem MemAvailable=1566080 Committed_AS=173624
+[  114.151183] z50-init: stage=movie.stop error=FORMAT
+[  123.731831] z50-init: stage=mem MemAvailable=1563160 Committed_AS=176516
+[  143.043217] z50-init: stage=movie.stop complete
+[  183.742715] z50-init: stage=mem MemAvailable=1567480 Committed_AS=174432
+major minor  #blocks  name
+
+   7        0     296756 loop0
+   7        1     111628 loop1
+   7        2      32768 loop2
+ 179        0   62367744 mmcblk0
+ 179        1   62351360 mmcblk0p1
+mmc0.new                      2.074 s
+/init                         2.274 s
+sd.journal-attached           3.466 s
+splash                        8.793 s
+desktop.mount-ready          11.586 s
+desktop.x-input-open         17.589 s
+desktop.x11-ready            41.125 s
+display.x11-frame            41.624 s
+display.first-frame          41.325 s
+/init -> desktop.mount-ready  9.312 s
+desktop.mount-ready -> desktop.x-input-open  6.003 s
+desktop.x-input-open -> desktop.x11-ready  23.536 s
+desktop.x11-ready -> display.x11-frame  0.499 s
+v3d minus this boot  +14.574 s

@@ -1,0 +1,161 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 6.1.176 (z50@builder) (arm-none-eabi-gcc (Alpine Linux) 16.1.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP 2026-11-22T00:00:00Z
+[    0.000000] stage=kernel.enter
+[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: linux,dummy-virt
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000040000000-0x000000006fffffff]
+[    0.000000]   HighMem  [mem 0x0000000070000000-0x000000009a9fffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000009a9fffff]
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] stage=kernel.arch-ready
+[    0.000000] percpu: Embedded 9 pages/cpu s13588 r0 d23276 u36864
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 369664
+[    0.000000] Kernel command line: console=ttyAMA0 rdinit=/web-probe panic=3 z50.desktop_test=1
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] Memory: 1368764K/1484800K available (4522K kernel code, 550K rwdata, 1040K rodata, 180K init, 755K bss, 116036K reserved, 0K cma-reserved, 698368K highmem)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] stage=kernel.irq-init-returned
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000165] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000368] Switching to timer-based delay loop, resolution 16ns
+[    0.000870] stage=kernel.time-init-returned
+[    0.004360] Console: colour dummy device 80x30
+[    0.006036] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.006194] CPU: Testing write buffer coherency: ok
+[    0.008066] pid_max: default: 32768 minimum: 301
+[    0.015913] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.016126] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.050831] Setting up static identity map for 0x40008400 - 0x40008460
+[    0.052237] rcu: Hierarchical SRCU implementation.
+[    0.052299] rcu: 	Max phase no-delay instances is 1000.
+[    0.057068] smp: Bringing up secondary CPUs ...
+[    0.065304] smp: Brought up 1 node, 2 CPUs
+[    0.065428] SMP: Total of 2 processors activated (250.00 BogoMIPS).
+[    0.065518] CPU: All CPU(s) started in SVC mode.
+[    0.084893] devtmpfs: initialized
+[    0.096295] VFP support v0.3: not present
+[    0.097113] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.097288] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.098249] pinctrl core: initialized pinctrl subsystem
+[    0.101300] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.107329] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.113619] Serial: AMBA PL011 UART driver
+[    0.143633] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 28, base_baud = 0) is a PL011 rev1
+[    0.164753] printk: console [ttyAMA0] enabled
+[    0.206235] Bluetooth: Core ver 2.22
+[    0.206848] NET: Registered PF_BLUETOOTH protocol family
+[    0.207089] Bluetooth: HCI device and connection manager initialized
+[    0.207696] Bluetooth: HCI socket layer initialized
+[    0.208025] Bluetooth: L2CAP socket layer initialized
+[    0.208449] Bluetooth: SCO socket layer initialized
+[    0.213160] clocksource: Switched to clocksource arch_sys_counter
+[    0.254857] NET: Registered PF_INET protocol family
+[    0.256867] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.263302] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.263825] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.264250] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.265162] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.265997] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.268117] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.268596] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.270704] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.278813] Initialise system trusted keyrings
+[    0.281333] workingset: timestamp_bits=30 max_order=19 bucket_order=0
+[    0.286020] Unpacking initramfs...
+[    0.299040] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.355717] Key type asymmetric registered
+[    0.356445] Asymmetric key parser 'x509' registered
+[    0.395629] loop: module loaded
+[    0.398833] virtio_blk virtio0: 1/0/0 default/read/poll queues
+[    0.408394] virtio_blk virtio0: [vda] 420712 512-byte logical blocks (215 MB/205 MiB)
+[    0.437181] UDC core: g_serial: couldn't find an available UDC
+[    0.438915] Bluetooth: HCI UART driver ver 2.3
+[    0.439323] Bluetooth: HCI UART protocol H4 registered
+[    0.439815] sdhci: Secure Digital Host Controller Interface driver
+[    0.440063] sdhci: Copyright(c) Pierre Ossman
+[    0.440369] sdhci-pltfm: SDHCI platform and OF driver helper
+[    0.440991] hid: raw HID events driver (C) Jiri Kosina
+[    0.446606] NET: Registered PF_INET6 protocol family
+[    0.478732] Segment Routing with IPv6
+[    0.479503] In-situ OAM (IOAM) with IPv6
+[    0.480567] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    0.486935] NET: Registered PF_PACKET protocol family
+[    0.487312] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    0.487611] Bluetooth: HIDP socket layer initialized
+[    0.488107] Registering SWP/SWPB emulation handler
+[    0.489242] Loading compiled-in X.509 certificates
+[    0.537230] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    0.550729] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    0.554028] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    0.555071] clk: Disabling unused clocks
+[    2.884192] Freeing initrd memory: 95268K
+[    2.954328] Freeing unused kernel image (initmem) memory: 180K
+[    2.954855] Kernel memory protection not selected by kernel config.
+[    2.955366] stage=kernel.exec-init
+[    2.955648] Run /web-probe as init process
+Sun Dec  6 19:36:54 UTC 2026
+WEB-PROBE-USERSPACE-START
+2026/12/06 19:36:54 stage=init.enter
+2026/12/06 19:36:54 stage=filesystems.ready
+2026/12/06 19:36:54 stage=modules.begin
+2026/12/06 19:36:54 journal: serial only (z50.logdev unset)
+2026/12/06 19:36:54 open /modules/order: no such file or directory
+2026/12/06 19:36:54 stage=modules.done
+2026/12/06 19:36:54 stage=desktop.base-open elapsed=3.954304ms assembled=false
+2026/12/06 19:36:54 stage=bluetooth.core socket=ready controllers=0
+2026/12/06 19:36:54 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 149 / 1429 MiB used
+2026/12/06 19:36:54 open /dev/fb0: no such file or directory
+2026/12/06 19:36:59 stage=desktop.image-verified elapsed=4.4864392s
+2026/12/06 19:37:01 stage=desktop.media-ready elapsed=6.98964s
+[   10.858771] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[   10.859663] unable to read xattr id index table
+[   10.900505] loop0: detected capacity change from 0 to 163600
+[   10.935559] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+[   10.935998] unable to read xattr id index table
+[   16.178446] loop1: detected capacity change from 0 to 65536
+[   16.236741] EXT4-fs (loop1): mounted filesystem without journal. Quota mode: disabled.
+2026/12/06 19:37:07 stage=desktop.mount-ready elapsed=12.609985296s
+[   19.523533] random: crng init done
+dbus-daemon[146]: [session uid=1000 pid=146] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=180 comm="xfconf-query -c xsettings -p /Gtk/EnableAnimations")
+dbus-daemon[146]: [session uid=1000 pid=146] Successfully activated service 'org.xfce.Xfconf'
+
+(xfsettingsd:174): libupower-glib-[1;33mWARNING[0m **: [34m19:37:31.738[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+BENCH   8.6s desktop ready
+2026/12/06 19:37:31 stage=desktop.x11-ready elapsed=37.322054208s
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+BENCH  15.6s settings window mapped
+BENCH  29.5s drag done: {"moves": 60, "duration_s": 13.136, "damage_generations": 61, "first_move_to_first_damage_ms": 80.6, "last_move_to_last_damage_ms": 306.1, "window_moved_px": [0, 0], "damage_followed_every_move": null}
+BENCH  31.5s click_to_damage: {"samples": [234.3, 50.1, 31.2, 18.2, 40.6, 21.0, 30.6, 12.0, 33.6, 11.9], "hits": 10, "median_ms": 31.2}
+BENCH  32.4s settings raised again
+
+(xfce4-settings-manager:209): Gdk-[1;33mWARNING[0m **: [34m19:37:55.858[0m: GdkWindow 0xc00007 unexpectedly destroyed
+
+(xfce4-settings-manager:209): GLib-GObject-[1;33mWARNING[0m **: [34m19:37:55.884[0m: invalid (NULL) pointer instance
+
+(xfce4-settings-manager:209): GLib-GObject-[1;35mCRITICAL[0m **: [34m19:37:55.891[0m: g_signal_handler_disconnect: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(xfce4-settings-manager:209): Gdk-[1;35mCRITICAL[0m **: [34m19:37:55.893[0m: gdk_frame_clock_end_updating: assertion 'GDK_IS_FRAME_CLOCK (frame_clock)' failed
+BENCH  33.8s settings closed: True
+BENCH  38.0s browser window mapped
+BENCH  39.6s browser done
+BENCH  61.7s idle_cpu total 7.53
+BENCH  61.7s player: {"skipped": "no test clip (needs --video or a card fixture)"}
+BENCH  61.7s done
+Z50-UI-BENCH {"boot": {"bench_start_s": 40.54, "xvfb_display_s": 25.08, "wm_ready_s": 38.84, "input_ready_s": 41.02, "damage_ready_s": 38.9, "method": "guest uptime at script start plus runtime file mtimes; x11-ready itself is reported by the host from the serial log"}, "settings_cold_s": 5.599, "settings_cold_found": true, "settings_cold_damage_generations": 20, "drag": {"moves": 60, "duration_s": 13.136, "damage_generations": 61, "first_move_to_first_damage_ms": 80.6, "last_move_to_last_damage_ms": 306.1, "window_moved_px": [0, 0], "damage_followed_every_move": null}, "click_to_damage_ms": {"samples": [234.3, 50.1, 31.2, 18.2, 40.6, 21.0, 30.6, 12.0, 33.6, 11.9], "hits": 10, "median_ms": 31.2}, "settings_focus_s": 0.343, "settings_focus_raised": true, "settings_closed": true, "browser_cold_s": 4.214, "browser_cold_found": true, "browser_cold_damage_generations": 15, "browser_closed": true, "idle_cpu": {"sample_s": 20.07, "hz": 100, "top": [{"percent": 5.08, "pid": 1, "comm": "desktop-init"}, {"percent": 1.15, "pid": 171, "comm": "jwm"}, {"percent": 0.45, "pid": 148, "comm": "Xvfb"}, {"percent": 0.4, "pid": 172, "comm": "python3"}, {"percent": 0.35, "pid": 179, "comm": "python3"}, {"percent": 0.05, "pid": 20, "comm": "kworker/0:1-events"}, {"percent": 0.05, "pid": 12, "comm": "rcu_sched"}, {"percent": 0.0, "pid": 263, "comm": "python3"}, {"percent": 0.0, "pid": 209, "comm": "xfce4-settings-"}, {"percent": 0.0, "pid": 185, "comm": "xfconfd"}, {"percent": 0.0, "pid": 174, "comm": "xfsettingsd"}, {"percent": 0.0, "pid": 173, "comm": "python3"}], "total_percent": 7.53}, "mem_available_kb": 1116712, "player": {"skipped": "no test clip (needs --video or a card fixture)"}}

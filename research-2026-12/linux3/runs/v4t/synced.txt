@@ -1,0 +1,8 @@
+sh sync; cat /proc/mounts | grep -E " /run/z50-log | ext4 "; cat /sys/block/mmcblk0/stat; sleep 1; cat /sys/block/mmcblk0/stat; cat /proc/meminfo | grep -E "Dirty|Writeback"
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+   45914       26  1182163    72318      725      453    62674     6635        0    28572    79144        0        0        0        0      149      190
+   45914       26  1182163    72318      725      453    62674     6635        0    28572    79144        0        0        0        0      149      190
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB

@@ -1,0 +1,18 @@
+1970/01/01 00:00:06 stage=init.enter
+1970/01/01 00:00:06 stage=filesystems.ready
+z50-init: stage=init.led-done
+z50-init: stage=modules.begin
+z50-init: open /modules/order: no such file or directory
+z50-init: stage=modules.done
+z50-init: stage=bluetooth.core socket=ready controllers=0
+z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 70 / 1668 MiB used
+z50-init: stage=mem MemAvailable=1636384 Committed_AS=34580
+z50-init: camera display initialization pending; see /run/lcd.log
+z50-init: stage=sd.journal-attached
+z50-init: stage=desktop.base-open elapsed=973.466791ms assembled=false
+z50-init: stage=sd.kernel-log-synced
+z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.pass cpus=2 high_pages=0
+z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+z50-init: stage=display.open width=720 height=480

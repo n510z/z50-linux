@@ -1,0 +1,19 @@
+raw [info]: 1920x1080p 0:0 @ 30000/1001 fps (cfr)
+x264 [info]: using cpu capabilities: none!
+x264 [info]: profile High, level 4.2, 4:2:0, 8-bit
+x264 [info]: Z50 patch: vertical MV limit +-12 px
+x264 [info]: frame I:10    Avg QP:16.03  size:207761
+x264 [info]: frame P:290   Avg QP:19.52  size: 41169
+x264 [info]: mb I  I16..4: 35.0% 33.1% 31.9%
+x264 [info]: mb P  I16..4:  9.9%  5.6%  0.3%  P16..4: 40.6%  4.5%  1.0%  0.0%  0.0%    skip:38.1%
+x264 [info]: 8x8 transform intra:34.8% inter:16.9%
+x264 [info]: coded y,uvDC,uvAC intra: 81.8% 51.4% 9.3% inter: 18.8% 14.1% 0.2%
+x264 [info]: i16 v,h,dc,p: 22% 12% 41% 26%
+x264 [info]: i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 16% 47%  3%  4%  3%  3%  3%  5%
+x264 [info]: i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 21% 28%  3%  7%  4%  6%  4%  6%
+x264 [info]: i8c dc,h,v,p: 56% 22% 18%  4%
+x264 [info]: kb/s:11202.17
+
+encoded 300 frames, 22.63 fps, 11202.16 kb/s
+<av.VideoStream #0 h264, yuv420p 1920x1080 at 0x1f5f42e4ac0> 300 30000/1001 0164002affe100176764002aacb403c0113f2c2000007d20001d4c11e3065401000668ce07f300c0fdf8f800 10010000
+DSC_0001-HD.MP4 14019321 dd278a0a9ac7e0f764cfe5eb758e719455bf52b9aa8ad85f5bea2be24c7659f2

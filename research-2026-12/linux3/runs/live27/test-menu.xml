@@ -1,0 +1,56 @@
+<JWM>
+  <StartupCommand>touch /run/user/1000/wm-ready</StartupCommand>
+  <RootMenu onroot="0" height="41">
+    <Program label="Retro · NES / Sega / SNES">/opt/z50/retro</Program>
+    <Program label="Браузер">/opt/z50/reader</Program>
+    <Program label="Google · WebKit">python3 -B /opt/z50/browser.py --page https://www.google.com/</Program>
+    <Program label="NetSurf">/opt/z50/surf</Program>
+    <Program label="Текстовый браузер">/opt/z50/reader --text</Program>
+    <Program label="Видео Z50">/opt/z50/media</Program>
+    <Program label="Плеер VLC">/opt/z50/vlc-lite</Program>
+    <Program label="YouTube">python3 /opt/z50/youtube.py</Program>
+    <Program label="Видео на экране">python3 /opt/z50/lcd_video.py</Program>
+    <Program label="Wi-Fi">sh /opt/z50/launch.sh wifi</Program>
+    <Program label="Bluetooth">sh /opt/z50/launch.sh bt</Program>
+    <Menu label="Настройки" height="39">
+      <Program label="Быстрые настройки">/opt/z50/quick settings</Program>
+      <Program label="Thunar (полный)">sh /opt/z50/launch.sh files</Program>
+      <Program label="Экран">sh /opt/z50/launch.sh settings-display</Program>
+      <Program label="Клавиатура">sh /opt/z50/launch.sh settings-keyboard</Program>
+      <Program label="Мышь">sh /opt/z50/launch.sh settings-mouse</Program>
+      <Program label="Все настройки">sh /opt/z50/launch.sh settings</Program>
+    </Menu>
+    <Program label="Файлы">/opt/z50/quick files</Program>
+    <Program label="Клавиатура">/opt/z50/keys</Program>
+    <Program label="Терминал">xterm</Program>
+    <Program label="Кнопки камеры">touch /run/user/1000/camera-menu</Program>
+  </RootMenu>
+  <Desktops width="1" height="1"><Background type="image">/opt/z50/wallpaper.jpg</Background></Desktops>
+  <IconPath>/usr/share/icons/Adwaita/48x48/legacy</IconPath>
+  <IconPath>/usr/share/icons/Adwaita/48x48/places</IconPath>
+  <IconPath>/usr/share/icons/Adwaita/48x48/devices</IconPath>
+  <Tray x="8" y="334" width="170" height="68" layer="below">
+    <TrayButton icon="/usr/share/icons/Adwaita/48x48/legacy/web-browser.png" label=" Браузер ">exec:/opt/z50/reader</TrayButton>
+  </Tray>
+  <Tray x="186" y="334" width="170" height="68" layer="below">
+    <TrayButton icon="/usr/share/icons/Adwaita/48x48/places/folder.png" label=" Файлы ">exec:/opt/z50/quick files</TrayButton>
+  </Tray>
+  <Tray x="364" y="334" width="170" height="68" layer="below">
+    <TrayButton icon="/usr/share/icons/Adwaita/48x48/legacy/preferences-system.png" label=" Настройки ">exec:/opt/z50/quick settings</TrayButton>
+  </Tray>
+  <Tray y="334" height="68" layer="below" x="542" width="170"><TrayButton icon="/usr/share/icons/Adwaita/48x48/devices/input-gaming.png" label=" Игры ">exec:/opt/z50/retro</TrayButton></Tray>
+  <Tray x="0" y="-1" width="720" height="54">
+    <TrayButton label="  Меню  ">root:0</TrayButton>
+    <TrayButton label="  Стол  ">showdesktop</TrayButton>
+    <TaskList/>
+    <TrayButton popup="Клавиатура" icon="/usr/share/icons/Adwaita/48x48/devices/input-keyboard-symbolic.symbolic.png">exec:/opt/z50/keys --toggle</TrayButton>
+    <Clock format="%H:%M"/>
+  </Tray>
+  <TrayStyle><Font>DejaVu Sans-13</Font><Foreground>#132d3a</Foreground><Background>#deecef</Background></TrayStyle>
+  <TrayButtonStyle><Font>DejaVu Sans-15:bold</Font></TrayButtonStyle>
+  <MenuStyle><Font>DejaVu Sans-15</Font></MenuStyle>
+  <WindowStyle><Font>DejaVu Sans-14</Font><Width>2</Width><Height>40</Height></WindowStyle>
+  <MoveMode coordinates="off">opaque</MoveMode>
+  <FocusModel>click</FocusModel>
+  <Key mask="A" key="F4">close</Key>
+</JWM>

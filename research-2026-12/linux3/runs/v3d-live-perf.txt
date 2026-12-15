@@ -1,0 +1,183 @@
+=== perf ===
+frames=685 cursor_frames=493 last_cursor_us=251 max_cursor_us=14864
+=== perf sd ===
+direct SD read: 16777216 bytes in 781.481978ms, 20965 KiB/s
+=== peek 0x2a100040 2 ===
+2a100040: 21ea328c 00002003
+=== peek 0x2a10002c ===
+2a10002c: 00080007
+=== peek 0x0428100c ===
+0428100c: 01010000
+=== sh cat /sys/block/mmcblk0/stat; cat /sys/class/net/wlan0/operstate; ls /sys/class/bluetooth; cat /run/bt-power.state; cat /proc/uptime; cat /proc/stat | head -3; sleep 1; cat /proc/stat | head -3 ===
+3971        0   291341    12263      280       12      250      638        0     1472    12984        0        0        0        0       68       83
+down
+on ready P9.0=1
+416.04 460.03
+cpu  17963 0 12780 46003 223 0 25 0 0 0
+cpu0 9017 0 6076 23334 96 0 12 0 0 0
+cpu1 8946 0 6704 22668 126 0 12 0 0 0
+cpu  17992 0 12799 46147 223 0 25 0 0 0
+cpu0 9030 0 6084 23409 96 0 12 0 0 0
+cpu1 8962 0 6715 22738 126 0 12 0 0 0
+=== user for p in /usr/bin/xfce4-settings-manager /usr/bin/thunar /usr/bin/jwm /usr/bin/xmessage; do if [ -x "$p" ]; then echo $p; LD_TRACE_LOADED_OBJECTS=1 "$p" | wc -l; fi; done; ls -1 /media/Card | wc -l; ls -1 /usr/share/applications | wc -l; ls /usr/bin | grep -E "xmessage|xterm|dialog|xprop|xwininfo|yad|xclock|xfont|xset$|strace" ===
+/usr/bin/xfce4-settings-manager
+82
+/usr/bin/thunar
+86
+/usr/bin/jwm
+59
+/usr/bin/xmessage
+17
+6
+24
+koi8rxterm
+lxterm
+uxterm
+xfontsel
+xmessage
+xprop
+xterm
+xwininfo
+=== sh p=$(pidof thunar); if [ -n "$p" ]; then grep -E "^(VmRSS|Threads|State|RssAnon|RssFile)" /proc/$p/status; cat /proc/$p/io; awk '{print "ticks user/system", $14,$15,"majflt",$12,"minflt",$10,"start",$22}' /proc/$p/stat; fi; cat /sys/block/mmcblk0/stat ===
+State:	S (sleeping)
+VmRSS:	   31228 kB
+RssAnon:	    5892 kB
+RssFile:	   23252 kB
+Threads:	3
+cat: can't open '/proc/517/io': No such file or directory
+ticks user/system 959 168 majflt 22 minflt 3128 start 13431
+    3993        0   293669    12362      280       12      250      638        0     1540    13084        0        0        0        0       68       83
+=== user printf "Desktop service check\n"; for tool in dbus-send xfconf-query gio gtk-update-icon-cache xdotool jwm xlsfonts; do command -v $tool; done; ls /usr/share/dbus-1/services | grep -Ei "gvfs|thunar|tumbler|xfce|portal|volume"; ls /usr/lib/arm-linux-gnueabi/gio/modules; ls -l /usr/share/icons/*/icon-theme.cache | wc -l; ls /var/cache/fontconfig | wc -l; test -S /run/dbus/system_bus_socket && echo system-bus || echo no-system-bus ===
+Desktop service check
+/usr/bin/dbus-send
+/usr/bin/xfconf-query
+/usr/bin/gtk-update-icon-cache
+/usr/bin/xdotool
+/usr/bin/jwm
+/usr/bin/xlsfonts
+org.xfce.FileManager.service
+org.xfce.Thunar.FileManager1.service
+org.xfce.Thunar.service
+org.xfce.Xfconf.service
+giomodule.cache
+libdconfsettings.so
+libgiognomeproxy.so
+libgiognutls.so
+libgiolibproxy.so
+2
+10
+no-system-bus
+=== sh for name in thunar xfsettingsd Xvfb jwm init; do p=$(pidof $name | cut -d' ' -f1); if [ -n "$p" ]; then echo $name; awk '{print $14,$15,$12,$10,$22}' /proc/$p/stat; fi; done; ls /run/z50-x/root/usr/lib/arm-linux-gnueabi | grep -E "libX11.so|libgtk-3.so|libXft.so"; cat /sys/block/mmcblk0/stat ===
+thunar
+960 168 22 3128 13431
+xfsettingsd
+894 228 94 4162 3033
+Xvfb
+816 734 426 8699 2027
+jwm
+2473 748 666 4238 3032
+init
+762 555 0 264 1395
+libX11.so.6
+libX11.so.6.4.0
+libXft.so.2
+libXft.so.2.3.6
+libgtk-3.so.0
+libgtk-3.so.0.2406.32
+    3993        0   293669    12362      284       12      253      645        0     1548    13092        0        0        0        0       69       84
+=== user cat /proc/uptime; ls -1 /media/Card | wc -l; cat /proc/uptime; LD_TRACE_LOADED_OBJECTS=1 /usr/bin/thunar | wc -l; cat /proc/uptime; LD_TRACE_LOADED_OBJECTS=1 /usr/bin/xfce4-settings-manager | wc -l; cat /proc/uptime; xdotool search --onlyvisible --class Thunar 2>/dev/null | wc -l; cat /proc/uptime ===
+448.94 502.66
+6
+449.08 502.69
+86
+449.51 502.86
+82
+449.88 502.99
+1
+450.19 503.11
+=== sh dmesg | grep -E 'stage=z50.led|Run /init|init.led-done|sd: hand-over|stage=(display\.|lcd.scanout|desktop\.)|stage=kernel.exec' | head -30 ===
+[    0.000000] stage=z50.led-3
+[    0.000000] stage=z50.led-4
+[    0.000000] stage=z50.led-5
+[    0.000154] stage=z50.led-6
+[    5.719570] z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host
+[    6.436892] stage=kernel.exec-init
+[    6.436915] stage=z50.led-7
+[   11.104743] Run /init as init process
+[   11.207918] z50-init: stage=init.led-done
+[   15.856351] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[   16.023872] z50-init: stage=display.open width=720 height=480
+[   16.031399] z50-init: stage=display.splash-decode
+[   16.461140] z50-init: stage=display.splash-present
+[   16.586492] z50-init: stage=display.mode-begin mode=yyuv
+[   17.717043] z50-init: stage=display.first-frame desktop-splash
+[   17.752821] z50-init: stage=desktop.base-open elapsed=9.510771ms assembled=false
+[   17.776745] z50-init: stage=desktop.mount-begin
+[   22.280607] z50-init: stage=desktop.home-persistent
+[   22.296940] z50-init: stage=desktop.mount-ready elapsed=4.561052829s
+[   55.973583] z50-init: stage=desktop.x11-ready elapsed=38.225102151s
+[   56.197663] z50-init: stage=display.x11-frame
+=== sh /usr/sbin/iw dev wlan0 scan 2>&1 | awk '/^BSS /{n++} /command failed/{print} END {print "WiFi BSS post BT:",n+0}'; cat /sys/class/net/wlan0/operstate; ls /sys/class/bluetooth; cat /proc/uptime ===
+WiFi BSS post BT: 25
+down
+547.64 640.59
+=== sh grep -E "^(MemTotal|MemAvailable|Cached|Active\(file\)|Inactive\(file\))" /proc/meminfo; cat /sys/block/mmcblk0/stat; cat /proc/stat | head -1; sleep 2; cat /proc/stat | head -1; cat /sys/block/mmcblk0/stat ===
+MemTotal:        1708644 kB
+MemAvailable:    1557252 kB
+Cached:           299828 kB
+Active(file):      46400 kB
+Inactive(file):   224048 kB
+    4003        0   294525    12395      289       13      258      661        0     1584    13142        0        0        0        0       70       85
+cpu  21466 0 15475 64067 227 0 26 0 0 0
+cpu  21512 0 15518 64359 227 0 26 0 0 0
+    4003        0   294525    12395      289       13      258      661        0     1584    13142        0        0        0        0       70       85
+=== user for f in /usr/bin/xfce4-settings-manager /usr/bin/thunar; do echo $f; LD_TRACE_LOADED_OBJECTS=1 $f | grep -c '=> /'; done; ls /usr/share/icons; ls /usr/share/thumbnailers | wc -l; cat /proc/uptime ===
+/usr/bin/xfce4-settings-manager
+80
+/usr/bin/thunar
+84
+Adwaita
+default
+hicolor
+ls: cannot access '/usr/share/thumbnailers': No such file or directory
+0
+550.94 643.92
+=== sh for i in 1 2; do cat /proc/uptime; head -1 /proc/stat; awk '{print $1,$2,$14+$15}' /proc/1/stat /proc/98/stat /proc/112/stat /proc/207/stat /proc/286/stat /proc/287/stat /proc/517/stat; [ $i = 2 ] || sleep 5; done ===
+583.18 687.94
+cpu  22388 0 16395 68795 227 0 26 0 0 0
+1 (init) 4824
+98 (exe) 16394
+112 (exe) 1721
+207 (Xvfb) 1672
+286 (jwm) 3526
+287 (python3) 1154
+517 (thunar) 1130
+588.29 695.14
+cpu  22518 0 16482 69514 227 0 26 0 0 0
+1 (init) 4853
+98 (exe) 16538
+112 (exe) 1736
+207 (Xvfb) 1676
+286 (jwm) 3537
+287 (python3) 1160
+517 (thunar) 1130
+=== sh grep -E "receive=|button change|ready|error" /run/exmcu.log | head -18; cat /sys/block/mmcblk0/stat ===
+z50: SPI1 ready, entering poll loop
+receive=1 complete=true header=010118000000000002010000
+receive=2 complete=true header=1002f0000000000001000000
+receive=3 complete=true header=07020a000000000001000000
+receive=4 complete=true header=01026a000000000003000000
+receive=5 complete=true header=0f0210000000000013000000
+receive=6 complete=true header=0d0210000000000091000000
+receive=7 complete=true header=090205000000000001000000
+receive=8 complete=true header=040260000000000013000000
+receive=9 complete=true header=040208000000000001000000
+receive=10 complete=true header=040208000000000001000000
+receive=11 complete=true header=040228000000000003000000
+receive=12 complete=true header=020279000000000001000000
+receive=13 complete=true header=020279000000000001000000
+receive=14 complete=true header=07020a000000000001000000
+receive=15 complete=true header=040260000000000013000000
+receive=16 complete=true header=040260000000000013000000
+button change 00 -> 02
+    4003        0   294525    12395      294       13      262      669        0     1592    13152        0        0        0        0       71       86

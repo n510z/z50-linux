@@ -1,0 +1,226 @@
+{
+  "target": "nikon-z50",
+  "hardware_validation": "pending",
+  "profile": "sapp2",
+  "kernel_revision": "linux-6.1.176.tar.xz sha256 aa19772dba40e9737356c00d0671cdedbe26cc895eff062868f0a1f688ae44f6",
+  "smp_patch_sha256": "d7af1da27a8e63244575dbd241027306e198d1fb5885f3e0313d289bf00aa987",
+  "kernel_stages_patch_sha256": "8eb63e01967c2662d606e48eb892486e9a6b0f8f1e3bc26bdc13d6b9c207f5ff",
+  "regions_end_exclusive": [
+    [
+      "reserved-0",
+      3753902080,
+      3758096384
+    ],
+    [
+      "zImage",
+      2181038080,
+      2184313968
+    ],
+    [
+      "kernel",
+      2147516416,
+      2154907872
+    ],
+    [
+      "initramfs",
+      2819620864,
+      2830722523
+    ],
+    [
+      "dtb",
+      2818572288,
+      2818575433
+    ],
+    [
+      "boot-service",
+      2684354560,
+      2684370944
+    ],
+    [
+      "bt-config",
+      3305754624,
+      3305758720
+    ],
+    [
+      "radio",
+      3238002688,
+      3244335104
+    ]
+  ],
+  "files": {
+    "board.dtb": {
+      "bytes": 3145,
+      "sha256": "679f80a4fc72621a4db9d961cb16870e721836cad82da77ce30c48c9a583ce0c"
+    },
+    "board.dts": {
+      "bytes": 3419,
+      "sha256": "d48253b01cceb1ca26ad1258ef63079baf9f4d53da9cc88b9ba9c6d0b3193bb9"
+    },
+    "initramfs.cpio.gz": {
+      "bytes": 11101659,
+      "sha256": "4f669e68fdf63f923a8b6c2376c3acebb67d738c9b72bb37b72f87d2e43907c1"
+    },
+    "kernel.config": {
+      "bytes": 59332,
+      "sha256": "fd41a242b750513b0a6630e3a26777a3135404fa8ac2b977a53d1d6ddcd3a481"
+    },
+    "measurements.json": {
+      "bytes": 770,
+      "sha256": "efa4bfc3a6d40e1841bb4c8a1bdf60ee5b4acaf3c0979a6733fd7ca852a0c544"
+    },
+    "zImage": {
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b"
+    },
+    "System.map": {
+      "bytes": 1094025,
+      "sha256": "4e6fe7dab8c5aa417bd1c1d69ea2bc3c18477d8f06877310ba0c2db60ffe79f4"
+    }
+  },
+  "r48": "r47 + synthesized End Transfer completion (the Z50 DWC3 never raises EPCMDCMPLT; CLEAR_FEATURE(HALT) delayed status hung COM open); r46 + f_acm SEND_BREAK answered with ACK (upstream STALLs it; on the camera ep0 never recovers from that STALL: COM open timed out 68 s in r46) + ep0 SETUP/STALL card log; r40 loader/DTB (stocknopd); kernel = r45 (0x2b000004 bit 3 clear: USB enumerates on camera 2026-11-23) + dwc3 gadget data path trace (events, queue, giveback) and a 600 s monitor; r45 note: after the power-up writes (0x2b100004 = 0, +8 = 1, +c = 0) clear bit 3 of 0x2b000004 (0x3c -> 0x34) as stock USB start 0x10332850(0) -> 0x10330444(h, 2, 0); then GEVNTADR and SRAM 0x2aa10040 write tests (\"r45 result\"). USB hardware validation pending.",
+  "kernel_stages_source_sha256": "67cfc030c6ce123817f0166613eea0a1d9fa28ee2860d25d908eb232165607bd",
+  "direct_kernel": {
+    "zImage_sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b",
+    "Image_sha256": "3a66bcbb72b408c61150dd9f1f840ed26bbb6faa3fed0fad0013b86171237fd4"
+  },
+  "ddr": "Load files in the original window, switch DDR from boot SRAM with IRQs masked, verify 32 sample addresses, locate and CRC-check staged regions before kernel entry.",
+  "card_kernel_format": "Image",
+  "upper_bank_boot": "On verified Image at 0xc0008000, enter it in place with DTB at 0xc8000000, initrd at 0xc8100000, and RAM limited to the upper 1 GiB.",
+  "r84": "R48 camera patches; Linux Bluetooth core with the H4 line discipline and the Milbeaut USIO driver; userspace drives the BCM43455 over UART_2 from the A7 with ARM926 held: MCU power, Broadcom patchram from the stock image, hci0. R79: the stock handshake with the power controller (listener request before prepare, replies to its status frames), prepare-off after power-off, GPIO data writes carry the pin mask, TCFLSH ioctl value, P8.13 released while on, bt pins / bt mcu / mcu console reports. R80: bt open works (TCFLSH result), bt frame FAMILY ROUTE HEX sends any transport frame, console frames of any family are logged for a moment. R81: console baud rates in bits per second, configured as raw 8N1 on the radio UART. R82: confirmed 115200 baud with RTS/CTS for all patch records and post-launch requests; corrected Linux H4 attach and handling of interrupted reads. R83: select a discovered Classic gamepad, pair through Linux management and route HID input to the cursor. R84: cached native YYUV menu, partial cursor updates and elapsed-time pointer movement.",
+  "r85": "BCM43455 SDIO bring-up. Probe explicitly from USB after the R84 radio power sequence.",
+  "r86": "Enable the SDIO1 CMD/DAT delay measured in stock WT03. Wi-Fi enumeration pending hardware test.",
+  "r87": "Fixed 1.8 V SDIO1 signaling from initial power-up. CMD5 returned three functions on hardware; kernel enumeration pending.",
+  "armel_wifi_tools_sha256": "6dd1a6d0f0552b92f69c3f206b576e9769c1e1525b5913e96b0c85389fb3e692",
+  "r90": "Enable ARM kuser helpers for the soft-float Wi-Fi clients.",
+  "r91": "Use the private runtime directory for wpa_cli sockets and add wifi test for DNS and HTTP.",
+  "r92": "Use the Go HTTP client for the connectivity check on Cortex-A7.",
+  "r102-preserved": "Built from the linux2 source tree with the unchanged r102 kernel, sd_handover_ms=1000, media layer as one MEDIA93.SFS card file",
+  "inputs": [
+    {
+      "name": "media part M22A9C5A.000",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\M22A9C5A.000",
+      "bytes": 16777216,
+      "sha256": "5ba2cb6052b610751dbcde4b56651b066b85ba16117d7888d4c1ae0ad49f8cef"
+    },
+    {
+      "name": "media part M22A9C5A.001",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\M22A9C5A.001",
+      "bytes": 16777216,
+      "sha256": "40b839849afb0d6b921696208e5ff48c577833e7d5978ad9a6772fa46f3b750a"
+    },
+    {
+      "name": "media part M22A9C5A.002",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\M22A9C5A.002",
+      "bytes": 16777216,
+      "sha256": "71e1cbd20f680ffe7606adbb7ef75d86b6639d5071ef227ec9d2730b25303aab"
+    },
+    {
+      "name": "media part M22A9C5A.003",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\M22A9C5A.003",
+      "bytes": 16777216,
+      "sha256": "9b20c5500d80039d2288a54fb960d89b158df0bc80634616ed199a04846edc15"
+    },
+    {
+      "name": "media part M22A9C5A.004",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\M22A9C5A.004",
+      "bytes": 16654336,
+      "sha256": "1e65a1d71acece1e80fc9ce6bc5575aa07c99d94ad8eeadfcfad72ad8ef8b50f"
+    },
+    {
+      "name": "r102 zImage",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\release\\zImage",
+      "bytes": 3275888,
+      "sha256": "15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b",
+      "verified": "r102 manifest"
+    },
+    {
+      "name": "r102 Image (card ZIMAGE)",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\ZIMAGE",
+      "bytes": 6618036,
+      "sha256": "3a66bcbb72b408c61150dd9f1f840ed26bbb6faa3fed0fad0013b86171237fd4",
+      "verified": "r102 manifest"
+    },
+    {
+      "name": "r102 System.map",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\release\\System.map",
+      "bytes": 1094025,
+      "sha256": "4e6fe7dab8c5aa417bd1c1d69ea2bc3c18477d8f06877310ba0c2db60ffe79f4",
+      "verified": "r102 manifest"
+    },
+    {
+      "name": "r102 kernel.config",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\release\\kernel.config",
+      "bytes": 59332,
+      "sha256": "fd41a242b750513b0a6630e3a26777a3135404fa8ac2b977a53d1d6ddcd3a481",
+      "verified": "r102 manifest"
+    },
+    {
+      "name": "fwpatch assembler helpers",
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\mv10\\apps\\fwpatch",
+      "kind": "directory"
+    },
+    {
+      "name": "source tree",
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\linux2\\src",
+      "kind": "directory"
+    },
+    {
+      "name": "usbtrace lcd-probe replay logs",
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\usbtrace\\runs\\lcd-probe-20261123",
+      "kind": "directory"
+    },
+    {
+      "name": "Go init binary (built from source tree)",
+      "path": "%USERPROFILE%\\AppData\\Local\\Temp\\z50-linux2-xck4hpnz\\srcwork",
+      "bytes": 8126648,
+      "sha256": "0c41ade3534167c686f644dba4199bebdcc82ea6ce49d566be1acdb76a9ce64d"
+    },
+    {
+      "name": "stock firmware dump eg.bin",
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\work\\eg.bin",
+      "bytes": 31404090,
+      "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1"
+    },
+    {
+      "name": "BCM4345C0.hcd (from source tree)",
+      "path": "%USERPROFILE%\\AppData\\Local\\Temp\\z50-linux2-xck4hpnz\\srcwork\\firmware\\brcm\\BCM4345C0.hcd",
+      "bytes": 65125,
+      "sha256": "872fe5ae1ea5a71b1074a4884cb78e843a159d4f9e423a84c16ec68ac0f877e6"
+    },
+    {
+      "name": "WLANID.BIN Wi-Fi report",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\camera-runs\\stock-touch-radio-20261128-132307\\WLANID.BIN",
+      "bytes": 32,
+      "sha256": "1538db09ab379fdaed9ab4c9d302f33f66d676b8b8a158559419d47ad089039f"
+    },
+    {
+      "name": "r89 soft-float Wi-Fi tools tar",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\buildenv\\r89-wifi-tools.tar",
+      "bytes": 15687680,
+      "sha256": "6dd1a6d0f0552b92f69c3f206b576e9769c1e1525b5913e96b0c85389fb3e692"
+    },
+    {
+      "name": "DESK93.SFS base desktop image",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\DESK93.SFS",
+      "bytes": 215404544,
+      "sha256": "84b57676d3575027e2ba3a18fcbf232053308df5596a7e60c765ef37fa486a50"
+    },
+    {
+      "name": "Debian bookworm armel bluetoothd",
+      "path": "C:\\tmp\\z50-linux2-work\\LT\\inputs\\bluetoothd",
+      "bytes": 1267156,
+      "sha256": "d6c4e360f7b095d5eb1dc4737a3a80ea2221b477cda732533dc9e0a5ecd99aa7"
+    },
+    {
+      "name": "YT101.ZIP CPython archive",
+      "path": "Z:\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\linux-r102\\YT101.ZIP",
+      "bytes": 9268563,
+      "sha256": "7b19e9d09de7718dc9d169b81f440f30d6022001258339a7b0a8c8821f629ec2"
+    },
+    {
+      "name": "release-sapp2-r48 loader bundle",
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\\u043b\u0438\u043d\u0443\u043a\u0441\\out\\release-sapp2-r48",
+      "kind": "directory"
+    }
+  ]
+}

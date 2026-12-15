@@ -1,0 +1,56 @@
+sd-clock.patch — SD-карта 12,5 МГц -> 50 МГц (High Speed) для Nikon Z50 Linux
+Агент SD1, 2026-12-06. Подробнее: REPORT-RU.md в этой папке.
+
+БАЗА ПАТЧА (дерево, которым собирается r102+):
+  файл 1: linuks/kernel/src/arch/arm/mach-milbeaut/z50-stages.c
+          (состояние r102: mainline z50-stages + правки rN; строки ниже проверены чтением файла)
+  файл 2: linuks/release.py (генератор board.dts; строки 72-73 проверены чтением файла)
+
+ИДЕЯ. Формулу вендора max_clk = core/4 НЕ трогаем (файл драйвера в build.qcow2 недоступен
+для контроля, и тот же код обслуживает Wi-Fi SDIO). Вместо этого исправляем опору «core»:
+z50_sd_clocks() угадывает 50 МГц (CR_SET=0, CAPS-поле base clock=0), из-за чего
+max_clk = 50/4 = 12,5 МГц. Реальная база хоста — uhs1clk0 (CLKSEL1[7:3], parent PLL7
+1600 МГц, коды /2../16 => 800/533/400/200/100 МГц), т.е. заведомо >= 100 МГц. Опора
+200 МГц даёт max_clk = 200/4 = 50 МГц — достигается High Speed при любой из возможных
+реальных баз. Побочные поля CR_SET остаются в допусках: BCLKFREQ = 200/4 = 50 (<255),
+TOCLKFREQ = 200/16 = 12 (<63), TOCLKUNIT=1.
+
+ШАГИ ПРИМЕНЕНИЯ (сборка по buildenv/README-RU.md §3, номер релиза rNN):
+  1) применить hunk A к z50-stages.c (правка живёт в rNN.sh кита, как остальные r-правки);
+  2) применить hunk B к release.py; board.dts перегенерируется сборкой;
+  3) sh buildenv/build-release.sh rNN "z50: rNN sd clock 50MHz HS";
+  4) в sapp/build_sapp_linux.py и sapp/test_sapp_linux.py поправить linux-rNN.
+
+ОТКАТ: вернуть оба слова (50 МГц и 25000000) — это ровно состояние r102.
+ЕСЛИ ХАНК B НЕ ЛЯЖЕТ (строки release.py съехали): заменить в release.py единственную
+подстроку 'max-frequency = <25000000>' на 'max-frequency = <50000000>' и перегенерировать.
+
+--- a/src/arch/arm/mach-milbeaut/z50-stages.c
++++ b/src/arch/arm/mach-milbeaut/z50-stages.c
+@@ -1626,7 +1626,9 @@
+ 	rate = ((cr >> 8) & 0x3f) * 4000000;
+ 	if (!rate)
+ 		rate = ((caps >> 8) & 0xff) * 1000000;
+ 	if (!rate)
+-		rate = 50000000;
++		/* CR_SET=0/CAPS base=0 on Z50: the guess must satisfy
++		 * max_clk = rate/4 (vendor get_max_clock) = 50 MHz HS. */
++		rate = 200000000;
+ 	pr_notice("z50: sd: CR_SET %#x CAPS %#x CDR %#x WP_CD %#x -> core clock %u Hz\n",
+ 		  cr, caps, readl(sd + 0x230), readl(sd + 0x210), rate);
+
+--- a/release.py
++++ b/release.py
+@@ -70,8 +70,8 @@
+                 'compatible = "socionext,milbeaut-m10v-sdhci-3.0"; reg = <0x2a100000 0x1000>; '
+                 'interrupts = <0 198 4>; bus-width = <4>; non-removable; no-1-8-v; cap-sd-highspeed; '
+-                'max-frequency = <25000000>; disable-wp; no-sdio; no-mmc; }; };')
++                'max-frequency = <50000000>; disable-wp; no-sdio; no-mmc; }; };')
+ (контекст-строки выше даны по состоянию r102; если apply не прошёл — правка вручную,
+  см. шапку. В собранном release-каталоге то же самое в board.dts:14.)
+
+ДВУХШАГОВЫЙ РЕЖИМ (если 50 МГц даст ошибки чтения на камере):
+  Шаг 1 (25 МГц Default Speed): hunk A применить, hunk B НЕ применять (остаётся 25 МГц):
+        max_clk = 50, f_max = 25 -> шина 25 МГц x 4 бита = 12,5 МБ/с теор.
+  Шаг 2 (50 МГц High Speed): применить hunk B (DT 50 МГц): f_max = 50, ядро выполнит
+        HS-переключение (cap-sd-highspeed уже в DT, сигналинг 3,3 В — no-1-8-v).

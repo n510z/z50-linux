@@ -1,0 +1,14 @@
+179 0        /proc/self/exe panel-touch
+SYNCED
+650.19 878.41
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    6553        0  2988717   112229      289        9      242      626        0    41564   112965        0        0        0        0       83      110
+653.30 883.22
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    6553        0  2988717   112229      289        9      242      626        0    41564   112965        0        0        0        0       83      110
+panel 0x38 firmware register=91
+ 28:       1309          0 GIC-0 110 Level     z50-h264

@@ -1,0 +1,21 @@
+l-wx------    1 0        0               64 Dec  4 08:54 7 -> /run/z50-log/Z50LINUX/boot-0968f13c-5bd9-4425-bd69-fd9acc67c58f.log
+l-wx------    1 0        0               64 Dec  4 08:54 8 -> /run/z50-log/Z50LINUX/POWER.LOG
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+mmc0
+mmc1
+fsfreeze
+halt
+mount
+poweroff
+umount
+2866.08 3857.89
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+/dev/mmcblk0p1 /run/z50-x/root/opt/z50/yt-source.zip exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+    4587        0   334469    14294      797      554   137834    11757        0     6264    26223        0        0        0        0      148      171
+    4587        0   334469    14294      798      554   137834    11758        0     6264    26225        0        0        0        0      149      172
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB

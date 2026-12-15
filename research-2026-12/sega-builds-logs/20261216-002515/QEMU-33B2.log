@@ -1,0 +1,171 @@
+1970/01/01 00:00:05 stage=init.enter
+1970/01/01 00:00:05 stage=filesystems.ready
+1970/01/01 00:00:05 stage=init.version v4z
+1970/01/01 00:00:05 stage=modules.begin
+1970/01/01 00:00:05 journal: serial only (z50.logdev unset)
+1970/01/01 00:00:05 open /modules/order: no such file or directory
+1970/01/01 00:00:05 stage=modules.done
+1970/01/01 00:00:05 stage=desktop.base-open elapsed=4.269504ms assembled=false
+1970/01/01 00:00:05 stage=bluetooth.core socket=ready controllers=0
+1970/01/01 00:00:05 stage=mem MemAvailable=949004 Committed_AS=485380
+1970/01/01 00:00:05 Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 501 / 1428 MiB used
+2026/12/04 08:06:33 open /dev/fb0: no such file or directory
+2026/12/04 08:06:33 stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+2026/12/04 08:06:33 stage=selftest.pass cpus=2 high_pages=0
+2026/12/04 08:06:33 stage=apps.tools elapsed=913.700896ms
+2026/12/04 08:06:33 stage=desktop.mount-begin
+2026/12/04 08:06:36 /run/surf-copy.tgz: OK
+stage=desktop.browser-ready
+stage=desktop.home-persistent
+2026/12/04 08:06:36 stage=desktop.mount-ready elapsed=3.044794112s
+stage=v4.session uptime=10.43
+stage=v4.xvfb uptime=11.61
+2026/12/04 08:06:38 stage=desktop.x-input-open elapsed=5.894138608s
+stage=v4.input uptime=12.039
+stage=v4.wm-input-ready uptime=22.05
+2026/12/04 08:06:49 stage=desktop.x11-ready elapsed=16.298807408s
+/run/z50-x/root/media/Card/:
+total 0
+drwxr-xr-x    2 0        0               60 Jan  1  1970 RETRO
+drwxr-xr-x    3 0        0               60 Jan  1  1970 ROMS
+
+/run/z50-x/root/run/z50-control/:
+total 0
+srw-rw----    1 0        1000             0 Dec  4 08:06 socket
+SEGA-START
+tick=1
+269 (mednafen) D 3 22
+         31
+tick=2
+269 (mednafen) R 89 60
+         37
+dbus-daemon[184]: [session uid=1000 pid=184] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1000 pid=203 comm="xfsettingsd --disable-wm-check")
+dbus-daemon[184]: [session uid=1000 pid=184] Successfully activated service 'org.xfce.Xfconf'
+tick=3
+269 (mednafen) S 141 104
+        145
+
+(xfsettingsd:203): libupower-glib-[1;33mWARNING[0m **: [34m08:06:57.453[0m: Couldn't connect to proxy: Could not connect: No such file or directory
+
+(xfsettingsd:203): xfsettingsd-[1;33mWARNING[0m **: [34m08:06:57.688[0m: Unknown mode '720x480 @ nan' for output screen, aborting.
+tick=4
+269 (mednafen) S 161 122
+        307
+probe
+Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+tick=5
+269 (mednafen) S 441 153
+        376
+tick=6
+269 (mednafen) S 602 171
+        409
+tick=7
+269 (mednafen) S 814 189
+        450
+tick=8
+269 (mednafen) S 1027 210
+        488
+tick=9
+269 (mednafen) S 1242 226
+        532
+tick=10
+269 (mednafen) S 1452 242
+        573
+probe
+tick=11
+269 (mednafen) S 1763 261
+        633
+tick=12
+269 (mednafen) S 1979 279
+        671
+tick=13
+269 (mednafen) S 2197 305
+        707
+tick=14
+269 (mednafen) S 2435 330
+        745
+tick=15
+269 (mednafen) S 2644 351
+        777
+tick=16
+269 (mednafen) S 2855 370
+        812
+tick=17
+269 (mednafen) S 3061 391
+        848
+2026/12/04 08:07:33 stage=mem MemAvailable=855612 Committed_AS=704460
+tick=18
+269 (mednafen) R 3384 419
+        900
+tick=19
+269 (mednafen) S 3594 450
+        934
+tick=20
+269 (mednafen) S 3811 469
+        980
+tick=21
+269 (mednafen) R 4069 492
+       1025
+tick=22
+269 (mednafen) S 4299 512
+       1065
+tick=23
+269 (mednafen) S 4510 526
+       1100
+GAME-EXIT-OK
+pack.gz: OK
+Starting Mednafen 1.29.0
+ Build information:
+   Compiled with gcc 12.2.0
+   Compiled against zlib 1.2.11, running with zlib 1.2.13(flags=0x00000055)
+   Compiled against SDL 2.24.1(https://github.com/libsdl-org/SDL.git@a1d1946dcba6509f0679f507b57e7b228d32e6f8), running with SDL 2.26.5(SDL-release-2.26.5-0-gac13ca9ab (Debian 2.26.5+dfsg-1))
+   Running with libFLAC 1.4.2
+ Base directory: /home/desktop/.local/share/z50-retro
+ Emulation modules: apple2 nes snes gb gba pce lynx md pcfx ngp psx ssfplay vb wswan sms gg sasplay snes_faust pce_fast demo cdplay
+ Opening lockfile...
+ Loading settings from "/home/desktop/.local/share/z50-retro/mednafen.cfg"...
+  Loaded 0 valid settings and 0 unknown settings.
+ Initializing joysticks...
+ Loading "/media/Card/ROMS/SEGA/probe.md"...
+  Applying IPS file "/media/Card/ROMS/SEGA/probe.md.ips"...
+   Failed: Error opening file "/media/Card/ROMS/SEGA/probe.md.ips": No such file or directory
+  Using module: md(Sega Genesis/MegaDrive)
+   Loading override settings from "/home/desktop/.local/share/z50-retro/md.cfg"...
+    Failed: Error opening file "/home/desktop/.local/share/z50-retro/md.cfg": No such file or directory
+   Loading override settings from "/home/desktop/.local/share/z50-retro/pgconfig/probe.md.cfg"...
+    Failed: Error opening file "/home/desktop/.local/share/z50-retro/pgconfig/probe.md.cfg": No such file or directory
+
+   Mapper: ROM
+   SRAM Type:  0x20202020
+   SRAM Start: 0x20202020
+   SRAM End:   0x20202020
+   ROM:       512KiB
+   ROM CRC32: 0xf9394e97
+   ROM MD5:   0x1bc674be034e43c96b86487ac69d9293
+   Header MD5: 0x4b7278a669e66db54b2474749164b5d7
+   Product Code: 00001009-00
+   Domestic name: SONIC THE               HEDGEHOG                
+   Overseas name: SONIC THE               HEDGEHOG                
+   Copyright: (C)SEGA 1991.APR
+   Checksum:  0x264a
+   Supported I/O devices:
+    3-Button Gamepad
+   Supported regions:
+    Japan/Domestic NTSC
+
+   Active Region: Domestic NTSC
+   Active Region Reported: Domestic NTSC
+   Active Multitap(s): No multitap(s).
+
+  Loading cheats from "/home/desktop/.local/share/z50-retro/cheats/md.cht"...
+   Error opening file "/home/desktop/.local/share/z50-retro/cheats/md.cht": No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 720 x 480 x 24 bpp  (Window: 720 x 480)
+  Fullscreen: Yes
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=46, Y=0, W=626, H=480
+SEGA-END
+[   81.155359] reboot: Power down

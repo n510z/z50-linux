@@ -1,0 +1,12 @@
+user if [ "$(cat /proc/625/comm)" = snes25 ] && [ "$(xdotool getwindowfocus getwindowname)" = "Z50 SNES" ]; then (python3 -B -c 'import fcntl,os,time;p="/run/user/1000/retro-mode";f=open(p,"xb",buffering=0);fcntl.flock(f,6);f.write(bytes([4,53,52,39,23,36,38,25,36,0,0]));exec("while os.path.exists(chr(47)+chr(112)+chr(114)+chr(111)+chr(99)+chr(47)+str(625)): time.sleep(.5)");os.unlink(p)') </dev/null >/tmp/lease33.log 2>&1 & else xdotool getwindowfocus getwindowname; fi 
+user sleep 1; cat /tmp/lease33.log; od -An -tu1 /run/user/1000/retro-mode; tail -2 /run/user/1000/retro.log 4  53  52  39  23  36  38  25  36   0   0
+SNES ms=5060 frames=193 displayed=91 target=50 direct=91 busy=0 late=78
+SNES PCM queued=0 dropped=0
+sh tail -2 /run/retro27.stats; pidof pcm33 snes25 stage=retro.lcd elapsed_ms=5015 scans=110 changed=110 direct=110 max_gap_ms=86 wait_us=11846 draw_us=11466 lch29=0
+617 625
+sh tail -3 /run/retro27.stats; pidof pcm33 snes25; head -2 /run/diag33.log stage=retro.lcd elapsed_ms=5027 scans=70 changed=64 direct=70 max_gap_ms=132 wait_us=2995 draw_us=41262 lch29=0
+617 625
+user tail -4 /run/user/1000/retro.log SNES ms=5030 frames=141 displayed=75 target=50 direct=75 busy=0 late=58
+SNES PCM queued=0 dropped=1577
+SNES ms=5002 frames=114 displayed=68 target=50 direct=68 busy=0 late=46
+SNES PCM queued=0 dropped=0

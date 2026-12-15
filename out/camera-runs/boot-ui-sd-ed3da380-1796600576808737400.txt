@@ -1,0 +1,9 @@
+boot_id ed3da380-ff44-4fac-a23b-038e2167a9c7
+<5>[    7.735233] z50: sd: CR_SET 0x0 CAPS 0x21ea0000 CDR 0x1 WP_CD 0x6 -> core clock 50000000 Hz
+<6>[    7.782312] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+<6>[    7.815083] mmc0: new high speed SDXC card at address aaaa
+<12>[   17.727859] z50-init: stage=desktop.base-open elapsed=1.057501915s assembled=false
+<12>[   64.288834] z50-init: stage=desktop.image-verified elapsed=47.639900079s
+<12>[   85.610743] z50-init: stage=desktop.media-ready elapsed=1m8.960260954s
+<12>[   90.703834] z50-init: stage=desktop.mount-ready elapsed=1m14.056475615s
+<12>[  133.684224] z50-init: stage=desktop.x11-ready elapsed=1m57.023066908s

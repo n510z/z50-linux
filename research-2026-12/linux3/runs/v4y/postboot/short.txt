@@ -1,0 +1,24 @@
+1276.70 1646.41
+AVC 3840x2160 frames=2298 period=33.366666ms
+TOTAL 76676 0
+segment 0:30 bytes=20790109
+rc=0
+1277.56 1646.44
+stage=v4.media-ready uptime=1106.633
+stage=v4.preview-frame uptime=1113.668
+  177 0        /proc/self/exe panel-touch
+  594 1000     /tmp/client-media-y /media/Card/DCIM/100NZ_50/DSC_0003.MOV
+  595 1000     movie -preview -file /media/Card/DCIM/100NZ_50/DSC_0003.MOV -seek 0
+  601 1000     /opt/z50/media --frames
+ 28:        901          0 GIC-0 110 Level     z50-h264
+1288.57 1653.05
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+/dev/mmcblk0p1 /run/z50-x/root/opt/z50/yt-source.zip exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/DCIM exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/H264TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/VLC-TEST.MP4 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/Z50CACHE exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/Z50TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/rollback-WI exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/usbtrace4-run1-20261123 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0

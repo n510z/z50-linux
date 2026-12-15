@@ -1,0 +1,18 @@
+sh cat /proc/interrupts | grep h264; /run/movie -movie -frames 24 -file /run/z50-log/DCIM/100NZ_50/DSC_0002.MOV; cat /proc/interrupts | grep h264
+28:          0          0 GIC-0 110 Level     z50-h264
+AVC 3840x2160 frames=501 period=33.366666ms
+segment 0:24 bytes=16804409
+  frame 1: bank=0 3840x2160 y=0xb1000000 c=0xb17e9000 dec=23903us
+  drain 24: bank=10 3840x2160 y=0xba7bb000 c=0xbafa4000 dec=0us
+outputs=24 total=1.834985228s
+ 28:         73          0 GIC-0 110 Level     z50-h264
+sh dmesg | grep -Ei "z50-h264|timeout|decoder|mmc0" | tail -12; cat /proc/loadavg; cat /run/exmcu.stats
+[    0.898672] z50-h264 24070000.video-codec: assigned reserved memory node h264-dma-pool
+[    0.898851] z50-h264 24070000.video-codec: CLKSEL 0x04281000/08/10: 0x100000/0x100000/0x32000000 -> 0x100000/0x100000/0x32000000
+[    0.900364] z50-h264 24070000.video-codec: z50-h264 linux3 ready: IRQ=28 (SPI 78), /dev/z50-h264 + 4K CLKSEL
+[    2.068116] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.107371] mmc0: new high speed SDXC card at address aaaa
+[    2.110164] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[  789.237201] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=1234 result=0
+3.91 5.02 3.32 1/112 971
+loops=77589 rx=4887 invalid=259 timeouts=0 reprobes=162 slow2ms=21

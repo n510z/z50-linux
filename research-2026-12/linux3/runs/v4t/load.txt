@@ -1,0 +1,54 @@
+sh uptime; cat /proc/loadavg; cat /proc/1/stat; cat /proc/196/stat; dmesg | tail -12; which renice; ls -l /run/z50-log/VLC-TEST.MP4
+08:13:24 up 6 min,  0 users,  load average: 4.79, 4.21, 2.16
+4.80 4.21 2.16 2/113 526
+1 (init) S 0 0 0 0 -1 4194304 6950 9287 0 17 2606 1899 286 597 20 0 10 0 0 558510080 3666 4294967295 65536 3514724 3202477840 0 0 0 0 0 2143420159 0 0 0 17 0 0 0 0 0 0 6750208 8242280 26914816 3202478046 3202478052 3202478052 3202478070 0
+196 (exe) R 1 0 0 0 -1 4194560 1404 0 0 0 4541 3457 0 0 20 0 4 0 980 552939520 1958 4294967295 65536 3514724 3204361968 0 0 0 0 0 2143420159 0 0 0 17 1 0 0 0 0 0 6750208 8242280 16125952 3204362179 3204362203 3204362203 3204362221 0
+[  379.811211] z50: alive 370s
+[  379.811242] z50: usb: t+310s: DSTS 0x829220 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 1327 kicks 0 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  384.931284] z50: usb: t+315s: DSTS 0x839210 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 1740 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  384.931448] z50: usb: events waiting, GIC SPI pending 192..287: 0x0 0x2000 0x0
+[  390.051272] z50: alive 380s
+[  390.055276] z50: usb: t+320s: DSTS 0x829300 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 2607 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  395.171325] z50: usb: t+325s: DSTS 0x8391f8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 3468 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  400.291371] z50: usb: t+330s: DSTS 0x8291e8 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 4328 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  400.295939] z50: alive 390s
+[  405.411284] z50: usb: t+335s: DSTS 0x8391d0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 5222 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+[  410.531222] z50: alive 400s
+[  410.531252] z50: usb: t+340s: DSTS 0x8291c0 DCTL 0x8cf00a00 GEVNTCOUNT 0x0 GEVNTSIZ 0x1000 ADR 0x82780000 phy 0x40 irq 32 count 5288 kicks 1 DALEPENA 0x2f DEPCMD 0x6 0x10006 0x30007 0x20007
+-rwxr-xr-x    1 0        0             2279 Dec  4  2026 /run/z50-log/VLC-TEST.MP4
+sh ps | head -35 | cut -c1-65
+PID   USER     COMMAND
+    1 0        /init
+    2 0        [kthreadd]
+    3 0        [rcu_gp]
+    4 0        [rcu_par_gp]
+    5 0        [slub_flushwq]
+    6 0        [netns]
+    7 0        [kworker/0:0-eve]
+    9 0        [kworker/u4:0-ev]
+   10 0        [mm_percpu_wq]
+   11 0        [ksoftirqd/0]
+   12 0        [rcu_preempt]
+   13 0        [migration/0]
+   14 0        [cpuhp/0]
+   15 0        [cpuhp/1]
+   16 0        [migration/1]
+   17 0        [ksoftirqd/1]
+   20 0        [kworker/0:1-eve]
+   21 0        [kdevtmpfs]
+   22 0        [inet_frag_wq]
+   23 0        [oom_reaper]
+   24 0        [writeback]
+   25 0        [kcompactd0]
+   26 0        [kblockd]
+   27 0        [kworker/0:1H-kb]
+   28 0        [cfg80211]
+   30 0        [kswapd0]
+   31 0        [kworker/1:1-eve]
+   32 0        [mld]
+   33 0        [kworker/1:1H-kb]
+   34 0        [ipv6_addrconf]
+   38 0        [z50beat]
+   41 0        [z50usb]
+   68 0        [kworker/1:2-mm_]
+   69 0        [z50klog]

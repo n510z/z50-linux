@@ -1,0 +1,54 @@
+08:29:09 up 22 min,  0 users,  load average: 3.56, 3.63, 3.15
+/dev/mmcblk0p1 /run/z50-log exfat rw,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+tmpfs /run/z50-x tmpfs rw,relatime,size=32768k,mode=755 0 0
+/dev/loop0 /run/z50-x/lower squashfs ro,relatime,errors=continue 0 0
+/dev/loop1 /run/z50-x/apps squashfs ro,relatime,errors=continue 0 0
+overlay /run/z50-x/root overlay rw,relatime,lowerdir=/run/z50-x/apps:/run/z50-x/lower,upperdir=/run/z50-x/upper,workdir=/run/z50-x/work 0 0
+proc /run/z50-x/root/proc proc rw,nosuid,nodev,noexec,relatime 0 0
+sysfs /run/z50-x/root/sys sysfs ro,nosuid,nodev,noexec,relatime 0 0
+devpts /run/z50-x/root/dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=666 0 0
+devtmpfs /run/z50-x/root/dev/null devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/zero devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/full devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/random devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/urandom devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/tty devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/z50-h264 devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/z50-gevg devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+devtmpfs /run/z50-x/root/dev/uhid devtmpfs rw,relatime,size=848772k,nr_inodes=154575,mode=755 0 0
+/dev/loop2 /run/z50-x/root/home/desktop ext4 rw,sync,nosuid,nodev,noexec,noatime 0 0
+tmpfs /run/z50-x/root/run/user/1000/cache tmpfs rw,nosuid,nodev,relatime,size=65536k,mode=700,uid=1000,gid=1000 0 0
+/dev/mmcblk0p1 /run/z50-x/root/opt/z50/yt-source.zip exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/DCIM exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/H264TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/VLC-TEST.MP4 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/Z50TEST exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/rollback-WI exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/dev/mmcblk0p1 /run/z50-x/root/media/Card/usbtrace4-run1-20261123 exfat ro,nosuid,nodev,noexec,relatime,fmask=0022,dmask=0022,iocharset=utf8,errors=remount-ro 0 0
+/usr/bin/xdotool
+bluetooth.py
+bluetoothd
+browser.py
+focus.py
+input.py
+jwmrc
+launch.sh
+lcd_video.py
+prewarm.py
+session.sh
+startup-pages.json
+wallpaper.jpg
+youtube.py
+yt-source.zip
+yt.sha256
+/bin/sh: 1: xrandr: not found
+/bin/sh: 1: xset: not found
+
+[exit status 127]
+cpu  40939 0 27506 183879 229 0 26 0 0 0
+cpu0 20366 0 13591 92166 100 0 12 0 0 0
+cpu1 20573 0 13915 91713 129 0 13 0 0 0
+   98 0        /proc/self/exe exmcu-rx
+ 1016 0        /bin/busybox sh -c cat /proc/stat | head -3; ps | grep exmcu
+ 1019 0        {ps} /bin/busybox sh -c cat /proc/stat | head -3; ps | grep exmcu
+ 1020 0        grep exmcu

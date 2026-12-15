@@ -1,0 +1,15 @@
+177 0        /proc/self/exe panel-touch
+  594 1000     [client-media-y]
+  601 1000     [media]
+SYNCED
+1313.64 1677.98
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    5047        0   756847    27363      381       13      307      883        0     3760    28378        0        0        0        0      112      131
+1316.76 1682.91
+Dirty:                 0 kB
+Writeback:             0 kB
+WritebackTmp:          0 kB
+    5047        0   756847    27363      381       13      307      883        0     3760    28378        0        0        0        0      112      131
+panel 0x38 firmware register=91

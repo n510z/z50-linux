@@ -1,0 +1,65 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+perf-overclock/coord-pgdump/extract_pgdump.py	1756	2026-12-04	Coordinator: extract the kernel's own page dump (z50_stages.pgdump=1) from a camera transcript.		
+perf-overclock/oc-clock/deep_sites.py	2862	2026-12-04	Deep look at 0x04264xxx literal sites: dump words around site, wider search for users,	capstone	USERPATH FWREF
+perf-overclock/oc-clock/disasm_pll.py	2140	2026-12-04	Find literal references to 0x04264xxx in EG image and DSC bootloader dump,	capstone	USERPATH FWREF
+perf-overclock/oc-clock/disasm_sites.py	2391	2026-12-04	Disassemble context before/after each literal site in EG image.	capstone	USERPATH FWREF
+perf-overclock/oc-clock/oc_check_coord.py	1828	2026-12-04	Coordinator spot-check of the OC agent's static claims (read-only; local script, data via argv).	capstone	
+perf-overclock/oc-clock/scan_movt.py	2689	2026-12-04	Scan EG image for movw/movt pairs building 0x0426xxxx / 0x0428xxxx / 0x0427xxxx addresses.	capstone	USERPATH FWREF
+perf-overclock/ui-perf/candidates/journal_linux.go	5062	2026-12-04	Only use an explicitly prepared card. Keep each boot in its own file.		
+perf-overclock/ui-perf/candidates/lcd_linux.go	6764	2026-12-04	Generated from camera runs 91-94, with scanout redirected to reserved DDR. go:embed lcd_sequence.txt		
+perf-overclock/ui-perf/candidates/lcd_pixels.go	4181	2026-12-04	The stock GRIPO=0x02000301 selects bytes Y0,Y1,Cb,Cr, not YUYV. Stock GRY2R has unity Y gain (0x40), not studio-range 1.164 gain;		
+perf-overclock/ui-perf/candidates/lcd_pokedelay_test.go	704	2026-12-04			
+perf-overclock/ui-perf/candidates/xdesktop_linux.go	20628	2026-12-04			
+perf-overclock/ui-perf/candidates/xdesktop_linux_test.go	5762	2026-12-04	refModel reproduces the pre-optimization render semantics independently of production code: a full RGBA mirror, a YYUV staging shadow that starts as a		
+socionext-lcd/a2-emulator/src/encmodel.h	14728	2026-11-24	encmodel.h — ПРОТОТИП У3: модель регистра управления/статуса кодера H.264 Nikon Z50 (блок 0x24070000).		
+socionext-lcd/a2-emulator/src/encmodel_test.c	12359	2026-11-24	encmodel_test.c — тест модели encmodel.h на хосте (без QEMU, без прошивки). Колбэки pick_frame / encode_frame — заглушки: они НЕ забирают кадр из гостевой RAM и НЕ кодиру		
+socionext-lcd/a2-emulator/src/find_calls.py	4455	2026-11-24	find_calls.py — найти в образе EG (Thumb-2) все команды BL/BLX с заданной целью и показать контекст.	capstone, numpy	
+socionext-lcd/a2-emulator/src/mp4build.py	23233	2026-11-24	mp4build.py — ПРОТОТИП У3: файл видео с ЗАДАННОЙ геометрией + независимая проверка.	av, fractions, numpy	
+socionext-lcd/a2b-opengate/src/apply_final_edits.py	15063	2026-11-24	apply_final_edits.py - разовая правка notes/OPEN-GATE-PLAN-RU.md после возобновления:		USERPATH
+socionext-lcd/a2b-opengate/src/apply_final_edits2.py	4315	2026-11-24	apply_final_edits2.py - вторая разовая правка notes/OPEN-GATE-PLAN-RU.md (после второго		
+socionext-lcd/a2b-opengate/src/apply_final_edits3.py	3849	2026-11-24	apply_final_edits3.py - третья разовая правка notes/OPEN-GATE-PLAN-RU.md (после второго		
+socionext-lcd/a2b-opengate/src/apply_final_edits4.py	3131	2026-11-24	apply_final_edits4.py - четвёртая разовая правка notes/OPEN-GATE-PLAN-RU.md: §8 (пункт про		
+socionext-lcd/a2b-opengate/src/apply_final_edits5.py	1867	2026-11-24	apply_final_edits5.py - пятая разовая правка notes/OPEN-GATE-PLAN-RU.md: в §10.3 снимает		USERPATH
+socionext-lcd/a2b-opengate/src/atlas_lookup.py	2249	2026-11-24	atlas_lookup.py - поиск функций в атласе firewere (INDEX.csv) по адресу и по имени.		
+socionext-lcd/a2b-opengate/src/ctx.py	1840	2026-11-24	ctx.py - контекст байтов вокруг вхождений строки или адреса (только чтение).		
+socionext-lcd/a2b-opengate/src/disasm.py	1386	2026-11-24	disasm.py - линейный листинг Thumb-кода образа (capstone) с переподгонкой после	capstone	
+socionext-lcd/a2b-opengate/src/dump_u16.py	548	2026-11-24	dump_u16.py - печать u16-слов образа по адресу (только чтение).		
+socionext-lcd/a2b-opengate/src/dump_u32.py	549	2026-11-24	dump_u32.py - печать u32-слов образа по адресу (только чтение).		
+socionext-lcd/a2b-opengate/src/find_callers.py	4358	2026-11-24	find_callers.py - кто вызывает функции в EG (Z50/Z30): прямые BL/BLX, литеральные указатели,	capstone	
+socionext-lcd/a2b-opengate/src/find_mapping.py	1965	2026-11-24	find_mapping.py - поиск таблицы «индекс размера/частоты -> (код размера, код частоты)»		
+socionext-lcd/a2b-opengate/src/xrefs_range.py	3518	2026-11-24	xrefs_range.py - кто ссылается на диапазон адресов данных в EG (Z50/Z30). Только чтение.	capstone	
+socionext-lcd/a3-lcd-power/bref.py	2519	2026-11-24	All short (16-bit) B/Bcc/BL/BLX and long branch references to targets in the EG image.		USERPATH
+socionext-lcd/a3-lcd-power/dumpd.py	2725	2026-11-24	Dump helper for stock snapshots (dump-1 *.bin) and eg_boot_mmio_trace.txt. Usage: dumpd.py COMMAND		USERPATH
+socionext-lcd/a3-lcd-power/extool.py	2521	2026-11-24	EX MCU (ex1630, Cortex-M4 Thumb, flash 0x08000000) helpers.	capstone	USERPATH
+socionext-lcd/a3-lcd-power/mmioscan.py	2799	2026-11-24	Find every code reference to an MMIO range in the EG image: PC-relative literal loads and movw/movt pairs.	capstone	USERPATH
+socionext-lcd/a3-lcd-power/pintab.py	2061	2026-11-24	Compile pin table from lcd-probe-20261123 emu logs.		USERPATH
+socionext-lcd/a3-lcd-power/pintable.py	1558	2026-11-24	Pin table of EG (record base 0xC180230C in RAM .data, 0x38 bytes per pin id):		USERPATH
+socionext-lcd/a3-lcd-power/relib.py	6634	2026-11-24	Static RE helpers for Nikon Z50 EG (SoC, Thumb-2, base 0x10020000) and EX MCU (Cortex-M4, flash 0x08000000).	capstone	USERPATH
+socionext-lcd/a3-lcd-power/summ_logs.py	2438	2026-11-24	Summary of the Unicorn LCD-session logs (lcd-probe-20261123/emu-*.json*). Read-only.		USERPATH
+socionext-lcd/a4-linuxapp/src/build_linuxapp.py	6307	2026-11-24	A4: сборка LINUXAPP — NKA-приложение «запустить Linux из работающего стока» и его DTB. python -I -B build_linuxapp.py --kit Z:\proshivka\линукс\out\linux-r48 --out ..\out	build_nka	USERPATH
+socionext-lcd/a4-linuxapp/src/disasm_probe.py	862	2026-11-24	A4: дизассемблер-зонд стока (только чтение образа). python -I -B disasm_probe.py IMG BASE start:end[:arm/thumb] ...	capstone	
+socionext-lcd/a4-linuxapp/src/gic_scan.py	1112	2026-11-24	A4: поиск обращений к GIC (SGIR/CPENDSGIR/SPENDSGIR/ITARGETSR/IARENABLER/PMR/CTLR) в коде ядра и	capstone	
+socionext-lcd/a4-linuxapp/src/l1table_probe.py	2392	2026-11-24	A4: статический зонд L1-таблицы стока (TTBR0 = 0x10030000 = offset 0x10000 образа EG). Только чтение. python -I -B l1table_probe.py <z50-eg-stock.bin> [live-table.bin]		FWREF
+socionext-lcd/a4-linuxapp/src/linuxapp.c	31317	2026-11-25	LINUXAPP: boot Linux on the Nikon Z50 from the RUNNING stock firmware (NKA application, way I of docs 46/48).		
+socionext-lcd/a4-linuxapp/src/park_stub.py	977	2026-11-24	A4: ассемблирует цикл парковки ядра-1 (выполняется из SRAM 0x04008C00 с выключенной MMU) и печатает	keystone	
+socionext-lcd/a4-linuxapp/src/test_linuxapp.py	30293	2026-11-25	LINUXAPP (NKA application, src\\linuxapp.c) as compiled ARM code in Unicorn.	build_nka, capstone, keystone, test_apps_s140, unicorn	USERPATH
+socionext-lcd/a5-lcd-controller/src/clkstop_args.py	1838	2026-11-24	List every call of FUN_1020681a (CLKSTOP gate helper) with the constants passed in r1 (id) and r2 (on/off),		
+socionext-lcd/a5-lcd-controller/src/fw_callgraph.py	6664	2026-11-24	Static call graph of the Z50 stock firmware (EG1630 C2.60, base 0x10020000).		
+socionext-lcd/a5-lcd-controller/src/movwt.py	1824	2026-11-25	Find Thumb-2 movw/movt pairs (and pc-relative literal loads) producing a 32-bit constant.		
+socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c	39562	2026-11-25	nikon-z50-fb.c - skeleton fbdev driver for the Nikon Z50 built-in LCD (720x480). Status: SKELETON. Written from register traces and the Socionext M10V SDK headers		
+socionext-lcd/a5-lcd-controller/src/replay_diff.py	1499	2026-11-24	Extract non-SPI commands from LCD probe replay logs / command lists.		
+socionext-lcd/a5-lcd-controller/src/test_fb_sequence.py	29599	2026-11-24	SDK register map of one MAIN instance: offsets that exist (per sub-block)		USERPATH
+socionext-lcd/main/patch_doc47_v2.py	6122	2026-11-24	Дополнение docs/47 проверенными координатором результатами агентов (24.11, вечер):		USERPATH
+socionext-lcd/main/patch_doc47_v3.py	6146	2026-11-24	Дополнение docs/47 финальными результатами агента A2b (open gate, 24.11 вечер).		USERPATH
+socionext-lcd/main/patch_doc47_v4.py	8157	2026-11-24	docs/47, правка v4: финальные результаты агента A2a (a2-emulator\\notes\\FINAL-RU.md v4) по эмулятору-рекордеру.		USERPATH
+socionext-lcd/main/patch_doc48_v2.py	12066	2026-11-24	Внесение поправок из рецензии A5 (REVIEW-OF-COORDINATOR-FILES-RU.md) в docs/48.		USERPATH
+socionext-lcd/main/patch_doc48_v3.py	17522	2026-11-24	docs/48, правка v3: финальные результаты агента A3 (a3-lcd-power\\INTERIM-RU.md v4) + новая схема опытов A–D.		USERPATH
+socionext-lcd/main/patch_totals_v2.py	10965	2026-11-25	Слияние финалов A5 и A1 (25.11) в оба сводных MD и docs/48. Запуск: python -I -X utf8 patch_totals_v2.py		USERPATH
+socionext-lcd/main/clkstop/decode_clkstop.py	5632	2026-11-24	Декодер CLKSTOP1..5 (CHIPTOP) Nikon Z50: 0x04280078 + (n-1)*4.		
+socionext-lcd/main/clkstop/list_ports.ps1	654	2026-11-24	Only lists serial ports (read-only check whether the camera's USB console is attached).		
+socionext-lcd/main/clkstop/make_replay11.py	5226	2026-11-24	Сборка файлов команд для USB-консоли Linux Z50 из лучшего прогона replay-10.		USERPATH
+socionext-lcd/main/emu-video/stop_emurec.ps1	442	2026-11-24	Stops only the recorder processes started from this experiment folder (emurec.py).		
+socionext-lcd/main/emu-video/test_emurec.sh	3971	2026-11-24	Тесты emurec.py исполнением (24.11.2026, v3): обычный и фрагментированный selftest, автовыход по --idle,	PIL, av	
+socionext-lcd/main/lcd/make_lcd_tests.py	4954	2026-11-24	Файлы команд для USB-консоли Linux Z50: настоящие различия «сток с живой картинкой» против Linux.		USERPATH
+socionext-lcd/main/lcd/make_replay14.py	10769	2026-11-25	replay-14 v3 — команды для USB-консоли Linux Z50: разделяющая схема A3 + правки A5 (24.11.2026, вечер).		USERPATH
+socionext-lcd/main/spi8/find_spi_users.py	2583	2026-11-24	Кто в прошивке EG обращается к SPI-каналам 0x2C0A08xx (канал 8) и 0x2C0A09xx (канал 9, панель).		USERPATH

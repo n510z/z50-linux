@@ -1,0 +1,34 @@
+b8f681fe-d339-41cd-8870-eb6b9bd61755
+591.90 808.93
+[    2.072999] mmc0: SDHCI controller on f_sdh30 [2a100000.mmc] using ADMA
+[    2.088696] z50-init: stage=init.version v4w
+[    2.095570] z50-init: stage=lcd.begin attempt=1
+[    2.114259] mmc0: new high speed SDXC card at address aaaa
+[    2.120193] mmcblk0: mmc0:aaaa SR64G 59.5 GiB 
+[    2.258515] exFAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    3.164561] z50-init: stage=loader.file name=ZIMAGE read_ms=16590 crc_ms=3300
+[    3.173452] z50-init: stage=loader.file name=Z50.DTB read_ms=193 crc_ms=2
+[    3.205629] z50-init: stage=loader.file name=INITRD.GZ read_ms=8779 crc_ms=1721
+[    3.214097] z50-init: stage=loader.timers entry_ms=5653 io_phase_ms=32136 remap_ms=35730 total_ms=73520
+[    3.220027] z50-init: stage=loader.files span_ms=30591 counter_low=1813899292
+[    3.268877] z50-init: stage=desktop.base-open elapsed=4.285979ms assembled=false
+[    4.723919] z50-init: stage=apps.tools elapsed=1.356515353s
+[    4.736673] z50-init: stage=desktop.mount-begin
+[    7.145640] z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+[    7.227883] z50-init: stage=display.open width=720 height=480
+[    7.333533] z50-init: stage=display.shield initial=true
+[    7.339799] z50-init: stage=display.splash-present
+[    7.437666] z50-init: stage=display.mode-begin mode=yyuv
+[    8.574188] z50-init: stage=display.first-frame desktop-splash
+[   12.217603] stage=desktop.browser-ready
+[   12.217603] stage=desktop.home-persistent
+[   12.229466] z50-init: stage=desktop.mount-ready elapsed=8.960858157s
+[   18.252336] z50-init: stage=desktop.x-input-open elapsed=14.969227401s
+[   42.364938] z50-init: stage=desktop.x11-ready elapsed=39.079552066s
+[   42.721148] z50-init: stage=display.x11-frame
+ 28:       3604          0 GIC-0 110 Level     z50-h264
+MemTotal:        1708644 kB
+MemFree:         1440472 kB
+MemAvailable:    1579340 kB
+Buffers:            1440 kB
+Cached:           221940 kB

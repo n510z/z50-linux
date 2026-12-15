@@ -1,0 +1,23 @@
+sh ps | grep -E "movie|z50/media" | head -4; cat /proc/interrupts | grep h264; dmesg | grep -Ei "z50-h264|timeout|hung|I/O error|traps" | tail -9; cat /run/filmrelay2.log
+1206 1000     /opt/z50/media /media/Card/DCIM/100NZ_50/DSC_0002.MOV
+ 1254 0        /bin/busybox sh -c ps | grep -E "movie|z50/media" | head -4; cat /proc/interrupts | grep h264; dmesg | grep -Ei "z50-h264|timeout|hung|I/O error|traps" | tail -9; cat /run/filmrelay2.log
+ 1255 0        {ps} /bin/busybox sh -c ps | grep -E "movie|z50/media" | head -4; cat /proc/interrupts | grep h264; dmesg | grep -Ei "z50-h264|timeout|hung|I/O error|traps" | tail -9; cat /run/filmrelay2.log
+ 1256 0        grep -E movie|z50/media
+ 28:       2521          0 GIC-0 110 Level     z50-h264
+[ 1370.640223] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=171 result=0
+[ 1544.248943] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=2685 result=0
+[ 1547.736204] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=169 result=0
+[ 1551.231948] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=47 result=0
+[ 1554.704107] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=3929 result=0
+[ 1558.114456] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=65 result=0
+[ 1561.441917] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=55 result=0
+[ 1564.246688] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=412 result=0
+[ 1612.528182] z50-h264 24070000.video-codec: codec close (irq): raw=0x80 elapsed_us=70 result=0
+peek 0x20146880 1
+20146880: 000000ff
+peek 0x20144200 3
+20144200: 00300000 01e002d0 03020100
+peek 0xdfd9a600 2
+dfd9a600: ffffffff ffffffff
+peek 0xdfd80000 2
+dfd80000: ffffffff ffffffff

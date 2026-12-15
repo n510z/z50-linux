@@ -1,0 +1,29 @@
+user test "$(xdotool getwindowfocus getwindowname)" = Browser && xdotool key Escape mouseup 1; sleep 2; xdotool mousemove 203 253 click 1; sleep 1; xwininfo -root -tree|head -25
+xwininfo: Window id: 0x42 (the root window) (has no name)
+
+  Root window id: 0x42 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     19 children:
+     0xa00a47 "querycheck.py": ("querycheck.py" "Querycheck.py")  1x1+-99+-99  +-99+-99
+        1 child:
+        0xa00a48 (has no name): ()  1x1+-1+-1  +-100+-100
+     0xa00931 "querycheck.py": ("querycheck.py" "Querycheck.py")  1x1+-99+-99  +-99+-99
+        1 child:
+        0xa00932 (has no name): ()  1x1+-1+-1  +-100+-100
+     0xc00001 "WebKitWebProcess": ("WebKitWebProcess" "WebKitWebProcess")  10x10+10+10  +10+10
+     0xa0000e (has no name): ()  1x1+-1+-1  +-1+-1
+     0xa0000a "querycheck.py": ()  10x10+-100+-100  +-100+-100
+     0xa00001 "querycheck.py": ("querycheck.py" "")  10x10+10+10  +10+10
+     0x600018 "netsurf-gtk": ("netsurf-gtk" "Netsurf-gtk")  2x2+0+0  +0+0
+        1 child:
+        0x600019 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x600001 "netsurf-gtk": ("netsurf-gtk" "Netsurf-gtk")  10x10+10+10  +10+10
+     0x1000001 (has no name): ()  10x10+-20+-20  +-20+-20
+     0x400874 (has no name): ()  720x54+0+426  +0+426
+     0x40205e (has no name): ()  720x426+0+0  +0+0
+        1 child:
+        0xa00002 "Browser": ("querycheck.py" "Querycheck.py")  716x384+2+40  +2+40
+user test "$(xdotool getwindowfocus getwindowname)" = Browser && printf 'move 200 325\ntouch 1 1\nmove 200 128\nbutton 1 0\n' | /opt/z50/input-v --replay; xdotool getmouselocation
+x:200 y:128 screen:0 window:10485762
+sh sleep 4; cat /proc/uptime
+2334.94 2356.22
