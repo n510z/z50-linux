@@ -40,7 +40,7 @@ Soptik1290 tools:
 - cim_emulator_loader.py (435) — direct boot of a .cim: decryption, U-Boot A/B imitation, auto-search of the Qt resource tables (DATA_BASE by the signature "...\x1aimport QtQuick", NAMES_BASE by UTF-16BE "controlscreen"+hash) in ANY version of victory-gui, a QML cache, boot of the UI emulator.
 - arm_emulator/ — Docker+qemu-armhf: rootfs.tar.bz2 from the rootfs-item is unpacked into a chroot, victory-gui is replaced, patch_libm.py fixes GLIBC for Mesa swrast; mock_hardware_dbus.py replaces the hardware D-Bus.
 
-scanfsec/cim-diffs-public: ready-made diffs of 100+ version pairs; the generator cim-diffs.py (autodiff/scan/products/versions via api.hasselblad.com); each pair: README.md (a human report: CIM items +0/-0/~, the file tree by top-dir, ELF symbols +funcs/-objs, new strings, scripts, lens firmware hex regions) + result.json.gz. Diff layers: CIM items / OTA images / filesystem tree / ELF symbols / strings / scripts&configs / lens firmware.
+scanfsec/cim-diffs-public: ready-made diffs of 100+ version pairs; the generator cim-diffs.py (autodiff/scan/products/versions via api.hasselblad.com); each pair: [README.md](README.md) (a human report: CIM items +0/-0/~, the file tree by top-dir, ELF symbols +funcs/-objs, new strings, scripts, lens firmware hex regions) + result.json.gz. Diff layers: CIM items / OTA images / filesystem tree / ELF symbols / strings / scripts&configs / lens firmware.
 
 WeiCheng97 (X2D 5g-unlock): firmware/tools/extract_cim.py, repack_cim_adb.py, repack_cim_region.py, verify_cim.py.
 - Inject: a shell block is inserted at the start of hbl-post-upgrade (after the first line): setprop sys.usb.config none / rndis,mass_storage,bulk,acm,adb; sed -i setup_usb.sh for persistence; log in /data/adb_enable.log.
@@ -57,7 +57,7 @@ scanfsec/hasselblad-x-unleashed: hasselblad_monitor/kernel_runtime/uvc_ssp_guard
 
 ## 3. WonderLantern nikon-fw-key-tool (the reference recovery of the XOR tables and K8)
 
-README.md describes the method in full. Format: a 32-byte plaintext header [20B SHA1 digest][12B unknown], body: 32 spaces, BE32 count, BE32 dirsize=48+32*count, a directory of 32B records [name16][off BE32][len BE32][8 zeros], the modules back to back, each ends with a BE16 CRC, the packet CRC BE16, 14 zeros. CRC-16/CCITT poly 0x1021 init 0; CRC(payload||CRC)==0 → the packet CRC does not catch a modification of a module with a recomputed module CRC (both levels must be checked).
+[README.md](README.md) describes the method in full. Format: a 32-byte plaintext header [20B SHA1 digest][12B unknown], body: 32 spaces, BE32 count, BE32 dirsize=48+32*count, a directory of 32B records [name16][off BE32][len BE32][8 zeros], the modules back to back, each ends with a BE16 CRC, the packet CRC BE16, 14 zeros. CRC-16/CCITT poly 0x1021 init 0; CRC(payload||CRC)==0 → the packet CRC does not catch a modification of a module with a recomputed module CRC (both levels must be checked).
 XOR: plain[i] = cipher[i] ^ T1[i&0xFF] ^ T2[(i>>8)&0xFF] ^ T3[(i>>16)&0xFF], period 2^24.
 extract_key.py 5 stages (from the README):
  1. T1 up to a constant: the repeating sectors = fill; normalization by the first byte gives T1^T1[0].

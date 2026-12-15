@@ -46,7 +46,7 @@ Outside USB, the DDR ports 0x0426F000 differ (12 identical ports: stock 0x82/0x8
 
 ## 4. USBTRACE4 (EG1630XX) — a direct search for the moment of revival in the stock firmware
 
-The folder `линукс/usbtrace` (`README-USBTRACE4-RU.md`, `CURRENT-USBTRACE4.txt`). In brief:
+The folder `линукс/usbtrace` ([`README-USBTRACE4-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE4-RU.md), `CURRENT-USBTRACE4.txt`). In brief:
 - USBTRACE3 + 5 intercepts: 11 module start/gateway 0x103303c2, 12 USB enabling 0x1033175e, 13 the IRQ 237 handler
   0x10330308 (cable), 14 the event dispatcher 0x1036a164, 15 the path to init 0x1036aed8;
 - on every call of hooks 2–15 (≈30 thousand per session) — a GEVNTADR write test (the old value is returned right away;
@@ -88,7 +88,7 @@ the listed candidates.
 With `--calibration-nor --paired-tg --sd-image` (the new flag `boot_health.py --paired-tg`) the power for the first time reaches
 state 4; all the boot stages are passed. The write-protection mask (0x1034fb54 = PTP 0xD0A4) became 0x4000 — exactly like the
 live reading on the camera in video mode. The REC button (`emulator/rec_ui_probe.py`) does not start recording yet: the REC icon
-is crossed out, the time is "--m--s", "Err" is blinking. In detail: `emulator/S167-STATUS-RU.md`.
+is crossed out, the time is "--m--s", "Err" is blinking. In detail: [`emulator/S167-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S167-STATUS-RU.md).
 
 ## 8. The results on the camera (23.11.2026) and r45
 

@@ -138,7 +138,7 @@ By priority:
 5. **The IPL "DSC BootLoader"** (the first 128 KB, `mv10/evidence/camera/HWBOOT-4-2026-11-14.BIN`): what it leaves to
    the main firmware and what is absent under SAPP (SAPP starts from the same ROM, but the IPL possibly does not reach some of the steps).
 6. **A cross-check with the Sony ZV-E10** (the same USB block, `mv10/sources/sony-zve10-gpl-2.02/.../usb_otg.c` pp. 304–327,
-   `mv10/docs/40-SONY-ZVE10-USB-REPOS-RU.md`): USB30DRD_ACLK, IPRESET2 bits 9/10, TXVREFTUNE, ADPADDR/ADPDATA.
+   [`mv10/docs/40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md)): USB30DRD_ACLK, IPRESET2 bits 9/10, TXVREFTUNE, ADPADDR/ADPDATA.
    Find on the Z50 the exact equivalents of exactly the bus ACLK (do not confuse with the core clocks), including in NIC/GPV.
 7. A cheap check on the camera, if needed: an NKA application in the stock firmware without a cable writes GEVNTADR and reads it back
    (it will show, "is the BMU dead in the stock firmware before the cable", by a write, not by a read). The template — `линукс/sapp/session-2026-11-22/usbclk.c`
@@ -159,9 +159,9 @@ By priority:
 
 | What | Path |
 |---|---|
-| The log of the USB work progress | `mv10/docs/41-USB-HANDOFF-RU.md` (§10–10.9) |
+| The log of the USB work progress | [`mv10/docs/41-USB-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/41-USB-HANDOFF-RU.md) (§10–10.9) |
 | The build environment, the timeline r1–r26 | `линукс/buildenv/README-RU.md` |
 | The runs from the camera | `линукс/out/camera-runs/runNN-*`, `usbclk*` |
-| USBTRACE2/3 (the stock logs) | `линукс/usbtrace/`, `camera-runs/run1-*`, `run2-usbtrace3-*` |
+| USBTRACE2/3 (the stock logs) | [`линукс/usbtrace/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/usbtrace), `camera-runs/run1-*`, `run2-usbtrace3-*` |
 | The r39–r43 bundles | `линукс/out/linux-rNN`, `out/release-sapp2-rNN` |
 | The session scripts | `линукс/sapp/session-2026-11-22*`, `session-2026-11-23-r42`, `-r43` |

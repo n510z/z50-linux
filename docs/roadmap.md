@@ -13,17 +13,17 @@ decisions — at the end.
 
 | # | Change | Where | Expected effect | Risk |
 |---|---|---|---|---|
-| Q1 | `loglevel=3` instead of 7; the early z50card console writes only to the ring until panic | DT bootargs, `z50-stages.c` | 1.5–3.5 s [HYP] (camera 4.5 s / QEMU 1.15 s) | low |
-| Q2 | `-Os` → `-O2` (`CONFIG_CC_OPTIMIZE_FOR_PERFORMANCE`), `-mtune=cortex-a7` | config, `build-kernel.sh` | 5–15 % of initcalls and the Go startup [HYP] | low |
-| Q3 | Defer non-essential starts (the Wi-Fi probe, X) until first use | `main_linux.go` | earlier first frames | low |
-| Q4 | Shorten the LCD-replay pauses (2 ms × 1082 ≈ 2.2 s): down to 0.3–0.5 ms or grouped | `lcd_linux.go` | 1–2 s [HYP] | medium: the pauses may have been tuned empirically |
+| Q1 | `loglevel=3` instead of 7; the early z50card console writes only to the ring until panic | DT bootargs, [`z50-stages.c`](../z50-stages.c) | 1.5–3.5 s [HYP] (camera 4.5 s / QEMU 1.15 s) | low |
+| Q2 | `-Os` → `-O2` (`CONFIG_CC_OPTIMIZE_FOR_PERFORMANCE`), `-mtune=cortex-a7` | config, [`build-kernel.sh`](../build-kernel.sh) | 5–15 % of initcalls and the Go startup [HYP] | low |
+| Q3 | Defer non-essential starts (the Wi-Fi probe, X) until first use | [`main_linux.go`](../main_linux.go) | earlier first frames | low |
+| Q4 | Shorten the LCD-replay pauses (2 ms × 1082 ≈ 2.2 s): down to 0.3–0.5 ms or grouped | [`lcd_linux.go`](../lcd_linux.go) | 1–2 s [HYP] | medium: the pauses may have been tuned empirically |
 | Q5 | Remove pr_notice from the hot path | patches | 0.1–0.3 s [HYP] | zero |
 | D1 | Slim the multi_v7 config (2453 lines → a board minimum) | config | 0.5–1.5 s of initcalls [HYP] | medium |
 | D2 | `CONFIG_THUMB2_KERNEL=y` (32 KB I-cache, no L2) | config | 10–30 % of initcalls [HYP] | medium: patch regression |
 | D3 | PREEMPT instead of PREEMPT_NONE | config | a more responsive UI, boot +0.1–0.3 s [HYP] | low-medium |
 | D4 | Bring the display up in the loader (LNXSTG) | `sapp/build_sapp_linux.py` | 1–2 s out of /init [HYP] | medium-high |
 | D5 | `CONFIG_PERF_EVENTS` + ARM PMU | config | 0 direct; an instrument | low |
-| SD1 | The card clock 12.5 → 25/50 MHz (the reference in `z50_sd_clocks` + the driver limit) | `tools/sd-clock/sd-clock.patch` | −22…−26 s of boot `[CALC]` — only if the bottleneck is the clock; first “Step 0” without a rebuild | card read errors |
+| SD1 | The card clock 12.5 → 25/50 MHz (the reference in `z50_sd_clocks` + the driver limit) | [`tools/sd-clock/sd-clock.patch`](../tools/sd-clock/sd-clock.patch) | −22…−26 s of boot `[CALC]` — only if the bottleneck is the clock; first “Step 0” without a rebuild | card read errors |
 
 Already done (do not repeat): the direct uncompressed Image instead of the
 decompressor (−8 s); the initramfs is small (unpack ~40 ms); no modules. In the

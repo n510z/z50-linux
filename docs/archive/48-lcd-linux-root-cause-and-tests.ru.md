@@ -5,7 +5,7 @@
 > Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md, 2026-11-24.
 
 
-Продолжение `docs/46-LCD-LINUX-HANDOFF-RU.md`. Прошлый документ остановился на «все регистры совпадают со
+Продолжение [`docs/46-LCD-LINUX-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/46-LCD-LINUX-HANDOFF-RU.md). Прошлый документ остановился на «все регистры совпадают со
 стоком, картинка не идёт, главный кандидат — питание панели от EX MCU». Этот документ — результат раунда
 24.11 (7 агентов + координатор): итог меняется.
 
@@ -365,7 +365,7 @@ SD-драйвер остановится посреди транзакции, п
 2. **HDMI** — блоки `0x2016C000 / 0x2017F800 / 0x20160600`; ⚠ чтение без такта вешало систему. По коду стока
    домены питания — `0x04281038` бит 17 и `0x04281040` бит 13, в Linux оба запаркованы [STATIC, A5]. План включения:
    `poke 0x04281238 0x00020000` → контрольное чтение `0x20160414`/`0x20160600` → `poke 0x04281240 0x00002000` →
-   конфигурация по стоковым значениям; IFS→2 только в сбросе DCORE (`a5-lcd-controller\INTERIM-RU.md` §19).
+   конфигурация по стоковым значениям; IFS→2 только в сбросе DCORE ([`a5-lcd-controller\INTERIM-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §19).
 3. **Кадры по USB** (картинка на ПК): USB-консоль CDC ACM (COM3) уже работает на r48. Следующий шаг —
    второй gadget-конфиг CDC ECM/g_ether и отдача кадров из `/dev/fb0`-подобного буфера, либо UVC
    (дескрипторы — в примерах FX3 SDK). Не начато; расчётная пропускной способности USB3 достаточно для 720×480.
@@ -398,9 +398,9 @@ CS p4 b8, сброс p1 b6, 169 слов); подсветка — PWM `0x2C01100
 
 ## 10. Файлы раунда
 
-- Отчёты агентов: `a3-lcd-power\INTERIM-RU.md` (v4: контроллер островов `0x04287000`, граф включения дисплея,
-  EXIU, сторона EX MCU, «дышащие» входы, ШИМ, точки хука кадров MCU), `a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`
-  (рецензия команд) и `INTERIM-RU.md` (карта регистров, MIPI DSI, PWM), `a4-linuxapp\INTERIM-RU.md` (условия входа,
+- Отчёты агентов: [`a3-lcd-power\INTERIM-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a3-lcd-power/INTERIM-RU.md) (v4: контроллер островов `0x04287000`, граф включения дисплея,
+  EXIU, сторона EX MCU, «дышащие» входы, ШИМ, точки хука кадров MCU), [`a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a5-lcd-controller/REVIEW-OF-COORDINATOR-FILES-RU.md)
+  (рецензия команд) и `INTERIM-RU.md` (карта регистров, MIPI DSI, PWM), [`a4-linuxapp\INTERIM-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a4-linuxapp/INTERIM-RU.md) (условия входа,
   T-Kernel, stubby, AMP), `a2b-opengate
 otes\OPEN-GATE-PLAN-RU.md`, `a2-emulator
 otes\FINAL-RU.md`.

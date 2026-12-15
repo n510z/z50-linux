@@ -30,10 +30,10 @@
 
 **Дата:** 2026-12-10 (`linux3` v2 собран, проверен и активирован на камере).  
 **Статус на живой камере:**
-- **4K UHD H.264 (3840×2160):** ускорен в **19,6×** — с `2,142 fps (466,3 мс/кадр)` до **`42,12 fps (23,74 мс/кадр)`** с аппаратным **IRQ SPI 78 (`INTID 110`)** и починенным повторным открытием (2 прогона подряд, `irqs=50`, [runs/diag-12-irq-4k-and-z50play4k.txt](file:///Z:/proshivka/linux3/runs/diag-12-irq-4k-and-z50play4k.txt)).
-- **SD-карта (`perf sd`, 16 MiB `O_DIRECT`):** ускорена в **1,9×** — с `10 499 KiB/s` до **`20 357 KiB/s`** через `0x0428100c ← 0x00110000` (50 МГц HS, [runs/diag-18-sd-clksel-and-pids.txt](file:///Z:/proshivka/linux3/runs/diag-18-sd-clksel-and-pids.txt)), включено по умолчанию в ядре v2.
+- **4K UHD H.264 (3840×2160):** ускорен в **19,6×** — с `2,142 fps (466,3 мс/кадр)` до **`42,12 fps (23,74 мс/кадр)`** с аппаратным **IRQ SPI 78 (`INTID 110`)** и починенным повторным открытием (2 прогона подряд, `irqs=50`, [runs/diag-12-irq-4k-and-z50play4k.txt](runs/diag-12-irq-4k-and-z50play4k.txt)).
+- **SD-карта (`perf sd`, 16 MiB `O_DIRECT`):** ускорена в **1,9×** — с `10 499 KiB/s` до **`20 357 KiB/s`** через `0x0428100c ← 0x00110000` (50 МГц HS, [runs/diag-18-sd-clksel-and-pids.txt](runs/diag-18-sd-clksel-and-pids.txt)), включено по умолчанию в ядре v2.
 - **Кастомное ядро Linux 6.1.176 (`linux3` v2) + оптимизированный `INITRD.GZ`:** собраны с `-O2`, `PREEMPT`, `HZ=250`, `/dev/z50-h264`, `/dev/z50-gevg` (фикс выравнивания `draw[80]`), адаптивным `z50usbpoll`, фиксом 40% busy-spin в `exmcu-rx`, снижением фонового скана `/init` и отключением фонового `browser.py --resident`; весь комплект залит по USB (`COM3`) и активирован (`activate`).
-- **Полный журнал опытов, багов, запретов и рецептов быстрой сборки:** см. [docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md](file:///Z:/proshivka/linux3/docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md).
+- **Полный журнал опытов, багов, запретов и рецептов быстрой сборки:** см. [docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md](docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md).
 **База исследования:** полный аудит `Z:\proshivka\линукс` (включая ветку `r103`–`r110`), `Z:\proshivka\linux2` (`r103-ui-8`, `sd/`, `dsp/`, `docs/`), `Z:\proshivka\isledovania`, `Z:\proshivka\mv10\socionext-docs`, `Z:\proshivka\mv10\sources\{m10v_ca7_rtos,m10v_mono,linux-mainline-milbeaut}`, декомпиляция штатной прошивки Nikon Z50 C2.60 (`Z:\proshivka\firewere`) и **прямые замеры на живой Nikon Z50 по USB (`COM3`) и стоковому NKA (`HC14`)**.
 
 Исходные деревья `Z:\proshivka\линукс` и `Z:\proshivka\linux2` не модифицировались — все новые открытия, исправления, драйверы, патчи, Go-код и диагностические инструменты собраны здесь, в `Z:\proshivka\linux3`.
@@ -63,10 +63,10 @@
    - **1080p (`1920×1080`) и 4K (`3840×2160`) → `720×405`** (`0,375` и `0,1875 < 0,5`): LCH один не сможет; здесь идеально подключается **уже заработавший на живой камере в `r104` 2D-GPU GEVG (`0x20180000`, `submitted=16 result=0`)**, который умеет брать текстуру **NV12 (`0x105`)** напрямую из DMA-банка декодера, масштабировать её произвольной проективной матрицей 3×3 (`f24`) и писать готовый **Y0Y1UV (`0x106`)** в буфер экрана **без единого цикла CPU по пикселям** (вместо 65–76 мс `sample_lcd_frame()` в `r105`–`r109`).
 
 5. **Найден аппаратный JPEG-кодек JP7 (`0x24072000` / `0x24073000`, SPI 73/74) [S]:**  
-   В `linux2/docs/00-INDEX-RU.md` §6 его база считалась неизвестной («кандидат `0x298C0000`»). По `mmio_flow.jsonl` и C2.60 (`FUN_1018dd9e`, `FUN_1018e118`, `FUN_1018d6f2`, `FUN_1018da38`) блоки расположены прямо рядом с H.264 (`0x24070000`) — на **`0x24072000`** и **`0x24073000`**.
+   В [`linux2/docs/00-INDEX-RU.md`](../linux2-r103/docs/00-INDEX-RU.md) §6 его база считалась неизвестной («кандидат `0x298C0000`»). По `mmio_flow.jsonl` и C2.60 (`FUN_1018dd9e`, `FUN_1018e118`, `FUN_1018d6f2`, `FUN_1018da38`) блоки расположены прямо рядом с H.264 (`0x24070000`) — на **`0x24072000`** и **`0x24073000`**.
 
 6. **Исправлена диагностика `DSP_0/1/2` и `TL4_0/1` IRQ [S]:**  
-   `FUN_101aee86` в начале загрузки C2.60 в цикле `tk_def_int(0x20..0xFF)` вешает заглушку `0x101aee75` на **все** SPI-линии — это объясняет, почему эмулятор в `linux2/dsp/REPORT-RU.md` видел включение битов `DSP`/`TL4` в `GICD_ISENABLER7`. CEVA DSP в Z50 не используется и для Linux/4K/UI бесполезен.
+   `FUN_101aee86` в начале загрузки C2.60 в цикле `tk_def_int(0x20..0xFF)` вешает заглушку `0x101aee75` на **все** SPI-линии — это объясняет, почему эмулятор в [`linux2/dsp/REPORT-RU.md`](../linux2-r103/dsp/REPORT-RU.md) видел включение битов `DSP`/`TL4` в `GICD_ISENABLER7`. CEVA DSP в Z50 не используется и для Linux/4K/UI бесполезен.
 
 ---
 
@@ -75,19 +75,19 @@
 | Путь | Назначение |
 |---|---|
 | `README-RU.md` | Этот обзор и карта проекта |
-| `docs/01-LINUX-SPEEDUP-RU.md` | Полный разбор: почему Linux тормозит (по свежим замерам r103–r109) и пошаговый план максимального ускорения |
-| `docs/02-4K-VIDEO-PLAYBACK-RU.md` | Полный разбор 4K H.264: почему сейчас 2,14 fps вместо 30,83 fps, новые находки по MXIC/RAM_PD/clock/reopen, архитектура V4L2 + GEVG + LCH + HDMI |
-| `docs/03-SOC-HARDWARE-MAP-RU.md` | Сводная карта SoC Nikon Z50 (EXPEED 6) в сопоставлении с M-8M (`mb86s27`) и M10V (`sc2000`) |
-| `docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md` | **Главный инженерный журнал `linux3` v1→v2:** все живые замеры, подтверждённые факты, опровергнутые гипотезы, строгие аппаратные запреты, найденные баги и рецепты быстрой сборки/заливки |
-| `kernel/z50-linux3-perf-media.config` | Единый фрагмент конфига ядра 6.1.176: скорость (`-O2`, `PREEMPT`, `HZ_250`, `PERF_EVENTS`, `NEON=n`) + V4L2 M2M/VB2 + DMA/XDMAC + LZ4 SquashFS |
-| `kernel/z50_mxic_profiles.h` | Все 8 штатных профилей MXIC DDR Arbiter (`0x20010000`), извлечённые напрямую из `z50-eg-stock.bin` |
-| `kernel/z50_h264_linux3.c`, `kernel/z50_media_uapi.h` | Продакшн-драйвер H.264 в ядре `linux3`: аппаратный **IRQ SPI 78 (`INTID 110`)**, страж 4K `CLKSEL`, кэш `H09TABLE.BIN` в RAM, починенный reopen, потоковый `/dev/z50-h264` + прямой вызов GEVG на LCD |
-| `kernel/z50_gevg_linux3.c`, `kernel/z50_gevg_blit.{h,c}` | Продакшн-драйвер 2D-GPU **GEVG (`0x20180000`)**: многоразовый цикл, `/dev/z50-gevg`, аппаратный **4K/1080p NV12 (`0x105`) → 720×405 Y0Y1UV (`0x106`)** с 64B выравниванием командных списков |
-| `initrd-src/` | Патченные исходники Go `/init` (`r109` + фикс busy-spin `exmcu-rx`, скан `/init` `2500 мс`, адаптивный `panel-touch`) + `session.sh` (`prewarm=0`, `resident_settings=0`) + `mount.sh` (`/dev/z50-h264` и `/dev/z50-gevg` в chroot) |
-| `bin/z50play4k`, `userspace/cmd/z50play4k/main.go` | Статический ARMv7 softfloat плеер для `/dev/z50-h264` + аппаратный `-blit` через GEVG на `0xdfc00000` (с фиксом 56-байтного ARM32 ioctl) |
-| `boot/` | Готовый загрузочный комплект `linux3` v2: `ZIMAGE`, `INITRD.GZ`, `Z50.DTB`, `LNXSTG.BIN` (с SRAM-хуком `mxic_stage2_hook.c`: `CLKSEL` + `MXIC Profile 0`), `SAPP.BIN`, `System.map`, `boot_info.json` |
-| `runs/` | Все живые логи и дампы с камеры (`diag-01`..`diag-18`, `HC1300.BIN`, `hc14-stock-4k-report.txt`) |
-| `tools/` | Сборщики `direct_link_v2.sh`, `build_mxic_lnxstg.ps1`, `build_nka_linux3.ps1`, USB-инсталлятор `z50_install_linux3_usb.ps1`, SD-деплоер `deploy_linux3_sd.ps1`, диагностические скрипты |
+| [`docs/01-LINUX-SPEEDUP-RU.md`](docs/01-LINUX-SPEEDUP-RU.md) | Полный разбор: почему Linux тормозит (по свежим замерам r103–r109) и пошаговый план максимального ускорения |
+| [`docs/02-4K-VIDEO-PLAYBACK-RU.md`](docs/02-4K-VIDEO-PLAYBACK-RU.md) | Полный разбор 4K H.264: почему сейчас 2,14 fps вместо 30,83 fps, новые находки по MXIC/RAM_PD/clock/reopen, архитектура V4L2 + GEVG + LCH + HDMI |
+| [`docs/03-SOC-HARDWARE-MAP-RU.md`](docs/03-SOC-HARDWARE-MAP-RU.md) | Сводная карта SoC Nikon Z50 (EXPEED 6) в сопоставлении с M-8M (`mb86s27`) и M10V (`sc2000`) |
+| [`docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md`](docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md) | **Главный инженерный журнал `linux3` v1→v2:** все живые замеры, подтверждённые факты, опровергнутые гипотезы, строгие аппаратные запреты, найденные баги и рецепты быстрой сборки/заливки |
+| [`kernel/z50-linux3-perf-media.config`](kernel/z50-linux3-perf-media.config) | Единый фрагмент конфига ядра 6.1.176: скорость (`-O2`, `PREEMPT`, `HZ_250`, `PERF_EVENTS`, `NEON=n`) + V4L2 M2M/VB2 + DMA/XDMAC + LZ4 SquashFS |
+| [`kernel/z50_mxic_profiles.h`](kernel/z50_mxic_profiles.h) | Все 8 штатных профилей MXIC DDR Arbiter (`0x20010000`), извлечённые напрямую из `z50-eg-stock.bin` |
+| [`kernel/z50_h264_linux3.c`](kernel/z50_h264_linux3.c), [`kernel/z50_media_uapi.h`](kernel/z50_media_uapi.h) | Продакшн-драйвер H.264 в ядре `linux3`: аппаратный **IRQ SPI 78 (`INTID 110`)**, страж 4K `CLKSEL`, кэш `H09TABLE.BIN` в RAM, починенный reopen, потоковый `/dev/z50-h264` + прямой вызов GEVG на LCD |
+| [`kernel/z50_gevg_linux3.c`](kernel/z50_gevg_linux3.c), `kernel/z50_gevg_blit.{h,c}` | Продакшн-драйвер 2D-GPU **GEVG (`0x20180000`)**: многоразовый цикл, `/dev/z50-gevg`, аппаратный **4K/1080p NV12 (`0x105`) → 720×405 Y0Y1UV (`0x106`)** с 64B выравниванием командных списков |
+| [`initrd-src/`](initrd-src/) | Патченные исходники Go `/init` (`r109` + фикс busy-spin `exmcu-rx`, скан `/init` `2500 мс`, адаптивный `panel-touch`) + `session.sh` (`prewarm=0`, `resident_settings=0`) + `mount.sh` (`/dev/z50-h264` и `/dev/z50-gevg` в chroot) |
+| `bin/z50play4k`, [`userspace/cmd/z50play4k/main.go`](userspace/cmd/z50play4k/main.go) | Статический ARMv7 softfloat плеер для `/dev/z50-h264` + аппаратный `-blit` через GEVG на `0xdfc00000` (с фиксом 56-байтного ARM32 ioctl) |
+| [`boot/`](boot/) | Готовый загрузочный комплект `linux3` v2: `ZIMAGE`, `INITRD.GZ`, `Z50.DTB`, `LNXSTG.BIN` (с SRAM-хуком [`mxic_stage2_hook.c`](boot/mxic_stage2_hook.c): `CLKSEL` + `MXIC Profile 0`), `SAPP.BIN`, `System.map`, `boot_info.json` |
+| [`runs/`](runs/) | Все живые логи и дампы с камеры (`diag-01`..`diag-18`, `HC1300.BIN`, [`hc14-stock-4k-report.txt`](runs/hc14-stock-4k-report.txt)) |
+| [`tools/`](tools/) | Сборщики [`direct_link_v2.sh`](tools/direct_link_v2.sh), [`build_mxic_lnxstg.ps1`](tools/build_mxic_lnxstg.ps1), [`build_nka_linux3.ps1`](tools/build_nka_linux3.ps1), USB-инсталлятор [`z50_install_linux3_usb.ps1`](tools/z50_install_linux3_usb.ps1), SD-деплоер [`deploy_linux3_sd.ps1`](tools/deploy_linux3_sd.ps1), диагностические скрипты |
 
 ---
 

@@ -40,7 +40,7 @@ Soptik1290 инструменты:
 - cim_emulator_loader.py (435) — прямой бут .cim: расшифровка, U-Boot A/B-имитация, автопоиск Qt-ресурсных таблиц (DATA_BASE по сигнатуре "...\x1aimport QtQuick", NAMES_BASE по UTF-16BE "controlscreen"+hash) в ЛЮБОЙ версии victory-gui, кэш QML, бут UI-эмулятора.
 - arm_emulator/ — Docker+qemu-armhf: rootfs.tar.bz2 из rootfs-item разворачивается в chroot, victory-gui подменяется, patch_libm.py чинит GLIBC для Mesa swrast; mock_hardware_dbus.py подменяет D-Bus железа.
 
-scanfsec/cim-diffs-public: готовые диффы 100+ пар версий; генератор cim-diffs.py (autodiff/scan/products/versions через api.hasselblad.com); каждый pair: README.md (человеческий отчёт: CIM items +0/-0/~, файловое дерево по top-dir, ELF-символы +funcs/-objs, строки новые, скрипты, линзовые прошивки hex-регионы) + result.json.gz. Слои диффа: CIM items / OTA images / filesystem tree / ELF symbols / strings / scripts&configs / lens firmware.
+scanfsec/cim-diffs-public: готовые диффы 100+ пар версий; генератор cim-diffs.py (autodiff/scan/products/versions через api.hasselblad.com); каждый pair: [README.md](README.md) (человеческий отчёт: CIM items +0/-0/~, файловое дерево по top-dir, ELF-символы +funcs/-objs, строки новые, скрипты, линзовые прошивки hex-регионы) + result.json.gz. Слои диффа: CIM items / OTA images / filesystem tree / ELF symbols / strings / scripts&configs / lens firmware.
 
 WeiCheng97 (X2D 5g-unlock): firmware/tools/extract_cim.py, repack_cim_adb.py, repack_cim_region.py, verify_cim.py.
 - Инжект: в начало hbl-post-upgrade (после первой строки) вставляется shell-блок: setprop sys.usb.config none / rndis,mass_storage,bulk,acm,adb; sed -i setup_usb.sh для персистенции; лог в /data/adb_enable.log.
@@ -57,7 +57,7 @@ scanfsec/hasselblad-x-unleashed: hasselblad_monitor/kernel_runtime/uvc_ssp_guard
 
 ## 3. WonderLantern nikon-fw-key-tool (эталонный вывод XOR-таблиц и K8)
 
-README.md полностью описывает метод. Формат: 32-байт plaintext-заголовок [20B SHA1 digest][12B unknown], body: 32 пробела, BE32 count, BE32 dirsize=48+32*count, директория 32Б-записи [name16][off BE32][len BE32][8 нулей], модули вплотную, каждый кончается BE16 CRC, пакет CRC BE16, 14 нулей. CRC-16/CCITT poly 0x1021 init 0; CRC(payload||CRC)==0 → пакет CRC не ловит правку модуля с пересчитанным модулем-CRC (нужно проверять оба уровня).
+[README.md](README.md) полностью описывает метод. Формат: 32-байт plaintext-заголовок [20B SHA1 digest][12B unknown], body: 32 пробела, BE32 count, BE32 dirsize=48+32*count, директория 32Б-записи [name16][off BE32][len BE32][8 нулей], модули вплотную, каждый кончается BE16 CRC, пакет CRC BE16, 14 нулей. CRC-16/CCITT poly 0x1021 init 0; CRC(payload||CRC)==0 → пакет CRC не ловит правку модуля с пересчитанным модулем-CRC (нужно проверять оба уровня).
 XOR: plain[i] = cipher[i] ^ T1[i&0xFF] ^ T2[(i>>8)&0xFF] ^ T3[(i>>16)&0xFF], период 2^24.
 extract_key.py 5 стадий (из README):
  1. T1 с точностью до константы: повторяющиеся сектора = fill; нормировка по первому байту даёт T1^T1[0].

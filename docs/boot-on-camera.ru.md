@@ -19,7 +19,7 @@ label «NIKON Z 50» (`E:`, Removable, 63831015424 байт, disk 1).
 | `BOOTLOG.BIN` | 512 Б | журнал загрузчика |
 | `KERNLOG.BIN` | 256 КБ | кольцевой журнал ядра (пишется самим ядром через PIO SDHCI) |
 | `ZIMAGE` | ~6.6 МБ | **несжатый Image** ядра (прямой ARM-вход, формат «Image», не gzip) |
-| `Z50.DTB` | 3.1 КБ | дерево устройств (см. `out/kit-r102/release/board.dts`) |
+| `Z50.DTB` | 3.1 КБ | дерево устройств (см. [`out/kit-r102/release/board.dts`](../out/kit-r102/release/board.dts)) |
 | `INITRD.GZ` | ~11 МБ | initramfs c Go-/init (r9x: Debian armel userland) |
 | `DESK93.SFS` | ~215 МБ | squashfs X-десктопа (опционально) |
 | `YT101.ZIP` | ~9 МБ | приложения десктопа (yt-dlp/mpv-слой) (опционально) |

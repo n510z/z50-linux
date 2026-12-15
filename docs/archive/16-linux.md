@@ -9,11 +9,11 @@ Tags (the tags of the original are given in Latin form): Classes from the docume
 Date: 2026-11-16 (an expansion of doc 13 §2; the assistant report — `../tmp/research-2026-11-16/AGENT-LINUX-FULL.txt`).
 Classes: **[CAM]** camera (HWPROBE), **[STATIC]** static, **[CALC]** calculation, **[HYP]** hypothesis.
 
-Base: `docs/13-OC-LINUX-AUTOLOADER-RU.md` §2.2-2.3; measured facts `docs/08-HWPROBE-AND-LINUX-RU.md`
+Base: [`docs/13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md) §2.2-2.3; measured facts [`docs/08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md)
 §7-8 + `evidence/camera/HWPROBE-3-2026-11-14.TXT`; the mailbox `socionext-docs/CORES-2-OR-4-RU.md` §2;
 the MMU-off template `sources/m10v_ca7_rtos/.../system/src/init.s`; the kernel `sources/linux-mainline-milbeaut/`
 (platsmp.c, milbeaut_usio.c, timer-milbeaut.c, dtsi/evb.dts, sdhci-milbeaut.c, uniphier-sd.c);
-the USB bridge `docs/10-VDLAB-RU.md` + `apps/usb/z50_console.py`; the IRQ names `evidence/irq-name-table-z50-z6-z30.txt`.
+the USB bridge [`docs/10-VDLAB-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/10-VDLAB-RU.md) + `apps/usb/z50_console.py`; the IRQ names `evidence/irq-name-table-z50-z6-z30.txt`.
 
 ---
 

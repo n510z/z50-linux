@@ -14,21 +14,21 @@ measure without deceiving yourself — [docs/theories.md](../docs/theories.md).
 
 | File | Purpose |
 |---|---|
-| `build-rootfs.sh` | builds the base Debian armel rootfs |
-| `build-app-layer.sh` | builds the application layer (`DESK93.SFS`) |
-| `mount.sh` | mounts the layers; in r103 — the base and media layers straight from the card, the 32 MiB tmpfs upper layer |
-| `session.sh` | the X session; in r103 — `GTK_CSD=0` (JWM draws the frames), one input process, the prelaunched Settings, the prewarm |
-| `launch.sh` | program autostart; in r103 — the Settings submenu, a window search every 0.2 s, the `last-launch` mark |
+| [`build-rootfs.sh`](build-rootfs.sh) | builds the base Debian armel rootfs |
+| [`build-app-layer.sh`](build-app-layer.sh) | builds the application layer (`DESK93.SFS`) |
+| [`mount.sh`](mount.sh) | mounts the layers; in r103 — the base and media layers straight from the card, the 32 MiB tmpfs upper layer |
+| [`session.sh`](session.sh) | the X session; in r103 — `GTK_CSD=0` (JWM draws the frames), one input process, the prelaunched Settings, the prewarm |
+| [`launch.sh`](launch.sh) | program autostart; in r103 — the Settings submenu, a window search every 0.2 s, the `last-launch` mark |
 | `jwmrc` | the JWM menu; in r103 — a Settings submenu with direct items (Display, Keyboard, Mouse); JWM draws the window frames |
-| `input.py` | USB-HID input; in r103 — the XDamage rectangle ring (DeltaRectangles), the short 5+15 ms click, the `last-input` mark |
-| `focus.py`, `hid_reports.py`, `hid_smoke.py`, `home_smoke.py` | window focus, HID reports, desktop smoke tests |
-| `prewarm.py` | the background page-cache warm-up (r103): ~125 MiB — fonts, icons, GTK, WebKit — in 1 MiB pieces during idle windows |
-| `h264_feed.py` | makes the test bitstream `HC06TEST.264` from the first eight access units of a stock movie (see the docstring) |
-| `bluetooth.py`, `bluetooth-store.sh`, `bt-bus.conf` | the bluetoothd/D-Bus HID pairing agent |
-| `browser.py`, `test_browser_arm.py` | the WebKit browser on an Xvfb frame; ARM tests |
-| `youtube.py`, `pack_youtube.py`, `lcd_video.py`, `video_timing.py` | the YouTube layer (yt-dlp/Invidious + mpv), video output to the LCD scanout, timings |
-| `vlc_smoke.py`, `web_video_smoke.py`, `smoke.py` | VLC and in-browser video checks |
-| `wallpaper.jpg` | the desktop wallpaper |
+| [`input.py`](input.py) | USB-HID input; in r103 — the XDamage rectangle ring (DeltaRectangles), the short 5+15 ms click, the `last-input` mark |
+| [`focus.py`](focus.py), [`hid_reports.py`](hid_reports.py), [`hid_smoke.py`](hid_smoke.py), [`home_smoke.py`](home_smoke.py) | window focus, HID reports, desktop smoke tests |
+| [`prewarm.py`](prewarm.py) | the background page-cache warm-up (r103): ~125 MiB — fonts, icons, GTK, WebKit — in 1 MiB pieces during idle windows |
+| [`h264_feed.py`](h264_feed.py) | makes the test bitstream `HC06TEST.264` from the first eight access units of a stock movie (see the docstring) |
+| [`bluetooth.py`](bluetooth.py), [`bluetooth-store.sh`](bluetooth-store.sh), `bt-bus.conf` | the bluetoothd/D-Bus HID pairing agent |
+| [`browser.py`](browser.py), [`test_browser_arm.py`](test_browser_arm.py) | the WebKit browser on an Xvfb frame; ARM tests |
+| [`youtube.py`](youtube.py), [`pack_youtube.py`](pack_youtube.py), [`lcd_video.py`](lcd_video.py), [`video_timing.py`](video_timing.py) | the YouTube layer (yt-dlp/Invidious + mpv), video output to the LCD scanout, timings |
+| [`vlc_smoke.py`](vlc_smoke.py), [`web_video_smoke.py`](web_video_smoke.py), [`smoke.py`](smoke.py) | VLC and in-browser video checks |
+| [`wallpaper.jpg`](wallpaper.jpg) | the desktop wallpaper |
 
 ![The desktop wallpaper (`wallpaper.jpg`): a medieval warrior with a sword and a shield. The desktop layer shows this JPEG as the splash image — on the camera it is the first LCD frame before X comes up (the r98 chronology is in z50-cpu-perf).](wallpaper.jpg)
 

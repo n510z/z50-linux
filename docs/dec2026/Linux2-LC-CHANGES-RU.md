@@ -96,12 +96,12 @@ C-хелпер zinput — вне зоны (кросс-тулчейн не под
 
 | файл | статус |
 |---|---|
-| `desktop/input.py` | изменён (переписан) |
-| `desktop/session.sh` | изменён (переписан) |
-| `desktop/launch.sh` | изменён |
+| [`desktop/input.py`](../../desktop/input.py) | изменён (переписан) |
+| [`desktop/session.sh`](../../desktop/session.sh) | изменён (переписан) |
+| [`desktop/launch.sh`](../../desktop/launch.sh) | изменён |
 | `desktop/jwmrc` | изменён |
-| `desktop/prewarm.py` | новый |
-| `desktop/focus.py` | **без изменений** — не потребовался |
+| [`desktop/prewarm.py`](../../desktop/prewarm.py) | новый |
+| [`desktop/focus.py`](../../desktop/focus.py) | **без изменений** — не потребовался |
 
 Отчёт: `Z:\proshivka\linux2\work\L-C\CHANGES-RU.md` (этот файл).
 

@@ -9,11 +9,11 @@
 Дата: 2026-11-16 (развёртка дока 13 §2; агент-отчёт — `../tmp/research-2026-11-16/AGENT-LINUX-FULL.txt`).
 Классы: **[CAM]** камера (HWPROBE), **[STATIC]** статика, **[CALC]** расчёт, **[HYP]** гипотеза.
 
-База: `docs/13-OC-LINUX-AUTOLOADER-RU.md` §2.2-2.3; измеренные факты `docs/08-HWPROBE-AND-LINUX-RU.md`
+База: [`docs/13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md) §2.2-2.3; измеренные факты [`docs/08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md)
 §7-8 + `evidence/camera/HWPROBE-3-2026-11-14.TXT`; mailbox `socionext-docs/CORES-2-OR-4-RU.md` §2;
 шаблон выключения MMU `sources/m10v_ca7_rtos/.../system/src/init.s`; ядро `sources/linux-mainline-milbeaut/`
 (platsmp.c, milbeaut_usio.c, timer-milbeaut.c, dtsi/evb.dts, sdhci-milbeaut.c, uniphier-sd.c);
-USB-мост `docs/10-VDLAB-RU.md` + `apps/usb/z50_console.py`; имена IRQ `evidence/irq-name-table-z50-z6-z30.txt`.
+USB-мост [`docs/10-VDLAB-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/10-VDLAB-RU.md) + `apps/usb/z50_console.py`; имена IRQ `evidence/irq-name-table-z50-z6-z30.txt`.
 
 ---
 

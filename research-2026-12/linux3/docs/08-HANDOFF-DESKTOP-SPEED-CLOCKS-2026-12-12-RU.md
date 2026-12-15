@@ -69,20 +69,20 @@
 
 ### Что сделано в `Z:\proshivka\linux3\initrd-src\` (вошло в `v3c`)
 1. **Плавное зажатие и разгон курсора:**
-   - [camera_dpad.go](file:///Z:/proshivka/linux3/initrd-src/camera_dpad.go): `cameraRepeatDelay = 110ms`, убраны требование `confirmed` и автосброс `420ms` — удержание активно с момента нажатия (`>= 110ms`) и мгновенно останавливается при `update(0, at)`.
-   - [pointer_motion.go](file:///Z:/proshivka/linux3/initrd-src/pointer_motion.go): плавный разгон от точных **`240 px/s`** до быстрых **`600 px/s`** за **`350 ms`** удержания (по диагонали `× 0.707`), мгновенный сброс при отпускании.
-   - [poll_pause.go](file:///Z:/proshivka/linux3/initrd-src/poll_pause.go): возвращены `pollIdleDelay = 4ms` и `pendingTimeout = 250ms`; `touchIdlePeriod = 100ms`.
-   - Юнит-тесты ([camera_dpad_test.go](file:///Z:/proshivka/linux3/initrd-src/camera_dpad_test.go), [poll_pause_test.go](file:///Z:/proshivka/linux3/initrd-src/poll_pause_test.go), [menu_render_linux_test.go](file:///Z:/proshivka/linux3/initrd-src/menu_render_linux_test.go)): **10/10 PASS**.
+   - [camera_dpad.go](../initrd-src/camera_dpad.go): `cameraRepeatDelay = 110ms`, убраны требование `confirmed` и автосброс `420ms` — удержание активно с момента нажатия (`>= 110ms`) и мгновенно останавливается при `update(0, at)`.
+   - [pointer_motion.go](../initrd-src/pointer_motion.go): плавный разгон от точных **`240 px/s`** до быстрых **`600 px/s`** за **`350 ms`** удержания (по диагонали `× 0.707`), мгновенный сброс при отпускании.
+   - [poll_pause.go](../initrd-src/poll_pause.go): возвращены `pollIdleDelay = 4ms` и `pendingTimeout = 250ms`; `touchIdlePeriod = 100ms`.
+   - Юнит-тесты ([camera_dpad_test.go](../initrd-src/camera_dpad_test.go), [poll_pause_test.go](../initrd-src/poll_pause_test.go), [menu_render_linux_test.go](../initrd-src/menu_render_linux_test.go)): **10/10 PASS**.
 2. **Чистый SPI1 в `exmcu_linux.go`:**
-   - [exmcu_linux.go](file:///Z:/proshivka/linux3/initrd-src/exmcu_linux.go): убраны `time.Sleep(100µs)` и вызовы `time.Now()` на каждом спине в `receiveWords` (проверка дедлайна каждые 512 итераций, `Sleep(500µs)` только при застревании `>= 4096`); убран 4000 Гц спин при удержании D-pad; `nextRadioCheck` поднят `20ms → 250ms`; добавлен safety-release при `consecutiveFails >= 8`; добавлена безопасная пауза `500ms` после `lcdReady` и диагностические строки в `POWER.LOG`.
+   - [exmcu_linux.go](../initrd-src/exmcu_linux.go): убраны `time.Sleep(100µs)` и вызовы `time.Now()` на каждом спине в `receiveWords` (проверка дедлайна каждые 512 итераций, `Sleep(500µs)` только при застревании `>= 4096`); убран 4000 Гц спин при удержании D-pad; `nextRadioCheck` поднят `20ms → 250ms`; добавлен safety-release при `consecutiveFails >= 8`; добавлена безопасная пауза `500ms` после `lcdReady` и диагностические строки в `POWER.LOG`.
 3. **Адаптивный цикл `/init` и лёгкий X11 input:**
-   - [main_linux.go](file:///Z:/proshivka/linux3/initrd-src/main_linux.go): адаптивный тик `60 Гц` (активность/движение) / `10 Гц` (простой) с мгновенным пробуждением `wakeFast()` (в `v3c` исправлен баг с `curTick`), частота скана Xvfb при взаимодействии поднята `25 → 45 Гц` (`scanBudget = 8ms`), редкий maintenance glob (`5s` после открытия экрана), обязательный flush финальной позиции курсора при остановке.
-   - [xdesktop_linux.go](file:///Z:/proshivka/linux3/initrd-src/xdesktop_linux.go): троттлинг `XTest move` до ~22 Гц (`45ms`) во время движения (при том что локальный курсор на LCD рисуется напрямую в `/init` на полных **60 Гц**!), мгновенный flush при остановке/клике; **фоновый SHA-256 `verify` (285 МиБ) сделан opt-in через `z50.verify=1`**; ускорены boot-опросы до `50ms`; замедлены `memMonitor` (`10s → 60s`) и копирование `resolv.conf` (`1s → 5s`).
-   - [input.py](file:///Z:/proshivka/linux3/initrd-src/input.py): чтение FIFO батчами до 4096 Б, схлопывание подряд идущих `move`, один `XFlush` на батч, троттлинг `os.utime(last-input)` раз в 2 с, **убрано блокирующее 90-секундное ожидание `_XSETTINGS_S0` (`xfsettingsd`)** в `op == "ready"`.
-   - [session.sh](file:///Z:/proshivka/linux3/initrd-src/session.sh): `sleep .05` при ожидании `x-display`, отложенный на 2 с фоновый запуск `xfsettingsd --disable-wm-check` (чтобы рабочий стол появлялся сразу).
-   - [bluetooth-store.sh](file:///Z:/proshivka/linux3/initrd-src/bluetooth-store.sh): убран `-o sync` на `/home/desktop` (`HOME95.IMG`) → `loop,rw,noatime,nodev,nosuid,noexec` (`BTSTORE.IMG` остаётся с `sync`; при выключении `exmcu_linux.go` вызывает `syscall.Sync()`).
-   - [led_linux.go](file:///Z:/proshivka/linux3/initrd-src/led_linux.go): синхронное выключение LED одной записью (`<1 мс`, экономит **5,5 с** на каждом старте).
-   - [patch_initrd.ps1](file:///Z:/proshivka/linux3/tools/patch_initrd.ps1): обновлён для патчинга `init`, `session.sh`, `mount.sh`, `input.py`, `bluetooth-store.sh` прямо поверх чистой базы `r109`.
+   - [main_linux.go](../initrd-src/main_linux.go): адаптивный тик `60 Гц` (активность/движение) / `10 Гц` (простой) с мгновенным пробуждением `wakeFast()` (в `v3c` исправлен баг с `curTick`), частота скана Xvfb при взаимодействии поднята `25 → 45 Гц` (`scanBudget = 8ms`), редкий maintenance glob (`5s` после открытия экрана), обязательный flush финальной позиции курсора при остановке.
+   - [xdesktop_linux.go](../initrd-src/xdesktop_linux.go): троттлинг `XTest move` до ~22 Гц (`45ms`) во время движения (при том что локальный курсор на LCD рисуется напрямую в `/init` на полных **60 Гц**!), мгновенный flush при остановке/клике; **фоновый SHA-256 `verify` (285 МиБ) сделан opt-in через `z50.verify=1`**; ускорены boot-опросы до `50ms`; замедлены `memMonitor` (`10s → 60s`) и копирование `resolv.conf` (`1s → 5s`).
+   - [input.py](../initrd-src/input.py): чтение FIFO батчами до 4096 Б, схлопывание подряд идущих `move`, один `XFlush` на батч, троттлинг `os.utime(last-input)` раз в 2 с, **убрано блокирующее 90-секундное ожидание `_XSETTINGS_S0` (`xfsettingsd`)** в `op == "ready"`.
+   - [session.sh](../initrd-src/session.sh): `sleep .05` при ожидании `x-display`, отложенный на 2 с фоновый запуск `xfsettingsd --disable-wm-check` (чтобы рабочий стол появлялся сразу).
+   - [bluetooth-store.sh](../initrd-src/bluetooth-store.sh): убран `-o sync` на `/home/desktop` (`HOME95.IMG`) → `loop,rw,noatime,nodev,nosuid,noexec` (`BTSTORE.IMG` остаётся с `sync`; при выключении `exmcu_linux.go` вызывает `syscall.Sync()`).
+   - [led_linux.go](../initrd-src/led_linux.go): синхронное выключение LED одной записью (`<1 мс`, экономит **5,5 с** на каждом старте).
+   - [patch_initrd.ps1](../tools/patch_initrd.ps1): обновлён для патчинга `init`, `session.sh`, `mount.sh`, `input.py`, `bluetooth-store.sh` прямо поверх чистой базы `r109`.
 
 ---
 
@@ -90,14 +90,14 @@
 
 | Сборка | Симптом на камере | Что показали логи на `E:\` | Причина и фикс |
 |---|---|---|---|
-| **`v3`** (`f8342806`) | Включилась подсветка, картинки нет, зависло | `kernel-f8342806` оборвался на `t=11.528s`, в `POWER.LOG` нет записи этого бута (`lcdReady` не наступил) | В `lcd_linux.go` был добавлен `m.read(addr)` вместо `Sleep(2ms)` — чтение write-only регистра тайминг-генератора **`0x20060000`** (`# tg-b-write.txt`, строка 1070 `lcd_sequence.txt`, сразу после включения подсветки на строке 1061!) повесило шину AXI. **Исправлено в `v3b`:** возвращён проверенный `time.Sleep(2ms)` без лишних чтений. |
+| **`v3`** (`f8342806`) | Включилась подсветка, картинки нет, зависло | `kernel-f8342806` оборвался на `t=11.528s`, в `POWER.LOG` нет записи этого бута (`lcdReady` не наступил) | В [`lcd_linux.go`](../../../lcd_linux.go) был добавлен `m.read(addr)` вместо `Sleep(2ms)` — чтение write-only регистра тайминг-генератора **`0x20060000`** (`# tg-b-write.txt`, строка 1070 [`lcd_sequence.txt`](../../../lcd_sequence.txt), сразу после включения подсветки на строке 1061!) повесило шину AXI. **Исправлено в `v3b`:** возвращён проверенный `time.Sleep(2ms)` без лишних чтений. |
 | **`v3b`** (`2bb867dc`) | Включилась подсветка, картинки нет, зависло | `lcd-init` **прошёл**, `HOME95.IMG` смонтировался (`t=14.86s`), `exmcu-rx` запустился и написал `starting lever receiver independently of USB` в `POWER.LOG` — но `BT register 04282220` (через 69 мс) не дошёл; `boot-2bb867dc.log` не сбросился из-за троттлинга `f.Sync()` | Найдены 3 проблемы: (1) баг в `wakeFast()` (`curTick = fastTick` при `timer.Reset(1ms)` заклинивал таймер `gui()` на **1000 Гц**); (2) гонка старта `exmcu-rx` (25 мс) и `panel-touch` (100 мс) сразу после `lcdReady` одновременно с `cameraLCDMode("yyuv")`; (3) лишние правки `Z50.DTB` `bootargs` (ничего не ускоряли, т.к. `z50_early_console` жёстко берёт `z50_led` из SAPP mailbox) + скрытый лог из-за троттлинга `f.Sync()`. **Всё исправлено в `v3c`.** |
 
 ---
 
 ## 5. Исследование разгона камеры (CPU, шины, PLL) и SD UHS-I `[HW][S][SDK][GH]`
 
-Проведены живые безопасные тесты на камере ([tools/cpu_clk_probe.py](file:///Z:/proshivka/linux3/tools/cpu_clk_probe.py)), анализ `Z:\proshivka\mv10\sources` (`m10v_ca7_rtos`, `m10v_mono`, `linux-mainline-milbeaut`, `stubby-1.60.1`, `GoPro-Research`), декомпиляция Z50 C2.60 (`Z:\proshivka\firewere`) и поиск по публичным EXPEED 6 репозиториям GitHub (`nightglasses/z7ii-qemu`, `WonderLantern/z30-qemu`, `WonderLantern/z7-qemu`, `WonderLantern/z5-sapp-rescue`).
+Проведены живые безопасные тесты на камере ([tools/cpu_clk_probe.py](../tools/cpu_clk_probe.py)), анализ `Z:\proshivka\mv10\sources` (`m10v_ca7_rtos`, `m10v_mono`, `linux-mainline-milbeaut`, `stubby-1.60.1`, `GoPro-Research`), декомпиляция Z50 C2.60 (`Z:\proshivka\firewere`) и поиск по публичным EXPEED 6 репозиториям GitHub (`nightglasses/z7ii-qemu`, `WonderLantern/z30-qemu`, `WonderLantern/z7-qemu`, `WonderLantern/z5-sapp-rescue`).
 
 ### A. Разгон Cortex-A7 (400 МГц) — архитектурный итог
 1. **Опровергнуты две старые гипотезы:**
@@ -108,7 +108,7 @@
    - `0x04281020` (`CLKSEL[8]`, сток `0x00010101`) = 3 шинных делителя `/2`.
    - Живой тест (`cpu_clk_probe.py`) подтвердил: запись делителей в `0x0428101C` (байты 0/1) и `0x04281020` (байты 0/1/2) + `0x04281024=1` (`DCHREQ`) проходит чисто, но **не меняет** скорость Cortex-A7 (`0.95x–1.07x`).
    - **`0x04281018` (`CLKSEL[6]`, WE `0x10`, сток `0x00`)** — главный кандидат на `CPUCLK`: по кодировке M-8M значение `0` — это уже максимальный делитель **`/1` (400 МГц)**.
-   - **`0x04281028 / +0x2C / +0x30`** (`PLLCNT1..3`, подтверждено `nightglasses/z7ii-qemu` `hw/nikon/devices/clock.c:261-391`, `docs/startup/first.md` и нашим живым дампом [diag-01-readonly.txt](file:///Z:/proshivka/linux3/runs/diag-01-readonly.txt#L32-L33)):
+   - **`0x04281028 / +0x2C / +0x30`** (`PLLCNT1..3`, подтверждено `nightglasses/z7ii-qemu` `hw/nikon/devices/clock.c:261-391`, `docs/startup/first.md` и нашим живым дампом [diag-01-readonly.txt](../runs/diag-01-readonly.txt#L32-L33)):
      - `0x04281028 = 0x310041D0` (6 групп PLL IDs 0..5; все активные IDs 0/1/3/5 **не имеют** полей множителя — фиксированные!).
      - `0x0428102C = 0x01630000` (**DDR PLL**, множитель `0x163` выставляется до старта DDR — трогать опасно!).
      - `0x04281030 = 0x09032C00` (Display/Video PLL, ID 8).
@@ -128,7 +128,7 @@
 - CMD19-тюнинг и обход `P8TRTR == 0xFF` в стоке совпадают с `SDHCI_QUIRK2_TUNING_WORK_AROUND`, уже включённым в `sdhci-milbeaut.c`.
 
 ### C. Полезные находки из `Z:\proshivka\emulator` (read-only)
-- `KEYMAP-Z50-RU.md`: расшифрованы оба колёсика камеры (`+0x13` / `+0x14` в family-2 кадре) и кнопки (`Fn1`, `Fn2`, `MENU`, `Trash`, `i`) — можно легко привязать к **скроллу колёсиком мыши**, **правому клику**, **Back/Esc** и **зажатию ЛКМ для перетаскивания окон**.
+- [`KEYMAP-Z50-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/firewere-docs/KEYMAP-Z50-RU.md): расшифрованы оба колёсика камеры (`+0x13` / `+0x14` в family-2 кадре) и кнопки (`Fn1`, `Fn2`, `MENU`, `Trash`, `i`) — можно легко привязать к **скроллу колёсиком мыши**, **правому клику**, **Back/Esc** и **зажатию ЛКМ для перетаскивания окон**.
 - `EXTINT` (`0x0426F000`, GIC SPI 33) — аппаратное прерывание готовности EXMCU (в будущем можно убрать поллинг `exmcu` вообще в пользу IRQ в ядре).
 
 ---
@@ -176,4 +176,4 @@
   1. `powershell -ExecutionPolicy Bypass -File Z:\proshivka\linux3\tools\patch_initrd.ps1`
   2. Обновить `linux,initrd-end` (`0xa8100000 + len(INITRD.GZ)`) по смещению `+0xf0` в `Z50.DTB`, прописать 6 слотов в `LNXSTG_BASE.BIN` (`0x87c/0x880/0x1b74` для DTB, `0x890/0x894/0x1b88` для INITRD) и `sum32` по `+0x180` в `SAPP_BASE.BIN`.
   3. `powershell -ExecutionPolicy Bypass -File Z:\proshivka\linux3\tools\build_mxic_lnxstg.ps1`
-  4. Заливка: либо прямо на SD (`E:\`) + `Flush` + сверка SHA-256, либо по USB (`COM3`) через [tools/z50_install_v3_usb.ps1](file:///Z:/proshivka/linux3/tools/z50_install_v3_usb.ps1).
+  4. Заливка: либо прямо на SD (`E:\`) + `Flush` + сверка SHA-256, либо по USB (`COM3`) через [tools/z50_install_v3_usb.ps1](../tools/z50_install_v3_usb.ps1).

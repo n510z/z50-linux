@@ -7,7 +7,7 @@
 The original r102 package was designed to carry the **complete SD-card kit** `linux-r102-early-desktop`
 (built 2026-12-05): the Linux kernel, an initramfs with the Go stack and the desktop layers — everything
 that goes into the card root so that a Nikon Z50 boots Linux instead of its stock firmware. The git tree
-keeps only the text metadata of the kit (`out/kit-r102/`); the archive is assembled from the built kit
+keeps only the text metadata of the kit ([`out/kit-r102/`](../out/kit-r102/)); the archive is assembled from the built kit
 folder by [make_release.py](make_release.py).
 
 > **Safety.** Linux starts from the card through the `SAPP*.BIN` service path of the boot ROM; the stock
@@ -53,7 +53,7 @@ hash of every file.
 | `BOOTLOG.BIN` | 512 | `56b576ac31e6192738e52ebc8fbfffae2e1deff438325646df58bc73fc4369ee` | loader journal (rewritten on every run) |
 | `KERNLOG.BIN` | 262 144 | `a6628301217c636fd5e8eca4cf5fc7f97626bc4c73a6de3423423ee3c160f2a0` | kernel ring journal (rewritten by the kernel) |
 | `ZIMAGE` | 6 618 036 | `3a66bcbb72b408c61150dd9f1f840ed26bbb6faa3fed0fad0013b86171237fd4` | the Linux 6.1.176 kernel, an uncompressed `Image` (direct ARM entry) |
-| `Z50.DTB` | 3 145 | `168c7c414c9d7a68a3a82b0dc851dd669c421d86e36900e84e7818e9eda495e2` | board device tree (source: `out/kit-r102/release/board.dts`) |
+| `Z50.DTB` | 3 145 | `168c7c414c9d7a68a3a82b0dc851dd669c421d86e36900e84e7818e9eda495e2` | board device tree (source: [`out/kit-r102/release/board.dts`](../out/kit-r102/release/board.dts)) |
 | `INITRD.GZ` | 11 089 460 | `bbc0b8add7725fa2fcbd21a7521ab2db3d62f2d4e908328effabfea76ef59d04` | initramfs: the Go `/init`, Wi-Fi tools, radio firmware, desktop helpers |
 | `DESK93.SFS` | 215 404 544 | `84b57676d3575027e2ba3a18fcbf232053308df5596a7e60c765ef37fa486a50` | base desktop layer (squashfs: Xvfb, JWM, WebKitGTK, GTK, Python) |
 | `YT101.ZIP` | 9 268 563 | `7b19e9d09de7718dc9d169b81f440f30d6022001258339a7b0a8c8821f629ec2` | the yt-dlp library (CPython 3.11) |
@@ -71,7 +71,7 @@ archive: the sources are in the git tree, and `release/` repeats the kernel and 
 ### Release candidate: linux-r103-ui
 
 The next kit build is assembled and hash-checked but **not published as a release yet**: the git
-tree keeps only the text metadata (`out/kit-r103-ui/`). Build **kit-7** of 2026-12-07 02:37:
+tree keeps only the text metadata ([`out/kit-r103-ui/`](../out/kit-r103-ui/)). Build **kit-7** of 2026-12-07 02:37:
 10 card files, 326 430 659 bytes in total; `INITRD.GZ` is 11 101 659 bytes, sha256
 `4f669e68fdf63f923a8b6c2376c3acebb67d738c9b72bb37b72f87d2e43907c1`. The kernel is unchanged
 (r102), the userspace part was reworked. `hardware_validation` in the manifest is `pending`:
@@ -82,12 +82,12 @@ know `MEDIA93.SFS` — r103 will not boot with it; rollback — the files from t
 [docs/ui-kit-r103.md](../docs/ui-kit-r103.md).
 
 The decoder kits `h264-linux-*` (nine stages of the test H.264 driver) are research kits, not
-releases: their text metadata is under `out/h264-kits/`, the on-camera chronology is in
+releases: their text metadata is under [`out/h264-kits/`](../out/h264-kits/), the on-camera chronology is in
 [docs/h264-decoder-on-camera.md](../docs/h264-decoder-on-camera.md).
 
 ## What is proven and what is not
 
-Confirmed on the camera with this kit and its predecessors `[CAM]` (logs are in `out/camera-runs/` of the
+Confirmed on the camera with this kit and its predecessors `[CAM]` (logs are in [`out/camera-runs/`](../out/camera-runs/) of the
 repository): boot from the card, both cores, 2 GiB RAM, the LCD picture (YYUV 720x480), the USB console,
 camera keys through the EX MCU, the card journal, Wi-Fi (wlan0, DHCP, DNS, HTTP — r92), kit file install
 over USB (r102), local video output to the LCD with dropped frames (r100, r102).
@@ -174,7 +174,7 @@ path method was learned from the work of WonderLantern (z5-sapp-rescue, z30-sapp
 
 ## License and rights
 
-Own files that carry a license header keep it: `usbtrace/` — GPL-3.0-or-later; `z50-stages.c` and the
+Own files that carry a license header keep it: [`usbtrace/`](../usbtrace/) — GPL-3.0-or-later; `z50-stages.c` and the
 files added by `z50-stage-led.patch` — GPL-2.0 (like the kernel they are applied to). The repository
 license is GNU GPL v3.0 or later (the [LICENSE](../LICENSE) file in the repository root); the files without a header are covered by it. Third-party components of the image keep their own
 terms: [Debian](https://www.debian.org/license) (per-package licenses), [Linux](https://www.kernel.org/)
@@ -187,4 +187,4 @@ warning above).
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\out\linux-r102 — the kit folder built by `build_lcd_release.py` on 2026-12-05 (its text metadata is copied into `out/kit-r102/` of the git tree)
+workspace: Z:\proshivka\линукс\out\linux-r102 — the kit folder built by `build_lcd_release.py` on 2026-12-05 (its text metadata is copied into [`out/kit-r102/`](../out/kit-r102/) of the git tree)

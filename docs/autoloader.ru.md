@@ -153,7 +153,7 @@ AMP-соседство (T-Kernel на ядре 0, Linux на ядре 1 чере
 
 ## 3. SD-автолоадер: одна правка прошивки, дальше — только файлы
 
-(Развитие `11-LUT-LOG-PLUGINS-RU.md` §5 — архитектура резидента NKHOST.)
+(Развитие [`11-LUT-LOG-PLUGINS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/11-LUT-LOG-PLUGINS-RU.md) §5 — архитектура резидента NKHOST.)
 
 ### 3.1 Что говорит TRON-документация [STATIC]
 

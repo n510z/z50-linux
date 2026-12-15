@@ -61,7 +61,7 @@
 
 ## 2. Что известно про IIP (подтверждено на камере)
 
-Подробно: `Z:\proshivka\linux3\docs\06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md`, разделы 1–3г.
+Подробно: [`Z:\proshivka\linux3\docs\06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md`](06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md), разделы 1–3г.
 
 ### 2.1 Цепочка стока при просмотре
 - Пулы буферов задаёт `FUN_104b3118`:
@@ -243,14 +243,14 @@ status | on | off | dump [keep=1] | run [опции]
 ## 4. Что где лежит
 
 ### 4.1 Документы
-- `Z:\proshivka\linux3\docs\06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md` — главный документ по IIP, разделы 1–3г.
+- [`Z:\proshivka\linux3\docs\06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md`](06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md) — главный документ по IIP, разделы 1–3г.
 - `Z:\proshivka\linux3\docs\07-HANDOFF-IIP-2026-12-12-RU.md` — этот файл.
-- Журнал прошлых опытов (GEVG, плеер, LCH, декодер, CLKSEL, RAM_PD): `Z:\proshivka\linux3\docs\04-EXPERIMENT-LOG-AND-LESSONS-RU.md`, `02-4K-VIDEO-PLAYBACK-RU.md`, `03-SOC-HARDWARE-MAP-RU.md`.
+- Журнал прошлых опытов (GEVG, плеер, LCH, декодер, CLKSEL, RAM_PD): [`Z:\proshivka\linux3\docs\04-EXPERIMENT-LOG-AND-LESSONS-RU.md`](04-EXPERIMENT-LOG-AND-LESSONS-RU.md), [`02-4K-VIDEO-PLAYBACK-RU.md`](02-4K-VIDEO-PLAYBACK-RU.md), [`03-SOC-HARDWARE-MAP-RU.md`](03-SOC-HARDWARE-MAP-RU.md).
 - Поиск IIP по исходникам других камер (отчёты субагентов) в `Z:\proshivka\mv10\sources\`:
   - `IIP-SEARCH-A-M10V-2026-12-11-RU.md` — SDK M10V, последовательность старта;
   - `IIP-SEARCH-B-GOPRO-2026-12-11-RU.md`;
   - `IIP-SEARCH-C-SONY-RICOH-2026-12-11-RU.md` — GR III, предикаты IZACTL1.
-- Эмулятор: `Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md`.
+- Эмулятор: [`Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md).
   - QEMU 10.2.4, машина `nikon-z50-display`.
   - Модели есть: GEVG, частично JDSDISP, кодер H.264, SD, таймеры.
   - Только заглушки: IIP, CRG.
@@ -261,9 +261,9 @@ status | on | off | dump [keep=1] | run [опции]
 
 | Приложение | Исходник | Сборка | Разбор | Результат |
 |---|---|---|---|---|
-| PIS1, снимок графа и задания | `nka\z50_iip_snap.c` | `tools\build_iip_snap.py` | `tools\iipsnap_decode.py` | `runs\PIS00.*` |
-| PIF1, поиск IIP по CRG и RAM | `nka\z50_iip_find.c` | `tools\build_iip_find.py` | `tools\iipfind_decode.py` | `runs\PIF00.*` |
-| PIR1/v2, чтение регистров IIP при просмотре | `nka\z50_iip_regs.c` (v2) | `tools\build_iip_regs.py` → `nka\iipregs\SNAKE.NKA` | `tools\iipregs_decode.py` (строки `v2 …`) | `runs\PIR00.*` (v1), `runs\PIR01.*` (v2) |
+| PIS1, снимок графа и задания | [`nka\z50_iip_snap.c`](../nka/z50_iip_snap.c) | [`tools\build_iip_snap.py`](../tools/build_iip_snap.py) | [`tools\iipsnap_decode.py`](../tools/iipsnap_decode.py) | `runs\PIS00.*` |
+| PIF1, поиск IIP по CRG и RAM | [`nka\z50_iip_find.c`](../nka/z50_iip_find.c) | [`tools\build_iip_find.py`](../tools/build_iip_find.py) | [`tools\iipfind_decode.py`](../tools/iipfind_decode.py) | `runs\PIF00.*` |
+| PIR1/v2, чтение регистров IIP при просмотре | [`nka\z50_iip_regs.c`](../nka/z50_iip_regs.c) (v2) | [`tools\build_iip_regs.py`](../tools/build_iip_regs.py) → `nka\iipregs\SNAKE.NKA` | [`tools\iipregs_decode.py`](../tools/iipregs_decode.py) (строки `v2 …`) | `runs\PIR00.*` (v1), `runs\PIR01.*` (v2) |
 
 Все пути от `Z:\proshivka\linux3\`.
 

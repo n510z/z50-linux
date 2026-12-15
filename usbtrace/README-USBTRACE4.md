@@ -19,10 +19,10 @@ call of every hook it tries to write GEVNTADR.
 | `out/EG1630XX.BIN` | S148 `EG1630WI.BIN` + the 10 USBTRACE3 hooks + 5 new ones + the journal. sha256 `f3fa66cf1d610b2e…`, +2652 bytes at the end of the image, 128 bytes at the hook sites |
 | `out/EG1630XX.json` | manifest: SHA-256, every edit, the journal layout |
 | `out/v4/SNAKE.NKA` | the collector: saves the journal into `A:\USBTR4A.BIN`, `B`, … (the Apps line in the video mode) |
-| `read_usbtrace4.py` | decoding: `python read_usbtrace4.py E:\USBTR4A.BIN` → `.txt` and `.json` |
-| `build_usbtrace4.py`, `usbtrace4.c` | the firmware builder (all the USBTRACE2/3 checks) and the journal code |
-| `build_collector4.py`, `collector4.c` | the NKA builder |
-| `test_usbtrace4.py`, `test_collector4.py`, `qemu_usbtrace4_probe.py` | the checks |
+| [`read_usbtrace4.py`](read_usbtrace4.py) | decoding: `python read_usbtrace4.py E:\USBTR4A.BIN` → `.txt` and `.json` |
+| [`build_usbtrace4.py`](build_usbtrace4.py), [`usbtrace4.c`](usbtrace4.c) | the firmware builder (all the USBTRACE2/3 checks) and the journal code |
+| [`build_collector4.py`](build_collector4.py), [`collector4.c`](collector4.c) | the NKA builder |
+| [`test_usbtrace4.py`](test_usbtrace4.py), [`test_collector4.py`](test_collector4.py), [`qemu_usbtrace4_probe.py`](qemu_usbtrace4_probe.py) | the checks |
 
 ## The new hooks (all are function entries, windows of 8–12 bytes)
 

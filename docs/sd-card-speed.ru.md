@@ -26,7 +26,7 @@
 - **Что предполагается.** Настоящая база хоста — `uhs1clk0`, делитель PLL7 (1600 МГц), и она
   заведомо выше 50 МГц; штатная прошивка держит карту минимум на базе 50 МГц `[SDK]` `[HYP]`.
 - **Что сделано.** Патч из двух строк (`tools/sd-clock/sd-clock.patch`) и тест-план
-  (`tools/sd-clock/README.ru.md`). Патч **не применялся**: он требует пересборки ядра и решения
+  ([`tools/sd-clock/README.ru.md`](../tools/sd-clock/README.ru.md)). Патч **не применялся**: он требует пересборки ядра и решения
   владельца `[PLANNED]`.
 - **Что показала камера 2026-12-07 02:41.** Догадка про «50 МГц наугад» подтвердилась дословно.
   Но в том же прогоне ядро печатает `using ADMA` и `new high speed SDXC card`, а прямое чтение
@@ -389,7 +389,7 @@ BOOTLOG/LNXSTG пишутся как раньше (он до передачи к
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\sd — REPORT-RU.md, TEST-PLAN-RU.md, sd-clock.patch, sd1_filter.py, trace-summary.txt (2026-12-06 — 2026-12-07)
+workspace: Z:\proshivka\linux2\sd — REPORT-RU.md, [TEST-PLAN-RU.md](../research-2026-12/linux2-r103/sd/TEST-PLAN-RU.md), sd-clock.patch, sd1_filter.py, trace-summary.txt (2026-12-06 — 2026-12-07)
 workspace: Z:\proshivka\linux2\docs\01-BOOT-RU.md — бюджет загрузки r99/r100 и открытые вопросы (2026-12-07)
 workspace: Z:\proshivka\линукс\out\camera-runs\sd-ui-baseline-20261207-024150.txt и boot-ui-sd-ed3da380-1796600576808737400.txt — прогон камеры 2026-12-07 02:41–02:42
 workspace: Z:\proshivka\линукс\out\linux-r102\release\board.dts, Z:\proshivka\линукс\release.py, Z:\proshivka\линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c — DT, генератор DT и клей ядра

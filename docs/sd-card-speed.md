@@ -27,7 +27,7 @@ end — what the 2026-12-07 camera run showed that differed from what the report
   is certainly higher than 50 MHz; the stock firmware keeps the card at a base of at least 50 MHz
   `[SDK]` `[HYP]`.
 - **What has been done.** A two-line patch (`tools/sd-clock/sd-clock.patch`) and a test plan
-  (`tools/sd-clock/README.ru.md`). The patch **was not applied**: it requires a kernel rebuild and
+  ([`tools/sd-clock/README.ru.md`](../tools/sd-clock/README.ru.md)). The patch **was not applied**: it requires a kernel rebuild and
   the owner's decision `[PLANNED]`.
 - **What the camera showed on 2026-12-07 02:41.** The guess about "50 MHz plugged in blindly" was
   confirmed to the letter. But in the same run the kernel prints `using ADMA` and
@@ -404,7 +404,7 @@ separate task.
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\sd — REPORT-RU.md, TEST-PLAN-RU.md, sd-clock.patch, sd1_filter.py, trace-summary.txt (2026-12-06 — 2026-12-07)
+workspace: Z:\proshivka\linux2\sd — REPORT-RU.md, [TEST-PLAN-RU.md](../research-2026-12/linux2-r103/sd/TEST-PLAN-RU.md), sd-clock.patch, sd1_filter.py, trace-summary.txt (2026-12-06 — 2026-12-07)
 workspace: Z:\proshivka\linux2\docs\01-BOOT-RU.md — the r99/r100 boot budget and open questions (2026-12-07)
 workspace: Z:\proshivka\линукс\out\camera-runs\sd-ui-baseline-20261207-024150.txt и boot-ui-sd-ed3da380-1796600576808737400.txt — the camera run of 2026-12-07 02:41–02:42
 workspace: Z:\proshivka\линукс\out\linux-r102\release\board.dts, Z:\proshivka\линукс\release.py, Z:\proshivka\линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c — the DT, the DT generator and the kernel glue

@@ -17,10 +17,10 @@ request separately and does not lose it.
 | `out/EG1630XW.BIN` | S148 `EG1630WI.BIN` + the 9 USBTRACE2 hooks + hook 10 (RAM_PD 0x101d95d2) + the journal. Differs from WI by 84 bytes at the hook sites and 1796 bytes at the end of the image |
 | `out/EG1630XW.json` | manifest: SHA-256, every edit, the journal layout |
 | `out/v3/SNAKE.NKA` | the collector: saves the journal into the first free name `A:\USBTR3A.BIN`, `B`, … `Z` (the Apps line in the video mode) |
-| `read_usbtrace3.py` | decoding: `python read_usbtrace3.py E:\USBTR3A.BIN` → `.txt` and `.json` next to it |
-| `build_usbtrace3.py`, `usbtrace3.c` | the firmware builder (all the USBTRACE2 checks) and the journal code |
-| `build_collector3.py`, `collector3.c` | the NKA builder |
-| `test_usbtrace3.py`, `test_collector3.py`, `qemu_usbtrace3_probe.py` | the checks |
+| [`read_usbtrace3.py`](read_usbtrace3.py) | decoding: `python read_usbtrace3.py E:\USBTR3A.BIN` → `.txt` and `.json` next to it |
+| [`build_usbtrace3.py`](build_usbtrace3.py), [`usbtrace3.c`](usbtrace3.c) | the firmware builder (all the USBTRACE2 checks) and the journal code |
+| [`build_collector3.py`](build_collector3.py), [`collector3.c`](collector3.c) | the NKA builder |
+| [`test_usbtrace3.py`](test_usbtrace3.py), [`test_collector3.py`](test_collector3.py), [`qemu_usbtrace3_probe.py`](qemu_usbtrace3_probe.py) | the checks |
 
 Hook 10: `0x101d95d2(r0 = the bit number, r1 = 1 set / 0 clear)`. If (r0 >> 16) & 15 ≠ 0, 0x0428105C is
 written, otherwise 0x58. Only the wrappers 0x101d9616 (set) and 0x101d961c (clear) arrive here. They

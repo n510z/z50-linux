@@ -41,20 +41,20 @@ X; ввод — +77 мс на клик; кадр — преобразовани�
 
 | Изменение | Где | Что даёт | Где видно |
 |---|---|---|---|
-| **Циклы опроса с паузой.** Обмен с EX MCU/SPI — 250 мкс, пока обмен идёт; в тишине — 4 мс. Тач: опрос каждые 32 мс в течение секунды после последнего касания, затем каждые 64 мс. Сторож USB проверяет состояние раз в 3 с вместо 1 с | `poll_pause.go`, `exmcu_linux.go`, `panel_touch_linux.go`, `usb_recovery_linux.go` (в z50-sapp) | должно снять 60–70 % нагрузки одного ядра в простое `[CALC]` | только камера |
-| **Прямоугольники повреждения вместо всего кадра.** `input.py` публикует кольцо из 255 записей XDamage (уровень DeltaRectangles); Go читает кольцо и сравнивает с экраном только изменившиеся полосы строк | `desktop/input.py`, `damage_ring.go`, `xdesktop_linux.go` | PID 1 в простое: с 41 % до единиц процентов `[CALC]` | QEMU и камера |
-| **Монтирование до проверки.** Базовый слой и медиа-слой монтируются прямо с карты, хеши считаются фоном с паузой 4 мс после каждого блока 1 МиБ; битый блок больше не останавливает загрузку — пишется маркер `/run/z50-x/verify-failed` | `xdesktop_linux.go`, `desktop/mount.sh` | `x11-ready` на камере: оценка ≈ 122 → 52–58 с `[CALC]` | только камера |
-| **Медиа-слой одним файлом.** Пять частей `M22A9C5A.00x` склеены в `MEDIA93.SFS` и монтируются с карты; сборка 83,8 МиБ в tmpfs ушла с критического пути; верхний слой tmpfs уменьшен со 192 до 32 МиБ | `build_linux2.py` (`--media-single`), `mount.sh` | −21,5 с до старта X `[CALC]` | QEMU и камера |
-| **Передача карты ядру раньше.** `z50_stages.sd_handover_ms` = 1000 (было 3000) | `build_linux2.py`, `board.dts` | до −2 с загрузки `[CALC]` | только камера |
-| **«Настройки» запущены заранее и свёрнуты.** Тап по трею только поднимает окно; в меню Settings — прямые пункты Display, Keyboard, Mouse | `desktop/session.sh`, `desktop/launch.sh`, `desktop/jwmrc` | нажатие → окно ≈ 0,24 с вместо 18,1 с холодного запуска `[CAM]`/`[QEMU]` | QEMU и камера |
-| **Клик короче.** Нажатие 5 мс + отпускание 15 мс (было 12 + 65) | `desktop/input.py` | −57 мс на каждый клик `[CALC]` | QEMU и камера |
-| **Один процесс ввода** вместо двух python3-хелперов; xfsettingsd и xfconf — только если есть в образе; `launch.sh` ищет окно каждые 0,2 с вместо 1 с | `desktop/session.sh`, `desktop/launch.sh` | короче фаза X | QEMU и камера |
-| **Фоновый прогрев кэша.** Читает в кэш страниц около 125 МиБ (шрифты, иконки, GTK, Xfce, python, JavaScript-движок, WebKit) кусками по 1 МиБ — и только в окнах простоя: 1,5 с без команд указателя и без заметной перерисовки, 45 с после запуска программы; бюджет 150 МиБ, отказ после 600 с ожидания | `desktop/prewarm.py` | холодные запуски −25–35 % `[CALC]` | только камера |
-| **Сборщик зомби под PID 1.** Каждые 10 с собирает сирот, оставшихся зомби | `reaper_linux.go`, `main_linux.go` | в простое не копятся зомби | QEMU и камера |
-| **Рамки окон рисует JWM** (`GTK_CSD=0`), окно можно тащить за заголовок | `desktop/session.sh`, `desktop/jwmrc` | единый вид окон; перетаскивание мышью | QEMU и камера |
-| **Консоль: `sh` и `user`.** Одна строка shell от root в initramfs и одна — внутри рабочего стола от пользователя | `debugshell_linux.go` | инструмент замеров на камере | только камера |
-| **Установка по USB со сверкой манифеста** и обратным чтением каждого файла | `bt_console.py` | нельзя положить на карту файл, не совпадающий с манифестом | — |
-| **Монитор памяти** в журнале (`stage=mem`) | `xdesktop_linux.go` | замеры на камере | только камера |
+| **Циклы опроса с паузой.** Обмен с EX MCU/SPI — 250 мкс, пока обмен идёт; в тишине — 4 мс. Тач: опрос каждые 32 мс в течение секунды после последнего касания, затем каждые 64 мс. Сторож USB проверяет состояние раз в 3 с вместо 1 с | [`poll_pause.go`](../poll_pause.go), [`exmcu_linux.go`](../exmcu_linux.go), [`panel_touch_linux.go`](../panel_touch_linux.go), `usb_recovery_linux.go` (в z50-sapp) | должно снять 60–70 % нагрузки одного ядра в простое `[CALC]` | только камера |
+| **Прямоугольники повреждения вместо всего кадра.** `input.py` публикует кольцо из 255 записей XDamage (уровень DeltaRectangles); Go читает кольцо и сравнивает с экраном только изменившиеся полосы строк | [`desktop/input.py`](../desktop/input.py), [`damage_ring.go`](../damage_ring.go), [`xdesktop_linux.go`](../xdesktop_linux.go) | PID 1 в простое: с 41 % до единиц процентов `[CALC]` | QEMU и камера |
+| **Монтирование до проверки.** Базовый слой и медиа-слой монтируются прямо с карты, хеши считаются фоном с паузой 4 мс после каждого блока 1 МиБ; битый блок больше не останавливает загрузку — пишется маркер `/run/z50-x/verify-failed` | [`xdesktop_linux.go`](../xdesktop_linux.go), [`desktop/mount.sh`](../desktop/mount.sh) | `x11-ready` на камере: оценка ≈ 122 → 52–58 с `[CALC]` | только камера |
+| **Медиа-слой одним файлом.** Пять частей `M22A9C5A.00x` склеены в `MEDIA93.SFS` и монтируются с карты; сборка 83,8 МиБ в tmpfs ушла с критического пути; верхний слой tmpfs уменьшен со 192 до 32 МиБ | [`build_linux2.py`](../build_linux2.py) (`--media-single`), `mount.sh` | −21,5 с до старта X `[CALC]` | QEMU и камера |
+| **Передача карты ядру раньше.** `z50_stages.sd_handover_ms` = 1000 (было 3000) | [`build_linux2.py`](../build_linux2.py), `board.dts` | до −2 с загрузки `[CALC]` | только камера |
+| **«Настройки» запущены заранее и свёрнуты.** Тап по трею только поднимает окно; в меню Settings — прямые пункты Display, Keyboard, Mouse | [`desktop/session.sh`](../desktop/session.sh), [`desktop/launch.sh`](../desktop/launch.sh), `desktop/jwmrc` | нажатие → окно ≈ 0,24 с вместо 18,1 с холодного запуска `[CAM]`/`[QEMU]` | QEMU и камера |
+| **Клик короче.** Нажатие 5 мс + отпускание 15 мс (было 12 + 65) | [`desktop/input.py`](../desktop/input.py) | −57 мс на каждый клик `[CALC]` | QEMU и камера |
+| **Один процесс ввода** вместо двух python3-хелперов; xfsettingsd и xfconf — только если есть в образе; `launch.sh` ищет окно каждые 0,2 с вместо 1 с | [`desktop/session.sh`](../desktop/session.sh), [`desktop/launch.sh`](../desktop/launch.sh) | короче фаза X | QEMU и камера |
+| **Фоновый прогрев кэша.** Читает в кэш страниц около 125 МиБ (шрифты, иконки, GTK, Xfce, python, JavaScript-движок, WebKit) кусками по 1 МиБ — и только в окнах простоя: 1,5 с без команд указателя и без заметной перерисовки, 45 с после запуска программы; бюджет 150 МиБ, отказ после 600 с ожидания | [`desktop/prewarm.py`](../desktop/prewarm.py) | холодные запуски −25–35 % `[CALC]` | только камера |
+| **Сборщик зомби под PID 1.** Каждые 10 с собирает сирот, оставшихся зомби | [`reaper_linux.go`](../reaper_linux.go), [`main_linux.go`](../main_linux.go) | в простое не копятся зомби | QEMU и камера |
+| **Рамки окон рисует JWM** (`GTK_CSD=0`), окно можно тащить за заголовок | [`desktop/session.sh`](../desktop/session.sh), `desktop/jwmrc` | единый вид окон; перетаскивание мышью | QEMU и камера |
+| **Консоль: `sh` и `user`.** Одна строка shell от root в initramfs и одна — внутри рабочего стола от пользователя | [`debugshell_linux.go`](../debugshell_linux.go) | инструмент замеров на камере | только камера |
+| **Установка по USB со сверкой манифеста** и обратным чтением каждого файла | [`bt_console.py`](../bt_console.py) | нельзя положить на карту файл, не совпадающий с манифестом | — |
+| **Монитор памяти** в журнале (`stage=mem`) | [`xdesktop_linux.go`](../xdesktop_linux.go) | замеры на камере | только камера |
 
 Сборщик комплекта — `build_linux2.py` в корне репозитория (для r102 был `build_lcd_release.py`).
 
@@ -275,7 +275,7 @@ python -I -X utf8 -u build_linux2.py --src <дерево исходников> -
 ## Первоисточники
 
 workspace: Z:\proshivka\linux2\src — дерево исходников r103 (Go, desktop, kernel, sapp); его копии входили в комплекты kit-5 … kit-7
-workspace: Z:\proshivka\linux2\tests — INTEGRATION-RU.md, STAND-RU.md, COMPARE-RU.md, KIT-FILES-RU.md, ui_bench.py, guest\ui_bench_guest.py, prewarm_test.py
+workspace: Z:\proshivka\linux2\tests — [INTEGRATION-RU.md](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), [STAND-RU.md](../research-2026-12/linux2-r103/tests/STAND-RU.md), [COMPARE-RU.md](../research-2026-12/linux2-r103/tests/COMPARE-RU.md), [KIT-FILES-RU.md](../research-2026-12/linux2-r103/tests/KIT-FILES-RU.md), ui_bench.py, guest\ui_bench_guest.py, prewarm_test.py
 workspace: Z:\proshivka\linux2\build — build_linux2.py, INPUTS-RU.md
 tmp: C:\tmp\z50-linux2-work\LC — комплекты kit-r103-ui … kit-r103-ui-7, прогоны runs\final и runs\final-kit5, сводка final-series2-summary.txt (скопирована в out/ui-bench/series2-summary.txt)
 workspace: Z:\proshivka\линукс\out\camera-runs\boot-ui-sd-ed3da380-1796600576808737400.txt и sd-ui-baseline-20261207-024150.txt — прогон камеры 2026-12-07 02:41–02:42

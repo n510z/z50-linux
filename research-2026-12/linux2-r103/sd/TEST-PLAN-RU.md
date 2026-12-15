@@ -1,7 +1,7 @@
 # Тест-план SD-такта (50 МГц High Speed) на камере — Nikon Z50 Linux r102+
 
 Дата: 2026-12-06. Агент SD1. Патч: `sd-clock.patch` (z50-stages.c: опора 50→200 МГц;
-release.py/board.dts: max-frequency 25→50 МГц). Теория в `REPORT-RU.md`.
+release.py/board.dts: max-frequency 25→50 МГц). Теория в [`REPORT-RU.md`](REPORT-RU.md).
 
 ## 0. Что меряем и почему
 

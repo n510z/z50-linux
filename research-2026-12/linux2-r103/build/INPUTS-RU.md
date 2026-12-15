@@ -31,7 +31,7 @@ manifest'а собранного комплекта.
 | Прошивка BCM4345C0.hcd | `linux2\base\firmware\brcm\BCM4345C0.hcd` | см. manifest комплекта |
 | Сетевой дамп eg.bin | `линукс\buildenv\work\eg.bin` | см. manifest комплекта |
 | Шаблон загрузчика (bundle) | `линукс\out\release-sapp2-r48\` (board.dts/manifest/kernel.config) | каталог |
-| prepare-card.ps1 (шаблон) | `линукс\out\linux-r48\prepare-card.ps1` | файл |
+| prepare-card.ps1 (шаблон) | [`линукс\out\linux-r48\prepare-card.ps1`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/out/linux-r48/prepare-card.ps1) | файл |
 | Go SDK | `линукс\buildenv\z50-go-sdk\` (go/src отсутствует → распаковывается `go.zip`, sha256 `b751a1136cb9d8a2e7ebb22c538c4f02c09b98138c7c8bfb78a54a4566c013b1`) | файл |
 | dtc | `линукс\buildenv\temp-tools\z50-dtc-181\mingw64\bin\dtc.exe` | файл |
 | fwpatch-ассемблерные помощники | `Z:\proshivka\mv10\apps\fwpatch\` (`build_sapp_filelog`, `sapp_pio_log`) — путь, который `sapp\build_sapp_linux.py` вычисляет как `HERE.parents[1]` | каталог |

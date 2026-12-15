@@ -130,7 +130,7 @@ GIC line number = the SPI number + 32.
 | **The CPU** — 2×Cortex-A7 | — | PMU 218 | everything else | FPU/NEON/L2 are absent `[CAM]` `[STATIC]` | overclocking ×1.2–1.64 `[HYP]` — less than offloading the work `[CALC]` | the frequency register was not found | decision (reads only) |
 | **JPEG JP7** | the base was not found (a candidate `0x298C0000` `[HYP]`) | 73, 74 | wallpapers without software decode (now ≈ 10 s to the first frame `[CAM]`), photo thumbnails | the API per the SDK `[SDK]` | — | the base is unknown | not started |
 | **HEVC** | — | — | — | not declared in the stock Z50 firmware `[HYP]` | — | the `0xE00`/`0xE04` registers do not match a WAVE-class block | do not plan for it |
-| **XDMAC** — memory-to-memory | the base was not found | 13–16 | copies and fills without the CPU | the SDK driver `milbeaut-xdmac.c` `[SDK]` | a copy of 1.38 MB ≈ 3.5 ms `[CALC]` | — | not started |
+| **XDMAC** — memory-to-memory | the base was not found | 13–16 | copies and fills without the CPU | the SDK driver [`milbeaut-xdmac.c`](../tools/sapp-sessions/work-k/milbeaut-xdmac.c) `[SDK]` | a copy of 1.38 MB ≈ 3.5 ms `[CALC]` | — | not started |
 | **Audio** AUIF/I2S | the base was not found | 135, 136 | sound for video | `[SDK]` | 2–4 weeks of work `[CALC]` | the board codec is unknown | not started |
 | **MXIC** — memory access priority | not found | 96 | bus arbitration when the display and the codec work together | `[SDK]` | — | — | not started |
 | **Not identified** | — | TL4 215–216, MPO 86, PSPR 88, LLI 95, TM 83, SFLT 92, DAFI 91, MIPU 67/68, IIP 70 | unknown | — | — | — | not started |
@@ -542,7 +542,7 @@ search — there is nothing to port), and what exists for them:
 | DMA XDMAC/HDMAC | no bases found on the Z50; SPI 110–125 | vendor drivers (420 and 582 lines) | not started |
 | The fbdev display | `0x20146200`, `0x20145214` | now `/dev/mem`; a sample `disp8m-fb.c` (1310 lines) with three layers, pan and vsync | not started |
 | Mini-DRM/KMS | vblank SPI 111 `[HYP]` | simple-KMS + atomic + GEM CMA | decision |
-| The vsync interrupt | SPI 111 or 79 | a mini-patch in the style of `z50-stages.c` | not started |
+| The vsync interrupt | SPI 111 or 79 | a mini-patch in the style of [`z50-stages.c`](../z50-stages.c) | not started |
 | XH2D — a 2D blitter | SC2000: `0x288C0000`; on the Z50 — `0x2038xxxx`/`0x203Cxxxx` `[HYP]` | the SDK headers: copy, fill, decimation | not started |
 | JPEG JP7 | a candidate `0x298C0000` `[HYP]`; SPI 73/74 | the SDK API | not started |
 | MXIC | not found on the Z50; SPI 96 | an SDK header | not started |

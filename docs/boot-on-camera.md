@@ -20,7 +20,7 @@ The project's proven card: 64 GB exFAT labelled «NIKON Z 50» (`E:`, Removable,
 | `BOOTLOG.BIN` | 512 B | loader journal |
 | `KERNLOG.BIN` | 256 KB | kernel ring journal (written by the kernel itself via PIO SDHCI) |
 | `ZIMAGE` | ~6.6 MB | the **uncompressed kernel Image** (direct ARM entry, "Image" format, not gzip) |
-| `Z50.DTB` | 3.1 KB | device tree (see `out/kit-r102/release/board.dts`) |
+| `Z50.DTB` | 3.1 KB | device tree (see [`out/kit-r102/release/board.dts`](../out/kit-r102/release/board.dts)) |
 | `INITRD.GZ` | ~11 MB | initramfs with the Go /init (r9x: Debian armel userland) |
 | `DESK93.SFS` | ~215 MB | the X-desktop squashfs (optional) |
 | `YT101.ZIP` | ~9 MB | desktop applications (the yt-dlp/mpv layer) (optional) |

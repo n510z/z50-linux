@@ -26,9 +26,9 @@ the document come first.
 
 | File | Purpose |
 |---|---|
-| `sd-clock.patch` | A two-hunk patch: the `z50_sd_clocks()` reference 50 → 200 MHz in `z50-stages.c` and the DT `max-frequency` 25 → 50 MHz in `release.py` (the board.dts generator); the header carries the idea (the vendor `max_clk = core/4` formula stays untouched, the side CR_SET fields remain within their limits), the application steps, a rollback to exactly the r102 state and the two-step 25 → 50 MHz mode |
-| `sd1_filter.py` | Trace filter: picks the SD host, clock/power page, NIC-400 gate and 1D02xxxx clock block window events out of a Z50_MMIO capture, resolves function names via INDEX.csv and writes two text reports |
-| `trace-summary.txt` | The filter's digest of the 2026-12-06 capture: 13 362 events (CG 11 484 writes, CRG 66, GPV 1, SDHOST 80 writes / 78 reads), then the unique writes to the SD host and clock page registers |
+| [`sd-clock.patch`](sd-clock.patch) | A two-hunk patch: the `z50_sd_clocks()` reference 50 → 200 MHz in [`z50-stages.c`](../../z50-stages.c) and the DT `max-frequency` 25 → 50 MHz in [`release.py`](../../release.py) (the board.dts generator); the header carries the idea (the vendor `max_clk = core/4` formula stays untouched, the side CR_SET fields remain within their limits), the application steps, a rollback to exactly the r102 state and the two-step 25 → 50 MHz mode |
+| [`sd1_filter.py`](sd1_filter.py) | Trace filter: picks the SD host, clock/power page, NIC-400 gate and 1D02xxxx clock block window events out of a Z50_MMIO capture, resolves function names via INDEX.csv and writes two text reports |
+| [`trace-summary.txt`](trace-summary.txt) | The filter's digest of the 2026-12-06 capture: 13 362 events (CG 11 484 writes, CRG 66, GPV 1, SDHOST 80 writes / 78 reads), then the unique writes to the SD host and clock page registers |
 
 ## How to use it
 

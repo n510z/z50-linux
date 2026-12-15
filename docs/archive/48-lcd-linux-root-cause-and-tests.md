@@ -4,7 +4,7 @@
 
 > Archival document. Original: Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md, 2026-11-24.
 
-Continuation of `docs/46-LCD-LINUX-HANDOFF-RU.md`. The previous document stopped at "all registers match stock, no picture is coming out, the main candidate — panel power from the EX MCU". This document is the result of the research series of 24.11 (7 assistants + the consolidated check): the conclusion changes.
+Continuation of [`docs/46-LCD-LINUX-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/46-LCD-LINUX-HANDOFF-RU.md). The previous document stopped at "all registers match stock, no picture is coming out, the main candidate — panel power from the EX MCU". This document is the result of the research series of 24.11 (7 assistants + the consolidated check): the conclusion changes.
 
 Tags: **[CAM]** verified on the camera (third-party logs read and cross-checked), **[STATIC]** statics of the EG C2.60 firmware (`eg1630_026000.bi`, base 0x10020000), **[SDK]** vendor SDK/GPL source for the same IP (not Z50 hardware), **[QEMU]** QEMU model, **[HYP]** hypothesis.
 
@@ -323,7 +323,7 @@ inherits the strobe `0x04281030`, the reset pulses and group 3 — that is, it m
 2. **HDMI** — blocks `0x2016C000 / 0x2017F800 / 0x20160600`; ⚠ reading without a clock hung the system. By the stock code
    the power domains are `0x04281038` bit 17 and `0x04281040` bit 13, both parked in Linux [STATIC, A5]. Enablement plan:
    `poke 0x04281238 0x00020000` → control read `0x20160414`/`0x20160600` → `poke 0x04281240 0x00002000` →
-   configuration per the stock values; IFS→2 only in DCORE reset (`a5-lcd-controller\INTERIM-RU.md` §19).
+   configuration per the stock values; IFS→2 only in DCORE reset ([`a5-lcd-controller\INTERIM-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §19).
 3. **Frames over USB** (the picture on a PC): the USB console CDC ACM (COM3) already works on r48. The next step —
    a second gadget config CDC ECM/g_ether and delivering frames from a `/dev/fb0`-like buffer, or UVC
    (the descriptors are in the FX3 SDK examples). Not started; the estimated USB3 throughput is sufficient for 720×480.
@@ -356,9 +356,9 @@ in userspace; for menus/text the OSD layer with a constant alpha of 0xFF is enou
 
 ## 10. Research series files
 
-- Assistant reports: `a3-lcd-power\INTERIM-RU.md` (v4: the island controller `0x04287000`, the enable graph of the display,
-  EXIU, the EX MCU side, the "breathing" inputs, PWM, the MCU frame hook points), `a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`
-  (the review of the commands) and `INTERIM-RU.md` (the register map, MIPI DSI, PWM), `a4-linuxapp\INTERIM-RU.md` (entry conditions,
+- Assistant reports: [`a3-lcd-power\INTERIM-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a3-lcd-power/INTERIM-RU.md) (v4: the island controller `0x04287000`, the enable graph of the display,
+  EXIU, the EX MCU side, the "breathing" inputs, PWM, the MCU frame hook points), [`a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a5-lcd-controller/REVIEW-OF-COORDINATOR-FILES-RU.md)
+  (the review of the commands) and `INTERIM-RU.md` (the register map, MIPI DSI, PWM), [`a4-linuxapp\INTERIM-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a4-linuxapp/INTERIM-RU.md) (entry conditions,
   T-Kernel, stubby, AMP), `a2b-opengate
 otes\OPEN-GATE-PLAN-RU.md`, `a2-emulator
 otes\FINAL-RU.md`.

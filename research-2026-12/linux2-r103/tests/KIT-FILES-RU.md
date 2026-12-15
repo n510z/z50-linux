@@ -4,7 +4,7 @@
 копия появляется в `Z:\proshivka\linux2\kit\linux-r103-ui\` после сверки хешей. manifest.json
 комплекта: `kit = linux-r103-ui`, `sd_handover_ms = 1000`, `eg_powerup = stocknopd`,
 `hardware_validation = pending` (**kit-8 на камере ещё не стоял**; на карте камеры сейчас kit-7,
-подробнее — `tests\COMPARE-RU.md` §9).
+подробнее — [`tests\COMPARE-RU.md`](COMPARE-RU.md) §9).
 
 Сверка (`python -I -B -X utf8 -u C:\tmp\z50-linux2-coord\verify_kit.py
 C:\tmp\z50-linux2-work\LC\kit-r103-ui-8`): RESULT PASS, sha256 всех 10 карточных файлов против
@@ -63,7 +63,7 @@ C:\tmp\z50-linux2-work\LC\kit-r103-ui-8`): RESULT PASS, sha256 всех 10 ка�
 | `zImage` | 3 275 888 | `15621d6bc5407a719f0b83b69468837a97f1d7ae869eaa232f30c09f6b8efc0b` | r102, без изменений |
 | `System.map` | 1 094 025 | `4e6fe7dab8c5aa417bd1c1d69ea2bc3c18477d8f06877310ba0c2db60ffe79f4` | r102 |
 | `kernel.config` | 59 332 | `fd41a242b750513b0a6630e3a26777a3135404fa8ac2b977a53d1d6ddcd3a481` | r102 |
-| `measurements.json` | 770 | `efa4bfc3a6d40e1841bb4c8a1bdf60ee5b4acaf3c0979a6733fd7ca852a0c544` | r102 |
+| [`measurements.json`](../../../out/kit-r103-ui/release/measurements.json) | 770 | `efa4bfc3a6d40e1841bb4c8a1bdf60ee5b4acaf3c0979a6733fd7ca852a0c544` | r102 |
 | `initramfs.cpio.gz` | 11 101 767 | `80d0b002…` (= INITRD.GZ) | новый Go-init |
 | `board.dtb` | 3 145 | `f0d5eb70…` (= Z50.DTB) | см. карточные файлы |
 | `board.dts` | 3 419 | `29d908ca707850130b0d7c1a02857ce9ac95aa85eb99d0c0a208c583ca9b8172` | bootargs: `sd_handover_ms=1000`; `linux,initrd-end` под kit-8 |
@@ -79,7 +79,7 @@ zImage `0x80008000`, DTB `0xa8000000`, initramfs `0xa8100000`.
 Исходники, из которых собран Go-init: 62 файла в `src\` (Go + скрипты) и 27 в `src-desktop\`.
 Полное дерево (сборка ядра, прошивки, диагностика — ещё 137 файлов) — только в
 `Z:\proshivka\linux2\src`. Пересборка: `build\build_linux2.py` с `--src
-Z:\proshivka\linux2\src` (команда в `tests\STAND-RU.md` §1); выход должен быть новым каталогом.
+Z:\proshivka\linux2\src` (команда в [`tests\STAND-RU.md`](STAND-RU.md) §1); выход должен быть новым каталогом.
 
 ## История сборок
 
@@ -93,7 +93,7 @@ Z:\proshivka\linux2\src` (команда в `tests\STAND-RU.md` §1); выход
 | kit-5 | 11 101 245 Б, `61b37c2b…` | счётчик бюджета считает каждый кусок целым МиБ: 150 мелких файлов «съедают» бюджет, до GTK и WebKit прогрев не доходил, журнал писал ложное `150 MiB, budget reached` (страдали все сборки −3…−5); на kit-5 снята серия 2 — числа всех метрик, кроме прогрева, валидны |
 | kit-6 | 11 101 250 Б, `651f92ef…` | счётчик прогрева исправлен (длина куска = `min(PIECE, размер − смещение)`, счёт в реальных байтах); считался финальным на 02:33 2026-12-07 |
 | kit-7 | 11 101 659 Б, `4f669e68…` | страховка минимизации: слепая вторая минимизация «Настроек» в session.sh глотала тап на нагруженном хосте — теперь перед ней сравнивается mtime `last-input`; DTB/SAPP/LNXSTG перегенерированы; поставлен владельцем на карту камеры в 02:50 2026-12-07 (вместе с более новым ядром/DTB другой сессии) |
-| **kit-8** | 11 101 767 Б, `80d0b002…` | каденс приёмника MCU: после приёма кадра ожидание падения линии на «холодном» каденсе 4 мс вместо 250 мкс (`exmcu_linux.go`) + страховка `frameWait` (`poll_pause.go`, см. `INTEGRATION-RU.md` §8.5); сбор зомби запущенных программ `launcher.reap()` в `focus.py`/`input.py` (§8.6); DTB/SAPP/LNXSTG перегенерированы. **Финальный** |
+| **kit-8** | 11 101 767 Б, `80d0b002…` | каденс приёмника MCU: после приёма кадра ожидание падения линии на «холодном» каденсе 4 мс вместо 250 мкс ([`exmcu_linux.go`](../../../exmcu_linux.go)) + страховка `frameWait` ([`poll_pause.go`](../../../poll_pause.go), см. [`INTEGRATION-RU.md`](INTEGRATION-RU.md) §8.5); сбор зомби запущенных программ `launcher.reap()` в `focus.py`/`input.py` (§8.6); DTB/SAPP/LNXSTG перегенерированы. **Финальный** |
 
 ## Важное про установку
 
@@ -120,7 +120,7 @@ Z:\proshivka\linux2\src` (команда в `tests\STAND-RU.md` §1); выход
 `make_card.py`): в корне `DESK93.SFS` и `MEDIA93.SFS` тех же хешей, что в комплекте, маркер
 журнала `Z50LINUX/LOG.ENABLE`. Бут через `ui_bench.py --card …` (QEMU `snapshot=on`, образ не
 меняется). Результат карточного прогона серии 2 — `tests\final-card-kit5\card-1\` и
-`tests\COMPARE-RU.md`.
+[`tests\COMPARE-RU.md`](COMPARE-RU.md).
 
 ## Проверка kit-8
 

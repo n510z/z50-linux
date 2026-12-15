@@ -90,25 +90,25 @@ Each row refers to its test build. See above for later audio, Bluetooth and brow
 
 | Subsystem | State | Evidence |
 |---|---|---|
-| Card boot (FAT/exFAT, MBR, first partition) | works | the r102 files were delivered to the camera card over USB and verified by hash — `out/camera-runs/r102-usb-install.txt` `[CAM]` |
-| SMP, both cores | works | r75 `stage=selftest.pass cpus=2` — `out/camera-runs/r75-boot.log` `[CAM]` |
+| Card boot (FAT/exFAT, MBR, first partition) | works | the r102 files were delivered to the camera card over USB and verified by hash — [`out/camera-runs/r102-usb-install.txt`](out/camera-runs/r102-usb-install.txt) `[CAM]` |
+| SMP, both cores | works | r75 `stage=selftest.pass cpus=2` — [`out/camera-runs/r75-boot.log`](out/camera-runs/r75-boot.log) `[CAM]` |
 | 2 GiB RAM | works | r75 "Linux RAM: 58 / 2001 MiB used" `[CAM]` |
-| LCD picture | works: YYUV 720x480, scanout from the reserved DDR window `0xDFC00000` | r75 `stage=lcd.scanout-ready`, r102 `lcd-init PASS` — `out/logs/lcd-*`, `out/camera-runs/r102-nv16-camera.txt` `[CAM]` |
+| LCD picture | works: YYUV 720x480, scanout from the reserved DDR window `0xDFC00000` | r75 `stage=lcd.scanout-ready`, r102 `lcd-init PASS` — `out/logs/lcd-*`, [`out/camera-runs/r102-nv16-camera.txt`](out/camera-runs/r102-nv16-camera.txt) `[CAM]` |
 | USB console CDC ACM (ttyGS0) | works | used to collect early camera logs `[CAM]` |
-| Wi-Fi BCM43455 (SDIO, brcmfmac) | works: wlan0, DHCP, DNS, HTTP (Go client check) | `out/camera-runs/r92-wifi-internet.txt` (2026-12-04) `[CAM]` |
+| Wi-Fi BCM43455 (SDIO, brcmfmac) | works: wlan0, DHCP, DNS, HTTP (Go client check) | `out/camera-runs/r92-wifi-internet.txt` (unpublished log) (2026-12-04) `[CAM]` |
 | Camera keys (EX MCU) | work | r75 `stage=radio.wait-for-input-and-usb` `[CAM]` |
-| Card journal, mounting the card | works | run43 `out/camera-runs/run43-Z50REPORT.TXT`; r75 `stage=sd.journal-attached` `[CAM]` |
-| Kit file install over USB | works (sha256 of every file) | `out/camera-runs/r102-usb-install.txt` `[CAM]` |
-| Video output to the LCD (software decoder) | works with dropped frames | r100: VLC, 192 frames in 33.6 s; r102 `NV16-PASS` — `out/camera-runs/r100-hardware-local-video.txt`, `r102-nv16-camera.txt` `[CAM]` |
+| Card journal, mounting the card | works | run43 [`out/camera-runs/run43-Z50REPORT.TXT`](out/camera-runs/run43-Z50REPORT.TXT); r75 `stage=sd.journal-attached` `[CAM]` |
+| Kit file install over USB | works (sha256 of every file) | [`out/camera-runs/r102-usb-install.txt`](out/camera-runs/r102-usb-install.txt) `[CAM]` |
+| Video output to the LCD (software decoder) | works with dropped frames | r100: VLC, 192 frames in 33.6 s; r102 `NV16-PASS` — [`out/camera-runs/r100-hardware-local-video.txt`](out/camera-runs/r100-hardware-local-video.txt), [`r102-nv16-camera.txt`](out/camera-runs/r102-nv16-camera.txt) `[CAM]` |
 | H.264 | The 2.1 fps figure comes from the early hardware test on December 6–7. After clock setup, submission-to-ready times in two eight-frame tests correspond to 42.1 fps without display. | [Measurements and logs](docs/dec2026/4K-PLAYBACK.md) `[CAM]` |
 | The linux-r103-ui desktop kit | built and hash-verified; in QEMU the desktop is ready 6–7 s earlier and a click is twice as fast; not accepted on the camera as a kit | [docs/ui-kit-r103.md](docs/ui-kit-r103.md) `[QEMU]` `[STATIC]` |
 | SD card speed | cold reads 3.9–4.5 MB/s (r98–r100); the 2026-12-07 run shows ≈11 MiB/s, the discrepancy is unexplained; the clock patch is ready, untested | [docs/sd-card-speed.md](docs/sd-card-speed.md) `[CAM]` `[HYP]` |
-| X desktop (Xvfb, JWM) on the camera | starts, slowly: r98 — `desktop.x11-ready` ≈2 min 06 s after power-on; a 2026-12-07 run (the previous r102 init on the kernel with the decoder driver) — `desktop.x11-ready` at 133.7 s after the kernel start (1 min 57 s from the start of the desktop stage) | `out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`; the r98 timeline is in [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.md) `[CAM]` |
+| X desktop (Xvfb, JWM) on the camera | starts, slowly: r98 — `desktop.x11-ready` ≈2 min 06 s after power-on; a 2026-12-07 run (the previous r102 init on the kernel with the decoder driver) — `desktop.x11-ready` at 133.7 s after the kernel start (1 min 57 s from the start of the desktop stage) | [`out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt); the r98 timeline is in [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.md) `[CAM]` |
 | WebKit | r83 and r93–r99 used QEMU. On v4v a JWM session loaded Google and returned a JavaScript result. | [v4v](research-2026-12/linux3/docs/16-V4V-NET-BOOT-RU.md) `[CAM]` |
-| Internet from the desktop programs, YouTube on the camera | unconfirmed | r100: three HTTP requests timed out, the YouTube test failed with a Python error — `out/camera-runs/r100-hardware-*.txt` `[CAM]` |
+| Internet from the desktop programs, YouTube on the camera | unconfirmed | r100: three HTTP requests timed out, the YouTube test failed with a Python error — [`out/camera-runs/r100-hardware-*.txt`](out/camera-runs/) `[CAM]` |
 | Bluetooth | UART confirmed on r82. On v27 the owner confirmed input from an 8BitDo Pro 2 after an in-memory fix. | [v27](research-2026-12/linux3/docs/28-PAD-SNES-A7-RU.md) `[CAM]` |
 | HDMI | not working: domains parked | [docs/roadmap.md](docs/roadmap.md) `[STATIC]` |
-| Sound in r102 | no driver | zero sound options in `out/kit-r102/release/kernel.config` and the DT `[STATIC]` |
+| Sound in r102 | no driver | zero sound options in [`out/kit-r102/release/kernel.config`](out/kit-r102/release/kernel.config) and the DT `[STATIC]` |
 | LCD backlight PWM | no | [docs/pitfalls.md](docs/pitfalls.md) `[CAM]` |
 | Sensor capture from Linux | nothing; four strategies A–D described | [docs/roadmap.md](docs/roadmap.md) `[PLANNED]` |
 | Touch screen | after an I²C timeout and a temporary in-memory restart the owner closed the player and opened Files by touch | [v4y](research-2026-12/linux3/docs/19-V4Y-TOUCH-MOTION-RU.md) `[CAM]` |
@@ -117,7 +117,7 @@ Each row refers to its test build. See above for later audio, Bluetooth and brow
 The full table with addresses and sources is in [docs/status.md](docs/status.md). The repository has no
 full boot timing of the r9x kits on the camera with printk times; the r98–r100 timelines by the `/init`
 labels are in [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.md), the labelled run
-(2026-12-07) is `out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`, the phase budget and the
+(2026-12-07) is [`out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt), the phase budget and the
 speed-up theories are in [docs/theories.md](docs/theories.md).
 
 ## Status legend
@@ -138,18 +138,18 @@ speed-up theories are in [docs/theories.md](docs/theories.md).
 
 ## Repository map
 
-The `tools/` sub-folders hold the research scripts of the experiment series: they show how every
+The [`tools/`](tools/) sub-folders hold the research scripts of the experiment series: they show how every
 kit was built and verified; each folder has its own README.
 
 | Section | Contents |
 |---|---|
 | `*.go` in the root | The camera's user-space Linux stack (one package `z50gui`, GOARM=7,softfloat, no CGO): LCD, EX MCU and keys, Bluetooth HCI-UART, Wi-Fi SDIO, gamepad and HID, X desktop, card journal, USB console. Inventory — [docs/drivers.md](docs/drivers.md) |
 | `*.py`, `*.sh`, `*.ps1` in the root | Kernel and kit builders, packing, smoke tests, radio firmware extraction. Description — [docs/build.md](docs/build.md) |
-| `*.patch`, `z50-sapp.config`, `z50-wifi.config`, `bluetooth.config`, `z50-stages.c`, `z50-bringup.dts` | Kernel patches, kernel configurations and the `z50-stages.c` platform glue — [docs/build.md](docs/build.md), section 1 |
+| `*.patch`, [`z50-sapp.config`](z50-sapp.config), [`z50-wifi.config`](z50-wifi.config), [`bluetooth.config`](bluetooth.config), [`z50-stages.c`](z50-stages.c), [`z50-bringup.dts`](z50-bringup.dts) | Kernel patches, kernel configurations and the [`z50-stages.c`](z50-stages.c) platform glue — [docs/build.md](docs/build.md), section 1 |
 | [nka/](nka/README.md) | NKA applications for the **stock** firmware: BT/Wi-Fi/H264/power/LCD tracers — the source of the sequences Linux replays |
 | [desktop/](desktop/README.md) | The X desktop layer: JWM, the WebKit browser, video output, HID, rootfs build scripts |
 | [usbtrace/](usbtrace/README.md) | USB tracers (generations 2–4) used to reverse the USB stack of the stock firmware |
-| [tools/sapp-sessions/](tools/sapp-sessions/README.md) | The build and run scripts of the Linux r5–r48 SAPP boots: the session folders, `work-k/`, `work-share/` |
+| [tools/sapp-sessions/](tools/sapp-sessions/README.md) | The build and run scripts of the Linux r5–r48 SAPP boots: the session folders, [`work-k/`](tools/sapp-sessions/work-k/), [`work-share/`](tools/sapp-sessions/work-share/) |
 | [tools/usb-code43-research/](tools/usb-code43-research/README.md) | The USB "code 43" research series (2026-11-21/23): clocks/resets, DWC3, EG reverse, comparison with the ZV-E10 |
 | [tools/research/](tools/research/README.md) | The LCD path research series (2026-11-24) and the performance/overclocking series (2026-12-04) |
 | [tools/kernel/](tools/kernel/README.md) | The H.264 decoder bring-up driver and its tests (r99–r102 and the decoder kits of 2026-12-06/07), the kernel LED stage, the GEVG interface, the build VM |
@@ -158,9 +158,9 @@ kit was built and verified; each folder has its own README.
 | [tools/ui-bench/](tools/ui-bench/README.md) | The desktop stand in QEMU: the host script, the guest script, the background cache-prewarm tests (2026-12-06/07) |
 | [tools/dsp/](tools/dsp/README.md) | Capturing the DSP accesses and its interrupt lines in the emulator (2026-12-06) |
 | [firmware/](firmware/README.md) | Broadcom radio firmware: where it comes from and why it is not in the tree |
-| [release/](release/README.md) | The GitHub Release: the complete SD-card kit, the installer, `make_release.py` |
-| `out/` | Evidence and metadata: camera-run logs, LCD diagnostics, the metadata of the r102 kit (`out/kit-r102/`), screenshots, the r103 kit metadata (`out/kit-r103-ui/`), the decoder kits (`out/h264-kits/`), the stock-playback trace (`out/h264-stock-trace/`), the stand runs (`out/ui-bench/`) — [docs/artifacts.md](docs/artifacts.md) |
-| [docs/](docs/status.md) | Status, drivers, build, boot on the camera, pitfalls, roadmap, artifacts, speed-up theories, the on-camera decoder, the SD card speed, the r103-ui kit (RU + EN) |
+| [release/](release/README.md) | The GitHub Release: the complete SD-card kit, the installer, [`make_release.py`](release/make_release.py) |
+| [`out/`](out/) | Evidence and metadata: camera-run logs, LCD diagnostics, the metadata of the r102 kit ([`out/kit-r102/`](out/kit-r102/)), screenshots, the r103 kit metadata ([`out/kit-r103-ui/`](out/kit-r103-ui/)), the decoder kits ([`out/h264-kits/`](out/h264-kits/)), the stock-playback trace ([`out/h264-stock-trace/`](out/h264-stock-trace/)), the stand runs ([`out/ui-bench/`](out/ui-bench/)) — [docs/artifacts.md](docs/artifacts.md) |
+| [docs/](docs/) · [guide](docs/status.md) | Status, drivers, build, boot on the camera, pitfalls, roadmap, artifacts, speed-up theories, the on-camera decoder, the SD card speed, the r103-ui kit (RU + EN) |
 | [docs/theories](docs/theories.md) | The speed-up theories: the five reasons of the slowness, the SoC accelerator map, boot, the kernel, the video pipeline, the DSP, dangerous operations, owner decisions |
 | [docs/h264-decoder-on-camera](docs/h264-decoder-on-camera.md) | The hardware H.264 decoder under Linux on the camera: from power to eight 4K frames, theories of the low speed |
 | [docs/sd-card-speed](docs/sd-card-speed.md) | The SD card speed: the chain of causes, the clock patch, what the camera showed |
@@ -183,19 +183,19 @@ kit was built and verified; each folder has its own README.
    without a decompressor (≈8 s saved), DTB in r2. CPU1 is released from the ROM park `0x04008FF0`
    (BABEBABE marker).
 5. **/init (Go)** — mounts devtmpfs/proc/sys, replays the LCD sequence (1082 writes from
-   `lcd_sequence.txt`), writes the card journal, mounts the X desktop when `DESK93.SFS` is present,
+   [`lcd_sequence.txt`](lcd_sequence.txt)), writes the card journal, mounts the X desktop when `DESK93.SFS` is present,
    then runs the 60 Hz GUI loop.
 
 In detail: [docs/boot-on-camera.md](docs/boot-on-camera.md).
 
-The first LCD frame before X comes up is the desktop splash (the `desktop/wallpaper.jpg` wallpaper):
+The first LCD frame before X comes up is the desktop splash (the [`desktop/wallpaper.jpg`](desktop/wallpaper.jpg) wallpaper):
 
 ![The desktop wallpaper (`wallpaper.jpg`): a medieval warrior with a sword and a shield — the splash that the desktop layer shows as the first LCD frame before X comes up (the r98 chronology is in z50-cpu-perf).](desktop/wallpaper.jpg)
 
 ## Boot timing
 
 The last full labelled measurement is run43 (2026-11-23),
-`out/camera-runs/run43-Z50REPORT.TXT` and `run43-KERNLOG.TXT` `[CAM]`:
+[`out/camera-runs/run43-Z50REPORT.TXT`](out/camera-runs/run43-Z50REPORT.TXT) and [`run43-KERNLOG.TXT`](out/camera-runs/run43-KERNLOG.TXT) `[CAM]`:
 
 | Stage | Time | Note |
 |---|---|---|
@@ -206,10 +206,10 @@ The last full labelled measurement is run43 (2026-11-23),
 | first UI frame | 15.57 s from kernel.enter | the LCD was not yet up in r43 |
 | journal PIO console → sdhci | ≈24.5 s | the kernel hands the card to the sdhci-milbeaut driver |
 
-The r75 flow (`out/camera-runs/r75-boot.log`, `r75-kernel.log`): `init.enter` at +5 s from kernel
+The r75 flow ([`out/camera-runs/r75-boot.log`](out/camera-runs/r75-boot.log), [`r75-kernel.log`](out/camera-runs/r75-kernel.log)): `init.enter` at +5 s from kernel
 start by the `/init` journal, `lcd.scanout-ready` on the next line, the two-core selftest passes, the
 USB console comes up. In the r102 kit the delay before the card is handed to the driver is shortened
-by the parameter `z50_stages.sd_handover_ms=3000` (`out/kit-r102/release/board.dts`) `[STATIC]`; the
+by the parameter `z50_stages.sd_handover_ms=3000` ([`out/kit-r102/release/board.dts`](out/kit-r102/release/board.dts)) `[STATIC]`; the
 timing above uses r102 init with a different kernel. The original r102 combination lacks a separate timing here. Up to r98 the card
 appeared in the kernel at the 25th second and the desktop was ready about 2:10 after power-on — the
 analysis is in [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.md) `[CAM]`. The speed-up plan —
@@ -241,7 +241,7 @@ python3 smoke.py "$(command -v qemu-system-arm)" --profile smp
 python3 smoke.py "$(command -v qemu-system-arm)" --profile full --card
 ```
 
-Or `./run-qemu.ps1` (PowerShell): builds and runs the stand (two Cortex-A7, 512 MiB), where the same
+Or [`./run-qemu.ps1`](run-qemu.ps1) (PowerShell): builds and runs the stand (two Cortex-A7, 512 MiB), where the same
 Go code works through `/dev/fb0` and evdev.
 
 ![The Go shell on the QEMU stand: System/Input/Bluetooth tabs, "Online CPUs: 0-1", "RAM 38 / 2011 MiB used". This is the PC stand, not the camera: the kernel version 6.1.0-50-armmp is reported by the Debian package, on the camera 6.1.176 runs.](out/desktop.png)
@@ -256,22 +256,22 @@ The Input page of the same shell — as a layout preview made on the PC:
 **Building the Go package needs three files that are not in the repository.** Without them `go build`
 stops with an error (no `font.bin`):
 
-- `usb_recovery_linux.go` — the USB gadget watchdog called from `main_linux.go`; the only copy lives in
-  the sibling repository: `../z50-sapp/usb_recovery_linux.go`;
+- `usb_recovery_linux.go` — the USB gadget watchdog called from [`main_linux.go`](main_linux.go); the only copy lives in
+  the sibling repository: [`../z50-sapp/usb_recovery_linux.go`](https://github.com/n510z/z50-sapp/blob/main/usb_recovery_linux.go);
 - `font.bin` (182 020 B) and `lcd_reference.bin` (1 036 800 B) — a raster font and a reference frame
-  captured by the NKA application `nka/lcdref.c` from the running stock firmware; they are embedded
-  into the binary by the `//go:embed` directives in `ui.go` and `lcd_diagnostic_linux.go`.
+  captured by the NKA application [`nka/lcdref.c`](nka/lcdref.c) from the running stock firmware; they are embedded
+  into the binary by the `//go:embed` directives in [`ui.go`](ui.go) and [`lcd_diagnostic_linux.go`](lcd_diagnostic_linux.go).
 
 ### Kernel and card kit for the camera
 
 The kernel is built on a separate Linux machine with the `arm-none-eabi-` cross compiler: a clean
-Linux 6.1.176 tree plus the patches, the configuration and `z50-stages.c` from this repository. The
-card kit is built by `build_lcd_release.py`, but that needs files which are not in the public
+Linux 6.1.176 tree plus the patches, the configuration and [`z50-stages.c`](z50-stages.c) from this repository. The
+card kit is built by [`build_lcd_release.py`](build_lcd_release.py), but that needs files which are not in the public
 repositories (the stock firmware image, the r48 base build, the desktop layer). A build from sources
 therefore cannot yet be reproduced from the repositories alone; take the ready kit from the GitHub
 Release. The full list of inputs and steps — [docs/build.md](docs/build.md).
 
-The r103-ui kit and the decoder kits are built by a variant of the same builder — `build_linux2.py`
+The r103-ui kit and the decoder kits are built by a variant of the same builder — [`build_linux2.py`](build_linux2.py)
 (in the repository root); the command and the inputs are in [docs/build.md](docs/build.md) and
 [docs/ui-kit-r103.md](docs/ui-kit-r103.md), section 7.2.
 
@@ -301,23 +301,23 @@ from the work of WonderLantern (z5-sapp-rescue, z30-sapp); see the credits in
 This repository is published under a free license, **GNU GPL v3.0 or later**
 (`GPL-3.0-or-later`); the license text is the [LICENSE](LICENSE) file in the
 repository root. The license covers the own materials: the Go code, the Python
-and shell scripts, the kernel patches, the sources of `desktop/` and the desktop
+and shell scripts, the kernel patches, the sources of [`desktop/`](desktop/) and the desktop
 wallpaper, the documentation and the stand data. Files without their own SPDX
 header are covered by the repository license.
 
-- Files carrying an explicit license header keep it: `usbtrace/` — SPDX
+- Files carrying an explicit license header keep it: [`usbtrace/`](usbtrace/) — SPDX
   `GPL-3.0-or-later` (24 files); the header matches the repository license.
 
 Files that carry another license keep it and are not relicensed:
 
 | Files | License | Origin |
 | --- | --- | --- |
-| 19 files carrying the `GPL-2.0` header: `z50-stages.c` and `z50-stage-led.patch` in the root, `tools/kernel/z50-stage-led.patch`,
-  `tools/kernel/z50_h264_platform.c`, `tools/kernel/src/include/linux/z50-stage.h`, `tools/research/socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c`,
-  copies of `z50-stages.c` in `tools/sapp-sessions/session-2026-11-23-r45/` and `session-2026-11-23-r46/`, ten files of `tools/sapp-sessions/work-k/`
-  (Milbeaut driver fragments) and `tools/usb-code43-research/fix-2026-11-21/round2/planb/dbgfs_main.c` | GPL-2.0 | own code for the Linux kernel and kernel driver files; headers kept |
-| `tools/research/socionext-lcd/a2-emulator/src/encmodel.h`, `encmodel_test.c` | GPL-2.0-or-later | own files, headers kept |
-| 12 files in `tools/research/`, `tools/sapp-sessions/` and `tools/usb-code43-research/` | GPL-3.0-or-later | own files, headers kept |
+| 19 files carrying the `GPL-2.0` header: [`z50-stages.c`](z50-stages.c) and [`z50-stage-led.patch`](z50-stage-led.patch) in the root, [`tools/kernel/z50-stage-led.patch`](tools/kernel/z50-stage-led.patch),
+  [`tools/kernel/z50_h264_platform.c`](tools/kernel/z50_h264_platform.c), [`tools/kernel/src/include/linux/z50-stage.h`](tools/kernel/src/include/linux/z50-stage.h), [`tools/research/socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c`](tools/research/socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c),
+  copies of [`z50-stages.c`](z50-stages.c) in [`tools/sapp-sessions/session-2026-11-23-r45/`](tools/sapp-sessions/session-2026-11-23-r45/) and [`session-2026-11-23-r46/`](tools/sapp-sessions/session-2026-11-23-r46/), ten files of [`tools/sapp-sessions/work-k/`](tools/sapp-sessions/work-k/)
+  (Milbeaut driver fragments) and [`tools/usb-code43-research/fix-2026-11-21/round2/planb/dbgfs_main.c`](tools/usb-code43-research/fix-2026-11-21/round2/planb/dbgfs_main.c) | GPL-2.0 | own code for the Linux kernel and kernel driver files; headers kept |
+| [`tools/research/socionext-lcd/a2-emulator/src/encmodel.h`](tools/research/socionext-lcd/a2-emulator/src/encmodel.h), [`encmodel_test.c`](tools/research/socionext-lcd/a2-emulator/src/encmodel_test.c) | GPL-2.0-or-later | own files, headers kept |
+| 12 files in [`tools/research/`](tools/research/), [`tools/sapp-sessions/`](tools/sapp-sessions/) and [`tools/usb-code43-research/`](tools/usb-code43-research/) | GPL-3.0-or-later | own files, headers kept |
 
 Third-party parts keep their licenses and are not part of the tree: the [Linux kernel](https://www.kernel.org/)
 (GPL-2.0) — only patches to it; [Debian](https://www.debian.org/license) — packages for the stand and

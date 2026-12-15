@@ -2,7 +2,7 @@
 
 Дата: 2026-12-07. Финальная сборка — **kit-r103-ui-8** (`C:\tmp\z50-linux2-work\LC\kit-r103-ui-8`).
 Каталог комплекта `Z:\proshivka\linux2\kit\linux-r103-ui` появится после сверки хешей; состав
-карточных файлов, размеры и sha256 — `tests\KIT-FILES-RU.md`.
+карточных файлов, размеры и sha256 — [`tests\KIT-FILES-RU.md`](tests/KIT-FILES-RU.md).
 
 ## 1. Что это
 
@@ -14,13 +14,13 @@ SAPP: Xvfb 720×480 + оконный менеджер JWM + GTK/XFCE. Камер
 
 | Файл / каталог | Что это |
 |---|---|
-| `INITRD.GZ` | Go-init r103-ui + скрипты рабочего стола (`session.sh`, `input.py`, `prewarm.py`, `launch.sh`, `focus.py`) |
+| `INITRD.GZ` | Go-init r103-ui + скрипты рабочего стола (`session.sh`, `input.py`, [`prewarm.py`](src/desktop/prewarm.py), `launch.sh`, `focus.py`) |
 | `DESK93.SFS` | базовый слой стола (тот же, что в r102) |
 | `MEDIA93.SFS` | медиа-слой **одним файлом** (в r102 — пять частей `M22A9C5A.00x`; новый init понимает оба варианта, старый — только части) |
 | `ZIMAGE`, `Z50.DTB`, `SAPP.BIN`, `LNXSTG.BIN` | ядро, дерево устройств и загрузочные стадии; `Z50.DTB` = r102 + `z50_stages.sd_handover_ms=1000`, границы initramfs обновлены |
 | `KERNLOG.BIN`, `BOOTLOG.BIN` | непрерывные файлы для журналов ядра/загрузчика |
 | `YT101.ZIP` | YouTube-клиент |
-| `manifest.json` | размеры и sha256 всех карточных файлов (по нему сверяет `prepare-card.ps1` и `verify_kit.py`) |
+| `manifest.json` | размеры и sha256 всех карточных файлов (по нему сверяет `prepare-card.ps1` и [`verify_kit.py`](../../verify_kit.py)) |
 | `prepare-card.ps1` | установка комплекта на карту с ПК |
 | `release\`, `src\` | промежуточные артефакты сборки и исходники (сверены с деревом `linux2\src`) |
 
@@ -167,14 +167,14 @@ h264-linux-drain8`). kit-8 содержит ядро r102, поэтому уст
 - Прогрев держит паузу 45 с после каждого запуска программы (`LAUNCH_HOLD` в `prewarm.py`):
   карта в это время отдаётся программе.
 - Резидентные «Настройки» занимают память (оценка 15–30 МиБ; вклад отдельным замером не
-  измерен — Н-3 в `docs\02-UI-AND-WINDOWS-RU.md`).
+  измерен — Н-3 в [`docs\02-UI-AND-WINDOWS-RU.md`](docs/02-UI-AND-WINDOWS-RU.md)).
 - Перетаскивание окна пальцем не реализовано — только USB-мышь и кнопки (Н-1 там же).
 - В QEMU перемещение окна на 3–8 мс медленнее r102 (медиана move→move); причина не найдена.
 - JWM в простое перерисовывает прямоугольник 54×52 три раза в секунду (Н-4).
 - На камере init грузит CPU ~11 % (цикл 60 Гц, кольцо damage, конвейер LCD), поток ядра
   `z50usbpoll` ~5 % — не снижены (Н-5/Н-6).
 - Карта физически работает на 25 МГц — фактический потолок 11,1 МБ/с; поднять такт патчем
-  опоры нельзя, см. `sd\REPORT-RU.md` §6.
+  опоры нельзя, см. [`sd\REPORT-RU.md`](sd/REPORT-RU.md) §6.
 - На экране и в журналах могут быть личные данные владельца: скриншоты прогонов публиковать
   только после просмотра.
 
@@ -185,7 +185,7 @@ h264-linux-drain8`). kit-8 содержит ядро r102, поэтому уст
   --media-single --sd-handover-ms 1000 --kit-name linux-r103-ui <новый каталог>`
 - Сверка кита: `C:\tmp\z50-linux2-coord\verify_kit.py` — sha256 десяти карточных файлов против
   `manifest.json`, `INITRD.GZ` = `release\initramfs.cpio.gz`, исходники = дереву `linux2\src`.
-- Стенд QEMU: `tests\STAND-RU.md` (`tests\ui_bench.py` на хосте +
+- Стенд QEMU: [`tests\STAND-RU.md`](tests/STAND-RU.md) (`tests\ui_bench.py` на хосте +
   `tests\guest\ui_bench_guest.py` в госте; один QEMU на хосте — через
   `C:\tmp\z50-linux2-coord\qemu_slot.py`; серия прогонов — `C:\tmp\z50-linux2-coord\final_runs.sh`).
 - Юнит-тесты: `tests\prewarm_test.py` — 26 проверок PASS; `tests\launch_test.py` — 3 проверки
@@ -201,11 +201,11 @@ h264-linux-drain8`). kit-8 содержит ядро r102, поэтому уст
 
 ## Карта документации
 
-- `docs\00-INDEX-RU.md` — указатель: что не сделано и как делать (548 пунктов, пять документов).
-- `tests\KIT-FILES-RU.md` — состав и хеши карточных файлов комплекта.
-- `tests\STAND-RU.md` — стенд QEMU и прогоны.
-- `tests\COMPARE-RU.md` — замеры до/после.
-- `tests\INTEGRATION-RU.md` — журнал интеграции r103.
-- `sd\REPORT-RU.md` — карта SD: почему медленно и как поднять такт.
-- `dsp\REPORT-RU.md` — DSP: статус и ограничения.
-- `build\INPUTS-RU.md` — из чего собирается комплект.
+- [`docs\00-INDEX-RU.md`](docs/00-INDEX-RU.md) — указатель: что не сделано и как делать (548 пунктов, пять документов).
+- [`tests\KIT-FILES-RU.md`](tests/KIT-FILES-RU.md) — состав и хеши карточных файлов комплекта.
+- [`tests\STAND-RU.md`](tests/STAND-RU.md) — стенд QEMU и прогоны.
+- [`tests\COMPARE-RU.md`](tests/COMPARE-RU.md) — замеры до/после.
+- [`tests\INTEGRATION-RU.md`](tests/INTEGRATION-RU.md) — журнал интеграции r103.
+- [`sd\REPORT-RU.md`](sd/REPORT-RU.md) — карта SD: почему медленно и как поднять такт.
+- [`dsp\REPORT-RU.md`](dsp/REPORT-RU.md) — DSP: статус и ограничения.
+- [`build\INPUTS-RU.md`](build/INPUTS-RU.md) — из чего собирается комплект.

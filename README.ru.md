@@ -90,25 +90,25 @@ py -3.12 -B z50-linux/build_retro3.py
 
 | Подсистема | Состояние | Доказательство |
 |---|---|---|
-| Загрузка с карты (FAT/exFAT, MBR, первый раздел) | работает | файлы r102 доставлены на карту камеры по USB и сверены по хешам — `out/camera-runs/r102-usb-install.txt` `[CAM]` |
-| SMP, оба ядра | работает | r75 `stage=selftest.pass cpus=2` — `out/camera-runs/r75-boot.log` `[CAM]` |
+| Загрузка с карты (FAT/exFAT, MBR, первый раздел) | работает | файлы r102 доставлены на карту камеры по USB и сверены по хешам — [`out/camera-runs/r102-usb-install.txt`](out/camera-runs/r102-usb-install.txt) `[CAM]` |
+| SMP, оба ядра | работает | r75 `stage=selftest.pass cpus=2` — [`out/camera-runs/r75-boot.log`](out/camera-runs/r75-boot.log) `[CAM]` |
 | ОЗУ 2 ГиБ | работает | r75 «Linux RAM: 58 / 2001 MiB used» `[CAM]` |
-| ЖК: картинка | работает: YYUV 720x480, scanout из зарезервированного окна DDR `0xDFC00000` | r75 `stage=lcd.scanout-ready`, r102 `lcd-init PASS` — `out/logs/lcd-*`, `out/camera-runs/r102-nv16-camera.txt` `[CAM]` |
+| ЖК: картинка | работает: YYUV 720x480, scanout из зарезервированного окна DDR `0xDFC00000` | r75 `stage=lcd.scanout-ready`, r102 `lcd-init PASS` — `out/logs/lcd-*`, [`out/camera-runs/r102-nv16-camera.txt`](out/camera-runs/r102-nv16-camera.txt) `[CAM]` |
 | USB-консоль CDC ACM (ttyGS0) | работает | через неё получены журналы ранних сборок `[CAM]` |
-| Wi-Fi BCM43455 (SDIO, brcmfmac) | работает: wlan0, DHCP, DNS, HTTP (проверка Go-клиентом) | `out/camera-runs/r92-wifi-internet.txt` (2026-12-04) `[CAM]` |
+| Wi-Fi BCM43455 (SDIO, brcmfmac) | работает: wlan0, DHCP, DNS, HTTP (проверка Go-клиентом) | `out/camera-runs/r92-wifi-internet.txt` (журнал не опубликован) (2026-12-04) `[CAM]` |
 | Кнопки камеры (EX MCU) | работают | r75 `stage=radio.wait-for-input-and-usb` `[CAM]` |
-| Журнал на карту, монтирование карты | работает | run43 `out/camera-runs/run43-Z50REPORT.TXT`; r75 `stage=sd.journal-attached` `[CAM]` |
-| Установка файлов комплекта по USB | работает (sha256 каждого файла) | `out/camera-runs/r102-usb-install.txt` `[CAM]` |
-| Вывод видео на ЖК (программный декодер) | работает с пропусками кадров | r100: VLC, 192 кадра за 33,6 с; r102 `NV16-PASS` — `out/camera-runs/r100-hardware-local-video.txt`, `r102-nv16-camera.txt` `[CAM]` |
+| Журнал на карту, монтирование карты | работает | run43 [`out/camera-runs/run43-Z50REPORT.TXT`](out/camera-runs/run43-Z50REPORT.TXT); r75 `stage=sd.journal-attached` `[CAM]` |
+| Установка файлов комплекта по USB | работает (sha256 каждого файла) | [`out/camera-runs/r102-usb-install.txt`](out/camera-runs/r102-usb-install.txt) `[CAM]` |
+| Вывод видео на ЖК (программный декодер) | работает с пропусками кадров | r100: VLC, 192 кадра за 33,6 с; r102 `NV16-PASS` — [`out/camera-runs/r100-hardware-local-video.txt`](out/camera-runs/r100-hardware-local-video.txt), [`r102-nv16-camera.txt`](out/camera-runs/r102-nv16-camera.txt) `[CAM]` |
 | H.264 | 2,1 кадр/с — результат раннего аппаратного теста 6–7 декабря. После настройки тактов время от подачи до готовности кадра в двух сериях по 8 кадров соответствует 42,1 кадр/с без вывода. | [Замеры и логи](docs/dec2026/4K-PLAYBACK.ru.md) `[CAM]` |
 | Комплект рабочего стола linux-r103-ui | собран и сверен по хешам; в QEMU стол готов на 6–7 с раньше, клик вдвое быстрее; на камере как комплект не принимался | [docs/ui-kit-r103.ru.md](docs/ui-kit-r103.ru.md) `[QEMU]` `[STATIC]` |
 | Скорость SD-карты | холодное чтение 3,9–4,5 МБ/с (r98–r100); в прогоне 2026-12-07 — ≈11 МиБ/с, расхождение не объяснено; патч такта готов, не проверен | [docs/sd-card-speed.ru.md](docs/sd-card-speed.ru.md) `[CAM]` `[HYP]` |
-| Рабочий стол X (Xvfb, JWM) на камере | запускается, медленно: r98 — `desktop.x11-ready` на ≈2 мин 06 с после включения; прогон 2026-12-07 (прежний init r102 на ядре с драйвером декодера) — `desktop.x11-ready` на 133,7 с от старта ядра (1 мин 57 с от начала этапа рабочего стола) | `out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`; хронология r98 — [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.ru.md) `[CAM]` |
+| Рабочий стол X (Xvfb, JWM) на камере | запускается, медленно: r98 — `desktop.x11-ready` на ≈2 мин 06 с после включения; прогон 2026-12-07 (прежний init r102 на ядре с драйвером декодера) — `desktop.x11-ready` на 133,7 с от старта ядра (1 мин 57 с от начала этапа рабочего стола) | [`out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt); хронология r98 — [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.ru.md) `[CAM]` |
 | WebKit | r83, r93–r99 проверялись в QEMU. На v4v в сеансе JWM загружена страница Google и получен ответ JavaScript. | [v4v](research-2026-12/linux3/docs/16-V4V-NET-BOOT-RU.md) `[CAM]` |
-| Интернет из программ десктопа, YouTube на камере | не подтверждено | r100: три HTTP-запроса ушли в таймаут, YouTube-тест упал с ошибкой Python — `out/camera-runs/r100-hardware-*.txt` `[CAM]` |
+| Интернет из программ десктопа, YouTube на камере | не подтверждено | r100: три HTTP-запроса ушли в таймаут, YouTube-тест упал с ошибкой Python — [`out/camera-runs/r100-hardware-*.txt`](out/camera-runs/) `[CAM]` |
 | Bluetooth | В r82 подтверждена линия UART. На v27 проверено управление с 8BitDo Pro 2 после временной правки в RAM. | [v27](research-2026-12/linux3/docs/28-PAD-SNES-A7-RU.md) `[CAM]` |
 | HDMI | не работает: домены запаркованы | [docs/roadmap.ru.md](docs/roadmap.ru.md) `[STATIC]` |
-| Звук в r102 | без драйвера | в `out/kit-r102/release/kernel.config` и DT нет звуковых опций `[STATIC]` |
+| Звук в r102 | без драйвера | в [`out/kit-r102/release/kernel.config`](out/kit-r102/release/kernel.config) и DT нет звуковых опций `[STATIC]` |
 | ШИМ-подсветка ЖК | нет | [docs/pitfalls.ru.md](docs/pitfalls.ru.md) `[CAM]` |
 | Захват сенсора из Linux | ничего; четыре стратегии A–D описаны | [docs/roadmap.ru.md](docs/roadmap.ru.md) `[PLANNED]` |
 | Сенсорный экран | после тайм-аута I²C и временного перезапуска службы в RAM владелец закрыл плеер и открыл Files касанием | [v4y](research-2026-12/linux3/docs/19-V4Y-TOUCH-MOTION-RU.md) `[CAM]` |
@@ -117,7 +117,7 @@ py -3.12 -B z50-linux/build_retro3.py
 Полная таблица с адресами и источниками — в [docs/status.ru.md](docs/status.ru.md). Полного тайминга
 загрузки комплектов r9x на камере с временами printk в репозитории нет; хронологии r98–r100 по меткам
 `/init` — в [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.ru.md), прогон с метками
-(2026-12-07) — `out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`, бюджет фаз и теории
+(2026-12-07) — [`out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt), бюджет фаз и теории
 ускорения — в [docs/theories.ru.md](docs/theories.ru.md).
 
 ## Легенда статусов
@@ -138,18 +138,18 @@ py -3.12 -B z50-linux/build_retro3.py
 
 ## Карта репозитория
 
-Подкаталоги `tools/` — исследовательские скрипты серий экспериментов: по ним видно, как строился
+Подкаталоги [`tools/`](tools/) — исследовательские скрипты серий экспериментов: по ним видно, как строился
 и проверялся каждый комплект; описание — в README каждого каталога.
 
 | Раздел | Содержимое |
 |---|---|
 | `*.go` в корне | Пользовательский Linux-стек камеры (один пакет `z50gui`, GOARM=7,softfloat, без CGO): ЖК, EX MCU и кнопки, Bluetooth HCI-UART, Wi-Fi SDIO, геймпад и HID, X-десктоп, журнал на карту, USB-консоль. Инвентарь — [docs/drivers.ru.md](docs/drivers.ru.md) |
 | `*.py`, `*.sh`, `*.ps1` в корне | Сборка ядра и комплектов, упаковка, smoke-тесты, извлечение прошивок радиомодуля. Описание — [docs/build.ru.md](docs/build.ru.md) |
-| `*.patch`, `z50-sapp.config`, `z50-wifi.config`, `bluetooth.config`, `z50-stages.c`, `z50-bringup.dts` | Патчи ядра, конфигурации ядра и платформенный клей `z50-stages.c` — [docs/build.ru.md](docs/build.ru.md), раздел 1 |
+| `*.patch`, [`z50-sapp.config`](z50-sapp.config), [`z50-wifi.config`](z50-wifi.config), [`bluetooth.config`](bluetooth.config), [`z50-stages.c`](z50-stages.c), [`z50-bringup.dts`](z50-bringup.dts) | Патчи ядра, конфигурации ядра и платформенный клей [`z50-stages.c`](z50-stages.c) — [docs/build.ru.md](docs/build.ru.md), раздел 1 |
 | [nka/](nka/README.ru.md) | NKA-приложения для **штатной** прошивки: трассировщики BT/Wi-Fi/H264/питания/LCD — источник последовательностей, которые Linux реплеит |
 | [desktop/](desktop/README.ru.md) | Слой X-десктопа: JWM, браузер WebKit, вывод видео, HID, скрипты сборки rootfs |
 | [usbtrace/](usbtrace/README.ru.md) | Трассировщики USB (поколения 2–4) для реверса USB-стека штатной прошивки |
-| [tools/sapp-sessions/](tools/sapp-sessions/README.ru.md) | Сценарии сборки и камерных прогонов Linux r5–r48 через SAPP-путь: session-каталоги, `work-k/`, `work-share/` |
+| [tools/sapp-sessions/](tools/sapp-sessions/README.ru.md) | Сценарии сборки и камерных прогонов Linux r5–r48 через SAPP-путь: session-каталоги, [`work-k/`](tools/sapp-sessions/work-k/), [`work-share/`](tools/sapp-sessions/work-share/) |
 | [tools/usb-code43-research/](tools/usb-code43-research/README.ru.md) | Серия исследований USB «code 43» (2026-11-21/23): клоки/ресеты, DWC3, реверс EG, сравнение с ZV-E10 |
 | [tools/research/](tools/research/README.ru.md) | Серии исследований ЖК-тракта (2026-11-24) и производительности/разгона (2026-12-04) |
 | [tools/kernel/](tools/kernel/README.ru.md) | Драйвер доводки декодера H.264 и его тесты (r99–r102 и декодерные комплекты 2026-12-06/07), LED-стадия ядра, интерфейс GEVG, сборочная VM |
@@ -158,9 +158,9 @@ py -3.12 -B z50-linux/build_retro3.py
 | [tools/ui-bench/](tools/ui-bench/README.ru.md) | Стенд рабочего стола в QEMU: хост-скрипт, гостевой скрипт, тесты фоновой подготовки кэша (2026-12-06/07) |
 | [tools/dsp/](tools/dsp/README.ru.md) | Захват обращений к DSP и его линиям прерываний в эмуляторе (2026-12-06) |
 | [firmware/](firmware/README.ru.md) | Прошивки радиомодуля Broadcom: где берутся и почему их нет в дереве |
-| [release/](release/README.ru.md) | GitHub Release: полный комплект для SD-карты, установщик, `make_release.py` |
-| `out/` | Доказательства и метаданные: журналы камерных прогонов, диагностика ЖК, метаданные комплекта r102 (`out/kit-r102/`), снимки, метаданные комплекта r103 (`out/kit-r103-ui/`), декодерных комплектов (`out/h264-kits/`), трасса штатного воспроизведения (`out/h264-stock-trace/`), прогоны стенда (`out/ui-bench/`) — [docs/artifacts.ru.md](docs/artifacts.ru.md) |
-| [docs/](docs/status.ru.md) | Статус, драйверы, сборка, загрузка на камере, грабли, дорожная карта, артефакты, теории ускорения, декодер на камере, скорость SD-карты, комплект r103-ui (RU + EN) |
+| [release/](release/README.ru.md) | GitHub Release: полный комплект для SD-карты, установщик, [`make_release.py`](release/make_release.py) |
+| [`out/`](out/) | Доказательства и метаданные: журналы камерных прогонов, диагностика ЖК, метаданные комплекта r102 ([`out/kit-r102/`](out/kit-r102/)), снимки, метаданные комплекта r103 ([`out/kit-r103-ui/`](out/kit-r103-ui/)), декодерных комплектов ([`out/h264-kits/`](out/h264-kits/)), трасса штатного воспроизведения ([`out/h264-stock-trace/`](out/h264-stock-trace/)), прогоны стенда ([`out/ui-bench/`](out/ui-bench/)) — [docs/artifacts.ru.md](docs/artifacts.ru.md) |
+| [docs/](docs/) · [описание](docs/status.ru.md) | Статус, драйверы, сборка, загрузка на камере, грабли, дорожная карта, артефакты, теории ускорения, декодер на камере, скорость SD-карты, комплект r103-ui (RU + EN) |
 | [docs/theories](docs/theories.ru.md) | Теории ускорения: пять причин медленной работы, карта ускорителей SoC, загрузка, ядро, видеотракт, DSP, опасные операции, решения владельца |
 | [docs/h264-decoder-on-camera](docs/h264-decoder-on-camera.ru.md) | Аппаратный декодер H.264 под Linux на камере: от питания до восьми кадров 4K, теории низкой скорости |
 | [docs/sd-card-speed](docs/sd-card-speed.ru.md) | Скорость SD-карты: цепочка причин, патч такта, что показала камера |
@@ -183,19 +183,19 @@ py -3.12 -B z50-linux/build_retro3.py
    распаковщика (сэкономлено ≈8 с), DTB в r2. Ядро 1 выпускается из ROM-парковки `0x04008FF0`
    (метка BABEBABE).
 5. **/init (Go)** — монтирует devtmpfs/proc/sys, реплеит последовательность ЖК (1082 записи из
-   `lcd_sequence.txt`), пишет журнал на карту, при наличии `DESK93.SFS` поднимает X-десктоп, затем
+   [`lcd_sequence.txt`](lcd_sequence.txt)), пишет журнал на карту, при наличии `DESK93.SFS` поднимает X-десктоп, затем
    запускает цикл GUI 60 Гц.
 
 Подробно: [docs/boot-on-camera.ru.md](docs/boot-on-camera.ru.md).
 
-Первый кадр на ЖК до подъёма X — заставка рабочего стола (обои `desktop/wallpaper.jpg`):
+Первый кадр на ЖК до подъёма X — заставка рабочего стола (обои [`desktop/wallpaper.jpg`](desktop/wallpaper.jpg)):
 
 ![Обои рабочего стола (`wallpaper.jpg`): средневековый воин с мечом и щитом — заставка, которую слой десктопа показывает первым кадром на ЖК до подъёма X (хронология r98 — в z50-cpu-perf).](desktop/wallpaper.jpg)
 
 ## Тайминг загрузки
 
 Последний полный замер с метками — run43 (2026-11-23),
-`out/camera-runs/run43-Z50REPORT.TXT` и `run43-KERNLOG.TXT` `[CAM]`:
+[`out/camera-runs/run43-Z50REPORT.TXT`](out/camera-runs/run43-Z50REPORT.TXT) и [`run43-KERNLOG.TXT`](out/camera-runs/run43-KERNLOG.TXT) `[CAM]`:
 
 | Этап | Время | Примечание |
 |---|---|---|
@@ -206,10 +206,10 @@ py -3.12 -B z50-linux/build_retro3.py
 | первый кадр UI | 15,57 с от kernel.enter | ЖК в r43 ещё не поднимался |
 | журнальная PIO-консоль → sdhci | ≈24,5 с | ядро передаёт карту драйверу sdhci-milbeaut |
 
-Поток r75 (`out/camera-runs/r75-boot.log`, `r75-kernel.log`): `init.enter` на +5 с от старта ядра
+Поток r75 ([`out/camera-runs/r75-boot.log`](out/camera-runs/r75-boot.log), [`r75-kernel.log`](out/camera-runs/r75-kernel.log)): `init.enter` на +5 с от старта ядра
 по журналу `/init`, `lcd.scanout-ready` следующей строкой, selftest двух ядер проходит, USB-консоль
 поднимается. В комплекте r102 задержка передачи карты драйверу сокращена параметром
-`z50_stages.sd_handover_ms=3000` (`out/kit-r102/release/board.dts`) `[STATIC]`; в сводке выше приведён замер r102 init с другим ядром. Для исходного комплекта r102 отдельного замера здесь нет. До r98 карта появлялась в ядре на 25-й секунде
+`z50_stages.sd_handover_ms=3000` ([`out/kit-r102/release/board.dts`](out/kit-r102/release/board.dts)) `[STATIC]`; в сводке выше приведён замер r102 init с другим ядром. Для исходного комплекта r102 отдельного замера здесь нет. До r98 карта появлялась в ядре на 25-й секунде
 и рабочий стол был готов примерно через 2:10 после включения — разбор — в
 [z50-cpu-perf](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.ru.md) `[CAM]`. План ускорения —
 [docs/roadmap.ru.md](docs/roadmap.ru.md).
@@ -240,7 +240,7 @@ python3 smoke.py "$(command -v qemu-system-arm)" --profile smp
 python3 smoke.py "$(command -v qemu-system-arm)" --profile full --card
 ```
 
-Или `./run-qemu.ps1` (PowerShell): собирает и запускает стенд (два Cortex-A7, 512 МиБ), где тот же
+Или [`./run-qemu.ps1`](run-qemu.ps1) (PowerShell): собирает и запускает стенд (два Cortex-A7, 512 МиБ), где тот же
 Go-код работает через `/dev/fb0` и evdev.
 
 ![Go-оболочка на QEMU-стенде: вкладки System/Input/Bluetooth, «Online CPUs: 0-1», «RAM 38 / 2011 MiB used». Это стенд на ПК, не камера: версию ядра 6.1.0-50-armmp сообщает пакет Debian, на камере исполняется 6.1.176.](out/desktop.png)
@@ -255,22 +255,22 @@ Go-код работает через `/dev/fb0` и evdev.
 **Сборка Go-пакета требует трёх файлов, которых в репозитории нет.** Без них `go build` останавливается
 с ошибкой (нет `font.bin`):
 
-- `usb_recovery_linux.go` — сторож USB-гаджета, который вызывает `main_linux.go`; единственная копия
-  лежит в соседнем репозитории: `../z50-sapp/usb_recovery_linux.go`;
+- `usb_recovery_linux.go` — сторож USB-гаджета, который вызывает [`main_linux.go`](main_linux.go); единственная копия
+  лежит в соседнем репозитории: [`../z50-sapp/usb_recovery_linux.go`](https://github.com/n510z/z50-sapp/blob/main/usb_recovery_linux.go);
 - `font.bin` (182 020 Б) и `lcd_reference.bin` (1 036 800 Б) — растровый шрифт и эталонный кадр,
-  снятые NKA-приложением `nka/lcdref.c` с работающей штатной прошивки; они внедряются в бинарник
-  директивами `//go:embed` в `ui.go` и `lcd_diagnostic_linux.go`.
+  снятые NKA-приложением [`nka/lcdref.c`](nka/lcdref.c) с работающей штатной прошивки; они внедряются в бинарник
+  директивами `//go:embed` в [`ui.go`](ui.go) и [`lcd_diagnostic_linux.go`](lcd_diagnostic_linux.go).
 
 ### Ядро и комплект для камеры
 
 Ядро собирается в отдельной Linux-машине с кросс-компилятором `arm-none-eabi-`: чистое дерево Linux
-6.1.176 плюс патчи, конфигурация и `z50-stages.c` из этого репозитория. Комплект для карты собирает
-`build_lcd_release.py`, но для него нужны файлы, которых в публичных репозиториях нет (образ штатной
+6.1.176 плюс патчи, конфигурация и [`z50-stages.c`](z50-stages.c) из этого репозитория. Комплект для карты собирает
+[`build_lcd_release.py`](build_lcd_release.py), но для него нужны файлы, которых в публичных репозиториях нет (образ штатной
 прошивки, базовая сборка r48, слой десктопа). Поэтому сборка из исходников пока не воспроизводится
 из одних репозиториев; готовый комплект берётся из GitHub Release. Полное описание входов и шагов —
 [docs/build.ru.md](docs/build.ru.md).
 
-Комплект r103-ui и декодерные комплекты собирает вариант того же сборщика — `build_linux2.py`
+Комплект r103-ui и декодерные комплекты собирает вариант того же сборщика — [`build_linux2.py`](build_linux2.py)
 (в корне репозитория); команда и входы — в [docs/build.ru.md](docs/build.ru.md) и
 [docs/ui-kit-r103.ru.md](docs/ui-kit-r103.ru.md), раздел 7.2.
 
@@ -299,22 +299,22 @@ WonderLantern (z5-sapp-rescue, z30-sapp); см. благодарности в [z
 Репозиторий публикуется под свободной лицензией **GNU GPL v3.0 или новее**
 (`GPL-3.0-or-later`); текст лицензии — файл [LICENSE](LICENSE) в корне репозитория.
 Лицензия покрывает собственные материалы: Go-код, сценарии Python и shell, патчи к
-ядру, исходники `desktop/` и обои рабочего стола, документацию и данные стендов.
+ядру, исходники [`desktop/`](desktop/) и обои рабочего стола, документацию и данные стендов.
 Файлы без собственного SPDX-заголовка покрыты лицензией репозитория.
 
-- Файлы с явным заголовком лицензии сохраняют его: `usbtrace/` — SPDX
+- Файлы с явным заголовком лицензии сохраняют его: [`usbtrace/`](usbtrace/) — SPDX
   `GPL-3.0-or-later` (24 файла); заголовок совпадает с лицензией репозитория.
 
 Файлы, несущие другую лицензию, сохраняют её и не переквалифицируются:
 
 | Файлы | Лицензия | Происхождение |
 | --- | --- | --- |
-| 19 файлов с заголовком `GPL-2.0`: `z50-stages.c` и `z50-stage-led.patch` в корне, `tools/kernel/z50-stage-led.patch`,
-  `tools/kernel/z50_h264_platform.c`, `tools/kernel/src/include/linux/z50-stage.h`, `tools/research/socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c`,
-  копии `z50-stages.c` в `tools/sapp-sessions/session-2026-11-23-r45/` и `session-2026-11-23-r46/`, десять файлов `tools/sapp-sessions/work-k/`
-  (фрагменты драйверов Milbeaut) и `tools/usb-code43-research/fix-2026-11-21/round2/planb/dbgfs_main.c` | GPL-2.0 | собственный код для ядра Linux и файлы драйверов ядра; заголовки сохранены |
-| `tools/research/socionext-lcd/a2-emulator/src/encmodel.h`, `encmodel_test.c` | GPL-2.0-or-later | собственные файлы, заголовки сохранены |
-| 12 файлов в `tools/research/`, `tools/sapp-sessions/` и `tools/usb-code43-research/` | GPL-3.0-or-later | собственные файлы, заголовки сохранены |
+| 19 файлов с заголовком `GPL-2.0`: [`z50-stages.c`](z50-stages.c) и [`z50-stage-led.patch`](z50-stage-led.patch) в корне, [`tools/kernel/z50-stage-led.patch`](tools/kernel/z50-stage-led.patch),
+  [`tools/kernel/z50_h264_platform.c`](tools/kernel/z50_h264_platform.c), [`tools/kernel/src/include/linux/z50-stage.h`](tools/kernel/src/include/linux/z50-stage.h), [`tools/research/socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c`](tools/research/socionext-lcd/a5-lcd-controller/src/nikon-z50-fb.c),
+  копии [`z50-stages.c`](z50-stages.c) в [`tools/sapp-sessions/session-2026-11-23-r45/`](tools/sapp-sessions/session-2026-11-23-r45/) и [`session-2026-11-23-r46/`](tools/sapp-sessions/session-2026-11-23-r46/), десять файлов [`tools/sapp-sessions/work-k/`](tools/sapp-sessions/work-k/)
+  (фрагменты драйверов Milbeaut) и [`tools/usb-code43-research/fix-2026-11-21/round2/planb/dbgfs_main.c`](tools/usb-code43-research/fix-2026-11-21/round2/planb/dbgfs_main.c) | GPL-2.0 | собственный код для ядра Linux и файлы драйверов ядра; заголовки сохранены |
+| [`tools/research/socionext-lcd/a2-emulator/src/encmodel.h`](tools/research/socionext-lcd/a2-emulator/src/encmodel.h), [`encmodel_test.c`](tools/research/socionext-lcd/a2-emulator/src/encmodel_test.c) | GPL-2.0-or-later | собственные файлы, заголовки сохранены |
+| 12 файлов в [`tools/research/`](tools/research/), [`tools/sapp-sessions/`](tools/sapp-sessions/) и [`tools/usb-code43-research/`](tools/usb-code43-research/) | GPL-3.0-or-later | собственные файлы, заголовки сохранены |
 
 Сторонние части сохраняют свои лицензии и в дерево не входят: [ядро Linux](https://www.kernel.org/)
 (GPL-2.0) — только патчи к нему; [Debian](https://www.debian.org/license) — пакеты для стенда и

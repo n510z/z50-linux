@@ -13,32 +13,32 @@ Linux-аллокатор DMA резервирует память декодер�
 `usleep_range(50, 100)` (обработчика прерывания пока нет) и тесты в sysfs. На камере драйвер
 декодировал восемь кадров 3840×2160; актуальное состояние, результаты и воспроизведение —
 [h264-decoder-on-camera.ru.md](../../docs/h264-decoder-on-camera.ru.md), сборка ядра с драйвером
-— в `../h264-build/` ([README.ru.md](../h264-build/README.ru.md)). Работа продолжается
+— в [`../h264-build/`](../h264-build/) ([README.ru.md](../h264-build/README.ru.md)). Работа продолжается
 декодерными комплектами `h264-linux-memory-probe` … `h264-linux-drain8` (метаданные под
-`out/h264-kits/`). Второе направление — стадийные метки: `apply_z50_stage_led.py` и
+[`out/h264-kits/`](../../out/h264-kits/)). Второе направление — стадийные метки: `apply_z50_stage_led.py` и
 `z50-stage-led.patch` добавляют LED-метки стадий загрузки (мигание светодиодом с выключенными
 MMU и кэшами) поверх `kernel-stages.patch` из корня репозитория. Отдельно лежит интерфейс
 постановки задач в два командных канала GEVG (`z50_gevg_submit.*`). Сборка проб идёт в
-отдельной сборочной VM — `buildvm/`.
+отдельной сборочной VM — [`buildvm/`](buildvm/).
 
 ## Файлы
 
 | Файл | Назначение |
 |---|---|
-| `z50_h264_regs.c` / `z50_h264_regs.h` | Регистровый интерфейс декодера H.264 C2.60 (по декомпиляции прошивки); один исходник собирается и в ядре, и в тесте на Unicorn |
-| `z50_h264_platform.c` | Полный возбуждающий драйвер `z50-h264` (compatible `nikon,z50-h264`): резервирование DMA, питание/такты/PD1/сброс, таблица-патч, сеанс, рукопожатие кадра опросом, тесты в sysfs |
-| `z50_gevg_submit.c` / `z50_gevg_submit.h` | Внутренний интерфейс постановки задач в два командных канала GEVG |
-| `build_h264_memory_probe.py` | Собирает файлы SD-загрузки на базе r102: пул `reserved-memory` и узел декодера в DT, опционально новое ядро (`--linux-image`) |
-| `h264_memory_check.py` | Проверяет резервирование на работающей камере, не трогая MMIO |
-| `h264_reference.py` | Генерирует один базовый IDR-кадр и сверяет видимые байты дампа декодера Z50 |
-| `test_h264_pool_arm.py` | Загружает ядро декодера на QEMU `virt` и гоняет его Linux DMA-аллокатор; вердикты `Z50_POOL_PASS`, `Z50_FRAME_STAGING_PASS`, `Z50_SEQUENCE_IDLE_PASS` |
-| `test_h264_power_usb.py` | Камерный прогон через USB-консоль: цикл PD1, полный цикл ядра, первый кадр и серия из восьми кадров со сверкой контрольных пикселей и времён |
-| `test_h264_sequence.py` | Проверяет верификатор серии на кадрах, декодированных программно (PyAV), из эталонного ролика |
-| `test_z50_h264_regs.py` | Сравнивает скомпилированные операции декодера с кодом C2.60 на симулированном MMIO |
-| `apply_z50_stage_led.py` | Применяет LED-метки стадии к дереву Linux 6.1.176, где уже стоит `kernel-stages.patch` |
-| `z50-stage-led.patch` | LED-патч для «стадийного» дерева: 11 файлов, 854 строки (см. ниже) |
-| `src/include/linux/z50-stage.h` | Заголовок интерфейса стадий для дерева ядра (`include/linux/`) |
-| `buildvm/` | Сборочная VM: `vm.py` — контроллер Alpine x86_64 VM (QEMU serial over TCP); `build.sh`, `rebuild.sh`, `post.sh`; `h264-probe.sh` — сборка на оверлее VM, собравшей ядро r99/r102 |
+| [`z50_h264_regs.c`](z50_h264_regs.c) / [`z50_h264_regs.h`](z50_h264_regs.h) | Регистровый интерфейс декодера H.264 C2.60 (по декомпиляции прошивки); один исходник собирается и в ядре, и в тесте на Unicorn |
+| [`z50_h264_platform.c`](z50_h264_platform.c) | Полный возбуждающий драйвер `z50-h264` (compatible `nikon,z50-h264`): резервирование DMA, питание/такты/PD1/сброс, таблица-патч, сеанс, рукопожатие кадра опросом, тесты в sysfs |
+| [`z50_gevg_submit.c`](z50_gevg_submit.c) / [`z50_gevg_submit.h`](z50_gevg_submit.h) | Внутренний интерфейс постановки задач в два командных канала GEVG |
+| [`build_h264_memory_probe.py`](build_h264_memory_probe.py) | Собирает файлы SD-загрузки на базе r102: пул `reserved-memory` и узел декодера в DT, опционально новое ядро (`--linux-image`) |
+| [`h264_memory_check.py`](h264_memory_check.py) | Проверяет резервирование на работающей камере, не трогая MMIO |
+| [`h264_reference.py`](h264_reference.py) | Генерирует один базовый IDR-кадр и сверяет видимые байты дампа декодера Z50 |
+| [`test_h264_pool_arm.py`](test_h264_pool_arm.py) | Загружает ядро декодера на QEMU `virt` и гоняет его Linux DMA-аллокатор; вердикты `Z50_POOL_PASS`, `Z50_FRAME_STAGING_PASS`, `Z50_SEQUENCE_IDLE_PASS` |
+| [`test_h264_power_usb.py`](test_h264_power_usb.py) | Камерный прогон через USB-консоль: цикл PD1, полный цикл ядра, первый кадр и серия из восьми кадров со сверкой контрольных пикселей и времён |
+| [`test_h264_sequence.py`](test_h264_sequence.py) | Проверяет верификатор серии на кадрах, декодированных программно (PyAV), из эталонного ролика |
+| [`test_z50_h264_regs.py`](test_z50_h264_regs.py) | Сравнивает скомпилированные операции декодера с кодом C2.60 на симулированном MMIO |
+| [`apply_z50_stage_led.py`](apply_z50_stage_led.py) | Применяет LED-метки стадии к дереву Linux 6.1.176, где уже стоит [`kernel-stages.patch`](../../kernel-stages.patch) |
+| [`z50-stage-led.patch`](z50-stage-led.patch) | LED-патч для «стадийного» дерева: 11 файлов, 854 строки (см. ниже) |
+| [`src/include/linux/z50-stage.h`](src/include/linux/z50-stage.h) | Заголовок интерфейса стадий для дерева ядра ([`include/linux/`](src/include/linux/)) |
+| [`buildvm/`](buildvm/) | Сборочная VM: [`vm.py`](buildvm/vm.py) — контроллер Alpine x86_64 VM (QEMU serial over TCP); [`build.sh`](buildvm/build.sh), [`rebuild.sh`](buildvm/rebuild.sh), [`post.sh`](buildvm/post.sh); [`h264-probe.sh`](buildvm/h264-probe.sh) — сборка на оверлее VM, собравшей ядро r99/r102 |
 
 Полный список с размерами, датами и первым комментарием — [FILES.tsv](FILES.tsv).
 
@@ -72,11 +72,11 @@ MMU и кэшами) поверх `kernel-stages.patch` из корня репо
 того, как был получен каждый результат. Файлы декодера (`z50_h264_*`, `test_h264_*`,
 `build_h264_*`) активно сопровождаются: состояние работы и результаты камерных прогонов — в
 [h264-decoder-on-camera.ru.md](../../docs/h264-decoder-on-camera.ru.md), журналы — в
-`out/camera-runs/`; итоги r99–r102 — в [docs/status.ru.md](../../docs/status.ru.md).
+[`out/camera-runs/`](../../out/camera-runs/); итоги r99–r102 — в [docs/status.ru.md](../../docs/status.ru.md).
 
 ## Лицензия и права
 
-SPDX-заголовок GPL-2.0 несут `z50_h264_platform.c` и `src/include/linux/z50-stage.h`; файлы,
+SPDX-заголовок GPL-2.0 несут `z50_h264_platform.c` и [`src/include/linux/z50-stage.h`](src/include/linux/z50-stage.h); файлы,
 вносимые `z50-stage-led.patch` (`z50-stages.c`, `z50-stage.h`), наследуют лицензию ядра
 (GPL-2.0), в которое они вносятся. Остальные файлы каталога заголовков лицензий не несут;
 они покрыты лицензией репозитория — GNU GPL v3.0 или новее (файл [LICENSE](../../LICENSE) в корне репозитория).

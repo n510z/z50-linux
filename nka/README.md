@@ -12,15 +12,15 @@ delays, the H.264 register trace).
 
 | File | Purpose |
 |---|---|
-| `build.py` | NKA builder (checksums/headers); see the sibling `z50-sapp` repo for the full machinery |
-| `card.c`, `test_card.py` | the base card tool |
-| `bt_start_trace.c` | the stock Bluetooth start sequence (power, mux, UART open) |
-| `test_bt_trace_ui.py` | checks the trace against the UI expectations |
-| `power_trace.c` | power domains / clock gates |
-| `lcdref.c`, `build_lcdref.py` | the LCD reference frame (the source of `out/menu-yyuv.png` and the workspace `lcd_reference.bin`/`font.bin` dumps) |
-| `input_capture.c` / `input_capture.py`, `touch_capture.c`, `touch_radio.c` | input/touch/radio inventory |
-| `wifi_trace.c`, `wifi_snapshot.c`, `wifi_sample.h`, `wifi_snapshot.py` | the Wi-Fi start sequence and SDIO snapshots (the source of the r86/r87 delays) |
-| `h264_trace.c`, `h264_trace.py` | a register trace of the hardware codec at `0x24070000` |
+| [`build.py`](build.py) | NKA builder (checksums/headers); see the sibling `z50-sapp` repo for the full machinery |
+| [`card.c`](card.c), [`test_card.py`](test_card.py) | the base card tool |
+| [`bt_start_trace.c`](bt_start_trace.c) | the stock Bluetooth start sequence (power, mux, UART open) |
+| [`test_bt_trace_ui.py`](test_bt_trace_ui.py) | checks the trace against the UI expectations |
+| [`power_trace.c`](power_trace.c) | power domains / clock gates |
+| [`lcdref.c`](lcdref.c), [`build_lcdref.py`](build_lcdref.py) | the LCD reference frame (the source of [`out/menu-yyuv.png`](../out/menu-yyuv.png) and the workspace `lcd_reference.bin`/`font.bin` dumps) |
+| [`input_capture.c`](input_capture.c) / [`input_capture.py`](input_capture.py), [`touch_capture.c`](touch_capture.c), [`touch_radio.c`](touch_radio.c) | input/touch/radio inventory |
+| [`wifi_trace.c`](wifi_trace.c), [`wifi_snapshot.c`](wifi_snapshot.c), [`wifi_sample.h`](wifi_sample.h), [`wifi_snapshot.py`](wifi_snapshot.py) | the Wi-Fi start sequence and SDIO snapshots (the source of the r86/r87 delays) |
+| [`h264_trace.c`](h264_trace.c), [`h264_trace.py`](h264_trace.py) | a register trace of the hardware codec at `0x24070000` |
 
 The resulting dumps stay in the research workspace (see "Provenance"); the
 decoders are in the repository root (`btup_decode.py`, `extract_wifi.py`,

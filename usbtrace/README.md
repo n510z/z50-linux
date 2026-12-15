@@ -7,7 +7,7 @@
 2026-11-22. The goal was to see what the stock firmware does to the clocks, resets, power domains and
 DWC3 when a USB cable is plugged in. This is the missing link for Linux, which gets "code 43": in r40
 the GEVNTADR register did not accept a single address, including the stock C95C8C00 (see
-`mv10/docs/41-USB-HANDOFF-RU.md`, E:\R40-RESULT.md).
+[`mv10/docs/41-USB-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/41-USB-HANDOFF-RU.md), E:\R40-RESULT.md).
 
 ## What is inside
 
@@ -16,11 +16,11 @@ the GEVNTADR register did not accept a single address, including the stock C95C8
 | `out/EG1630XV.BIN` | S148 `EG1630WI.BIN` + 9 hooks + the journal. Differs from WI by 74 bytes at the hook sites and 1284 bytes at the end of the image |
 | `out/EG1630XV.json` | manifest: SHA-256, every edit, hook addresses |
 | `out/SNAKE.NKA` | the collector: saves the journal from RAM into `A:\USBTRC2.BIN` (the Apps line in the video mode) |
-| `read_usbtrace.py` | decoding: `python read_usbtrace.py E:\USBTRC2.BIN` → `.txt` and `.json` next to it |
-| `build_usbtrace.py`, `usbtrace2.c` | the firmware builder and the journal code |
-| `build_collector.py`, `collector.c` | the NKA builder |
-| `test_usbtrace.py`, `test_collector.py`, `qemu_usbtrace_probe.py` | the checks (below) |
-| `v1/`, `out/REJECTED-usbtrace1-ldrex/` | the first version USBTRACE1 (EG1630XU) — **REJECTED, do not flash it**: ldrex/strex, the very reason the WN camera was bricked on 18.11 |
+| [`read_usbtrace.py`](read_usbtrace.py) | decoding: `python read_usbtrace.py E:\USBTRC2.BIN` → `.txt` and `.json` next to it |
+| [`build_usbtrace.py`](build_usbtrace.py), [`usbtrace2.c`](usbtrace2.c) | the firmware builder and the journal code |
+| [`build_collector.py`](build_collector.py), [`collector.c`](collector.c) | the NKA builder |
+| [`test_usbtrace.py`](test_usbtrace.py), [`test_collector.py`](test_collector.py), [`qemu_usbtrace_probe.py`](qemu_usbtrace_probe.py) | the checks (below) |
+| [`v1/`](v1/), `out/REJECTED-usbtrace1-ldrex/` | the first version USBTRACE1 (EG1630XU) — **REJECTED, do not flash it**: ldrex/strex, the very reason the WN camera was bricked on 18.11 |
 
 The hooks (the S155/S156 trampoline scheme, proven on the camera by the WO firmware):
 
@@ -88,7 +88,7 @@ only counted. This is needed because in QEMU the firmware toggles two clocks rou
 - Put `rollback-WI\EG1630WI.BIN` back into the root (and remove `EG1630XV.BIN`), update from the menu.
 - If the camera does not start after the update: pull the battery, insert it again. If that does not
   help — the SAPP path (Playback + Menu + OK) works independently of the firmware. Following the WN
-  pattern (resume-r12, `mv10/apps/fwpatch/build_sapp_recovery.py`, the WM←WN patch list) a RAM copy with
+  pattern (resume-r12, [`mv10/apps/fwpatch/build_sapp_recovery.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_recovery.py), the WM←WN patch list) a RAM copy with
   the restored WI bytes can be built. The 74 needed bytes are `changed_offsets` and `edits[].expected_hex`
   in `out/EG1630XV.json`. This kit has **not** been built in advance.
 

@@ -4,7 +4,7 @@
 pass), координатор (финальная интеграция: версия v3 гостевого скрипта, §9; загруженный хост, §10).
 **Назначение:** сборка комплекта из дерева `linux2` без изменения оригинала и измерение скорости
 стола (загрузка, «Настройки», браузер, перетаскивание окна, клик, плеер) на QEMU в одинаковых
-условиях «до/после». Итоговые числа — в `tests\COMPARE-RU.md`.
+условиях «до/после». Итоговые числа — в [`tests\COMPARE-RU.md`](COMPARE-RU.md).
 
 ## 1. Сборка комплекта: `build\build_linux2.py`
 
@@ -29,7 +29,7 @@ python -I -X utf8 -u Z:\proshivka\linux2\build\build_linux2.py ^
 Опции: `--src`, `--inputs-root`, `--kernel-dir`, `--media-single`, `--sd-handover-ms N`
 (bootargs, r102 = 3000, допустимо 1000..60000), `--kit-name`, `--desktop-image`, `--media-image`,
 `--youtube-library`, `--wifi-report`, `--wifi-tools`, `--settings-image`. Входы и их sha256 —
-в `build\INPUTS-RU.md`. Сверка готового комплекта: `python -I -X utf8 -u
+в [`build\INPUTS-RU.md`](../build/INPUTS-RU.md). Сверка готового комплекта: `python -I -X utf8 -u
 C:\tmp\z50-linux2-coord\verify_kit.py <кит>` (10 карточных файлов против manifest).
 
 **Тулчейн:** обрезанный SDK не собирает проект — сборщик сам распаковывает полный SDK
@@ -74,7 +74,7 @@ python -I -X utf8 -u C:\tmp\z50-linux2-coord\qemu_slot.py run --owner ИМЯ --w
 MEDIA93.SFS в `/run/z50-log`). Для r102-бейзлайна `--desktop-dir` не указывают (берётся
 `base\desktop`); для r103 указывают `--desktop-dir Z:\proshivka\linux2\src\desktop` — файлы того
 же дерева `src` перекрывают содержимое комплекта (поэтому для r103-прогонов сверяйте, что дерево
-не разошлось с китом: `tree_diff.py`, см. `KIT-FILES-RU.md`).
+не разошлось с китом: `tree_diff.py`, см. [`KIT-FILES-RU.md`](KIT-FILES-RU.md)).
 
 Гостевой скрипт (версия v3) запускается как `/opt/z50/smoke.py` от uid 1000 из `session.sh`.
 Порядок секций и поля `result.json`:
@@ -146,7 +146,7 @@ sha256, QEMU-команда), `screenshots`. Код возврата 0 — то�
   `_NET_WM_MOVERESIZE`, watchdog убраны из стенда.
 - Для камеры: код ввода шлёт только `move`, `click` (нажатие + отпускание) и `button` (USB-мышь).
   Тач-«тащить окно пальцем» в Go-коде нет — путь press-drag на камере доступен только с USB-мышью
-  (пункт Н-1 в `docs\02-UI-AND-WINDOWS-RU.md`).
+  (пункт Н-1 в [`docs\02-UI-AND-WINDOWS-RU.md`](../docs/02-UI-AND-WINDOWS-RU.md)).
 
 ## 6. Карточный режим (`--card`)
 
@@ -190,7 +190,7 @@ watchdog, `windowmove`) заменён в v3. Причина «полных пр
   `python -I -B -X utf8 Z:\proshivka\linux2\tests\launch_test.py Z:\proshivka\linux2\src\desktop`
   — 3 проверки: `launcher.reap()` опрашивает каждую отслеживаемую программу ровно один раз и
   убирает завершившиеся, пустая таблица запусков допустима, `open()` для чужого ярлыка
-  возвращается сразу (см. `INTEGRATION-RU.md` §8.6).
+  возвращается сразу (см. [`INTEGRATION-RU.md`](INTEGRATION-RU.md) §8.6).
 - Прогоны: финальные серии — `tests\final-r102\`, `tests\final-r103-kit5\`,
   `tests\final-card-kit5\` (серия 2 на kit-5) и `tests\final-kit7-loaded-host\` (kit-7,
   загруженный хост, §10); первая серия (стенд v2) сохранена как `tests\final-round1\` только
@@ -202,7 +202,7 @@ watchdog, `windowmove`) заменён в v3. Причина «полных пр
   `TestFrameWaitEndsOneIntervalAfterRead` (`src\poll_pause_test.go`): `frameWait` перестаёт
   ждать не позже одного интервала после чтения кадра — 0/100/249 мс после чтения ещё ждёт,
   250 мс и больше — нет (страховка от залипшей линии приёмника MCU,
-  `INTEGRATION-RU.md` §8.5).
+  [`INTEGRATION-RU.md`](INTEGRATION-RU.md) §8.5).
 
 ## 10. Загруженный хост: правило количественных серий
 
@@ -220,7 +220,7 @@ watchdog, `windowmove`) заменён в v3. Причина «полных пр
 <файл> <секунды>` — раз в 2 с пишет в файл строку `ЧЧ:ММ:СС busy=<процент>` по всем ядрам
 (GetSystemTimes), чтобы прогон можно было пометить «тихий хост» / «загруженный хост».
 
-**Правило:** количественная серия (числа в `COMPARE-RU.md`) — только при средней загрузке хоста
+**Правило:** количественная серия (числа в [`COMPARE-RU.md`](COMPARE-RU.md)) — только при средней загрузке хоста
 ниже ~50 %; на загруженном хосте допустима только функциональная проверка «доходит ли до стола».
 Серия на kit-8 на тихом хосте повторяется автоматически (каталог
 `C:\tmp\z50-linux2-work\LC\runs\final-quiet`, скрипт `C:\tmp\z50-linux2-coord\quiet_series.py`).

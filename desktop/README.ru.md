@@ -14,21 +14,21 @@ r102 дошёл до `desktop.x11-ready` (ядро с драйвером дек�
 
 | Файл | Назначение |
 |---|---|
-| `build-rootfs.sh` | сборка базового Debian armel rootfs |
-| `build-app-layer.sh` | сборка слоя приложений (`DESK93.SFS`) |
-| `mount.sh` | монтирование слоёв; в r103 — базовый и медиа-слой прямо с карты, верхний tmpfs 32 МиБ |
-| `session.sh` | сеанс X; в r103 — `GTK_CSD=0` (рамки рисует JWM), один процесс ввода, предзапуск «Настроек», фоновый прогрев |
-| `launch.sh` | автозапуск программ; в r103 — подменю «Настроек», поиск окна каждые 0,2 с, метка `last-launch` |
+| [`build-rootfs.sh`](build-rootfs.sh) | сборка базового Debian armel rootfs |
+| [`build-app-layer.sh`](build-app-layer.sh) | сборка слоя приложений (`DESK93.SFS`) |
+| [`mount.sh`](mount.sh) | монтирование слоёв; в r103 — базовый и медиа-слой прямо с карты, верхний tmpfs 32 МиБ |
+| [`session.sh`](session.sh) | сеанс X; в r103 — `GTK_CSD=0` (рамки рисует JWM), один процесс ввода, предзапуск «Настроек», фоновый прогрев |
+| [`launch.sh`](launch.sh) | автозапуск программ; в r103 — подменю «Настроек», поиск окна каждые 0,2 с, метка `last-launch` |
 | `jwmrc` | меню JWM; в r103 — подменю «Настроек» с прямыми пунктами (Display, Keyboard, Mouse); рамки окон рисует JWM |
-| `input.py` | ввод с USB-HID; в r103 — кольцо прямоугольников XDamage (DeltaRectangles), короткий клик 5+15 мс, метка `last-input` |
-| `focus.py`, `hid_reports.py`, `hid_smoke.py`, `home_smoke.py` | фокус окон, отчёты HID, смоук-тесты десктопа |
-| `prewarm.py` | фоновый прогрев кэша страниц (r103): ~125 МиБ — шрифты, иконки, GTK, WebKit — кусками 1 МиБ в окнах простоя |
-| `h264_feed.py` | готовит тестовый битстрим `HC06TEST.264` из первых восьми access units штатного фильма (докстринг в файле) |
-| `bluetooth.py`, `bluetooth-store.sh`, `bt-bus.conf` | bluetoothd/D-Bus-агент спаривания HID |
-| `browser.py`, `test_browser_arm.py` | WebKit-браузер на кадре Xvfb; тесты под ARM |
-| `youtube.py`, `pack_youtube.py`, `lcd_video.py`, `video_timing.py` | YouTube-слой (yt-dlp/Invidious + mpv), вывод видео на ЖК-сканаут, тайминги |
-| `vlc_smoke.py`, `web_video_smoke.py`, `smoke.py` | проверки VLC и видео в браузере |
-| `wallpaper.jpg` | обои рабочего стола |
+| [`input.py`](input.py) | ввод с USB-HID; в r103 — кольцо прямоугольников XDamage (DeltaRectangles), короткий клик 5+15 мс, метка `last-input` |
+| [`focus.py`](focus.py), [`hid_reports.py`](hid_reports.py), [`hid_smoke.py`](hid_smoke.py), [`home_smoke.py`](home_smoke.py) | фокус окон, отчёты HID, смоук-тесты десктопа |
+| [`prewarm.py`](prewarm.py) | фоновый прогрев кэша страниц (r103): ~125 МиБ — шрифты, иконки, GTK, WebKit — кусками 1 МиБ в окнах простоя |
+| [`h264_feed.py`](h264_feed.py) | готовит тестовый битстрим `HC06TEST.264` из первых восьми access units штатного фильма (докстринг в файле) |
+| [`bluetooth.py`](bluetooth.py), [`bluetooth-store.sh`](bluetooth-store.sh), `bt-bus.conf` | bluetoothd/D-Bus-агент спаривания HID |
+| [`browser.py`](browser.py), [`test_browser_arm.py`](test_browser_arm.py) | WebKit-браузер на кадре Xvfb; тесты под ARM |
+| [`youtube.py`](youtube.py), [`pack_youtube.py`](pack_youtube.py), [`lcd_video.py`](lcd_video.py), [`video_timing.py`](video_timing.py) | YouTube-слой (yt-dlp/Invidious + mpv), вывод видео на ЖК-сканаут, тайминги |
+| [`vlc_smoke.py`](vlc_smoke.py), [`web_video_smoke.py`](web_video_smoke.py), [`smoke.py`](smoke.py) | проверки VLC и видео в браузере |
+| [`wallpaper.jpg`](wallpaper.jpg) | обои рабочего стола |
 
 ![Обои рабочего стола (`wallpaper.jpg`): средневековый воин с мечом и щитом. Этот JPEG слой десктопа показывает как splash-заставку — на камере это первый кадр на ЖК до подъёма X (хронология r98 — в z50-cpu-perf).](wallpaper.jpg)
 

@@ -37,21 +37,21 @@
 
 | Подсистема | Факт | Доказательство |
 |---|---|---|
-| Загрузка с карты | SAPP-гейт в ПЗУ, FAT12/16/32 + exFAT, MBR, первый раздел | r48+; файлы r102 доставлены на карту по USB и сверены — `out/camera-runs/r102-usb-install.txt` `[CAM]` |
-| SMP | оба ядра; ядро 1 выпускается из ROM-парковки `0x04008FF0` (BABEBABE) | r75 `stage=selftest.pass cpus=2` — `out/camera-runs/r75-boot.log`, `r75-kernel.log` `[CAM]` |
+| Загрузка с карты | SAPP-гейт в ПЗУ, FAT12/16/32 + exFAT, MBR, первый раздел | r48+; файлы r102 доставлены на карту по USB и сверены — [`out/camera-runs/r102-usb-install.txt`](../out/camera-runs/r102-usb-install.txt) `[CAM]` |
+| SMP | оба ядра; ядро 1 выпускается из ROM-парковки `0x04008FF0` (BABEBABE) | r75 `stage=selftest.pass cpus=2` — [`out/camera-runs/r75-boot.log`](../out/camera-runs/r75-boot.log), [`r75-kernel.log`](../out/camera-runs/r75-kernel.log) `[CAM]` |
 | ОЗУ 2 ГиБ | «Linux RAM: 58 / 2001 MiB used» | r75 `[CAM]` |
-| ЖК-картинка | YYUV 720x480, scanout `0xDFC00000`, реплей 1082 записи | r75 `stage=lcd.scanout-ready`; r102 `lcd-init PASS` — `out/logs/lcd-*`, `out/camera-runs/verified-lower-map-lcd.txt`, `r102-nv16-camera.txt` `[CAM]` |
-| USB-консоль | CDC ACM ttyGS0 (исправление: бит 3 в `0x2B000004` = EXIU EISRCSEL) | все декабрьские журналы; заметка r45 в `out/kit-r102/manifest.json` `[CAM]` |
-| Установка файлов по USB | `bt_console.py install`, sha256 каждого файла, затем power cycle | `out/camera-runs/r102-usb-install.txt` `[CAM]` |
+| ЖК-картинка | YYUV 720x480, scanout `0xDFC00000`, реплей 1082 записи | r75 `stage=lcd.scanout-ready`; r102 `lcd-init PASS` — `out/logs/lcd-*`, [`out/camera-runs/verified-lower-map-lcd.txt`](../out/camera-runs/verified-lower-map-lcd.txt), [`r102-nv16-camera.txt`](../out/camera-runs/r102-nv16-camera.txt) `[CAM]` |
+| USB-консоль | CDC ACM ttyGS0 (исправление: бит 3 в `0x2B000004` = EXIU EISRCSEL) | все декабрьские журналы; заметка r45 в [`out/kit-r102/manifest.json`](../out/kit-r102/manifest.json) `[CAM]` |
+| Установка файлов по USB | `bt_console.py install`, sha256 каждого файла, затем power cycle | [`out/camera-runs/r102-usb-install.txt`](../out/camera-runs/r102-usb-install.txt) `[CAM]` |
 | Wi-Fi | wlan0, DHCP, DNS, HTTP (Go-клиент) | `out/camera-runs/r92-wifi-internet.txt` (2026-12-04) `[CAM]` |
 | Кнопки (EX MCU) | события клавиш, семейство 1 | r75 `stage=radio.wait-for-input-and-usb` `[CAM]` |
-| SD-журнал | KERNLOG.BIN пишет само ядро через PIO SDHCI до передачи карты драйверу | run43 `out/camera-runs/run43-Z50REPORT.TXT` `[CAM]` |
-| Локальное видео на камере | VLC с программным декодером: 192 декодированных кадра за 33,6 с, первый кадр на 12,2 с, массовые пропуски («computer too slow») | `out/camera-runs/r100-hardware-local-video.txt` `[CAM]` |
-| Вывод NV16 на ЖК | кадры тестовых клипов приняты слоем видео (`NV16-PASS`) | `out/camera-runs/r102-nv16-camera.txt` `[CAM]` |
-| Рабочий стол X | запускается, медленно: r98 — `desktop.x11-ready` на ≈2 мин 06 с после включения; свежий прогон 2026-12-07 (прежний init r102 на ядре с драйвером декодера) — `desktop.x11-ready` на 133,7 с от старта ядра (1 мин 57 с от начала этапа рабочего стола) | `out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`; хронология r98 — в [sd-card-bottleneck](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.ru.md) `[CAM]` |
+| SD-журнал | KERNLOG.BIN пишет само ядро через PIO SDHCI до передачи карты драйверу | run43 [`out/camera-runs/run43-Z50REPORT.TXT`](../out/camera-runs/run43-Z50REPORT.TXT) `[CAM]` |
+| Локальное видео на камере | VLC с программным декодером: 192 декодированных кадра за 33,6 с, первый кадр на 12,2 с, массовые пропуски («computer too slow») | [`out/camera-runs/r100-hardware-local-video.txt`](../out/camera-runs/r100-hardware-local-video.txt) `[CAM]` |
+| Вывод NV16 на ЖК | кадры тестовых клипов приняты слоем видео (`NV16-PASS`) | [`out/camera-runs/r102-nv16-camera.txt`](../out/camera-runs/r102-nv16-camera.txt) `[CAM]` |
+| Рабочий стол X | запускается, медленно: r98 — `desktop.x11-ready` на ≈2 мин 06 с после включения; свежий прогон 2026-12-07 (прежний init r102 на ядре с драйвером декодера) — `desktop.x11-ready` на 133,7 с от старта ядра (1 мин 57 с от начала этапа рабочего стола) | [`out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](../out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt); хронология r98 — в [sd-card-bottleneck](https://github.com/n510z/z50-cpu-perf/blob/main/docs/sd-card-bottleneck.ru.md) `[CAM]` |
 | H.264 | 2,1 кадр/с — результат раннего аппаратного теста 6–7 декабря. После настройки тактов время от подачи до готовности кадра в двух сериях по 8 кадров соответствует 42,1 кадр/с без вывода. | [Замеры и логи](dec2026/4K-PLAYBACK.ru.md) `[CAM]` |
 | Хронология r99–r100 | `x11-ready` ≈ +122 с от входа в ядро: проверка базового слоя 46,6 с, сборка медиа-слоя 21,5 с, старт X 42,7 с | [theories.ru.md](theories.ru.md), раздел 6 `[CAM]` |
-| Bluetooth: UART + patchram | UART_2 напрямую с A7, ARM926 в сбросе; все записи патча и запросы после запуска на 115200 с RTS/CTS (r82) | r77–r82; записи в `out/kit-r102/manifest.json` (отдельных журналов BT в репозитории нет) `[CAM]` |
+| Bluetooth: UART + patchram | UART_2 напрямую с A7, ARM926 в сбросе; все записи патча и запросы после запуска на 115200 с RTS/CTS (r82) | r77–r82; записи в [`out/kit-r102/manifest.json`](../out/kit-r102/manifest.json) (отдельных журналов BT в репозитории нет) `[CAM]` |
 | Тайминги загрузки | run43: см. [boot-on-camera.ru.md](boot-on-camera.ru.md) | `out/camera-runs/run43-*` `[CAM]` |
 
 ![Эталонный кадр ЖК: меню штатной прошивки («MOVIE SHOOTING MENU»), 720x480. Снят NKA-приложением LCDREF внутри работающей штатной прошивки 2026-11-27 и хранится как `out/menu-yyuv.png`. Это не снимок Linux: кадр показывает формат панели (YYUV), который Linux затем реплеит. Фотографии экрана с Linux в репозитории нет.](../out/menu-yyuv.png)
@@ -75,12 +75,12 @@
 | Пункт | Состояние | Что известно |
 |---|---|---|
 | HDMI | не работает: домены запаркованы | блоки `0x2016C000`/`0x2017F800`/`0x20160600`, IRQ 132/133, IFS=2; план из 8 шагов — в [roadmap.ru.md](roadmap.ru.md) `[STATIC]`; открытый вопрос — свой ли экземпляр JDSDISP у HDMI |
-| Звук в r102 | без драйвера. [Поздние опыты](../README.ru.md) | в `out/kit-r102/release/kernel.config` и DT нет ни одной звуковой опции; IRQ 135/136 AUDIO_IF `[STATIC]` |
+| Звук в r102 | без драйвера. [Поздние опыты](../README.ru.md) | в [`out/kit-r102/release/kernel.config`](../out/kit-r102/release/kernel.config) и DT нет ни одной звуковой опции; IRQ 135/136 AUDIO_IF `[STATIC]` |
 | ШИМ-подсветка | нет | счётчик таймера `0x2C01110C` не идёт; яркость сейчас = GPIO p9 b1 на максимум; различия канала 0 сток/Linux известны (`+0x24`, `+0x30`) `[CAM]` `[STATIC]` |
 | Захват сенсора | ничего в Linux | весь тракт известен по статике (порт `0x2C0A0800`, захват `0x20060000`, IMP `0x20380000`, слоты DDR); остров 3 (захват) выключен загрузчиком; стратегии A–D — в [roadmap.ru.md](roadmap.ru.md) `[STATIC]` `[PLANNED]` |
-| Сенсорная панель в r95 | воркер в дереве (`panel_touch_linux.go`), комплект r95 собран | на камере не подтверждён `[HYP]` |
-| Интернет из программ десктопа | не подтверждён | r100: три HTTP-запроса завершились по таймауту (curl rc=28) — `out/camera-runs/r100-hardware-internet.txt`; проверка Go-клиентом в r92 проходила `[CAM]` |
-| YouTube на камере | не работает | r100: тест упал с `RuntimeError: field is not writable` в `browser.py` — `out/camera-runs/r100-hardware-youtube.txt` `[CAM]` |
+| Сенсорная панель в r95 | воркер в дереве ([`panel_touch_linux.go`](../panel_touch_linux.go)), комплект r95 собран | на камере не подтверждён `[HYP]` |
+| Интернет из программ десктопа | не подтверждён | r100: три HTTP-запроса завершились по таймауту (curl rc=28) — [`out/camera-runs/r100-hardware-internet.txt`](../out/camera-runs/r100-hardware-internet.txt); проверка Go-клиентом в r92 проходила `[CAM]` |
+| YouTube на камере | не работает | r100: тест упал с `RuntimeError: field is not writable` в `browser.py` — [`out/camera-runs/r100-hardware-youtube.txt`](../out/camera-runs/r100-hardware-youtube.txt) `[CAM]` |
 | VSYNC / двойной буфер | нет | один буфер, IRQ 111 не обрабатывается, RPGEN не используется `[CAM]` |
 | Разгон | нет проверенного пути | CPU-PLL не найдена; см. [overclock-dead-ends](https://github.com/n510z/z50-cpu-perf/blob/main/docs/overclock-dead-ends.ru.md) `[CAM]` `[STATIC]` |
 | Вывод 4K 29,97 без пропусков | В полном прогоне пропущено 97 из 501 кадров. | [Замеры и логи](dec2026/4K-PLAYBACK.ru.md) `[CAM]` |

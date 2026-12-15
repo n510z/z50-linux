@@ -195,11 +195,11 @@ python -I -X utf8 -u build_linux2.py --src <дерево исходников> -
 |---|---|
 | `out/initramfs.cpio.gz` | `go build … -o out/z50-gui .` → `python3 pack.py` |
 | `out/zImage` (стенд QEMU) | `dpkg-deb --fsys-tarfile linux-image-6.1.0-50-armmp_6.1.176-1_armhf.deb > data.tar` → `python3 pack_qemu.py data.tar` |
-| `out/kit-r102/release/{kernel.config, board.dts, manifest.json}` | `build-kernel.sh` + `build_lcd_release.py --ddr2g --kernel-dir …` (двоичные файлы комплекта в дереве не хранятся; готовый комплект публикуется в GitHub Release) |
+| `out/kit-r102/release/{kernel.config, board.dts, manifest.json}` | [`build-kernel.sh`](../build-kernel.sh) + `build_lcd_release.py --ddr2g --kernel-dir …` (двоичные файлы комплекта в дереве не хранятся; готовый комплект публикуется в GitHub Release) |
 | `out/logs/lcd-*` | камера: комплект с `lcd_diagnostic`/`lcd`-командами USB-консоли, логи `bt_console.py log` |
 | `out/camera-runs/*` | транскрипты USB-консоли и карты (`sapp/read_z50_card.py E:\`) с камерных прогонов |
-| `out/desktop.png`, `out/menu-yyuv.png` | снимок GUI стенда QEMU / дамп кадра с камеры (LCDREF) |
-| `out/h264-stock-trace/*.NKA` | `nka/build.py` + `nka/h264_trace.c` (см. z50-sapp про сборку NKA) |
+| [`out/desktop.png`](../out/desktop.png), [`out/menu-yyuv.png`](../out/menu-yyuv.png) | снимок GUI стенда QEMU / дамп кадра с камеры (LCDREF) |
+| `out/h264-stock-trace/*.NKA` | [`nka/build.py`](../nka/build.py) + [`nka/h264_trace.c`](../nka/h264_trace.c) (см. z50-sapp про сборку NKA) |
 
 В исследовательском воркспейсе `out/` содержит ещё ~100 каталогов комплектов
 `linux-r1…r102`, трассы стока (`stock-bt-start-trace*`, `stock-wifi-*`,

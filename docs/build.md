@@ -207,11 +207,11 @@ Build products are not kept in the git tree (see
 |---|---|
 | `out/initramfs.cpio.gz` | `go build … -o out/z50-gui .` → `python3 pack.py` |
 | `out/zImage` (QEMU stand) | `dpkg-deb --fsys-tarfile linux-image-6.1.0-50-armmp_6.1.176-1_armhf.deb > data.tar` → `python3 pack_qemu.py data.tar` |
-| `out/kit-r102/release/{kernel.config, board.dts, manifest.json}` | `build-kernel.sh` + `build_lcd_release.py --ddr2g --kernel-dir …` (the binary kit files are not kept in the tree; the ready kit is published in the GitHub Release) |
+| `out/kit-r102/release/{kernel.config, board.dts, manifest.json}` | [`build-kernel.sh`](../build-kernel.sh) + `build_lcd_release.py --ddr2g --kernel-dir …` (the binary kit files are not kept in the tree; the ready kit is published in the GitHub Release) |
 | `out/logs/lcd-*` | camera: a kit with the `lcd`/`lcd_diagnostic` USB-console commands, logs via `bt_console.py log` |
 | `out/camera-runs/*` | USB-console transcripts and card reads (`sapp/read_z50_card.py E:\`) from camera runs |
-| `out/desktop.png`, `out/menu-yyuv.png` | a QEMU-stand GUI screenshot / an on-camera frame dump (LCDREF) |
-| `out/h264-stock-trace/*.NKA` | `nka/build.py` + `nka/h264_trace.c` (see z50-sapp on building NKA) |
+| [`out/desktop.png`](../out/desktop.png), [`out/menu-yyuv.png`](../out/menu-yyuv.png) | a QEMU-stand GUI screenshot / an on-camera frame dump (LCDREF) |
+| `out/h264-stock-trace/*.NKA` | [`nka/build.py`](../nka/build.py) + [`nka/h264_trace.c`](../nka/h264_trace.c) (see z50-sapp on building NKA) |
 
 In the research workspace `out/` holds ~100 more kit directories
 (`linux-r1…r102`), stock traces (`stock-bt-start-trace*`, `stock-wifi-*`,

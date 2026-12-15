@@ -1,7 +1,7 @@
 # x264 с ограничением вертикальных векторов для Z50
 
 Аппаратный декодер Z50 читает опорные строки только в окне ±1 ряд макроблоков
-(см. docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md, «ПРИЧИНА ПОЛОС НА ЦИФРАХ»).
+(см. [docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md](../../docs/04-EXPERIMENT-LOG-AND-LESSONS-RU.md), «ПРИЧИНА ПОЛОС НА ЦИФРАХ»).
 Обычный x264 не даёт поставить mvrange меньше 32, поэтому сделан патч.
 
 - `z50-mvy.patch`: патч к x264-master (code.videolan.org, снапшот 2026-12-11),

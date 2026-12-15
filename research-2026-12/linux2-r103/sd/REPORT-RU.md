@@ -44,7 +44,7 @@
 | Mainline sdhci-milbeaut.c НЕ имеет `get_max_clock`/`get_timeout_clock` (только get_min_clock); наш рабочий кит имеет (probe прошёл при caps-поле 0, mmcblk0 работает) ⇒ в дереве кита р-правка с вендорским get_max_clock | [SDK] `mv10\sources\linux-mainline-milbeaut\sdhci-milbeaut.c:80-83,124-132`; [К] работающий SD с r8 |
 | Вендорский `sdhci_milbeaut_get_max_clock`: `max_clk = clk_get_rate(priv->clk) / 4` (ветка не-M20V); `MLB_SD_BCLK_I_DIV = 4`, `MLB_CAL_BCLKFREQ(rate) = rate/4/1e6` | [SDK] `mv10\sources\hypoxic_GP2-linux-4.19.124\drivers\mmc\host\sdhci-milbeaut.c:278-292`; mainline-копия :45-48 |
 | При probe драйвер переписывает CR_SET из clk_get_rate(core): BCLKFREQ = rate/4МГц (12 при 50 МГц), TOCLKUNIT=1, TOCLKFREQ = rate/16 (3 при 50 МГц); значение CR_SET=0x0 в журнале — ДО probe (состояние ROM/загрузчика), не драйвера | [SDK] mainline sdhci-milbeaut.c:143-174 (bridge_init) |
-| Патч z50-wifi-sdhci.patch (Wi-Fi SDIO 0x2A200000): для «nikon,z50-wifi-sdio» CR_SET.BCLKFREQ = rate/1МГц (=50), сигналинг 1,8 В; «core» Wi-Fi = fixed-clock `sdio1_clk` 50 МГц из DT, от нашей правки карты не зависит | [S] `линукс\kernel\z50-wifi-sdhci.patch`; board.dts:31-45 |
+| Патч z50-wifi-sdhci.patch (Wi-Fi SDIO 0x2A200000): для «nikon,z50-wifi-sdio» CR_SET.BCLKFREQ = rate/1МГц (=50), сигналинг 1,8 В; «core» Wi-Fi = fixed-clock `sdio1_clk` 50 МГц из DT, от нашей правки карты не зависит | [S] [`линукс\kernel\z50-wifi-sdhci.patch`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/z50-wifi-sdhci.patch); board.dts:31-45 |
 
 Вывод §1.1: **лимит = `get_max_clock` = core/4 = 12,5 МГц**; «угаданные 50 МГц» — это опора
 драйвера (то, от чего считается /4), не такт шины. Старая запись «max-frequency — не
@@ -61,7 +61,7 @@
 | RTOS-SDK (вариант m10v_ca7_rtos): хост SD0 питается от UHS1CLK2-семейства: селектор 2=SDR50, 3=Base, 4=Trn, 8=SDR104; константы хоста: Base = **50 МГц** («200000/4»), SDR50 = **100 МГц** («400000/4»), SDR104 = **175 МГц** («700000/4»), Trn = 25 МГц; «/4» — делитель BCLKSELCTRL в самом хосте | [SDK] `m10v_ca7_rtos\...\media_driver\src\mw_user_custom.c:380-409, 544-548`; `...\include\mw_user_custom.h:54-60` |
 | Внутри хоста SDXC31: ClockControl (SDHCI 0x2C-стиль, 10-бит чётный делитель SDCLK), BCLKSELCTRL (/1../256 от BCLK), CR_SET/CR_SET2/CDR_SET (мост), HDCLK_SEL, CLK_STOP | [SDK] `...\sdio\include\sdio1_reg_def.h:60,107-118,457-476` |
 | Такт карты = BCLK / делители хоста; HS 50 МГц = база 50 МГц (Base-режим стока); «PLLs are set by bootloader» | [SDK] sdio1_reg_def.h; clk-milbeaut.c:642-645 |
-| На Z50 окно CGU = 0x0428xxxx (Map A/B, слово CLKSEL1 ещё не локализовано адресом; обязательный peek-этап R2/R4 в OC-отчёте) | [S] OC-отчёт `isledovania\2026-12-04-perf-overclock\oc-clock\REPORT-RU.md` §1.5, §4 |
+| На Z50 окно CGU = 0x0428xxxx (Map A/B, слово CLKSEL1 ещё не локализовано адресом; обязательный peek-этап R2/R4 в OC-отчёте) | [S] OC-отчёт [`isledovania\2026-12-04-perf-overclock\oc-clock\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-perf-overclock/oc-clock/REPORT-RU.md) §1.5, §4 |
 
 Итог §1.2: сток имеет базу **≥ 50 МГц всегда** (Base 50 МГц; UHS 100–175 МГц). Наша Linux-база
 по факту — uhs1clk0 в стоковом положении (≥ 100 МГц), но ядро считает опору 50 МГц и ещё делит /4.
@@ -203,12 +203,12 @@ f_max выше 12,5 нельзя.
 
 ## §4. Проверка на камере
 
-`TEST-PLAN-RU.md` в этой папке: базовый замер r102 → Шаг 1 (25 МГц) → Шаг 2 (50 МГц HS),
+[`TEST-PLAN-RU.md`](TEST-PLAN-RU.md) в этой папке: базовый замер r102 → Шаг 1 (25 МГц) → Шаг 2 (50 МГц HS),
 строки журнала, ожидаемые числа, матрица исходов, откат.
 
 ## Файлы и источники
 
-- Эта папка `Z:\proshivka\linux2\sd\`: `REPORT-RU.md`, `sd-clock.patch`, `TEST-PLAN-RU.md`,
+- Эта папка `Z:\proshivka\linux2\sd\`: `REPORT-RU.md`, `sd-clock.patch`, [`TEST-PLAN-RU.md`](TEST-PLAN-RU.md),
   `sd1_filter.py`, `trace-sdhost-clk.txt`, `trace-summary.txt`.
 - Рабочие материалы: `C:\tmp\z50-linux2-work\SD1\` (sd_trace.txt — полный фильтрованный след,
   sdhci-6.1.c — локальная копия mainline 6.1.176 sdhci.c).
@@ -234,7 +234,7 @@ f_max выше 12,5 нельзя.
 
 | Факт | Где |
 |---|---|
-| `z50_sd_clocks()`: опора = CR_SET→CAPS→иначе 50 МГц, регистрируется как «core» для 2a100000.mmc | `линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c`, `static void z50_sd_clocks(void)` — код совпадает с §0 п.3 |
+| `z50_sd_clocks()`: опора = CR_SET→CAPS→иначе 50 МГц, регистрируется как «core» для 2a100000.mmc | [`линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/src/arch/arm/mach-milbeaut/z50-stages.c), `static void z50_sd_clocks(void)` — код совпадает с §0 п.3 |
 | DT карты: `no-1-8-v; cap-sd-highspeed; max-frequency = <25000000>; disable-wp; no-sdio; no-mmc` | `линукс\out\linux-r102\release\board.dts:14`, генератор `линукс\release.py:72-73` |
 | Ядро требует `get_max_clock`, если поле опоры в CAPS = 0; `mmc->f_max` гнётся только вниз | sdhci.c 6.1.176:4432-4447, 4482-4483 (локальная копия `C:\tmp\z50-linux2-work\SD1\sdhci-6.1.c`) |
 | ADMA у хоста нет: CAPS 0x21EA0000 → биты ADMA2 (16) и ADMA1 (15) = 0; SDMA — бит 0 **старшего** слова CAPS (0x2A100044), на камере его ещё не читали; внешнего DMA в ядре нет (`CONFIG_DMADEVICES` не задан) | sdhci.c:4319-4334; `release\kernel.config:1579` |
@@ -299,7 +299,7 @@ USB-консоль, 03:10–03:40; на карте камеры kit-7 в свя�
 2. До 50 МГц (HS, 25 МБ/с теор.) — только **Вариант 3**: переключить uhs1clk0 100 → 200 МГц
    (поле CLKSEL1[7:3], запись с write-enable + строб, §1.2) — тогда база под делителем станет
    50 МГц при текущем состоянии BCLKSELCTRL. Адрес слова CLKSEL1 на Z50 ещё не локализован —
-   этап R2/R4 из OC-отчёта (`isledovania\2026-12-04-perf-overclock\oc-clock\REPORT-RU.md`).
+   этап R2/R4 из OC-отчёта ([`isledovania\2026-12-04-perf-overclock\oc-clock\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-perf-overclock/oc-clock/REPORT-RU.md)).
 
 Замер сделан на чужой для этой ветки цепочке (ядро `h264-linux-drain8`); локализация CLKSEL1 и
 переключение uhs1clk0 — на камере, по плану OC-отчёта.
