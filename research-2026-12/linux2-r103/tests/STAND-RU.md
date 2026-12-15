@@ -8,10 +8,10 @@ pass), координатор (финальная интеграция: верс
 
 ## 1. Сборка комплекта: `build\build_linux2.py`
 
-Собирает полный карточный комплект из дерева `--src` (по умолчанию `Z:\proshivka\linux2\base` —
+Собирает полный карточный комплект из дерева `--src` (по умолчанию [`Z:\proshivka\linux2\base`](../base/) —
 чистая копия r102), НЕ изменяя его: дерево копируется в локальный scratch, Go-сборка идёт из
 копии. Все большие неизменяемые входы читаются по путям из `--inputs-root` (по умолчанию
-`Z:\proshivka\линукс`) и записываются с путём/размером/sha256 в ключ `inputs` в `manifest.json`
+[`Z:\proshivka\линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102)) и записываются с путём/размером/sha256 в ключ `inputs` в `manifest.json`
 комплекта. Ядро НЕ пересобирается: каталог сборки ядра восстанавливается из файлов r102
 (`release\zImage`, `ZIMAGE` = Image, `System.map`, `kernel.config`), каждый сверяется по sha256
 с manifest r102 до сборки.

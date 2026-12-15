@@ -187,4 +187,4 @@ warning above).
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\out\linux-r102 — the kit folder built by `build_lcd_release.py` on 2026-12-05 (its text metadata is copied into [`out/kit-r102/`](../out/kit-r102/) of the git tree)
+workspace: [`линукс/out/linux-r102`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r102) — the kit folder built by `build_lcd_release.py` on 2026-12-05 (its text metadata is copied into [`out/kit-r102/`](../out/kit-r102/) of the git tree)

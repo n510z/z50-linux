@@ -29,5 +29,5 @@ recordings map onto the Linux drivers.
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\nka — the original tracer folder, copied into the repository (2026-11-20 — 2026-12-05)
-workspace: Z:\proshivka\линукс\out — the run-result dumps: `out\stock-*-trace*`, `out\camera-runs\stock-*.bin` (not part of the repository)
+workspace: [`линукс/nka`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/nka) — the original tracer folder, copied into the repository (2026-11-20 — 2026-12-05)
+workspace: [`линукс/out`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out) — the run-result dumps: `out\stock-*-trace*`, `out\camera-runs\stock-*.bin` (not part of the repository)

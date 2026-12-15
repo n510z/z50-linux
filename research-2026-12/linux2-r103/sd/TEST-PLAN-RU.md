@@ -47,7 +47,7 @@ release.py/board.dts: max-frequency 25→50 МГц). Теория в [`REPORT-RU
 ## 1. Первый безопасный эксперимент — ШАГ 1 (25 МГц, без HS-переключения)
 
 1. Собрать релиз rNN: применить hunk A из `sd-clock.patch` к
-   `линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c` (через rNN.sh, как остальные
+   [`линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/src/arch/arm/mach-milbeaut/z50-stages.c) (через rNN.sh, как остальные
    r-правки), hunk B НЕ применять. `build-release.sh rNN "z50: rNN sd base 200MHz guess"`.
 2. prepare-card.ps1 → камера → загрузка (Playback+Menu+OK) → USB-консоль/чтение журналов как
    обычно (buildenv/README-RU.md §3 п.5-6).

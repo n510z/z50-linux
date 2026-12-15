@@ -2,7 +2,7 @@
 
 [Русская версия](README-USBTRACE4.ru.md)
 
-> Archival document. Original: Z:\proshivka\линукс\usbtrace\README-USBTRACE4-RU.md, 2026-11-23.
+> Archival document. Original: [`Z:\proshivka\линукс\usbtrace\README-USBTRACE4-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE4-RU.md), 2026-11-23.
 
 2026-11-23. A continuation of USBTRACE3. Under SAPP/Linux the DWC3 event address register
 (GEVNTADR 0x2AA0C400), the command parameters and the SRAM window of the USB block 0x2AA10000 do not

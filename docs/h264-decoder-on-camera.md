@@ -311,9 +311,9 @@ cat /sys/bus/platform/devices/24070000.video-codec/sequence_samples
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\out\camera-runs — the journals of the camera runs h264-*, first-*, sequence8-*, save8-*, drain8-* (2026-12-05 — 2026-12-07)
-workspace: Z:\proshivka\линукс\out\h264-linux-* — the kits of the nine stages (board.dts, manifest.json, usb-install.json, qemu-pool-test.log)
-workspace: Z:\proshivka\линукс\out\h264-stock-trace — captures of the stock playback by the HC06/HC09 tracers (report.json); the tracers themselves are nka/h264_trace.c
-workspace: Z:\proshivka\линукс\kernel — the sources of the driver and the tests (copied into tools/kernel)
+workspace: [`линукс/out/camera-runs`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/camera-runs) — the journals of the camera runs h264-*, first-*, sequence8-*, save8-*, drain8-* (2026-12-05 — 2026-12-07)
+workspace: Z:\proshivka\линукс\out\h264-linux- (local only)* — the kits of the nine stages (board.dts, manifest.json, usb-install.json, qemu-pool-test.log)
+workspace: [`линукс/out/h264-stock-trace`](../out/h264-stock-trace/) — captures of the stock playback by the HC06/HC09 tracers (report.json); the tracers themselves are nka/h264_trace.c
+workspace: [`линукс/kernel`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/kernel) — the sources of the driver and the tests (copied into tools/kernel)
 tmp: C:\tmp\z50-h264-build — the scripts of the build machine and the installation (copied into tools/h264-build)
 tmp: C:\tmp\z50-h264-build\irq-local.txt, worker.txt, workscan.txt — firmware disassembly listings, not included in the repository

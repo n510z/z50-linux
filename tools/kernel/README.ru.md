@@ -83,4 +83,4 @@ SPDX-заголовок GPL-2.0 несут `z50_h264_platform.c` и [`src/includ
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\kernel — пробы декодера H.264, LED-стадия, интерфейс GEVG и сценарии сборочной VM (2026-11-20 — 2026-12-07)
+workspace: [`линукс/kernel`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/kernel) — пробы декодера H.264, LED-стадия, интерфейс GEVG и сценарии сборочной VM (2026-11-20 — 2026-12-07)

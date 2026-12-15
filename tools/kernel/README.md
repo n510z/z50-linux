@@ -84,4 +84,4 @@ they are covered by the repository license — GNU GPL v3.0 or later (the [LICEN
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\kernel — H.264 decoder probes, the LED stage, the GEVG interface and the build VM scripts (2026-11-20 — 2026-12-07)
+workspace: [`линукс/kernel`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/kernel) — H.264 decoder probes, the LED stage, the GEVG interface and the build VM scripts (2026-11-20 — 2026-12-07)

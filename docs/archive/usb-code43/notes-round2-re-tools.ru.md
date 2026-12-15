@@ -177,4 +177,4 @@ abaeyens_qemu-expeed, cokeenet_zve10-qemu — прочие эмуляторы EX
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

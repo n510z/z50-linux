@@ -78,4 +78,4 @@ v3.0 или новее (файл [LICENSE](../../LICENSE) в корне репо
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\dsp — инструменты захвата DSP (2026-12-06)
+workspace: [`linux2/dsp`](../../research-2026-12/linux2-r103/dsp/) — инструменты захвата DSP (2026-12-06)

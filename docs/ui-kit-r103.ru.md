@@ -274,8 +274,8 @@ python -I -X utf8 -u build_linux2.py --src <дерево исходников> -
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\src — дерево исходников r103 (Go, desktop, kernel, sapp); его копии входили в комплекты kit-5 … kit-7
-workspace: Z:\proshivka\linux2\tests — [INTEGRATION-RU.md](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), [STAND-RU.md](../research-2026-12/linux2-r103/tests/STAND-RU.md), [COMPARE-RU.md](../research-2026-12/linux2-r103/tests/COMPARE-RU.md), [KIT-FILES-RU.md](../research-2026-12/linux2-r103/tests/KIT-FILES-RU.md), ui_bench.py, guest\ui_bench_guest.py, prewarm_test.py
-workspace: Z:\proshivka\linux2\build — build_linux2.py, INPUTS-RU.md
+workspace: [`linux2/src`](../research-2026-12/linux2-r103/src/) — дерево исходников r103 (Go, desktop, kernel, sapp); его копии входили в комплекты kit-5 … kit-7
+workspace: [`linux2/tests`](../research-2026-12/linux2-r103/tests/) — [INTEGRATION-RU.md](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), [STAND-RU.md](../research-2026-12/linux2-r103/tests/STAND-RU.md), [COMPARE-RU.md](../research-2026-12/linux2-r103/tests/COMPARE-RU.md), [KIT-FILES-RU.md](../research-2026-12/linux2-r103/tests/KIT-FILES-RU.md), ui_bench.py, guest\ui_bench_guest.py, prewarm_test.py
+workspace: [`linux2/build`](../research-2026-12/linux2-r103/build/) — build_linux2.py, INPUTS-RU.md
 tmp: C:\tmp\z50-linux2-work\LC — комплекты kit-r103-ui … kit-r103-ui-7, прогоны runs\final и runs\final-kit5, сводка final-series2-summary.txt (скопирована в out/ui-bench/series2-summary.txt)
-workspace: Z:\proshivka\линукс\out\camera-runs\boot-ui-sd-ed3da380-1796600576808737400.txt и sd-ui-baseline-20261207-024150.txt — прогон камеры 2026-12-07 02:41–02:42
+workspace: [`линукс/out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](../out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt) и sd-ui-baseline-20261207-024150.txt — прогон камеры 2026-12-07 02:41–02:42

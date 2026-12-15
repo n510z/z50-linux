@@ -22,7 +22,7 @@ SAPP: Xvfb 720×480 + оконный менеджер JWM + GTK/XFCE. Камер
 | `YT101.ZIP` | YouTube-клиент |
 | `manifest.json` | размеры и sha256 всех карточных файлов (по нему сверяет `prepare-card.ps1` и [`verify_kit.py`](../../verify_kit.py)) |
 | `prepare-card.ps1` | установка комплекта на карту с ПК |
-| `release\`, `src\` | промежуточные артефакты сборки и исходники (сверены с деревом `linux2\src`) |
+| `release\`, `src\` | промежуточные артефакты сборки и исходники (сверены с деревом [`linux2\src`](src/)) |
 
 Ядро — 6.1.176 (r102), без изменений.
 
@@ -124,14 +124,14 @@ SAPP: Xvfb 720×480 + оконный менеджер JWM + GTK/XFCE. Камер
 initramfs kit-7 (в manifest.json этой сборки: `desktop: r103-ui-7`, `kernel:
 h264-linux-drain8`). kit-8 содержит ядро r102, поэтому установка комплекта с ПК **меняет ядро
 на r102**. Чтобы оставить ядро drain8, комплект на той цепочке нужно пересобрать тем же
-способом, каким собрана `Z:\proshivka\линукс\out\r103-ui-drain8`, подставив kit-r103-ui-8
+способом, каким собрана [`Z:\proshivka\линукс\out\r103-ui-drain8`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/r103-ui-drain8), подставив kit-r103-ui-8
 вместо kit-7.
 
 ## 5. Откат
 
 - Папка `linux-backup-<дата-время>` на карте: вернуть файлы из неё в корень карты вручную
   (резервная копия создана `prepare-card.ps1`, §4.1).
-- Полный набор r102 — комплект `Z:\proshivka\линукс\out\linux-r102` (только чтение).
+- Полный набор r102 — комплект [`Z:\proshivka\линукс\out\linux-r102`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r102) (только чтение).
 - Камера без карты или со штатной картой грузится как обычно — Linux живёт только на карте.
 
 ## 6. Чек-лист проверки на камере
@@ -180,11 +180,11 @@ h264-linux-drain8`). kit-8 содержит ядро r102, поэтому уст
 
 ## 8. Как собрать и проверить
 
-- Сборка: `python -I -B -X utf8 -u Z:/proshivka/linux2/build/build_linux2.py --src
-  Z:/proshivka/linux2/src --ddr2g --bluetoothd C:/tmp/z50-linux2-work/LT/inputs/bluetoothd
+- Сборка: `python -I -B -X utf8 -u [`Z:/proshivka/linux2/build/build_linux2.py`](build/build_linux2.py) --src
+  [`Z:/proshivka/linux2/src`](src/) --ddr2g --bluetoothd C:/tmp/z50-linux2-work/LT/inputs/bluetoothd
   --media-single --sd-handover-ms 1000 --kit-name linux-r103-ui <новый каталог>`
 - Сверка кита: `C:\tmp\z50-linux2-coord\verify_kit.py` — sha256 десяти карточных файлов против
-  `manifest.json`, `INITRD.GZ` = `release\initramfs.cpio.gz`, исходники = дереву `linux2\src`.
+  `manifest.json`, `INITRD.GZ` = `release\initramfs.cpio.gz`, исходники = дереву [`linux2\src`](src/).
 - Стенд QEMU: [`tests\STAND-RU.md`](tests/STAND-RU.md) (`tests\ui_bench.py` на хосте +
   `tests\guest\ui_bench_guest.py` в госте; один QEMU на хосте — через
   `C:\tmp\z50-linux2-coord\qemu_slot.py`; серия прогонов — `C:\tmp\z50-linux2-coord\final_runs.sh`).

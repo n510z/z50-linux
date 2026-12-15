@@ -2,7 +2,7 @@
 
 [Русская версия](35-z50-linux-usb-lcd-fix-dossier.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md, 2026-11-22.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md), 2026-11-22.
 
 Date: 2026-11-22. Prepared for the task "study all the documentation (T-Kernel, the chips, emulator/firewere, the GitHubs), understand the USB code 43 and how to bring USB/screen/buttons/VFP to life in Linux on the Z50; write a fix specification".
 Method: 7 parallel assistants (EG reverse engineering, DWC3 dumps ×2, the LCD, the vendor clock map, VFP/buttons, the user's web+GitHub links). The assistants' working scripts/dumps: `tmp/usb43-fix-2026-11-21/{eg-re,dwc3,clkmap,lcd,input-power,links}`.
@@ -54,7 +54,7 @@ Tags: [STATIC] statics/disassembly, [CAM] camera/dumps, [EXT] external source, [
 
 ### 2.1 What exactly is dead under SAPP [CAM]
 
-The stock S70L dumps (`линукс/out/debug-s70l/`: usb-dump2/3, pg-dump6) vs the r17-23 KERNLOG (the wtests of r19/r20/r22):
+The stock S70L dumps ([`линукс/out/debug-s70l/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/debug-s70l): usb-dump2/3, pg-dump6) vs the r17-23 KERNLOG (the wtests of r19/r20/r22):
 
 | Group | Stock | SAPP | Conclusion |
 |---|---|---|---|
@@ -297,8 +297,8 @@ SC2000 searches — docker/RPi/SimCity; ~25 file links — other people's SoCs/c
 - Assistant reports and scripts: `tmp/usb43-fix-2026-11-21/{eg-re,dwc3,clkmap,lcd,input-power,links}`
   (eg-usb3-replay-r25.md — the ready replay; callers2.txt — the desc table; dis_ram_pd.txt/dis_clkstop.txt — the disassembly).
 - Docs: 04 (USB/touch events), 13/16/22/23 (Linux), 17-21 (SAPP/EX MCU), 33 (EXMCU-COSIM), 01/08 (HWPROBE).
-- Dumps: `линукс/out/debug-s70l/` (stock), `линукс/out/camera-runs/run17-23` (SAPP), `линукс/out/release-sapp2-r24/`
-  (kernel.config/System.map/z50-stage-led.patch), `линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c`
+- Dumps: [`линукс/out/debug-s70l/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/debug-s70l) (stock), `линукс/out/camera-runs/run17-23` (SAPP), [`линукс/out/release-sapp2-r24/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/release-sapp2-r24)
+  (kernel.config/System.map/z50-stage-led.patch), [`линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/src/arch/arm/mach-milbeaut/z50-stages.c)
   (insertion points: 909-918 the r22 experiments, 945 z50_usb_bringup, 1064 of_platform_populate, 1222-1617
   z50_lcd_regs, 1634-1719 the r15 LCD probe, 492-548 the vfp unlock).
 - Vendor: `sources/m10v_mono/linux-bsp/` (SC2000 4.4.15), `sources/hypoxic_GP2-linux-4.19.124/`

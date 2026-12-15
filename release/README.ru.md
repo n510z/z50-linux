@@ -185,4 +185,4 @@ wpa_supplicant, BlueZ, Xvfb, JWM, WebKitGTK, VLC, yt-dlp, среду испол�
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\out\linux-r102 — каталог комплекта, собран `build_lcd_release.py` 2026-12-05 (текстовые метаданные скопированы в [`out/kit-r102/`](../out/kit-r102/) git-дерева)
+workspace: [`линукс/out/linux-r102`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r102) — каталог комплекта, собран `build_lcd_release.py` 2026-12-05 (текстовые метаданные скопированы в [`out/kit-r102/`](../out/kit-r102/) git-дерева)

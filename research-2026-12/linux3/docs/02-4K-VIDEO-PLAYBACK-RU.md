@@ -41,7 +41,7 @@
 - **Сравнение со стоком C2.60 (`FUN_104d63fc` → `FUN_10291900`, `FUN_104d647a` → `FUN_1029194e`) [S]:**
   1. Сток **НИКОГДА не делает повторный `z50_codec_reset` (`0xc00=0x800`) после `close_job` (`0xc00=0x8000`) перед выключением PD1**! В `z50_h264_platform.c:740` после `run_job()` (который уже сделал `close_job()`!) делается лишний `z50_codec_reset()`, затем `set_local_flags(0)` и сразу отрубаются линии/клоки/PD1. В стоке `FUN_104d647a` просто делает `FUN_104d5d6c()` (сброс `0x4f0 → 0`), отпускает линии/клоки и гасит PD1.
   2. При реальном воспроизведении видео **PD1 вообще не нужно дёргать на каждый кадр или клип** — в V4L2-драйвере PD1 включается 1 раз в `start_streaming()` (или `open()`) и выключается в `stop_streaming()`/`release()`.
-  3. В `linux3/kernel/z50_h264_irq_v4l2.c` последовательность power-on/reset/close/power-off приведена в 100% соответствие со стоком `FUN_104d63fc` / `FUN_104d647a`, а также добавлен **`request_irq()` на SPI 78 (`INTID 110`)** вместо polling `usleep_range`.
+  3. В [`linux3/kernel/z50_h264_irq_v4l2.c`](../kernel/z50_h264_irq_v4l2.c) последовательность power-on/reset/close/power-off приведена в 100% соответствие со стоком `FUN_104d63fc` / `FUN_104d647a`, а также добавлен **`request_irq()` на SPI 78 (`INTID 110`)** вместо polling `usleep_range`.
 
 ---
 
@@ -49,7 +49,7 @@
 
 Сейчас `z50_h264_platform.c` — это одноразовый sysfs-стенд (`echo sequence-after-lcd > test_core`), читающий зашитые файлы из `/run/z50-log/H264TEST/`. В ядре r102–r109 отключены `CONFIG_MEDIA_SUPPORT`, `CONFIG_VIDEO_DEV`, `CONFIG_V4L2_MEM2MEM_DEV`, `CONFIG_VIDEOBUF2_DMA_CONTIG`.
 
-**Что реализовано в `linux3/kernel/`:**
+**Что реализовано в [`linux3/kernel/`](../kernel/):**
 - `z50-linux3-perf-media.config` — включает весь стек V4L2 M2M + `vb2-dma-contig`.
 - `z50_h264_irq_v4l2.c` — полноценный **stateful V4L2 M2M драйвер** (совместимый с `GStreamer v4l2h264dec` и `ffmpeg h264_v4l2m2m`):
   - `OUTPUT` очередь: `V4L2_PIX_FMT_H264` (Annex-B Access Units, подаются в 2 входных буфера `0x490/0x494`, `0x498/0x49C`).
@@ -69,7 +69,7 @@
 - **Решение для LCD в `linux3` — конвейер `H.264 → GEVG → LCD` (0% CPU на пиксели!):**
   - В `r104` **GEVG (`0x20180000`) уже заработал на живой камере** (`submitted=16 result=0`, GIC SPI 97 подтверждён).
   - GEVG поддерживает текстуры **NV12 (`0x105`)**, произвольную проективную матрицу 3×3 (`f24` 1.23.8) и прямой вывод в **Y0Y1UV (`0x106`)**!
-  - В `linux3/kernel/z50_gevg_blit.c` и `linux3/userspace/gevg_matrix.go` реализован командный билдер для аппаратного даунскейла **3840×2160 NV12 → 720×405 (по центру 720×480 с полосами 37+38 px) Y0Y1UV** за ~1–3 мс силами GEVG вместо **65–76 мс** на CPU (`sample_lcd_frame()` в `z50_h264_platform.c`).
+  - В [`linux3/kernel/z50_gevg_blit.c`](../kernel/z50_gevg_blit.c) и [`linux3/userspace/gevg_matrix.go`](../userspace/gevg_matrix.go) реализован командный билдер для аппаратного даунскейла **3840×2160 NV12 → 720×405 (по центру 720×480 с полосами 37+38 px) Y0Y1UV** за ~1–3 мс силами GEVG вместо **65–76 мс** на CPU (`sample_lcd_frame()` в `z50_h264_platform.c`).
 - **Решение для внешнего монитора (настоящее 4K / 1080p по HDMI):**
   - Потребует отдельного раунда bring-up `0x2016C000` / `0x2017F800` (разблокировка `0x04281238 = 0x20000`, `0x04281240 = 0x2000`, опрос HPD `0x20160414` + стоковый NKA-снимок при подключённом HDMI, чтобы узнать: инстанс `0x20140000` или `0x20144000` + `DCORE.IFS=2`). В `m10v_mono` есть готовый GPL-драйвер `f_hdmi_tx14.c` (1367 строк) как эталон.
 

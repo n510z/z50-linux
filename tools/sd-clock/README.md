@@ -86,4 +86,4 @@ repository root).
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\sd — patch, filter and trace summary (2026-12-07)
+workspace: [`linux2/sd`](../../research-2026-12/linux2-r103/sd/) — patch, filter and trace summary (2026-12-07)

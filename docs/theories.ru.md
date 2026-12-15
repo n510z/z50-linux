@@ -782,14 +782,14 @@ MXIC, IPCU; домен питания декодера в контроллере
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\docs\00-INDEX-RU.md — индекс «где мы»: что работает, пять причин, порядок работ, карта «GPU» (2026-12-06/07)
-workspace: Z:\proshivka\linux2\docs\01-BOOT-RU.md — загрузка: цепочка, хронологии r75/r88/r98/r99/r100, 28 рычагов, открытые вопросы
-workspace: Z:\proshivka\linux2\docs\02-UI-AND-WINDOWS-RU.md — рабочий стол, ввод, путь кадра, окна
-workspace: Z:\proshivka\linux2\docs\03-ACCELERATORS-RU.md — ускорители: GEVG, дисплей-контроллер, декодер и кодировщик H.264, DSP, процессор, JPEG, звук
-workspace: Z:\proshivka\linux2\docs\04-KERNEL-AND-DRIVERS-RU.md — ядро: конфигурация, пакет скорости, отсутствующие драйверы, эмулятор
-workspace: Z:\proshivka\linux2\docs\05-MEASUREMENTS-SAFETY-DECISIONS-RU.md — измерения, опасные операции, 24 решения владельца
-workspace: Z:\proshivka\linux2\dsp\REPORT-RU.md — захват DSP и вердикт (2026-12-06)
-workspace: Z:\proshivka\linux2\sd\REPORT-RU.md и TEST-PLAN-RU.md — такт карты, патч, тест-план
-workspace: Z:\proshivka\linux2\tests\INTEGRATION-RU.md, STAND-RU.md, KIT-FILES-RU.md — интеграция r103, стенд QEMU, файлы комплекта
-workspace: Z:\proshivka\линукс\out\camera-runs — журналы камеры: прогоны декодера, SD, загрузка с метками (2026-12-06 — 2026-12-07)
+workspace: [`linux2/docs/00-INDEX-RU.md`](../research-2026-12/linux2-r103/docs/00-INDEX-RU.md) — индекс «где мы»: что работает, пять причин, порядок работ, карта «GPU» (2026-12-06/07)
+workspace: [`linux2/docs/01-BOOT-RU.md`](../research-2026-12/linux2-r103/docs/01-BOOT-RU.md) — загрузка: цепочка, хронологии r75/r88/r98/r99/r100, 28 рычагов, открытые вопросы
+workspace: [`linux2/docs/02-UI-AND-WINDOWS-RU.md`](../research-2026-12/linux2-r103/docs/02-UI-AND-WINDOWS-RU.md) — рабочий стол, ввод, путь кадра, окна
+workspace: [`linux2/docs/03-ACCELERATORS-RU.md`](../research-2026-12/linux2-r103/docs/03-ACCELERATORS-RU.md) — ускорители: GEVG, дисплей-контроллер, декодер и кодировщик H.264, DSP, процессор, JPEG, звук
+workspace: [`linux2/docs/04-KERNEL-AND-DRIVERS-RU.md`](../research-2026-12/linux2-r103/docs/04-KERNEL-AND-DRIVERS-RU.md) — ядро: конфигурация, пакет скорости, отсутствующие драйверы, эмулятор
+workspace: [`linux2/docs/05-MEASUREMENTS-SAFETY-DECISIONS-RU.md`](../research-2026-12/linux2-r103/docs/05-MEASUREMENTS-SAFETY-DECISIONS-RU.md) — измерения, опасные операции, 24 решения владельца
+workspace: [`linux2/dsp/REPORT-RU.md`](../research-2026-12/linux2-r103/dsp/REPORT-RU.md) — захват DSP и вердикт (2026-12-06)
+workspace: [`linux2/sd/REPORT-RU.md`](../research-2026-12/linux2-r103/sd/REPORT-RU.md) и TEST-PLAN-RU.md — такт карты, патч, тест-план
+workspace: [`linux2/tests/INTEGRATION-RU.md`](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), STAND-RU.md, KIT-FILES-RU.md — интеграция r103, стенд QEMU, файлы комплекта
+workspace: [`линукс/out/camera-runs`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/camera-runs) — журналы камеры: прогоны декодера, SD, загрузка с метками (2026-12-06 — 2026-12-07)
 tmp: C:\tmp\z50-linux-update\facts — выжимки фактов из перечисленных документов, собранные для этого обновления (2026-12-07)

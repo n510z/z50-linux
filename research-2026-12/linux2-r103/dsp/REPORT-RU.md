@@ -10,11 +10,11 @@
 ## 1. Приложение и как запускать
 
 Файлы (только эта директория писалась, остальные деревья не тронуты):
-- `Z:\proshivka\linux2\dsp\dsp_capture.py` — приложение `run` / `analyze`;
-- `Z:\proshivka\linux2\dsp\dsp_regions.json` — конфигурация регионов и IRQ-интереса;
-- `Z:\proshivka\linux2\dsp\watch_dsp_irq.py` — второй сценарий: вотчпоинт на GICD_ISENABLER7;
-- `Z:\proshivka\linux2\dsp\DSP-LINUX-DOSSIER.json` — машиночитаемое досье;
-- `Z:\proshivka\linux2\dsp\captures\20261206-2152-boot\` — захват загрузки;
+- [`Z:\proshivka\linux2\dsp\dsp_capture.py`](dsp_capture.py) — приложение `run` / `analyze`;
+- [`Z:\proshivka\linux2\dsp\dsp_regions.json`](dsp_regions.json) — конфигурация регионов и IRQ-интереса;
+- [`Z:\proshivka\linux2\dsp\watch_dsp_irq.py`](watch_dsp_irq.py) — второй сценарий: вотчпоинт на GICD_ISENABLER7;
+- [`Z:\proshivka\linux2\dsp\DSP-LINUX-DOSSIER.json`](DSP-LINUX-DOSSIER.json) — машиночитаемое досье;
+- [`Z:\proshivka\linux2\dsp\captures\20261206-2152-boot\`](captures/20261206-2152-boot/) — захват загрузки;
 - `captures\<date>-watch-dsp-irq\watch-report.json` — захват вотчпоинта.
 
 Запуск (каждый запуск QEMU — под координаторным слотом, одна инстанция на хост):
@@ -43,7 +43,7 @@ python -I -B -X utf8 -u Z:\proshivka\linux2\dsp\dsp_capture.py analyze ^
 
 ## 2. Что эмулятор делает с окнами DSP (проверено по исходникам модели)
 
-- Модель: `Z:\proshivka\emulator\emulator\qemu\nikon-z50-display.c` (4 945 строк). **Модели DSP нет ни в каком виде** (grep по 0x41xxxxxx / 0x1Dxxxxxx / 0x1Cxxxxxx — ноль попаданий).
+- Модель: [`Z:\proshivka\emulator\emulator\qemu\nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c) (4 945 строк). **Модели DSP нет ни в каком виде** (grep по 0x41xxxxxx / 0x1Dxxxxxx / 0x1Cxxxxxx — ноль попаданий).
 - Всё 4-ГиБ пространство накрыто catch-all регионом `z50-lab-unmodeled` (приоритет −100). Первый же доступ гостя к немоделированному адресу → `Z50_LAB_UNMODELED read|write addr=… pc=…; stopped without inventing a device response` + дамп GIC/CPU и **останов машины** — устройство «не выдумывает» ответы. Следствие: если бы сток тронул DSP-окно на пути загрузки, эмулятор бы остановился. За прогон остановок ноль.
 - GIC: A15MPCORE_PRIV на 0x2c000000 ⇒ GICD 0x2c001000, GICC 0x2c002000, num-irq=256 (совпадает с наблюдением r1=0x2c00101c в вотчпоинт-прогоне). Доступы к GIC идут мимо Z50_MMIO-трасса — поэтому IRQ-состояние снималось GDB-снимками и вотчпоинтом.
 - Для будущих экспериментов с DSP в эмуляторе понадобится модель/«лог-устройство»: приватная сборка из копии исходников в локальном scratch (инструментальная цепочка `.toolchain`/`build-windows.sh` есть), я её не делал — бюджет/40 минут под сомнением, см. §7.
@@ -89,7 +89,7 @@ python -I -B -X utf8 -u Z:\proshivka\linux2\dsp\dsp_capture.py analyze ^
 - `Z:\proshivka\linux2\dsp\captures\20261206-2152-boot\{devices.log.gz, qemu-debug.log, gic_snapshots.jsonl, run-report.json, events.jsonl, summary.json}`
 - `C:\tmp\z50-linux2-work\DX1\mined-flow\{events.jsonl, summary.json}` (статик-майн mmio_flow.jsonl; на Z не копировался — сырой лог большой)
 - `Z:\proshivka\linux2\dsp\captures\<date>-watch-dsp-irq\watch-report.json`
-- Приложение и досье — §1; модель эмулятора — `emulator\emulator\qemu\nikon-z50-display.c` (catch-all — строки ~4690–4693, остановка — z50_unknown_access ~418, GIC — ~4670–4700).
+- Приложение и досье — §1; модель эмулятора — [`emulator\emulator\qemu\nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c) (catch-all — строки ~4690–4693, остановка — z50_unknown_access ~418, GIC — ~4670–4700).
 
 ## 9. Поправки координатора (проверено по файлам захвата)
 

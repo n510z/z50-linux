@@ -57,4 +57,4 @@ kernel license (GPL-2.0). The rest are covered by the repository license — GNU
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the USB "code 43" research (fix-2026-11-21, zve10-2026-11-23), 2026-11-21 — 2026-11-23
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the USB "code 43" research (fix-2026-11-21, zve10-2026-11-23), 2026-11-21 — 2026-11-23

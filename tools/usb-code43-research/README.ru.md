@@ -58,4 +58,4 @@ GNU GPL v3.0 или новее (файл [LICENSE](../../LICENSE) в корне 
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс — исследования USB «code 43» (fix-2026-11-21, zve10-2026-11-23), 2026-11-21 — 2026-11-23
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — исследования USB «code 43» (fix-2026-11-21, zve10-2026-11-23), 2026-11-21 — 2026-11-23

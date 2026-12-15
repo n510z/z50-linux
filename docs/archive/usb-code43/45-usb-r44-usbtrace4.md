@@ -2,7 +2,7 @@
 
 [Русская версия](45-usb-r44-usbtrace4.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\45-USB-R44-USBTRACE4-RU.md, 2026-11-23.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\45-USB-R44-USBTRACE4-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/45-USB-R44-USBTRACE4-RU.md), 2026-11-23.
 
 
 Date: 2026-11-23. Basis: doc 42 (a summary of r1–r43), doc 44 (the methods of others, the r44 plan). The camera was not touched in this
@@ -34,7 +34,7 @@ series; everything below is code, stock dumps, tests in Unicorn/QEMU/on the host
 
 ## 3. The stock pages of the USB block against Linux (S70L pg-dump6 with a live USB vs the r43 pgdump)
 
-Script: `линукс/usbtrace/tools/cmp_stock_pages.py` (also there `egdis.py`, `egcallers.py`, `egwords.py` — the disassembly,
+Script: [`линукс/usbtrace/tools/cmp_stock_pages.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/tools/cmp_stock_pages.py) (also there `egdis.py`, `egcallers.py`, `egwords.py` — the disassembly,
 the callers, the words of the EG1630WI image). The USB block matches almost completely:
 - 0x2AA20000 (glue) — one difference: **0x2AA20800 = 0 in stock, 2 in Linux** (at the beginning of r43 it is also 0, then it becomes 2;
   the kernel does not write there);
@@ -46,7 +46,7 @@ Outside USB, the DDR ports 0x0426F000 differ (12 identical ports: stock 0x82/0x8
 
 ## 4. USBTRACE4 (EG1630XX) — a direct search for the moment of revival in the stock firmware
 
-The folder `линукс/usbtrace` ([`README-USBTRACE4-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE4-RU.md), `CURRENT-USBTRACE4.txt`). In brief:
+The folder [`линукс/usbtrace`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/usbtrace) ([`README-USBTRACE4-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE4-RU.md), `CURRENT-USBTRACE4.txt`). In brief:
 - USBTRACE3 + 5 intercepts: 11 module start/gateway 0x103303c2, 12 USB enabling 0x1033175e, 13 the IRQ 237 handler
   0x10330308 (cable), 14 the event dispatcher 0x1036a164, 15 the path to init 0x1036aed8;
 - on every call of hooks 2–15 (≈30 thousand per session) — a GEVNTADR write test (the old value is returned right away;
@@ -62,7 +62,7 @@ If the transition turns out to be between calls without clocks — the switch is
 
 ## 5. r44 (Linux) — the matrix of the remaining candidates in a single run
 
-`линукс/out/linux-r44` (README-RU.txt). z50-stages.c sha256 `4f02e492443b11b0a5860abe44bda1627be61541e7b7cf8478087fcf3d3a0395`
+[`линукс/out/linux-r44`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r44) (README-RU.txt). z50-stages.c sha256 `4f02e492443b11b0a5860abe44bda1627be61541e7b7cf8478087fcf3d3a0395`
 (the r43 copy next to it: `z50-stages.c.r43`). Before handing the controller to the driver, one step at a time; after each — two
 independent tests (GEVNTADR and SRAM 0x2AA10040), a stop at the first success with the state preserved:
 the GDB port + page dumps → RAM_PD 0x58 bits 19/22/23/24/30, 0x5C bit 0 → the domain 0x04281028 bits 6/7 (as in EG
@@ -87,7 +87,7 @@ the listed candidates.
 
 With `--calibration-nor --paired-tg --sd-image` (the new flag `boot_health.py --paired-tg`) the power for the first time reaches
 state 4; all the boot stages are passed. The write-protection mask (0x1034fb54 = PTP 0xD0A4) became 0x4000 — exactly like the
-live reading on the camera in video mode. The REC button (`emulator/rec_ui_probe.py`) does not start recording yet: the REC icon
+live reading on the camera in video mode. The REC button ([`emulator/rec_ui_probe.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/rec_ui_probe.py)) does not start recording yet: the REC icon
 is crossed out, the time is "--m--s", "Err" is blinking. In detail: [`emulator/S167-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S167-STATUS-RU.md).
 
 ## 8. The results on the camera (23.11.2026) and r45
@@ -115,7 +115,7 @@ are already the same; 0x2B000004 in Linux is 0x3C since r12 (the module start 0x
 the stock/Linux page difference (0x34 against 0x3C) noted in §2. The USB stop (0x10331c2a) does the reverse: 0x2B100004 = 1,
 0x10332850(1).
 
-**r45** (`линукс/out/linux-r45`, ZIMAGE f009e278…, z50-stages.c 98163ccd…, session `sapp/session-2026-11-23-r45`,
+**r45** ([`линукс/out/linux-r45`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r45), ZIMAGE f009e278…, z50-stages.c 98163ccd…, session `sapp/session-2026-11-23-r45`,
 the bootloader test `sapp/test_r45_stocknopd.py` 2/2): r44 with the r44 matrix off by default + after the power writes
 `0x2B000004 &= ~BIT(3)` and the test "r45 result: GEVNTADR …, SRAM 0x2aa10040 …".
 
@@ -134,7 +134,7 @@ The data transfer does not work: when opening COM3, a write from the PC was not 
 0x50 (the connection dropped), the alive marks stopped — the kernel froze. Where exactly (IN, OUT, the buffer address, an interrupt storm) —
 not established.
 
-**r46** (`линукс/out/linux-r46`, ZIMAGE f7957b7d…, z50-stages.c 67cfc030…, session `sapp/session-2026-11-23-r46`):
+**r46** ([`линукс/out/linux-r46`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r46), ZIMAGE f7957b7d…, z50-stages.c 67cfc030…, session `sapp/session-2026-11-23-r46`):
 r45 + the patch `dwc3-z50-r46.py` to drivers/usb/dwc3/gadget.c (the lines `z50: r46 event/queue/done`: every event, the queuing
 of a request with the physical buffer address, completion with a status; the first 600, then every 50th) + a monitor up to 600 s with
 DALEPENA/DEPCMD ep0–ep1 (a print on a change of the IRQ/PHY counter or once in 10 s, so that the KERNLOG ring does not overwrite the beginning).
@@ -154,7 +154,7 @@ leaves `value = -EOPNOTSUPP`, so SEND_BREAK always gets a STALL. Windows usbser 
 On this controller after a STALL (dwc3_ep0_stall_and_restart) ep0 does not recover. Why the STALL does not take effect
 is not yet established (r47 prints the SetStall result).
 
-**r47** (`линукс/out/linux-r47`, ZIMAGE bbfcf93c…, session `sapp/session-2026-11-23-r47`, patch `usb-z50-r47.py`):
+**r47** ([`линукс/out/linux-r47`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r47), ZIMAGE bbfcf93c…, session `sapp/session-2026-11-23-r47`, patch `usb-z50-r47.py`):
 r46 + `value = 0` for SEND_BREAK (an ACK answer) + the logs `z50: r47 setup <type> <req> <value> <index> <len> -> ret` and
 `z50: r47 ep0 STALL, SetStall <ret>, DEPCMD0 …`.
 
@@ -170,7 +170,7 @@ ep1out/ep1in = 0x808 (End Transfer + CmdIOC, CmdAct cleared, status 0) — no ev
 executes End Transfer but does not generate EPCMDCMPLT.** (A note: the SETUP print in r47 for requests with data shows
 garbage — the ep0_trb up to the out label is already overwritten by the data TRB; the requests without data are printed correctly.)
 
-**r48** (`линукс/out/linux-r48`, ZIMAGE 523a4b14…, session `sapp/session-2026-11-23-r48`, patch `dwc3-z50-r48.py`):
+**r48** ([`линукс/out/linux-r48`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r48), ZIMAGE 523a4b14…, session `sapp/session-2026-11-23-r48`, patch `dwc3-z50-r48.py`):
 after each End Transfer with CmdIOC, after 2 ms a work item under `dwc->lock` calls the stock
 `dwc3_gadget_endpoint_command_complete()` with a synthesized EPCMDCMPLT (the line `z50: r48 End Transfer complete
 (synthesized)`).

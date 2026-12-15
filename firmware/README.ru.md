@@ -40,4 +40,4 @@ Cypress/Infineon/Broadcom без отдельно полученных усло�
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\firmware\brcm — рабочая копия извлечённого `BCM4345C0.hcd` (2026-11-30), в git-дерево не скопирована
+workspace: Z:\proshivka\линукс\firmware\brcm (только локально) — рабочая копия извлечённого `BCM4345C0.hcd` (2026-11-30), в git-дерево не скопирована

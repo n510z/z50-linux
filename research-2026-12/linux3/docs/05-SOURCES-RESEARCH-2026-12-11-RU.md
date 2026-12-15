@@ -1,6 +1,6 @@
 # Разбор чужих исходников и репозиториев (2026-12-11)
 
-Подробные отчёты лежат в `Z:\proshivka\mv10\sources\`. Здесь — итог для проекта linux3.
+Подробные отчёты лежат в [`Z:\proshivka\mv10\sources\`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md). Здесь — итог для проекта linux3.
 Всё ниже — по исходникам для M10V и других камер Nikon; на Z50 пока НЕ проверено.
 
 ## Отчёты

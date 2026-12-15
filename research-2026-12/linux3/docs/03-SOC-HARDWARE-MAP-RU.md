@@ -16,7 +16,7 @@ EXPEED 6 — заказной ASIC Socionext:
 
 ## 2. Проверенная карта MMIO и прерываний Nikon Z50
 
-| Подсистема | База MMIO (Z50) | GIC SPI / INTID | Статус в Linux | Референсный драйвер (`mv10/sources`) |
+| Подсистема | База MMIO (Z50) | GIC SPI / INTID | Статус в Linux | Референсный драйвер ([`mv10/sources`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md)) |
 |---|---|---|---|---|
 | **GIC-400** | `0x04301000` (Dist), `0x04302000` (CPU) | — | Работает `[HW]` | mainline `irq-gic.c` |
 | **Generic Timer** | `0x04266000` (48 МГц CNTFRQ) | PPI 10/11/13/14 | Работает `[HW]` | mainline `arm_arch_timer.c` |

@@ -81,4 +81,4 @@ GNU GPL v3.0 или новее (файл [LICENSE](../../LICENSE) в корне 
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\sd — патч, фильтр и выжимка следа (2026-12-07)
+workspace: [`linux2/sd`](../../research-2026-12/linux2-r103/sd/) — патч, фильтр и выжимка следа (2026-12-07)

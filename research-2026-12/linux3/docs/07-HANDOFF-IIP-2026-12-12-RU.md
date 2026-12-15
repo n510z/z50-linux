@@ -25,7 +25,7 @@
 ### 1.1 Камера и связь
 - Nikon Z50, прошивка C2.60, SoC Socionext Milbeaut (EXPEED 6). Работаем с Windows внутри VMware. Камера видна как USB-serial **COM3**.
 - После каждой перезагрузки камеры пользователь подключает USB-устройство к виртуальной машине: **VMware → VM → Removable Devices → (камера) → Connect**. Если COM3 нет или он не открывается («A device attached to the system is not functioning»), камера зависла или не подключена к VM.
-- Помощники для COM3: `Z:\proshivka\linux3\tools\z50_serial.ps1`.
+- Помощники для COM3: [`Z:\proshivka\linux3\tools\z50_serial.ps1`](../tools/z50_serial.ps1).
   ```powershell
   . Z:\proshivka\linux3\tools\z50_serial.ps1; Z50-Open; Z50-Cmd "sh <команда>" <таймаут_с>; Z50-Upload <локальный> <удалённый>; Z50-Download <удалённый> <локальный>; Z50-Close
   ```
@@ -43,7 +43,7 @@
 - На Z: нет `rg` (`ripgrep`). Большие поиски по декомпиляции идут очень медленно: Grep и findstr по всему `auto` упираются в таймаут. Быстрее искать константы и BL-вызовы прямо в бинаре прошивки скриптом Python (п. 4.6).
 
 ### 1.2 NKA-приложения для стоковой прошивки
-- Сборщик: `Z:\proshivka\emulator\tools\build_nka.py`. Обёртки лежат в `Z:\proshivka\linux3\tools\build_*.py`.
+- Сборщик: [`Z:\proshivka\emulator\tools\build_nka.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_nka.py). Обёртки лежат в `Z:\proshivka\linux3\tools\build_*.py`.
 - На карте приложение должно называться **`E:\SNAKE.NKA`**. Запуск: в стоке, меню Apps.
 - Ограничение (сказал пользователь): **ролик и приложение не работают одновременно в разных режимах.** Либо режим просмотра, либо меню. Наши NKA запускаются из меню, потом ждут в фоне до 90 с. За это время пользователь включает ролик. Так PIR и снимался.
 - NKA пишут файлы `A:\XXXnn.BIN` (на ПК это `E:\XXXnn.BIN`). Надписи на экране держатся 5–10 с и прямо говорят, что сохранено.
@@ -246,7 +246,7 @@ status | on | off | dump [keep=1] | run [опции]
 - [`Z:\proshivka\linux3\docs\06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md`](06-IIP-STOCK-PLAYBACK-2026-12-11-RU.md) — главный документ по IIP, разделы 1–3г.
 - `Z:\proshivka\linux3\docs\07-HANDOFF-IIP-2026-12-12-RU.md` — этот файл.
 - Журнал прошлых опытов (GEVG, плеер, LCH, декодер, CLKSEL, RAM_PD): [`Z:\proshivka\linux3\docs\04-EXPERIMENT-LOG-AND-LESSONS-RU.md`](04-EXPERIMENT-LOG-AND-LESSONS-RU.md), [`02-4K-VIDEO-PLAYBACK-RU.md`](02-4K-VIDEO-PLAYBACK-RU.md), [`03-SOC-HARDWARE-MAP-RU.md`](03-SOC-HARDWARE-MAP-RU.md).
-- Поиск IIP по исходникам других камер (отчёты субагентов) в `Z:\proshivka\mv10\sources\`:
+- Поиск IIP по исходникам других камер (отчёты субагентов) в [`Z:\proshivka\mv10\sources\`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md):
   - `IIP-SEARCH-A-M10V-2026-12-11-RU.md` — SDK M10V, последовательность старта;
   - `IIP-SEARCH-B-GOPRO-2026-12-11-RU.md`;
   - `IIP-SEARCH-C-SONY-RICOH-2026-12-11-RU.md` — GR III, предикаты IZACTL1.
@@ -265,7 +265,7 @@ status | on | off | dump [keep=1] | run [опции]
 | PIF1, поиск IIP по CRG и RAM | [`nka\z50_iip_find.c`](../nka/z50_iip_find.c) | [`tools\build_iip_find.py`](../tools/build_iip_find.py) | [`tools\iipfind_decode.py`](../tools/iipfind_decode.py) | `runs\PIF00.*` |
 | PIR1/v2, чтение регистров IIP при просмотре | [`nka\z50_iip_regs.c`](../nka/z50_iip_regs.c) (v2) | [`tools\build_iip_regs.py`](../tools/build_iip_regs.py) → `nka\iipregs\SNAKE.NKA` | [`tools\iipregs_decode.py`](../tools/iipregs_decode.py) (строки `v2 …`) | `runs\PIR00.*` (v1), `runs\PIR01.*` (v2) |
 
-Все пути от `Z:\proshivka\linux3\`.
+Все пути от [`Z:\proshivka\linux3\`](../).
 
 Карта `E:\`:
 - `SNAKE.NKA` = IIP REGS v2;
@@ -273,9 +273,9 @@ status | on | off | dump [keep=1] | run [опции]
 - результаты `PIS00`, `PIF00`, `PIR00`, `PIR01`.
 
 ### 4.3 Linux-сторона
-- Лаба IIP: `Z:\proshivka\linux3\tools\iip_lab.py`.
+- Лаба IIP: [`Z:\proshivka\linux3\tools\iip_lab.py`](../tools/iip_lab.py).
 - Лаба GEVG: `tools\gevg_lab.py`. Проба LCH: `tools\lch_probe.py`.
-- Ядро и драйвер H.264: `Z:\proshivka\linux3\kernel\z50_h264_linux3.c`. PD1 включается в `IOC_START`; там же `/dev/z50-h264`.
+- Ядро и драйвер H.264: [`Z:\proshivka\linux3\kernel\z50_h264_linux3.c`](../kernel/z50_h264_linux3.c). PD1 включается в `IOC_START`; там же `/dev/z50-h264`.
 - Плеер на камере: `/run/z50-log/z50play4k-new` (копировать в `/run/z50play4k`).
   - Ролик: `/run/z50-log/H264TEST/z50test4k_jvt.264`.
   - Запуск: `setsid /run/z50play4k -file <ролик> -show -frames 300 -hold 2s > /run/z50-log/play-iip.log 2>&1 &`.

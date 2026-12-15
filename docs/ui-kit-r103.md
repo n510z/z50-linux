@@ -281,8 +281,8 @@ repositories alone is not reproducible yet.
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\src — the r103 source tree (Go, desktop, kernel, sapp); its copies went into the kit-5 … kit-7 kits
-workspace: Z:\proshivka\linux2\tests — [INTEGRATION-RU.md](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), [STAND-RU.md](../research-2026-12/linux2-r103/tests/STAND-RU.md), [COMPARE-RU.md](../research-2026-12/linux2-r103/tests/COMPARE-RU.md), [KIT-FILES-RU.md](../research-2026-12/linux2-r103/tests/KIT-FILES-RU.md), ui_bench.py, guest\ui_bench_guest.py, prewarm_test.py
-workspace: Z:\proshivka\linux2\build — build_linux2.py, INPUTS-RU.md
+workspace: [`linux2/src`](../research-2026-12/linux2-r103/src/) — the r103 source tree (Go, desktop, kernel, sapp); its copies went into the kit-5 … kit-7 kits
+workspace: [`linux2/tests`](../research-2026-12/linux2-r103/tests/) — [INTEGRATION-RU.md](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), [STAND-RU.md](../research-2026-12/linux2-r103/tests/STAND-RU.md), [COMPARE-RU.md](../research-2026-12/linux2-r103/tests/COMPARE-RU.md), [KIT-FILES-RU.md](../research-2026-12/linux2-r103/tests/KIT-FILES-RU.md), ui_bench.py, guest\ui_bench_guest.py, prewarm_test.py
+workspace: [`linux2/build`](../research-2026-12/linux2-r103/build/) — build_linux2.py, INPUTS-RU.md
 tmp: C:\tmp\z50-linux2-work\LC — the kit-r103-ui … kit-r103-ui-7 kits, the runs\final and runs\final-kit5 runs, the final-series2-summary.txt summary (copied to out/ui-bench/series2-summary.txt)
-workspace: Z:\proshivka\линукс\out\camera-runs\boot-ui-sd-ed3da380-1796600576808737400.txt и sd-ui-baseline-20261207-024150.txt — the camera run of 2026-12-07 02:41–02:42
+workspace: [`линукс/out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt`](../out/camera-runs/boot-ui-sd-ed3da380-1796600576808737400.txt) и sd-ui-baseline-20261207-024150.txt — the camera run of 2026-12-07 02:41–02:42

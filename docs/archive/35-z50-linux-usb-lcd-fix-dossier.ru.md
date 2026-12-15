@@ -2,7 +2,7 @@
 
 [English version](35-z50-linux-usb-lcd-fix-dossier.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md, 2026-11-22.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md), 2026-11-22.
 
 
 Дата: 2026-11-22. Подготовлено по задаче «изучить всю документацию (T-Kernel, чипы, emulator/firewere, гитхабы),
@@ -58,7 +58,7 @@
 
 ### 2.1 Что именно мертво под SAPP [CAM]
 
-Стоковые дампы S70L (`линукс/out/debug-s70l/`: usb-dump2/3, pg-dump6) vs r17-23 KERNLOG (wtest'ы r19/r20/r22):
+Стоковые дампы S70L ([`линукс/out/debug-s70l/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/debug-s70l): usb-dump2/3, pg-dump6) vs r17-23 KERNLOG (wtest'ы r19/r20/r22):
 
 | Группа | Сток | SAPP | Вывод |
 |---|---|---|---|
@@ -301,8 +301,8 @@ SC2000 поиск — docker/RPi/SimCity; ~25 файловых ссылок — 
 - Агентские отчёты и скрипты: `tmp/usb43-fix-2026-11-21/{eg-re,dwc3,clkmap,lcd,input-power,links}`
   (eg-usb3-replay-r25.md — готовый replay; callers2.txt — desc-таблица; dis_ram_pd.txt/dis_clkstop.txt — дизасм).
 - Доки: 04 (USB/тач-события), 13/16/22/23 (Linux), 17-21 (SAPP/EX MCU), 33 (EXMCU-COSIM), 01/08 (HWPROBE).
-- Дампы: `линукс/out/debug-s70l/` (сток), `линукс/out/camera-runs/run17-23` (SAPP), `линукс/out/release-sapp2-r24/`
-  (kernel.config/System.map/z50-stage-led.patch), `линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c`
+- Дампы: [`линукс/out/debug-s70l/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/debug-s70l) (сток), `линукс/out/camera-runs/run17-23` (SAPP), [`линукс/out/release-sapp2-r24/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/release-sapp2-r24)
+  (kernel.config/System.map/z50-stage-led.patch), [`линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/src/arch/arm/mach-milbeaut/z50-stages.c)
   (точки вставки: 909-918 r22-эксперименты, 945 z50_usb_bringup, 1064 of_platform_populate, 1222-1617
   z50_lcd_regs, 1634-1719 r15 LCD-пробник, 492-548 vfp unlock).
 - Вендорские: `sources/m10v_mono/linux-bsp/` (SC2000 4.4.15), `sources/hypoxic_GP2-linux-4.19.124/`

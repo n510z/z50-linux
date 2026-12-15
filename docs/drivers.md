@@ -128,4 +128,4 @@ hardware sequences; Linux later replays their dumps:
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the project working tree: the sources of the userland stack, the scripts and the journals, copied into the repository root (2026-11-20 — 2026-12-05)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the project working tree: the sources of the userland stack, the scripts and the journals, copied into the repository root (2026-11-20 — 2026-12-05)

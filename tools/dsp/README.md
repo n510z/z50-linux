@@ -81,4 +81,4 @@ GNU GPL v3.0 or later (the [LICENSE](../../LICENSE) file in the repository root)
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\dsp — DSP capture tools (2026-12-06)
+workspace: [`linux2/dsp`](../../research-2026-12/linux2-r103/dsp/) — DSP capture tools (2026-12-06)

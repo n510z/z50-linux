@@ -76,4 +76,4 @@ GNU GPL v3.0 или новее (файл [LICENSE](../../LICENSE) в корне 
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс — сценарии сборки и прогонов комплектов r5–r48 (каталоги work-k, work-share и session-2026-11-*), 2026-11-20 — 2026-11-29
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — сценарии сборки и прогонов комплектов r5–r48 (каталоги work-k, work-share и session-2026-11-*), 2026-11-20 — 2026-11-29

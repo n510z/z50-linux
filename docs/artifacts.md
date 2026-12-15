@@ -79,6 +79,6 @@ workspace (`usbtrace/camera-runs`, `usbtrace/runs`).
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\out — the original artifacts directory (~100 kits `linux-r1…r102`, stock traces, USB research); the curated selection was copied into the repository `out/` (2026-11-20 — 2026-12-07)
-workspace: Z:\proshivka\линукс\out — the h264-linux-* decoder kits, the stock playback trace, the camera logs of 2026-12-06 — 2026-12-07
+workspace: [`линукс/out`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out) — the original artifacts directory (~100 kits `linux-r1…r102`, stock traces, USB research); the curated selection was copied into the repository `out/` (2026-11-20 — 2026-12-07)
+workspace: [`линукс/out`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out) — the h264-linux-* decoder kits, the stock playback trace, the camera logs of 2026-12-06 — 2026-12-07
 tmp: C:\tmp\z50-linux2-work\LC — the linux-r103-ui kit (build kit-7) and the QEMU-stand runs of series 2 (2026-12-07)

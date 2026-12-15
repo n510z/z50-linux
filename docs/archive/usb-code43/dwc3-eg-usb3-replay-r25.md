@@ -61,4 +61,4 @@ DEPCMD EP0 0x2AA0C80C = 9 | 0x400       ; DEPSTARTCFG (FUN_103694da: around the 
 
 ## Provenance
 
-- `<workspace>` — the working space of the research `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the working space of the research [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

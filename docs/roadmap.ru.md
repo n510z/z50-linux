@@ -141,5 +141,5 @@ initramfs мал (unpack ~40 мс); модулей нет. В комплекте
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс — рабочее дерево проекта: планы и оценки из журналов исследований 2026-11-20 — 2026-12-07; вендорские заголовки SDK (`__jdsdisp_hdmi.h`, `jdsraw.h`, `__jdsrdma*.h`, `jdsjp7.h`, `h264_decode.c`) цитируются по локальной копии в рабочем дереве
-workspace: Z:\proshivka\linux2\docs — планы и решения r103 (2026-12-06 — 2026-12-07)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — рабочее дерево проекта: планы и оценки из журналов исследований 2026-11-20 — 2026-12-07; вендорские заголовки SDK (`__jdsdisp_hdmi.h`, `jdsraw.h`, `__jdsrdma*.h`, `jdsjp7.h`, `h264_decode.c`) цитируются по локальной копии в рабочем дереве
+workspace: [`linux2/docs`](../research-2026-12/linux2-r103/docs/) — планы и решения r103 (2026-12-06 — 2026-12-07)

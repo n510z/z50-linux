@@ -1,5 +1,22 @@
 # z50-linux — Linux port for the Nikon Z50 (EXPEED 6 / Socionext Milbeaut M-10V)
 
+<!-- quick-start -->
+## Запуск с SD · Boot from SD
+
+| Русский | English |
+|---|---|
+| **1.** Из [выпуска 33B.2 + RETRO3](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) скачайте `Z50-Linux-33B2-RETRO3-desktop.zip` и обе суммы SHA-256. Сверьте ZIP по `ZIP-SHA256.txt`. Сборка не нужна. | **1.** Download `Z50-Linux-33B2-RETRO3-desktop.zip` and both SHA-256 files from [33B.2 + RETRO3](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). Check the ZIP against `ZIP-SHA256.txt`. No compilation required. |
+| **2.** Сохраните данные с карты. Перенесите в корень отдельной SD все 11 файлов, сохранив `RETRO/PLAYER.TGZ`. Скопируйте `SAPP.BIN` последним. Сверьте с `SHA256.txt`. | **2.** Back up your card. Extract all 11 files to the root of a separate SD card. Keep `RETRO/PLAYER.TGZ` in place. Copy `SAPP.BIN` last. Verify against `SHA256.txt`. |
+| **3.** Вставьте карту при OFF. Удерживайте **▶ Playback + MENU + OK** и включите камеру. Для возврата к Nikon дождитесь полного выключения и включите без кнопок. [Видео с 00:22](https://youtu.be/uACvmyoeXV8?t=22). | **3.** Insert the card with power OFF. Hold **▶ Playback + MENU + OK** and switch ON. To return to Nikon, shut down fully and start without the buttons. [Video at 00:22](https://youtu.be/uACvmyoeXV8?t=22). |
+| **Сборка.** В клоне отсутствуют базовые образы и слои SFS для `build_retro3.py`. Холодный запуск всего комплекта RETRO3 на камере ещё не подтверждён. | **Build.** The clone lacks the base images and SFS layers needed by `build_retro3.py`. A full RETRO3 cold boot on the camera remains unconfirmed. |
+
+**RU** · [Установка, управление и откат](GUIDE.ru.md) · [Снимки экрана](GALLERY.ru.md)
+
+**EN** · [Setup, controls and rollback](GUIDE.md) · [Screenshots](GALLERY.md)
+
+[Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-06-linux-gevg-accel/README.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.md)
+<!-- /quick-start -->
+
 [Русская версия](README.ru.md)
 
 > **[Support the project](https://donatr.ee/zondst/)** · Development took nearly two months. Your support helps me continue researching the Nikon Z50, test new features on the camera and release updates.
@@ -336,13 +353,13 @@ repositories and projects listed in the Credits section.
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the project working tree: sources, scripts, logs (2026-11-20 — 2026-12-07)
-workspace: Z:\proshivka\линукс\out\linux-r102 — the r102 kit folder; its text metadata is copied into out/kit-r102/ (2026-12-05)
-workspace: Z:\proshivka\линукс\kernel — kernel patches, configurations and z50-stages.c, copied into the repository root (2026-11-20 — 2026-12-04)
-workspace: Z:\proshivka\linux2 — the source tree of the linux-r103-ui kit, the QEMU stand and the r103 documents (2026-12-06 — 2026-12-07)
-workspace: Z:\proshivka\линукс\out — the h264-linux-* decoder kits, the stock-playback trace, the camera logs of 2026-12-06 — 2026-12-07 (copied into out/h264-kits, out/h264-stock-trace, out/camera-runs)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the project working tree: sources, scripts, logs (2026-11-20 — 2026-12-07)
+workspace: [`линукс/out/linux-r102`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r102) — the r102 kit folder; its text metadata is copied into out/kit-r102/ (2026-12-05)
+workspace: [`линукс/kernel`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/kernel) — kernel patches, configurations and z50-stages.c, copied into the repository root (2026-11-20 — 2026-12-04)
+workspace: [`linux2`](research-2026-12/linux2-r103/) — the source tree of the linux-r103-ui kit, the QEMU stand and the r103 documents (2026-12-06 — 2026-12-07)
+workspace: [`линукс/out`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out) — the h264-linux-* decoder kits, the stock-playback trace, the camera logs of 2026-12-06 — 2026-12-07 (copied into out/h264-kits, out/h264-stock-trace, out/camera-runs)
 tmp: C:\tmp\z50-h264-build — the scripts of the decoder bring-up chain, copied into tools/h264-build/ (2026-12-05 — 2026-12-07)
-workspace: Z:\proshivka\линукс\usbtrace — the USBTRACE2/3/4 documents and state notes, copied into usbtrace/ (2026-11-22 — 2026-11-23)
+workspace: [`линукс/usbtrace`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/usbtrace) — the USBTRACE2/3/4 documents and state notes, copied into usbtrace/ (2026-11-22 — 2026-11-23)
 
 ## Update 2026-12-16
 

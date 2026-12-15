@@ -115,4 +115,4 @@ the mandatory options at kit build time. The target configuration and the speed 
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\docs — the r103 documents: the index, boot, the accelerators, the kernel, the measurements and the decisions (2026-12-06 — 2026-12-07)
+workspace: [`linux2/docs`](../research-2026-12/linux2-r103/docs/) — the r103 documents: the index, boot, the accelerators, the kernel, the measurements and the decisions (2026-12-06 — 2026-12-07)

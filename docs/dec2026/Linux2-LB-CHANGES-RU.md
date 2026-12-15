@@ -53,7 +53,7 @@
 - Подтверждено по коду: в upper живут только: `/home/desktop` (временный на этот бут, мелочь из bluetooth-store.sh), `/run/user/1000` (Xvfb fbdir ≈1,4 МиБ, pointer-FIFO, web-cache браузера, lock-файлы), настройки, .desktop-файлы, реестр GStreamer. Единственный потенциально большой потребитель — web-cache WebKit в XDG_RUNTIME_DIR (launch.sh: `XDG_CACHE_HOME=$XDG_RUNTIME_DIR/web-cache`); размера он не ограничен нигде — риск записан в «Предложения» (владелец L-C). Дизайн §3.2(в) принимает 32 МБ.
 
 ### Почему безопасно
-- Контракт сборки комплекта подтверждён по `Z:\proshivka\linux2\build\build_linux2.py`: `--media-single` кладёт `MEDIA93.SFS` (байт-в-байт конкатенация частей, те же `media.sha256`/`media.bytes`/`media.blocks` в initramfs).
+- Контракт сборки комплекта подтверждён по [`Z:\proshivka\linux2\build\build_linux2.py`](../../research-2026-12/linux2-r103/build/build_linux2.py): `--media-single` кладёт `MEDIA93.SFS` (байт-в-байт конкатенация частей, те же `media.sha256`/`media.bytes`/`media.blocks` в initramfs).
 - При любом отказе проверки загрузка не останавливается (маркер+лог), при отсутствии медиа — деградация «без apps» вместо `stage=desktop.failed`.
 - Ход загрузки по этапам журналируется прежними ключами (`desktop.base-open`, `desktop.mount-ready`, `desktop.x11-ready`) + новые (`desktop.media-absent`, `desktop.verify-failed`, `image-verified layer=…`).
 
@@ -77,7 +77,7 @@
 - Нативные юнит-тесты `go test damage_ring.go damage_ring_test.go` — PASS (6 тестов, go1.24.4 windows/amd64).
 - `sh -n desktop/mount.sh` — OK (Git Bash).
 - Кросс-сборка: `GOOS=linux GOARCH=arm GOARM=7,softfloat CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o …/init .` — успех, результат `C:\tmp\z50-linux2-work\L-B-out\init` — «ELF 32-bit LSB executable, ARM, EABI5, statically linked, stripped» (8,1 МиБ).
-  - ВАЖНО про инструментарий: срезанный SDK `buildenv\z50-go-sdk\go` НЕ содержит файлов std (`crypto/pbkdf2`, `encoding/hex`, `image/jpeg`, `net`, `net/http` и др.) — предписанная команда сборки падает на НЕТРОНУТОМ дереве теми же ошибками (проверено: первая попытка сборки до правок дала ошибки в `wifi_client_linux.go`, `video_plane_linux.go`, `main_linux.go`, которые я не трогал). Официальный сборщик комплекта `Z:\proshivka\linux2\build\build_linux2.py` в этом случае распаковывает ПОЛНЫЙ SDK из `buildenv\z50-go-sdk\go.zip`; я сделал так же (в `C:\tmp\z50-linux2-work\L-B-tools\gosdk`, Go 1.24.4) — сборка прошла.
+  - ВАЖНО про инструментарий: срезанный SDK `buildenv\z50-go-sdk\go` НЕ содержит файлов std (`crypto/pbkdf2`, `encoding/hex`, `image/jpeg`, `net`, `net/http` и др.) — предписанная команда сборки падает на НЕТРОНУТОМ дереве теми же ошибками (проверено: первая попытка сборки до правок дала ошибки в `wifi_client_linux.go`, `video_plane_linux.go`, `main_linux.go`, которые я не трогал). Официальный сборщик комплекта [`Z:\proshivka\linux2\build\build_linux2.py`](../../research-2026-12/linux2-r103/build/build_linux2.py) в этом случае распаковывает ПОЛНЫЙ SDK из `buildenv\z50-go-sdk\go.zip`; я сделал так же (в `C:\tmp\z50-linux2-work\L-B-tools\gosdk`, Go 1.24.4) — сборка прошла.
 - Тест-бинарник пакета для linux/arm (`go test -c -o …/init.test .`) — собирается: мои правки и существующий `xdesktop_linux_test.go` типобезопасны для целевой платформы. Сами тесты `xdesktop_linux_test.go` требуют linux (`syscall.Mmap`, камера) — нативно на Windows не запускались.
 - В QEMU и на камере НИЧЕГО не запускалось и не проверялось (запрещено задачей).
 

@@ -3,10 +3,10 @@
 > **Обновление v3d.** Команду сборки из раздела 7 с `C:\tmp\z50-goroot` не использовать. Это SDK с заглушками JPEG, net, HTTP и PBKDF2. Воспроизведение panic, восстановление и актуальная сборка описаны в [журнале 09](09-BOOT-RECOVERY-V3D-RU.md).
 
 **Дата:** 2026-12-12  
-**Проект:** `Z:\proshivka\linux3` (Nikon Z50, EXPEED 6, 2× Cortex-A7 @ 400 MHz, C2.60, Linux 6.1.176 `linux3` v2 kernel + `v3c` initrd/boot).  
+**Проект:** [`Z:\proshivka\linux3`](../) (Nikon Z50, EXPEED 6, 2× Cortex-A7 @ 400 MHz, C2.60, Linux 6.1.176 `linux3` v2 kernel + `v3c` initrd/boot).  
 **Предыдущий handoff:** [07-HANDOFF-IIP-2026-12-12-RU.md](07-HANDOFF-IIP-2026-12-12-RU.md) (ветка IIP 4K→720×400 временно на паузе, пока приоритет — отзывчивость рабочего стола, скорость загрузки Linux и исследование аппаратного разгона).
 
-> **Строгое правило границ:** все правки делаются **только** в `Z:\proshivka\linux3`. Папки `Z:\proshivka\emulator`, `Z:\proshivka\firewere`, `Z:\proshivka\mv10`, `Z:\proshivka\линукс`, `Z:\proshivka\linux2` — строго **read-only**.
+> **Строгое правило границ:** все правки делаются **только** в [`Z:\proshivka\linux3`](../). Папки [`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16), [`Z:\proshivka\firewere`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md), [`Z:\proshivka\mv10`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace), [`Z:\proshivka\линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102), [`Z:\proshivka\linux2`](../../linux2-r103/) — строго **read-only**.
 
 ---
 
@@ -14,7 +14,7 @@
 
 1. **Плавное и быстрое управление мышкой зажатием кнопок D-pad + отзывчивый рабочий стол** — **реализовано в `v3c`, записано на SD (`E:\`), ожидает живого теста на камере.**
 2. **Понять, почему Linux грузится ~71 с + 2 минуты тормозит после старта, и ускорить загрузку/работу** — **полностью продиагностировано `[HW]`, главные тормоза убраны в `v3c`, найден план дальнейшего 2–4× ускорения (LZ4 SquashFS + SD UHS-I SDR50/SDR104 + kernel v3).**
-3. **Понять, можно ли разогнать саму камеру (CPU / шины / SD)** — **архитектура EXPEED 6 CRG/PLL и SD UHS-I полностью расшифрована по стоку C2.60, `mv10/sources` и публичным EXPEED 6 репозиториям GitHub (`nightglasses/z7ii-qemu`, `WonderLantern/z30-qemu`, `WonderLantern/z5-sapp-rescue`).**
+3. **Понять, можно ли разогнать саму камеру (CPU / шины / SD)** — **архитектура EXPEED 6 CRG/PLL и SD UHS-I полностью расшифрована по стоку C2.60, [`mv10/sources`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md) и публичным EXPEED 6 репозиториям GitHub (`nightglasses/z7ii-qemu`, `WonderLantern/z30-qemu`, `WonderLantern/z5-sapp-rescue`).**
 
 ### Текущее состояние SD-карты (`E:\`) и локальной сборки (`Z:\proshivka\linux3\boot\`)
 
@@ -97,7 +97,7 @@
 
 ## 5. Исследование разгона камеры (CPU, шины, PLL) и SD UHS-I `[HW][S][SDK][GH]`
 
-Проведены живые безопасные тесты на камере ([tools/cpu_clk_probe.py](../tools/cpu_clk_probe.py)), анализ `Z:\proshivka\mv10\sources` (`m10v_ca7_rtos`, `m10v_mono`, `linux-mainline-milbeaut`, `stubby-1.60.1`, `GoPro-Research`), декомпиляция Z50 C2.60 (`Z:\proshivka\firewere`) и поиск по публичным EXPEED 6 репозиториям GitHub (`nightglasses/z7ii-qemu`, `WonderLantern/z30-qemu`, `WonderLantern/z7-qemu`, `WonderLantern/z5-sapp-rescue`).
+Проведены живые безопасные тесты на камере ([tools/cpu_clk_probe.py](../tools/cpu_clk_probe.py)), анализ [`Z:\proshivka\mv10\sources`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md) (`m10v_ca7_rtos`, `m10v_mono`, `linux-mainline-milbeaut`, `stubby-1.60.1`, `GoPro-Research`), декомпиляция Z50 C2.60 ([`Z:\proshivka\firewere`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md)) и поиск по публичным EXPEED 6 репозиториям GitHub (`nightglasses/z7ii-qemu`, `WonderLantern/z30-qemu`, `WonderLantern/z7-qemu`, `WonderLantern/z5-sapp-rescue`).
 
 ### A. Разгон Cortex-A7 (400 МГц) — архитектурный итог
 1. **Опровергнуты две старые гипотезы:**

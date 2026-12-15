@@ -2,7 +2,7 @@
 
 [Русская версия](README-USBTRACE3.ru.md)
 
-> Archival document. Original: Z:\proshivka\линукс\usbtrace\README-USBTRACE3-RU.md, 2026-11-22.
+> Archival document. Original: [`Z:\proshivka\линукс\usbtrace\README-USBTRACE3-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE3-RU.md), 2026-11-22.
 
 2026-11-22. A continuation of USBTRACE2 (run 1: `camera-runs/run1-*/ANALYSIS-RU.md`). The stock clears
 the RAM_PD bits of 0x04281058 one by one, each after the clock of its block, while SAPP/Linux leave

@@ -2,7 +2,7 @@
 
 [English version](README-USBTRACE4.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\линукс\usbtrace\README-USBTRACE4-RU.md, 2026-11-23.
+> Архивный документ. Первоисточник: [`Z:\proshivka\линукс\usbtrace\README-USBTRACE4-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE4-RU.md), 2026-11-23.
 
 2026-11-23. Продолжение USBTRACE3. Под SAPP/Linux регистр адреса событий DWC3 (GEVNTADR 0x2AA0C400), параметры
 команд и SRAM-окно USB-блока 0x2AA10000 не держат запись — отсюда «Код 43». У стока без кабеля (USBCLK 1) GEVNTADR

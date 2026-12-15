@@ -60,7 +60,7 @@
 **Что делать.**
 - Прочитать журнал: `cat /run/z50-log/BOOTLOG.BIN` — FAT уже монтируется в /run/z50-log (journal_linux.go, mountLogCard); имя файла журнала на смонтированном разделе уточнить [Г].
 - Декодировать пары (stage, счётчик 48 МГц) в таблицу «метка → секунды от старта загрузчика». Контроль: `(counter_end − counter_start)/48e6` должно согласоваться с суммой фаз.
-- Если меток не хватит — добавить 2–3 checkpoint'а в `stage2_asm` (build_sapp_linux.py) — журнал уже умеет. Правки в `sapp\build_sapp_linux.py` / `линукс\linux_stage.py`; поля журнала уже есть (`linux_stage.py:357,1865`).
+- Если меток не хватит — добавить 2–3 checkpoint'а в `stage2_asm` (build_sapp_linux.py) — журнал уже умеет. Правки в `sapp\build_sapp_linux.py` / [`линукс\linux_stage.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/linux_stage.py); поля журнала уже есть (`linux_stage.py:357,1865`).
 - Механизм есть: checkpoint пишет stage+counter в report[56] (`[7,#56]` = `mrrc c14`) и PIO-пишет в односекторный журнал (build_sapp_linux.py:1993-2013, :2017, `fl.CHECKPOINT_SOFT`, `pio_write`); per-файл stage+0/+1/+2 (open/read/crc) :1875,1936,1946; метки: DDR-проверка 0x21, KERNLOG 0x8c+n, питание EG 0xA1–0xA9, hand-over 0x90–0x92 (:1580-1584, :2129-2144, :1616-1626).
 - Состав фазы (UI-12): ZIMAGE 6 618 036 + INITRD.GZ 11 071 893 + Z50.DTB 3 113 + KERNLOG.BIN 262 144 ≈ 18,0 МБ = 140 275 запросов по 128 Б ROM FAT API с CRC32 (build_sapp_linux.py:14, 1707-1736; manifest.json card_root); LED-мигание каждые 64 КиБ.
 
@@ -116,7 +116,7 @@
 
 #### 1.5. Постоянный разгон из SAPP — п.5 (OC-14) — НОВОЕ
 
-**Что делать.** В SAPP — правка `EG_POWERUP_ASM` в `Z:\proshivka\линукс\sapp\build_sapp_linux.py`: после шага 0xA1 добавить poke `<P> <NEW>` для CPU-PLL/делителя; частота задана до старта ядра, переживает всё; откат = пересборка без правки. Шаги 0xA1–0xA5 уже повторяют загрузочный путь (build_sapp_linux.py:36-46, 214-260): 0xA1 = обе записи 0x04264000 (dsb + eg_delay(48000) — наша собственная страховка, EG её не делает, :216-224); 0xA3 = power domain 0x04281028; 0xA5 = mailbox 0x04287000.
+**Что делать.** В SAPP — правка `EG_POWERUP_ASM` в [`Z:\proshivka\линукс\sapp\build_sapp_linux.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/build_sapp_linux.py): после шага 0xA1 добавить poke `<P> <NEW>` для CPU-PLL/делителя; частота задана до старта ядра, переживает всё; откат = пересборка без правки. Шаги 0xA1–0xA5 уже повторяют загрузочный путь (build_sapp_linux.py:36-46, 214-260): 0xA1 = обе записи 0x04264000 (dsb + eg_delay(48000) — наша собственная страховка, EG её не делает, :216-224); 0xA3 = power domain 0x04281028; 0xA5 = mailbox 0x04287000.
 
 **Почему / ожидаемый выигрыш.** Персистентный разгон без правки ядра; подходит для постоянного результата T2/T3. Сам регистр частоты CPU пока не найден — исследование в документе 04 (OC-02/OC-03).
 
@@ -201,7 +201,7 @@
 #### 2.4. Тишина printk и гигиена консоли — п.12 (LGA-08, UI-10, VLE-81, VLE-85) — НОВОЕ (частично СДЕЛАНО)
 
 **Что делать.**
-- (a) Go-часть без пересборки ядра (кандидат готов в `isledovania\2026-12-04-perf-overclock\ui-perf`): в startJournal (journal_linux.go) после init.enter — syscall.Klogctl(8, …) уровень консоли 4 (WARNING+); bootargs loglevel=3 уже стоит; `z50.loud` вернёт подробность; `z50.logdev` оставить (при панике журнал пишется).
+- (a) Go-часть без пересборки ядра (кандидат готов в [`isledovania\2026-12-04-perf-overclock\ui-perf`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-perf-overclock/ui-perf/REPORT-RU.md)): в startJournal (journal_linux.go) после init.enter — syscall.Klogctl(8, …) уровень консоли 4 (WARNING+); bootargs loglevel=3 уже стоит; `z50.loud` вернёт подробность; `z50.logdev` оставить (при панике журнал пишется).
 - (b) ЯДРО, отдельная правка (не в паре прогонов): батчить записи z50_con_write (z50-stage-led.patch:335-336, 549, 582 — каждая строка printk = PIO-запись сектора на карту; bootJournal.Sync() после каждой строки — journal_linux.go:23-37).
 - (c) Гигиена (VLE-85): CONFIG_PRINTK_TIME оставить; initcall_debug только при отладке (см. п.9); убрать pr_notice из горячего пути (`kernel-stages.patch`, `z50-stage-led.patch`).
 - (d) VLE-81: раннюю z50card-консоль писать только в кольцо до panic (kernel/src/arch/arm/mach-milbeaut/z50-stages.c, z50_con_write).
@@ -354,7 +354,7 @@ UI-31 задавал порядок «C3+C4 (конфиг/два флага) →
 - Если опора найдена — сообщить её драйверу и поднять предел core/4 (вендорский `sdhci_milbeaut_get_max_clock` возвращает core/4 = 12,5 МГц [К COORD §1.4]; правка через kernel-stages.patch или новый патч — ЯДРО). `max-frequency=<25000000>` в DT (board.dts:14 узел z50-sd; release.py:73 и шаблон kit'а) НЕ действует из-за предела драйвера — ограничитель не DT.
 - Если опора не найдена — правка /4 → /1 в get_max_clock плюс `max-frequency=<50000000>` (CO-21).
 - Альтернатива/дополнение (OC-04, T4): RMW с write-enable битом поля uhs1clk0 — parent PLL7 (1600 МГц), CLKSEL1 биты [7:3], делитель 2/3/4/8/16 → 800/533/400/200/100 МГц база SDHCI (clk-milbeaut.c:240-253); протокол: значение со старшим битом поля (write-enable, clk-milbeaut.c:430-440), после записи CLKSEL обязателен строб 1 в CLKSEL(11) DCHREQ с ожиданием сброса (:507-513); шанс 30 %.
-- **Готово (2026-12-07):** цепочка разобрана, патч и тест-план лежат в `Z:\proshivka\linux2\sd\` (`REPORT-RU.md`, `sd-clock.patch`, [`TEST-PLAN-RU.md`](../sd/TEST-PLAN-RU.md)). Загрузчик трогать не нужно: SAPP/LNXSTG читают комплект через ROM FAT и упираются в 128-байтовые запросы ROM, а не в такт; ядро всё равно перепрограммирует хост при старте. Перед пересборкой — Шаг 0 (чтение фактов на камере без сборки), см. карточку B2 документа 04.
+- **Готово (2026-12-07):** цепочка разобрана, патч и тест-план лежат в [`Z:\proshivka\linux2\sd\`](../sd/) (`REPORT-RU.md`, `sd-clock.patch`, [`TEST-PLAN-RU.md`](../sd/TEST-PLAN-RU.md)). Загрузчик трогать не нужно: SAPP/LNXSTG читают комплект через ROM FAT и упираются в 128-байтовые запросы ROM, а не в такт; ядро всё равно перепрограммирует хост при старте. Перед пересборкой — Шаг 0 (чтение фактов на камере без сборки), см. карточку B2 документа 04.
 
 **Почему / ожидаемый выигрыш.** При ×1,8–2 потока: этап base 46,6 с → 23–26 с, apps/media 21,6 с → 11–12 с; итого −22…−26 с до x11-ready [ОЦ]; CO-03/CO-21 оценивают до −40…60 с на чтении слоёв [О]; потолок на 25 МГц — 12,5 МБ/с. Ускоряет ВСЁ чтение с карты, включая prewarm, фоновую проверку и холодные запуски; умножает эффект фоновой проверки.
 
@@ -409,7 +409,7 @@ Media-слой собирается `mksquashfs -comp gzip`, блок 128 КиБ
 - bootargs (board.dts:9): `rdinit=/init loglevel=3 … z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=3000→1000 (r103) z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1`.
 - z50_sd_handover kthread держит PIO-консоль msleep(sd_handover_ms), clamp 1000…60000 (z50-sd-handover-time.patch:9-17; module_param default 20000); до handover sdhci картой владеть не может.
 - Патчи: milbeaut-smp-bounds; kernel-stages (метки kernel.enter/arch-ready/irq-init-returned/time-init-returned); z50-stage-led (854 строки: метки 0x11-0x14, PIO-консоль на карту, FIX_Z50_SD/FIX_Z50_GATE, z50_sd_handover ~:1957, z50_con_write :335-336,549,582, pgdump 23 страницы); z50-sd-handover-time; z50-wifi-sdhci.
-- kernel.config r102 (`линукс\out\linux-r102\release\kernel.config`): PREEMPT_NONE :100-101; CC_OPTIMIZE_FOR_SIZE (-Os) :167; HZ_100 :388; THUMB2 off :396; NR_CPUS=2; MODULES=n; RD_GZIP=y, RD_XZ нет; SQUASHFS FILE_CACHE+DECOMP_SINGLE, компрессоры zlib+xz, XATTR off :1889; MMC_SDHCI_MILBEAUT :1564; CPU_FREQ off :436; CPU_IDLE off; LOG_BUF_SHIFT=17. Всё, что требует изменения этих пунктов, — документ 04 (ядро).
+- kernel.config r102 ([`линукс\out\linux-r102\release\kernel.config`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/out/linux-r102/release/kernel.config)): PREEMPT_NONE :100-101; CC_OPTIMIZE_FOR_SIZE (-Os) :167; HZ_100 :388; THUMB2 off :396; NR_CPUS=2; MODULES=n; RD_GZIP=y, RD_XZ нет; SQUASHFS FILE_CACHE+DECOMP_SINGLE, компрессоры zlib+xz, XATTR off :1889; MMC_SDHCI_MILBEAUT :1564; CPU_FREQ off :436; CPU_IDLE off; LOG_BUF_SHIFT=17. Всё, что требует изменения этих пунктов, — документ 04 (ядро).
 
 ### SD
 - SDHCI Z50: 0x2A100000 (+i*0x100000); SDI_0/1 SPI 93/94; SD_0/IOCARD/WAKEUP IRQ 198-200; SD_11 IRQ 201-203 (eMMC?, EVB база 0x19120000).

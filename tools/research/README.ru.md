@@ -56,4 +56,4 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс — эксперименты Socionext LCD (2026-11-24) и исследования производительности/разгона (2026-12-04)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — эксперименты Socionext LCD (2026-11-24) и исследования производительности/разгона (2026-12-04)

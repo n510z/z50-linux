@@ -2,7 +2,7 @@
 
 [Русская версия](36-usb-r43-round2.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\36-USB-R43-ROUND2-RU.md, 2026-11-22.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\36-USB-R43-ROUND2-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/36-USB-R43-ROUND2-RU.md), 2026-11-22.
 
 
 Date: 2026-11-22/23. Research after the failure of r25 (resetting RAM_PD 0x04281058/5C to 0 did not revive the DWC3 RAM slice).
@@ -137,7 +137,7 @@ a CBC reset of 4096 B, no asymmetric signature). SJCAM: the new ones = Allwinner
 
 Assistant artifacts: `tmp/usb43-fix-2026-11-21/round2/{trace,interconnect,planb,repos}` (sweep_literals_report,
 callers2, FINDINGS-RU, udc_reference.md, decode_clkstop.py, scan_stock_dumps.py, eg-usb3-replay-r25.md).
-Docs 35 (the map of series 1), 37 (the reverse-engineering toolbox), 22/23 (Linux), 32 (SAPP). Dumps: `линукс/out/debug-s70l/`
+Docs 35 (the map of series 1), 37 (the reverse-engineering toolbox), 22/23 (Linux), 32 (SAPP). Dumps: [`линукс/out/debug-s70l/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/debug-s70l)
 (pg-dump6, dump-1/gpio_04281_full.bin), `линукс/out/camera-runs/run22-r25`, release-sapp2-r24.
 Vendor sources: `sources/m10v_ca7_rtos/.../MILB_API/MILB_Header/` (the Rosetta stone), `sources/m10v_mono/linux-bsp/`
 (dwc3-sn.c, reset-exstop.c, sn_usb20_udc.c, sc2000.dtsi), `sources/hypoxic_GP2-linux-4.19.124/`, stubby-1.60.1.

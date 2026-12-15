@@ -43,5 +43,5 @@ armhf не исполняется. Оценки производительнос
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\desktop — исходная папка слоя десктопа комплектов r93–r102 (2026-12-04 — 2026-12-05); в репозиторий скопированы сценарии и конфиги, рабочие каталоги сборки (`debian-armel/`) не входят
-workspace: Z:\proshivka\linux2\src\desktop — слой рабочего стола r103-ui (2026-12-06 — 2026-12-07)
+workspace: [`линукс/desktop`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/desktop) — исходная папка слоя десктопа комплектов r93–r102 (2026-12-04 — 2026-12-05); в репозиторий скопированы сценарии и конфиги, рабочие каталоги сборки (`debian-armel/`) не входят
+workspace: [`linux2/src/desktop`](../research-2026-12/linux2-r103/src/desktop/) — слой рабочего стола r103-ui (2026-12-06 — 2026-12-07)

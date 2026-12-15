@@ -2,7 +2,7 @@
 
 [English version](README-USBTRACE3.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\линукс\usbtrace\README-USBTRACE3-RU.md, 2026-11-22.
+> Архивный документ. Первоисточник: [`Z:\proshivka\линукс\usbtrace\README-USBTRACE3-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-USBTRACE3-RU.md), 2026-11-22.
 
 2026-11-22. Продолжение USBTRACE2 (прогон 1: `camera-runs/run1-*/ANALYSIS-RU.md`). Сток снимает биты RAM_PD
 0x04281058 по одному, каждый после клока своего блока, а SAPP/Linux оставляют 0x61C80040, и GEVNTADR у DWC3 не держит

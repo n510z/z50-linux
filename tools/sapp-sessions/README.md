@@ -76,4 +76,4 @@ v3.0 or later (the [LICENSE](../../LICENSE) file in the repository root). The Mi
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the build and run scripts of the r5–r48 kits (the work-k, work-share and session-2026-11-* folders), 2026-11-20 — 2026-11-29
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the build and run scripts of the r5–r48 kits (the work-k, work-share and session-2026-11-* folders), 2026-11-20 — 2026-11-29

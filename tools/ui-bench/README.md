@@ -84,4 +84,4 @@ GNU GPL v3.0 or later (the [LICENSE](../../LICENSE) file in the repository root)
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\tests — the stand scripts (2026-12-06 — 2026-12-07)
+workspace: [`linux2/tests`](../../research-2026-12/linux2-r103/tests/) — the stand scripts (2026-12-06 — 2026-12-07)

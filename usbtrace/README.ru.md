@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\линукс\usbtrace\README-RU.md, 2026-11-22.
+> Архивный документ. Первоисточник: [`Z:\proshivka\линукс\usbtrace\README-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-RU.md), 2026-11-22.
 
 2026-11-22. Цель — увидеть, что стоковая прошивка делает с клоками, сбросами, доменами питания и DWC3,
 когда подключают USB-кабель. Это недостающее звено для Linux, который получает «код 43»: в r40 регистр

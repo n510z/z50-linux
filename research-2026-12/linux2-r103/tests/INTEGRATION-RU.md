@@ -1,7 +1,7 @@
 # INTEGRATION-RU.md — журнал интеграции r103 (агент L-T)
 
 **Дата:** 2026-12-06/07. Источник изменений: `linux2\work\L-{A,B,C}\deliver\` → скопированы в
-`Z:\proshivka\linux2\src\` (тот же rc-набор путей). Контракты — в `CHANGES-RU.md` каждой работы.
+[`Z:\proshivka\linux2\src\`](../src/) (тот же rc-набор путей). Контракты — в `CHANGES-RU.md` каждой работы.
 
 ## 1. Скопированные файлы (без правок содержимого)
 
@@ -26,7 +26,7 @@
    файл попадает в образ через initramfs комплекта).
 3. **Сборка полным тулчейном go.zip:** сборщик и так распознаёт обрезанный SDK по отсутствию
    `go/src/net/http/client.go` и распаковывает `go.zip` — подтверждено сборками (проверено ещё
-   на фазе 1: pristine-сборка из `linux2\base` дала байт-в-байт r102).
+   на фазе 1: pristine-сборка из [`linux2\base`](../base/) дала байт-в-байт r102).
 
 ## 3. Правки в доставленном коде
 
@@ -109,7 +109,7 @@
 ### 6.4. Карточный режим (подготовка)
 
 - Установлен python-пакет FATtools; образ собран офлайн в scratch по образцу
-  `Z:\proshivka\линукс\make_test_card.py` (только чтение): `C:\tmp\z50-linux2-work\L-P\card-r103.raw`
+  [`Z:\proshivka\линукс\make_test_card.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/make_test_card.py) (только чтение): `C:\tmp\z50-linux2-work\L-P\card-r103.raw`
   (340 МБ, mbr+exfat), в корне `DESK93.SFS` + `MEDIA93.SFS`, маркер `Z50LINUX/LOG.ENABLE`.
   Запуск карты: `ui_bench.py --card C:\tmp\z50-linux2-work\L-P\card-r103.raw --with-media-parts
   --desktop-dir <финальный src-desktop>` (snapshots, реальная карта не трогается).

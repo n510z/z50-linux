@@ -175,6 +175,6 @@ firmware statics, [QEMU] — QEMU, [CODE] — source code (kernel and tools), [H
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the project working tree: the camera-run and experiment journals behind every item (2026-11-20 — 2026-12-05); the EX MCU firmware module `ex1630_021000.bi` is quoted from the local decompilation snapshot in the working tree
-workspace: Z:\proshivka\linux2\docs — dangerous operations and r103 measurement traps (2026-12-06 — 2026-12-07)
-workspace: Z:\proshivka\линукс\out\camera-runs — the decoder logs (2026-12-06 — 2026-12-07)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the project working tree: the camera-run and experiment journals behind every item (2026-11-20 — 2026-12-05); the EX MCU firmware module `ex1630_021000.bi` is quoted from the local decompilation snapshot in the working tree
+workspace: [`linux2/docs`](../research-2026-12/linux2-r103/docs/) — dangerous operations and r103 measurement traps (2026-12-06 — 2026-12-07)
+workspace: [`линукс/out/camera-runs`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/camera-runs) — the decoder logs (2026-12-06 — 2026-12-07)

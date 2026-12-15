@@ -2,7 +2,7 @@
 
 [Русская версия](autoloader.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md, 2026-11-15.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md), 2026-11-15.
 
 Date: 2026-11-15. Evidence classes: **[CAM]** confirmed on the camera, **[UNI]** Unicorn, **[STATIC]** firmware bytes,
 **[CALC]** calculation, **[HYP]** hypothesis, **[EXT]** a statement by the authors of third-party projects; the colon form
@@ -290,25 +290,25 @@ found in writable RAM:
 
 ## Provenance
 
-workspace: Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md — the original of this document (2026-11-15)
-workspace: Z:\proshivka\mv10\tmp\research-2026-11-15\AGENT-{CLOCK,LINUX,TRON-AUTOLOADER,CODEC}.txt — the full reports of the four research directions
-workspace: Z:\proshivka\firewere\third_party\tron_forum — the TRON forum: 281 PDFs + text extracts in txt/
-workspace: Z:\proshivka\firewere\third_party\tkernel_2 — the T-Kernel 2.0 sources and documentation
-workspace: Z:\proshivka\mv10\sources\m10v_ca7_rtos and Z:\proshivka\mv10\sources\m10v_mono — the Socionext basefw SDK for the CA7
-workspace: Z:\proshivka\mv10\sources\linux-mainline-milbeaut — the mainline kernel: clock driver, DTSI/EVB-DTS, SMP, timer, UART, SDHCI
-workspace: Z:\proshivka\mv10\socionext-docs — 17 datasheet PDFs + extracts (MB86S27/M-8M, SC2000/M10V, MB86M30/31, MB86R11F)
-workspace: Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin — the stock EG image (31.4 MB), the byte scan of §1.3 (not part of the repository)
-workspace: Z:\proshivka\emulator\output\open-gate-s144\EG1630WE.json — the S144 manifest of §3.2 (not part of the repository)
-workspace: Z:\proshivka\emulator\reports\s143\card\DSC_0198-0200.MOV.head — the headers of the S143-session MOVs, §4.1 (not part of the repository)
+workspace: [`mv10/docs/13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md) — the original of this document (2026-11-15)
+workspace: Z:\proshivka\mv10\tmp\research-2026-11-15\AGENT- (local only){CLOCK,LINUX,TRON-AUTOLOADER,CODEC}.txt — the full reports of the four research directions
+workspace: Z:\proshivka\firewere\third_party\tron_forum (local only) — the TRON forum: 281 PDFs + text extracts in txt/
+workspace: Z:\proshivka\firewere\third_party\tkernel_2 (local only) — the T-Kernel 2.0 sources and documentation
+workspace: [Source index (`m10v_ca7_rtos`)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.md) and [Source index (`m10v_mono`)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.md) — the Socionext basefw SDK for the CA7
+workspace: [Source index (`linux-mainline-milbeaut`)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.md) — the mainline kernel: clock driver, DTSI/EVB-DTS, SMP, timer, UART, SDHCI
+workspace: [Socionext documentation index](https://github.com/n510z/z50-open-gate/tree/main/collection/nikon-research-landscape/docs/socionext-docs) — 17 datasheet PDFs + extracts (MB86S27/M-8M, SC2000/M10V, MB86M30/31, MB86R11F)
+workspace: Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin (local only) — the stock EG image (31.4 MB), the byte scan of §1.3 (not part of the repository)
+workspace: Z:\proshivka\emulator\output\open-gate-s144\EG1630WE.json (local only) — the S144 manifest of §3.2 (not part of the repository)
+workspace: Z:\proshivka\emulator\reports\s143\card\DSC_0198-0200.MOV.head (local only) — the headers of the S143-session MOVs, §4.1 (not part of the repository)
 
 Document numbers in the text (the source-tree numbering; none of them is part of the repository collection):
 
 | In the text | Source document |
 |---|---|
-| 01-doc | Z:\proshivka\mv10\docs\01-HARDWARE-LIMITS-RU.md |
-| 04-doc | Z:\proshivka\mv10\docs\04-USB-RU.md |
-| 07-doc | Z:\proshivka\mv10\docs\07-APPS-AND-FIRMWARE-DEV-RU.md |
-| 08-doc | Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md |
-| 09-doc | Z:\proshivka\mv10\docs\09-ENCODER-RU.md |
-| 11-doc | Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md |
-| 12-doc | Z:\proshivka\mv10\docs\12-MEMORY-POOLS-RU.md |
+| 01-doc | [`Z:\proshivka\mv10\docs\01-HARDWARE-LIMITS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/01-HARDWARE-LIMITS-RU.md) |
+| 04-doc | [`Z:\proshivka\mv10\docs\04-USB-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/04-USB-RU.md) |
+| 07-doc | [`Z:\proshivka\mv10\docs\07-APPS-AND-FIRMWARE-DEV-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/07-APPS-AND-FIRMWARE-DEV-RU.md) |
+| 08-doc | [`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) |
+| 09-doc | [`Z:\proshivka\mv10\docs\09-ENCODER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/09-ENCODER-RU.md) |
+| 11-doc | [`Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/11-LUT-LOG-PLUGINS-RU.md) |
+| 12-doc | [`Z:\proshivka\mv10\docs\12-MEMORY-POOLS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/12-MEMORY-POOLS-RU.md) |

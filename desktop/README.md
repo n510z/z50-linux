@@ -43,5 +43,5 @@ verdict — [docs/roadmap.md](../docs/roadmap.md) §5; kit building —
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\desktop — the original folder of the r93–r102 kit desktop layer (2026-12-04 — 2026-12-05); the scripts and configs were copied into the repository, the build working directories (`debian-armel/`) are not included
-workspace: Z:\proshivka\linux2\src\desktop — the r103-ui desktop layer (2026-12-06 — 2026-12-07)
+workspace: [`линукс/desktop`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/desktop) — the original folder of the r93–r102 kit desktop layer (2026-12-04 — 2026-12-05); the scripts and configs were copied into the repository, the build working directories (`debian-armel/`) are not included
+workspace: [`linux2/src/desktop`](../research-2026-12/linux2-r103/src/desktop/) — the r103-ui desktop layer (2026-12-06 — 2026-12-07)

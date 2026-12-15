@@ -61,4 +61,4 @@ DEPCMD EP0 0x2AA0C80C = 9 | 0x400       ; DEPSTARTCFG (FUN_103694da: вокру�
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

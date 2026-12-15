@@ -208,7 +208,7 @@ python -I -X utf8 -u build_linux2.py --src <дерево исходников> -
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс — рабочее дерево проекта: сценарии сборки, окружение, журналы (2026-11-20 — 2026-12-05)
-workspace: Z:\proshivka\линукс\kernel — патчи, конфигурации ядра и z50-stages.c, скопированы в корень репозитория (2026-11-20 — 2026-12-04)
-workspace: Z:\proshivka\линукс\buildenv — обрезанный Go 1.24.4 для linux/arm (`buildenv/z50-go-sdk/go`) — в репозиторий не входит
-workspace: Z:\proshivka\линукс\tools — сценарии сборочной VM и файловой шары (`start-vm.sh`, `serve.sh`) — в репозиторий не входят
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — рабочее дерево проекта: сценарии сборки, окружение, журналы (2026-11-20 — 2026-12-05)
+workspace: [`линукс/kernel`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/kernel) — патчи, конфигурации ядра и z50-stages.c, скопированы в корень репозитория (2026-11-20 — 2026-12-04)
+workspace: Z:\proshivka\линукс\buildenv (только локально) — обрезанный Go 1.24.4 для linux/arm (`buildenv/z50-go-sdk/go`) — в репозиторий не входит
+workspace: [`линукс/tools`](../tools/) — сценарии сборочной VM и файловой шары (`start-vm.sh`, `serve.sh`) — в репозиторий не входят

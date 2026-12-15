@@ -22,7 +22,7 @@ README деревьев v32, 33B, 33B.2, линия обновлений 27…32
 
 | Документ | Заголовок |
 |---|---|
-| [README-RU.md](research-2026-12/linux3/README-RU.md) | Z50 Linux 3 (Z:\proshivka\linux3) — ускорение Linux и полноценное воспроизведение 4K H.264 на Nikon Z50 |
+| [README-RU.md](research-2026-12/linux3/README-RU.md) | Z50 Linux 3 ([`Z:\proshivka\linux3`](research-2026-12/linux3/)) — ускорение Linux и полноценное воспроизведение 4K H.264 на Nikon Z50 |
 | [POWER-26-RU.md](src-linux4-v32/POWER-26-RU.md) | Выключение Z50 из Linux • 14 декабря 2026 г. |
 | [README-RU.md](src-linux4-v32/README-RU.md) | Linux4 • сборка для Nikon Z50 |
 | [RETRO-24-RU.md](src-linux4-v32/RETRO-24-RU.md) | Retro 24 для Nikon Z50 |

@@ -152,5 +152,5 @@ Stages 0–6 with the expectations and the requirements are in
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the project working tree: the plans and estimates come from the research journals of 2026-11-20 — 2026-12-07; the vendor SDK headers (`__jdsdisp_hdmi.h`, `jdsraw.h`, `__jdsrdma*.h`, `jdsjp7.h`, `h264_decode.c`) are quoted from the local copy in the working tree
-workspace: Z:\proshivka\linux2\docs — the r103 plans and decisions (2026-12-06 — 2026-12-07)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the project working tree: the plans and estimates come from the research journals of 2026-11-20 — 2026-12-07; the vendor SDK headers (`__jdsdisp_hdmi.h`, `jdsraw.h`, `__jdsrdma*.h`, `jdsjp7.h`, `h264_decode.c`) are quoted from the local copy in the working tree
+workspace: [`linux2/docs`](../research-2026-12/linux2-r103/docs/) — the r103 plans and decisions (2026-12-06 — 2026-12-07)

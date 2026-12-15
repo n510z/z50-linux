@@ -220,7 +220,7 @@ In the research workspace `out/` holds ~100 more kit directories
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the project working tree: build scripts, the environment, journals (2026-11-20 — 2026-12-05)
-workspace: Z:\proshivka\линукс\kernel — kernel patches, configurations and z50-stages.c, copied into the repository root (2026-11-20 — 2026-12-04)
-workspace: Z:\proshivka\линукс\buildenv — the trimmed Go 1.24.4 for linux/arm (`buildenv/z50-go-sdk/go`) — not part of the repository
-workspace: Z:\proshivka\линукс\tools — the build-VM and file-share scripts (`start-vm.sh`, `serve.sh`) — not part of the repository
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the project working tree: build scripts, the environment, journals (2026-11-20 — 2026-12-05)
+workspace: [`линукс/kernel`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/kernel) — kernel patches, configurations and z50-stages.c, copied into the repository root (2026-11-20 — 2026-12-04)
+workspace: Z:\proshivka\линукс\buildenv (local only) — the trimmed Go 1.24.4 for linux/arm (`buildenv/z50-go-sdk/go`) — not part of the repository
+workspace: [`линукс/tools`](../tools/) — the build-VM and file-share scripts (`start-vm.sh`, `serve.sh`) — not part of the repository

@@ -2,7 +2,7 @@
 
 [English version](36-usb-r43-round2.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\36-USB-R43-ROUND2-RU.md, 2026-11-22.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\36-USB-R43-ROUND2-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/36-USB-R43-ROUND2-RU.md), 2026-11-22.
 
 
 Дата: 2026-11-22/23. Исследование после провала r25 (сброс RAM_PD 0x04281058/5C в 0 не оживил RAM-слайс DWC3).
@@ -137,7 +137,7 @@ CBC-ресет 4096 Б, без асимметричной подписи). SJCAM
 
 Агентские артефакты: `tmp/usb43-fix-2026-11-21/round2/{trace,interconnect,planb,repos}` (sweep_literals_report,
 callers2, FINDINGS-RU, udc_reference.md, decode_clkstop.py, scan_stock_dumps.py, eg-usb3-replay-r25.md).
-Доки 35 (карта раунда 1), 37 (тулбокс реверса), 22/23 (Linux), 32 (SAPP). Дампы: `линукс/out/debug-s70l/`
+Доки 35 (карта раунда 1), 37 (тулбокс реверса), 22/23 (Linux), 32 (SAPP). Дампы: [`линукс/out/debug-s70l/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/debug-s70l)
 (pg-dump6, dump-1/gpio_04281_full.bin), `линукс/out/camera-runs/run22-r25`, release-sapp2-r24.
 Вендорские: `sources/m10v_ca7_rtos/.../MILB_API/MILB_Header/` (розетт-камень), `sources/m10v_mono/linux-bsp/`
 (dwc3-sn.c, reset-exstop.c, sn_usb20_udc.c, sc2000.dtsi), `sources/hypoxic_GP2-linux-4.19.124/`, stubby-1.60.1.

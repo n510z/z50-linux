@@ -78,7 +78,7 @@ zImage `0x80008000`, DTB `0xa8000000`, initramfs `0xa8100000`.
 
 Исходники, из которых собран Go-init: 62 файла в `src\` (Go + скрипты) и 27 в `src-desktop\`.
 Полное дерево (сборка ядра, прошивки, диагностика — ещё 137 файлов) — только в
-`Z:\proshivka\linux2\src`. Пересборка: `build\build_linux2.py` с `--src
+[`Z:\proshivka\linux2\src`](../src/). Пересборка: `build\build_linux2.py` с `--src
 Z:\proshivka\linux2\src` (команда в [`tests\STAND-RU.md`](STAND-RU.md) §1); выход должен быть новым каталогом.
 
 ## История сборок
@@ -112,7 +112,7 @@ Z:\proshivka\linux2\src` (команда в [`tests\STAND-RU.md`](STAND-RU.md) �
   не загрузится.
 - Откат: переписать файлы из `linux-backup-<время>` в корень карты. `DESK93.SFS` и `YT101.ZIP`
   в r102 и r103 побайтно одинаковы, пять частей медиа-слоя r102 скрипт не трогает — этого
-  достаточно для возврата. Целый комплект r102 лежит в `линукс\out\linux-r102` (только чтение).
+  достаточно для возврата. Целый комплект r102 лежит в [`линукс\out\linux-r102`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/linux-r102) (только чтение).
 
 ## Тестовый образ карты (офлайн, без реальной карты)
 

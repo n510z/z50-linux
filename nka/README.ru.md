@@ -28,5 +28,5 @@ Wi-Fi, трасса регистров H.264).
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\nka — исходная папка трассировщиков, скопирована в репозиторий (2026-11-20 — 2026-12-05)
-workspace: Z:\proshivka\линукс\out — дампы-результаты прогонов: `out\stock-*-trace*`, `out\camera-runs\stock-*.bin` (в репозиторий не входят)
+workspace: [`линукс/nka`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/nka) — исходная папка трассировщиков, скопирована в репозиторий (2026-11-20 — 2026-12-05)
+workspace: [`линукс/out`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out) — дампы-результаты прогонов: `out\stock-*-trace*`, `out\camera-runs\stock-*.bin` (в репозиторий не входят)

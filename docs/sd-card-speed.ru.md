@@ -389,9 +389,9 @@ BOOTLOG/LNXSTG пишутся как раньше (он до передачи к
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\sd — REPORT-RU.md, [TEST-PLAN-RU.md](../research-2026-12/linux2-r103/sd/TEST-PLAN-RU.md), sd-clock.patch, sd1_filter.py, trace-summary.txt (2026-12-06 — 2026-12-07)
-workspace: Z:\proshivka\linux2\docs\01-BOOT-RU.md — бюджет загрузки r99/r100 и открытые вопросы (2026-12-07)
-workspace: Z:\proshivka\линукс\out\camera-runs\sd-ui-baseline-20261207-024150.txt и boot-ui-sd-ed3da380-1796600576808737400.txt — прогон камеры 2026-12-07 02:41–02:42
-workspace: Z:\proshivka\линукс\out\linux-r102\release\board.dts, Z:\proshivka\линукс\release.py, Z:\proshivka\линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c — DT, генератор DT и клей ядра
-workspace: Z:\proshivka\mv10\sources — вендорские исходники (linux-mainline-milbeaut, hypoxic_GP2-linux-4.19.124, m10v_mono, m10v_ca7_rtos)
+workspace: [`linux2/sd`](../research-2026-12/linux2-r103/sd/) — REPORT-RU.md, [TEST-PLAN-RU.md](../research-2026-12/linux2-r103/sd/TEST-PLAN-RU.md), sd-clock.patch, sd1_filter.py, trace-summary.txt (2026-12-06 — 2026-12-07)
+workspace: [`linux2/docs/01-BOOT-RU.md`](../research-2026-12/linux2-r103/docs/01-BOOT-RU.md) — бюджет загрузки r99/r100 и открытые вопросы (2026-12-07)
+workspace: [`линукс/out/camera-runs/sd-ui-baseline-20261207-024150.txt`](../out/camera-runs/sd-ui-baseline-20261207-024150.txt) и boot-ui-sd-ed3da380-1796600576808737400.txt — прогон камеры 2026-12-07 02:41–02:42
+workspace: Z:\proshivka\линукс\out\linux-r102\release\board.dts (только локально), [`линукс/release.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/release.py), [`линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/src/arch/arm/mach-milbeaut/z50-stages.c) — DT, генератор DT и клей ядра
+workspace: [Указатель исходников (`sources`)](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.ru.md) — вендорские исходники (linux-mainline-milbeaut, hypoxic_GP2-linux-4.19.124, m10v_mono, m10v_ca7_rtos)
 tmp: C:\tmp\z50-linux2-work\SD1\sdhci-6.1.c — локальная копия mainline sdhci.c 6.1.176

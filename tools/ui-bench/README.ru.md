@@ -79,4 +79,4 @@ v3.0 или новее (файл [LICENSE](../../LICENSE) в корне репо
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\tests — стендовые скрипты (2026-12-06 — 2026-12-07)
+workspace: [`linux2/tests`](../../research-2026-12/linux2-r103/tests/) — стендовые скрипты (2026-12-06 — 2026-12-07)

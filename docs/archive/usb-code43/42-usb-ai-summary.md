@@ -23,7 +23,7 @@ where possible statically, from the code of the EG firmware, without new firmwar
   The release script `work/share/rNN.sh`; a bundle — `sapp/build_sapp_linux.py <bundle> out/linux-rNN --eg-stocknopd`.
   ATTENTION: release.py in the VM loses the r29c bootargs — copy the DTB from r40 into every bundle
   (`sapp/session-2026-11-23-r43/fix_bundle_dtb_r43.py`).
-- The main bring-up file: `линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c` (the copies `.r40 … .r42` next to it).
+- The main bring-up file: [`линукс/kernel/src/arch/arm/mach-milbeaut/z50-stages.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/kernel/src/arch/arm/mach-milbeaut/z50-stages.c) (the copies `.r40 … .r42` next to it).
   The dwc3 patches: `buildenv/work/share/dwc3-z50.py` (the EP layout + the address write loop), `dwc3-z50-r43.py`.
 - The camera firmware right now: EG1630XW (USBTRACE3, the log in RAM); the rollback — `E:\rollback-WI\EG1630WI.BIN`.
   Linux does not depend on the firmware.
@@ -44,14 +44,14 @@ GEVNTCOUNT is always 0, 0 interrupts. Without the event address the driver does 
 
 ## 2. Proven facts
 
-1. **The stock firmware without a cable looks like SAPP** (USBCLK 1, `линукс/out/camera-runs/usbclk-20261122-191628`):
+1. **The stock firmware without a cable looks like SAPP** (USBCLK 1, [`линукс/out/camera-runs/usbclk-20261122-191628`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/camera-runs/usbclk-20261122-191628)):
    GEVNTADR 0, the window 0, GDBGBMU 0, glue 0x408, PHY 0x2AA31080 = 0/0x74CD. The address write was not checked there.
 2. **The stock firmware with USB up** (USBCLK 2, `usbclk3-20261122-193925`): GEVNTADR = 0xC95C8C00 holds, GDBGBMU 0x20300000,
    the window alive, glue 0x403, PHY 0x1026/1, 0x2AA31108 = 0x40.
 3. **Between "no cable" and "USB up" not a single readable word 0x042xxxxx of the stock firmware changes** (the clocks 0x04281038–4C,
    the domains 0x04281020–30, RAM_PD 0x58/5C, CLKSTOP 0x04280024–88, the pins 0x04281000–1C, the mailbox 0x04287000, 0x0426A000,
    0x04264000, 0x04251000). Only the registers of the USB block change (DWC3, glue, PHY).
-4. **USBTRACE2/3** (intercepts in the firmware, `линукс/usbtrace/camera-runs/`): at the entry into the USB kernel initialization
+4. **USBTRACE2/3** (intercepts in the firmware, [`линукс/usbtrace/camera-runs/`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/usbtrace/camera-runs)): at the entry into the USB kernel initialization
    (hook 6 = 0x10369890) GEVNTADR reads as almost the same garbage across different power-ons (0x58e21678 / 0x58f21678),
    that is, the SRAM is already powered. Between the cable connection and hook 6 there is not a single new request via
    0x101d9250/9288 (clocks), 0x101d9444/94f8 (domains), 0x101d95d2 (RAM_PD). The initialization itself:
@@ -141,7 +141,7 @@ By priority:
    [`mv10/docs/40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md)): USB30DRD_ACLK, IPRESET2 bits 9/10, TXVREFTUNE, ADPADDR/ADPDATA.
    Find on the Z50 the exact equivalents of exactly the bus ACLK (do not confuse with the core clocks), including in NIC/GPV.
 7. A cheap check on the camera, if needed: an NKA application in the stock firmware without a cable writes GEVNTADR and reads it back
-   (it will show, "is the BMU dead in the stock firmware before the cable", by a write, not by a read). The template — `линукс/sapp/session-2026-11-22/usbclk.c`
+   (it will show, "is the BMU dead in the stock firmware before the cable", by a write, not by a read). The template — [`линукс/sapp/session-2026-11-22/usbclk.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/session-2026-11-22/usbclk.c)
    (irq_off, ticks, a log to the card, verified on the camera).
 
 ## 6. The rules and the traps

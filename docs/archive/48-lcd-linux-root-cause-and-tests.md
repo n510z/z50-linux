@@ -2,7 +2,7 @@
 
 [Русская версия](48-lcd-linux-root-cause-and-tests.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md, 2026-11-24.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md), 2026-11-24.
 
 Continuation of [`docs/46-LCD-LINUX-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/46-LCD-LINUX-HANDOFF-RU.md). The previous document stopped at "all registers match stock, no picture is coming out, the main candidate — panel power from the EX MCU". This document is the result of the research series of 24.11 (7 assistants + the consolidated check): the conclusion changes.
 
@@ -26,7 +26,7 @@ Research series folder: `<workspace>\isledovania\2026-11-24-socionext-lcd\`. Not
 6. **Refutation of my own hypothesis (a lesson).** I considered the difference to be the stopped DISPAH/DISPAX clocks (CLKSTOP3) — it turned out to be a comparison against a dump of the **PC mode**. In the real live-view snapshot `stock-lcdsnap\LCDSNAP.TXT` the CLKSTOP2/3 words = `FFFFFFFF`/`01FFC1FF` — exactly as in Linux. **The reference for the LCD is LCDSNAP only (BEFORE + TRACE), not 52-diff.txt.**
 7. **[SDK] The complete register map of the display IP JDSDISP3A has been obtained** (0x20140000–0x2014FFFF) with field names — a ready basis for a driver (section 3).
 
-8. **[STATIC+CAM] The strobe at boot is already executed by our SAPP loader** (`DOM8_ASM` in `линукс\sapp\build_sapp_linux.py` — the same sequence as `FUN_1024d00c`: domain 8 on and isolation → config 0x2C/3 → on → selector 9), and it also sends boot commands 0, 1, 3 to block `0x04287000` (`MBOX_ASM`; on the camera "answered 0/1/3, status 0x3F → 0x34" was recorded). That is, the strobe was there, but with the capture island off — therefore the first experiment now is "island 3 → strobe" (B), and only then the clean strobe (A).
+8. **[STATIC+CAM] The strobe at boot is already executed by our SAPP loader** (`DOM8_ASM` in [`линукс\sapp\build_sapp_linux.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/build_sapp_linux.py) — the same sequence as `FUN_1024d00c`: domain 8 on and isolation → config 0x2C/3 → on → selector 9), and it also sends boot commands 0, 1, 3 to block `0x04287000` (`MBOX_ASM`; on the camera "answered 0/1/3, status 0x3F → 0x34" was recorded). That is, the strobe was there, but with the capture island off — therefore the first experiment now is "island 3 → strobe" (B), and only then the clean strobe (A).
 9. **[STATIC] The EX MCU is not involved by the code:** the command table of channel 1 contains exactly 8 status commands, not one of them writes GPIO; there is no "SoC went silent" session timeout in the MCU; the rails are set at POWER-ON before the SoC boots. The "breathing" inputs (p9 b5–b7, p1 b12/b13, p7 b9) are not read at all by the EG firmware — there is no "panel ready" signal among them.
 10. **[STATIC] The signatures are settled:** `FUN_102666ae` = ON, `FUN_1026671c` = OFF (both assistants agree). "Power bits" are IP clock-stop bits (1 = stopped), not power and not GPIO.
 
@@ -277,7 +277,7 @@ the clock hypothesis of A5 (byte `0x31` + reset pulse `+0x00`). If the counter s
 - SMP r48: core-1 is released from the ROM park `0x04008FF0` / `0x04008FF8 = 0xBABEBABE` + `sev`
   (`kernel\src\arch\arm\mach-milbeaut\z50-stages.c:434-467`) — LINUXAPP must leave core-1 there.
 - The state in which the NKA application will find itself: MMU **on** (TTBR0 = 0x10030000, DACR 0x55555555,
-  SCTLR M=1,C=1,I=1), VBAR 0x10034140 (`mv10\evidence\z50-boot-sequence.txt`); GICD `0x04301000`,
+  SCTLR M=1,C=1,I=1), VBAR 0x10034140 ([`mv10\evidence\z50-boot-sequence.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/z50-boot-sequence.txt)); GICD `0x04301000`,
   GICC `0x04302000` (CBAR 0x04300000); MPIDR `0x80000F00/01`, ACTLR 0x6040, NSACR 0, CPACR 0 [CAM].
 - In T-Kernel 2.0/SMP there are **no** `tk_loc_cpu/tk_unl_cpu`; `tk_dis_dsp` acts only on its own core. The second
   core can be stopped only by an interrupt handler (`tk_def_int` + an SGI to core-1) — **not verified**.
@@ -372,4 +372,4 @@ otes\FINAL-RU.md`.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

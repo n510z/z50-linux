@@ -128,4 +128,4 @@ Init UDC device-mode (reset-exstop.c: mlb01_udc2_reset, quotes):
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

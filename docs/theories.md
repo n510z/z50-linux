@@ -784,14 +784,14 @@ contents of `h264-boot-reservation-kmsg.txt` were not captured (the file is empt
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\docs\00-INDEX-RU.md — the "where we are" index: what works, the five causes, the order of work, the "GPU" map (2026-12-06/07)
-workspace: Z:\proshivka\linux2\docs\01-BOOT-RU.md — boot: the chain, the chronologies r75/r88/r98/r99/r100, 28 levers, open questions
-workspace: Z:\proshivka\linux2\docs\02-UI-AND-WINDOWS-RU.md — the desktop, input, the frame path, windows
-workspace: Z:\proshivka\linux2\docs\03-ACCELERATORS-RU.md — the accelerators: GEVG, the display controller, the H.264 decoder and encoder, the DSP, the CPU, JPEG, sound
-workspace: Z:\proshivka\linux2\docs\04-KERNEL-AND-DRIVERS-RU.md — the kernel: the configuration, the speed package, the missing drivers, the emulator
-workspace: Z:\proshivka\linux2\docs\05-MEASUREMENTS-SAFETY-DECISIONS-RU.md — the measurements, the dangerous operations, the 24 owner decisions
-workspace: Z:\proshivka\linux2\dsp\REPORT-RU.md — the DSP capture and the verdict (2026-12-06)
-workspace: Z:\proshivka\linux2\sd\REPORT-RU.md and TEST-PLAN-RU.md — the card clock, the patch, the test plan
-workspace: Z:\proshivka\linux2\tests\INTEGRATION-RU.md, STAND-RU.md, KIT-FILES-RU.md — the r103 integration, the QEMU stand, the kit files
-workspace: Z:\proshivka\линукс\out\camera-runs — camera logs: the decoder runs, the SD, a boot with timestamps (2026-12-06 — 2026-12-07)
+workspace: [`linux2/docs/00-INDEX-RU.md`](../research-2026-12/linux2-r103/docs/00-INDEX-RU.md) — the "where we are" index: what works, the five causes, the order of work, the "GPU" map (2026-12-06/07)
+workspace: [`linux2/docs/01-BOOT-RU.md`](../research-2026-12/linux2-r103/docs/01-BOOT-RU.md) — boot: the chain, the chronologies r75/r88/r98/r99/r100, 28 levers, open questions
+workspace: [`linux2/docs/02-UI-AND-WINDOWS-RU.md`](../research-2026-12/linux2-r103/docs/02-UI-AND-WINDOWS-RU.md) — the desktop, input, the frame path, windows
+workspace: [`linux2/docs/03-ACCELERATORS-RU.md`](../research-2026-12/linux2-r103/docs/03-ACCELERATORS-RU.md) — the accelerators: GEVG, the display controller, the H.264 decoder and encoder, the DSP, the CPU, JPEG, sound
+workspace: [`linux2/docs/04-KERNEL-AND-DRIVERS-RU.md`](../research-2026-12/linux2-r103/docs/04-KERNEL-AND-DRIVERS-RU.md) — the kernel: the configuration, the speed package, the missing drivers, the emulator
+workspace: [`linux2/docs/05-MEASUREMENTS-SAFETY-DECISIONS-RU.md`](../research-2026-12/linux2-r103/docs/05-MEASUREMENTS-SAFETY-DECISIONS-RU.md) — the measurements, the dangerous operations, the 24 owner decisions
+workspace: [`linux2/dsp/REPORT-RU.md`](../research-2026-12/linux2-r103/dsp/REPORT-RU.md) — the DSP capture and the verdict (2026-12-06)
+workspace: [`linux2/sd/REPORT-RU.md`](../research-2026-12/linux2-r103/sd/REPORT-RU.md) and TEST-PLAN-RU.md — the card clock, the patch, the test plan
+workspace: [`linux2/tests/INTEGRATION-RU.md`](../research-2026-12/linux2-r103/tests/INTEGRATION-RU.md), STAND-RU.md, KIT-FILES-RU.md — the r103 integration, the QEMU stand, the kit files
+workspace: [`линукс/out/camera-runs`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/out/camera-runs) — camera logs: the decoder runs, the SD, a boot with timestamps (2026-12-06 — 2026-12-07)
 tmp: C:\tmp\z50-linux-update\facts — fact extracts from the documents listed above, collected for this update (2026-12-07)

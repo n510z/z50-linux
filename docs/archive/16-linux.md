@@ -2,7 +2,7 @@
 
 [Русская версия](16-linux.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\16-LINUX-RU.md, 2026-11-16.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\16-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/16-LINUX-RU.md), 2026-11-16.
 
 Tags (the tags of the original are given in Latin form): Classes from the document: [CAM] — camera (HWPROBE); [STATIC] — static (disassembly/decompiled code); [CALC] — calculation; [HYP] — hypothesis; [U] is not in the document's legend and means execution in Unicorn (the project's dual-core harness). Qualifiers after the tag (HWPROBE-N, doc NN §N, irq table, L2CTLR) point to the source of the evidence.
 

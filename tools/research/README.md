@@ -58,4 +58,4 @@ repository license — GNU GPL v3.0 or later (the [LICENSE](../../LICENSE) file 
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс — the Socionext LCD experiments (2026-11-24) and the performance/overclocking research (2026-12-04)
+workspace: [`линукс`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102) — the Socionext LCD experiments (2026-11-24) and the performance/overclocking research (2026-12-04)

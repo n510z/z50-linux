@@ -208,7 +208,7 @@ f_max выше 12,5 нельзя.
 
 ## Файлы и источники
 
-- Эта папка `Z:\proshivka\linux2\sd\`: `REPORT-RU.md`, `sd-clock.patch`, [`TEST-PLAN-RU.md`](TEST-PLAN-RU.md),
+- Эта папка [`Z:\proshivka\linux2\sd\`](./): `REPORT-RU.md`, `sd-clock.patch`, [`TEST-PLAN-RU.md`](TEST-PLAN-RU.md),
   `sd1_filter.py`, `trace-sdhost-clk.txt`, `trace-summary.txt`.
 - Рабочие материалы: `C:\tmp\z50-linux2-work\SD1\` (sd_trace.txt — полный фильтрованный след,
   sdhci-6.1.c — локальная копия mainline 6.1.176 sdhci.c).

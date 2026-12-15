@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-> Archival document. Original: Z:\proshivka\линукс\usbtrace\README-RU.md, 2026-11-22.
+> Archival document. Original: [`Z:\proshivka\линукс\usbtrace\README-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usbtrace/README-RU.md), 2026-11-22.
 
 2026-11-22. The goal was to see what the stock firmware does to the clocks, resets, power domains and
 DWC3 when a USB cable is plugged in. This is the missing link for Linux, which gets "code 43": in r40

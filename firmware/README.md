@@ -40,4 +40,4 @@ separately obtained redistribution terms.
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\firmware\brcm — the working copy of the extracted `BCM4345C0.hcd` (2026-11-30), not copied into the git tree
+workspace: Z:\proshivka\линукс\firmware\brcm (local only) — the working copy of the extracted `BCM4345C0.hcd` (2026-11-30), not copied into the git tree

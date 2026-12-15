@@ -2,10 +2,10 @@
 
 [Русская версия](44-usb-code43-research-finish.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\44-USB-CODE43-RESEARCH-FINISH-RU.md, 2026-11-23.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\44-USB-CODE43-RESEARCH-FINISH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/44-USB-CODE43-RESEARCH-FINISH-RU.md), 2026-11-23.
 
 
-Date: 2026-11-23. The task: to apply the reverse-engineering methods of others (from `mv10/sources/`) to our USB problem, using
+Date: 2026-11-23. The task: to apply the reverse-engineering methods of others (from [`mv10/sources/`](https://github.com/n510z/z50-open-gate/blob/main/collection/nikon-research-landscape/docs/sources-mirror-index.md)) to our USB problem, using
 all the code base, the datasheets and the firmware; to find the maximum number of repositories with Linux on similar chips (Sigma/Hasselblad/
 GoPro/Sony) and their drivers; to study "code 43" on the internet. Basis: doc 42 (the summary r1-r43), doc 36 (the Rosetta stone),
 doc 37 (the toolbox). 3 assistants + own sweeps: `tmp/usb43-2026-11-23/{nic400,zve10,mxic}` (+ `tmp/nic400/juno_trm.pdf`).
@@ -107,7 +107,7 @@ the RAM test 0x2AA10040←0x5A5AA5A5 + GEVNTADR + GDBGBMU 0xC16C (0→0x20300000
 dumped) and **0x2B100000+0x280/+0x284** (the second EXSTOP-analogue candidate) — read in the stock firmware, compare,
 write from the kernel; (3) break down the EG writes into 0x2B100000+4/+8/+C (0x10330770/86/94) per the trace — these are bus
 resets (the RCTL family).
-**E. Cheap reads by the stock firmware via an NKA application** (the template `линукс/sapp/session-2026-11-22/usbclk.c`):
+**E. Cheap reads by the stock firmware via an NKA application** (the template [`линукс/sapp/session-2026-11-22/usbclk.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/session-2026-11-22/usbclk.c)):
 0x2B001000+0x8/0xC/0x10/0x14/0x114; 0x2A100000+0x200/0x208/0x20C; 0x04281018/0x04281024 (they did not get into
 the snapshots); **the HWBOOT table 0x28400432/0x28500432/…/0x28800432 (the first 5-8 words of both copies)** — if they read:
 the stock values will give the region map; if they hang the bus/0 — that is an answer too.
