@@ -1,23 +1,47 @@
 # z50-linux — порт Linux на Nikon Z50 (EXPEED 6 / Socionext Milbeaut M-10V)
 
+[English version](README.md)
+
 <!-- quick-start -->
-## Запуск с SD · Boot from SD
+**RU**  Проект переносит Linux 6.1 на Nikon Z50. В комплект для SD-карты входят рабочий стол и эмуляторы NES, SNES и Sega Mega Drive. Для запуска [скачайте готовый комплект](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/Z50-Linux-33B2-RETRO3-desktop.zip). Компилировать его не нужно.
+
+**EN**  This project ports Linux 6.1 to the Nikon Z50. The SD kit includes a desktop and NES, SNES and Sega Mega Drive emulators. [Download the ready-to-use kit](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/Z50-Linux-33B2-RETRO3-desktop.zip) to start without compiling.
+
+## Проверить комплект · Verify the kit
 
 | Русский | English |
 |---|---|
-| **1.** Из [выпуска 33B.2 + RETRO3](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) скачайте `Z50-Linux-33B2-RETRO3-desktop.zip` и обе суммы SHA-256. Сверьте ZIP по `ZIP-SHA256.txt`. Сборка не нужна. | **1.** Download `Z50-Linux-33B2-RETRO3-desktop.zip` and both SHA-256 files from [33B.2 + RETRO3](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). Check the ZIP against `ZIP-SHA256.txt`. No compilation required. |
-| **2.** Сохраните данные с карты. Перенесите в корень отдельной SD все 11 файлов, сохранив `RETRO/PLAYER.TGZ`. Скопируйте `SAPP.BIN` последним. Сверьте с `SHA256.txt`. | **2.** Back up your card. Extract all 11 files to the root of a separate SD card. Keep `RETRO/PLAYER.TGZ` in place. Copy `SAPP.BIN` last. Verify against `SHA256.txt`. |
-| **3.** Вставьте карту при OFF. Удерживайте **▶ Playback + MENU + OK** и включите камеру. Для возврата к Nikon дождитесь полного выключения и включите без кнопок. [Видео с 00:22](https://youtu.be/uACvmyoeXV8?t=22). | **3.** Insert the card with power OFF. Hold **▶ Playback + MENU + OK** and switch ON. To return to Nikon, shut down fully and start without the buttons. [Video at 00:22](https://youtu.be/uACvmyoeXV8?t=22). |
-| **Сборка.** В клоне отсутствуют базовые образы и слои SFS для `build_retro3.py`. Холодный запуск всего комплекта RETRO3 на камере ещё не подтверждён. | **Build.** The clone lacks the base images and SFS layers needed by `build_retro3.py`. A full RETRO3 cold boot on the camera remains unconfirmed. |
+| Для проверки нужен Python 3.12. Команда скачает архив (444 МБ) в `.retro3-cache/` из [Releases](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) и сверит контрольные суммы. | Use Python 3.12. The command saves the 444 MB [release ZIP](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) in `.retro3-cache/` and checks its contents. |
+| Ожидайте `RETRO3-ZIP-PASS 11/11`. Холодный запуск всего выпуска на физической Z50 ещё не подтверждён. | Expect `RETRO3-ZIP-PASS 11/11`. A complete cold boot of this release on a physical Z50 remains unconfirmed. |
+
+**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
+
+```powershell
+py -3.12 -B reproduce.py
+```
+
+**RU**  **Карта.** Сохраните данные. Перенесите 11 файлов из архива на отдельную SD с сохранением папок. Скопируйте `SAPP.BIN` последним. При OFF удерживайте **▶ + MENU + OK** и включите камеру. [Видео с 00:22](https://youtu.be/uACvmyoeXV8?t=22).
+
+**EN**  **SD card.** Back up your files. Copy the 11 files to a separate card, preserving folders. Copy `SAPP.BIN` last. With power OFF, hold **▶ + MENU + OK** and switch ON. [Video at 00:22](https://youtu.be/uACvmyoeXV8?t=22).
+
+### Пересобрать RETRO3 · Rebuild RETRO3
+
+**RU**  Windows x64, Python 3.12 x64. Скрипт скачивает зависимости и собирает меню, NES и Sega на базе 33B.2. Выходная папка — `out-retro3/card/`. Ядро Linux и SNES берутся готовыми. Успех — `RETRO3-CARD-PASS 11/11`.
+
+**EN**  Windows x64 and Python 3.12 x64. The script downloads the inputs and builds the menu, NES and Sega on 33B.2. Output goes in `out-retro3/card/`. The Linux kernel and SNES are prebuilt. Expect `RETRO3-CARD-PASS 11/11`.
+
+```powershell
+py -3.12 -m pip install -r requirements-retro3.txt
+py -3.12 -B reproduce.py --rebuild
+```
 
 **RU** · [Установка, управление и откат](GUIDE.ru.md) · [Снимки экрана](GALLERY.ru.md)
 
 **EN** · [Setup, controls and rollback](GUIDE.md) · [Screenshots](GALLERY.md)
 
 [Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-06-linux-gevg-accel/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
-<!-- /quick-start -->
 
-[English version](README.md)
+<!-- /quick-start -->
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
 
@@ -47,24 +71,22 @@
 
 ## Linux 6.1.176 · 33B.2 + RETRO3 · 16 декабря 2026
 
-[Установка и откат](GUIDE.ru.md) · [Сценарий сборки](build_retro3.py) · [Слои рабочего стола](https://github.com/n510z/z50-open-gate/blob/main/collection/releases/linux/desktop-layers-33B2/README.ru.md) · [Происхождение 9 файлов](https://github.com/n510z/z50-open-gate/blob/main/collection/releases/linux/Z50-Linux-33B2-RETRO3-FULL/README-RU.md)
+[Установка и откат](GUIDE.ru.md) · [Пересборка RETRO3](reproduce.py) · [Слои рабочего стола](https://github.com/n510z/z50-open-gate/blob/main/collection/releases/linux/desktop-layers-33B2/README.ru.md) · [Происхождение 9 файлов](https://github.com/n510z/z50-open-gate/blob/main/collection/releases/linux/Z50-Linux-33B2-RETRO3-FULL/README-RU.md)
 
 Linux загружается с SD-карты по служебному пути `SAPP.BIN`. Как запустить Linux и вернуться к обычной съёмке, описано в [инструкции](GUIDE.ru.md).
 
-### Пересборка из рабочей коллекции
+### Из чего собирается RETRO3
 
-Для установки достаточно [готового выпуска](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). Команды ниже рассчитаны на локальный каталог `github2` с папкой `releases/linux` и базовыми образами. Клон одного репозитория не содержит все эти файлы.
+Сценарий [reproduce.py](reproduce.py) берёт из готового ZIP только шесть неизменяемых файлов. Он компилирует из этого репозитория меню и ядра NES и Mega Drive, а затем заново создаёт пять файлов. Загруженные архивы сверяются по SHA-256 до использования.
 
-В PowerShell из корня `github2` на Windows x64 выполните одну команду. Первая упакует готовые файлы, вторая пересоберёт меню, FCEUmm (NES) и PicoDrive (Mega Drive) поверх выпуска 33B.2. Snes9x (SNES), ядро Linux и служба звука берутся из готовой базы.
+- [Рабочий стол](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/Z50-Linux-33B2-RETRO3-desktop.zip) даёт ZIMAGE, WIFI4V.BIN, SURF4V.TGZ, APPS4Z.BIN, DESK3D.SFS и MEDIA3D.SFS.
+- [База 33B.2, заголовки и библиотеки ARM](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/RETRO3-build-inputs.zip) нужны для компоновки и упаковки. SNES и служба звука входят в базу.
+- [Исходные архивы](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/RETRO3-sources.zip) дают FCEUmm, PicoDrive и emu2413. Для компиляции загружается Zig 0.13.0 win_amd64 с PyPI.
+- Сценарий создаёт RETRO/PLAYER.TGZ, INITRD.GZ, Z50.DTB, LNXSTG.BIN и SAPP.BIN, проверяет загрузчик в Unicorn и сравнивает каждый из 11 файлов с [эталоном](RETRO3-SHA256.txt).
 
-```powershell
-py -3.12 -B z50-linux/build_retro3.py --restore
-py -3.12 -B z50-linux/build_retro3.py
-```
+Готовый результат лежит в `out-retro3/card/`. Рядом находятся ZIP и его суммы. При повторе задайте новую папку через `--out out-retro3-2`. Скачанные файлы остаются в `.retro3-cache/`. После первой сборки можно добавить `--offline`. Для уже скачанного выпуска используйте `--zip путь_к_архиву`. Время упаковки может изменить хеш ZIP при одинаковом содержимом.
 
-Ожидайте `RETRO3-CARD-PASS 11/11`. В папке `Output` будут `card/`, ZIP и контрольные суммы. Сценарий не пишет на SD. В старом `…FULL-card.zip` только 9 файлов. На чистой карте без `DESK3D.SFS` рабочий стол не запустится. `MEDIA3D.SFS` содержит приложения.
-
-Для пересборки нужен wheel ziglang 0.13.0 Windows x64. Сценарий ищет `../linux4-stageB2/runs/v4/zig.whl` или принимает `--zig-wheel PATH` и сверяет SHA-256. Опция `--qemu` запускает проверки NES, SNES PAL/NTSC и MOV с тестовым приёмником звука. Нужны ffmpeg в PATH и исходное дерево `../linux4-stageB2` с тремя образами тестового стенда (путь можно задать через `--sdk-root PATH`). Профили пользователя в комплект не входят.
+Старый [build_retro3.py](build_retro3.py) рассчитан на рабочую коллекцию разработчика. Для обычной пересборки достаточно команд в начале страницы. Сборка ядра Linux с нуля и тесты звука с QEMU в эту проверку не входят.
 
 ### SNES и Sega в RETRO3
 

@@ -70,3 +70,5 @@ lcd_reference.bin
 *~
 .DS_Store
 Thumbs.db
+/.retro3-cache/
+/out-retro3/
